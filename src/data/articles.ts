@@ -2,6 +2,72 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1795894274",
+    slug: "core-dump-epidemiology-fixing-an-18-year-old-bug",
+    title: "Core dump epidemiology: fixing an 18-year-old bug",
+    deck: "OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-30T00:00:00Z",
+    updatedAt: "2026-06-30T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/learning-never-stops-how-ai-makes-learning-continuous.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a h...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Core dump epidemiology: fixing an 18-year-old bug</h1>
+<p>SAN FRANCISCO: OpenAI said on June 30, 2026 that engineers traced rare crashes in its Rockset data infrastructure to two separate causes, silent hardware corruption on one Azure host and an 18-year-old race in GNU libunwind. The investigation used fleet-wide core dump analysis to split what first looked like one impossible crash pattern into two different failures.</p> <h2>Why did OpenAI stop treating the crashes like a single case?</h2>
+<p>OpenAI said manual log searches and one-off core dump reviews were not enough to classify the crashes with confidence. The company shifted to a population-level method because only the full crash set could reveal whether the symptoms came from one bug or several.</p>
+<p>The post says Rockset, the ChatGPT data infrastructure component involved here, is written in C++ and uses folly’s fatal signal handler to record a stack trace and upload core dumps to Azure blob storage. OpenAI said replicated query-processing leaves reduce client impact when a crash happens, but each segfault still points to a bug that needs to be fixed.</p>
+<p>The team described the new approach as closer to epidemiology than bedside diagnosis. Instead of asking what happened in one crash, engineers asked whether the whole population of crashes showed patterns by release, hardware SKU, region, or kernel version.</p> <h2>What did the crash data show?</h2>
+<p>The data split cleanly once OpenAI built an automated pipeline. One cluster of crashes belonged to a bad host, while the other turned out to be a software race in the unwinder.</p>
+<table> <thead> <tr> <th>Crash population</th> <th>Observed pattern</th> <th>Cause OpenAI identified</th> </tr> </thead> <tbody> <tr> <td>Return to null</td> <td>Spread across many clusters and regions, with no crisp start date</td> <td>A race in GNU libunwind during exception unwinding</td> </tr> <tr> <td>Misaligned stack</td> <td>Confined to one region, started on a clear date, absent on long running nodes</td> <td>Silent hardware corruption on one Azure host</td> </tr> </tbody>
+</table>
+<p>OpenAI said ChatGPT helped write a script that downloaded a prefix of each core file, extracted registers, filtered false positives using logs, and labeled each crash as return to null, misaligned stack, or other. The team then ran that analysis over every production Rockset core dump from the previous year.</p>
+<p>That process found a clean separation that manual inspection had missed. The misaligned-stack crashes were traced to a single physical host and stopped after the host was removed from service, even though the team could not reproduce the register corruption in a controlled stress test.</p> <h2>How did the libunwind bug actually fail?</h2>
+<p>The race happened in GNU libunwind’s _Ux86_64_setcontext path. OpenAI said the vulnerable window was one instruction wide, and a signal arriving at the wrong moment could corrupt the target return address before control transferred back to normal code.</p>
+<p>The GitHub patch header shows the fix title as “_Ux86_64_setcontext should not read from stack after adjusting %rsp,” with Nathan Grasso Bronson listed as author and a commit date of Thu, 20 Nov 2025. The patch changes the code so post-restore RIP and RDI are staged before %rsp is adjusted, then restored from the post-restore stack location instead of being read after the stack pointer moves.</p>
+<p>OpenAI said the problematic sequence began when %rsp was updated and the stack frame that held the unwind target was no longer protected by the red zone. If a signal arrived after that point but before the next instruction loaded the saved RIP, the signal frame could overwrite the data and turn the restored address into NULL.</p>
+<p>The company said it was seeing more than a dozen return-to-null crashes per day across the fleet. Its Fermi estimate put the vulnerable window at about 1e-10 seconds, SIGUSR2 delivery at about 1e-2 seconds of CPU time, and the resulting race probability at about 1e-8 per exception cleanup or catch block.</p>
+<p>Rockset uses exceptions for internal ingest backpressure, and OpenAI said a single overloaded host can throw on the order of 1e4 exceptions per second. On that basis, the company estimated a mean time between failures of about 1e4 seconds, or a crash every few hours on a host under that kind of pressure.</p> <h2>What changed after the diagnosis?</h2>
+<p>OpenAI said the immediate mitigation was to switch from GNU libunwind to libgcc’s unwinder. The company also upstreamed a self-contained reproducer and a fix to GNU libunwind, and said it verified that other unwinders do not show the same issue.</p>
+<p>For the bad-host problem, the fix was operational rather than code-only: the team denylisted the physical host, improved its fatal signal handler to log register state, and changed the control plane so VMs are usually reused instead of recycled. OpenAI said that makes bad-node detection easier and lets operators catch a recurrence from logs alone without waiting for another core dump.</p>
+<p>The report did not disclose a fleet size, outage duration, or a customer-impact count beyond saying replicated leaves minimize impact. It also did not name a release version for the mitigation, so the public record here is a postmortem and an upstream patch, not a formal rollout note.</p>
+<p>What made the investigation work, OpenAI said, was not one lucky stack trace. It was a data set good enough to show that two unrelated failures had been hiding inside one crash story, and that the real repair needed both hardware triage and a software fix that had sat unnoticed for 18 years.</p></html_body>},</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1795894402",
+    slug: "prediction-this-will-be-anthropic-stocks-price-in-1-yea",
+    title: "Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance",
+    deck: "Prediction: This Will Be Anthropic Stock's Price in 1 Year Yahoo Finance",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-11-28T18:50:02Z",
+    updatedAt: "2026-11-28T18:50:02Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-warns-of-ai-worms-that-might-infect-smart-hom.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Prediction: This Will Be Anthropic Stock's Price in 1 Year Yahoo Finance...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What does the report say Anthropic could be worth in one year?</h2><p>Jennifer Saibil’s report, published Nov. 28, says Anthropic stock could be about 29% higher in one year, implying a price near $118.53 from the Nov. 27 close of $91.88. The call comes days after the company’s Nasdaq debut, when the shares were already trading through a wide range.</p><p>The story is built around a simple valuation argument. If Anthropic keeps growing fast but the sales multiple slips from 33 times trailing 12 month sales to about 22 times, the stock can still rise even after a big run.</p><table><tr><th>Key item</th><th>What the report and filing say</th></tr><tr><td>Nov. 27 closing price</td><td>$91.88, up 10.98% on the day</td></tr><tr><td>Implied one year price</td><td>About $118.53, based on 29% upside</td></tr><tr><td>IPO price</td><td>$83.00 a share</td></tr><tr><td>First day move</td><td>The stock first surged to about $111, then weakened in later sessions</td></tr><tr><td>Q3 2026 revenue</td><td>$16.956 billion</td></tr><tr><td>Nine months ended Sept. 30, 2026 revenue</td><td>$33.242 billion</td></tr><tr><td>Q3 2026 operating loss</td><td>$567 million</td></tr><tr><td>Q3 2026 adjusted operating margin</td><td>15%</td></tr><tr><td>Compute commitments</td><td>About $900.9 billion total, with $70.7 billion due in the next 12 months</td></tr><tr><td>Large customers</td><td>More than 11,900 customers at $100,000 plus, more than 1,900 at $1 million plus, about 250 at $10 million plus</td></tr></table><h2>Why does this story matter now?</h2><p>This matters because Anthropic has moved from private-market hype to public-market price discovery. The stock finished its first week as a public company with a big gain on Nov. 27, and Bloomberg said the move came after a volatile opening stretch and a broader AI rally.</p><p>The company’s filing gives the rally real numbers to test. Revenue rose from $41 million in 2023 to $4.585 billion in 2025, then to $33.242 billion in the first nine months of 2026, a jump of 1,206% from the same period a year earlier.</p><h2>What does the prospectus prove about Anthropic’s business?</h2><p>The filing shows extraordinary growth, but it also shows that the business is still costly to scale. Q3 operating loss was $567 million, the first nine months operating loss was $1.260 billion, and the company said its adjusted operating margin was 15% in Q3 after excluding stock compensation and other items.</p><p>Customer expansion is the strongest support for the bull case. The prospectus says Anthropic had more than 11,900 customers with at least $100,000 in trailing 12 month revenue, more than 1,900 customers with at least $1 million, and about 250 customers with at least $10 million, while revenue from customers at $100,000 and above accounted for about 74% of nine month revenue.</p><h2>Who wins, and who carries the risk?</h2><p>Enterprise customers win if Claude keeps improving and Anthropic keeps shipping. The company’s biggest business strength is demand, and its IPO also handed a direct stake to seven tech partners in a $26.0 billion private placement at the same $83 price.</p><p>Shareholders carry the heavier burden. Anthropic says it has about $900.9 billion in purchase commitments and lease agreements tied mainly to compute and infrastructure, with about $451.6 billion expected before Dec. 31, 2030 and about $70.7 billion due in the 12 months after Sept. 30, 2026.</p><h2>How cautious should investors be about the upside case?</h2><p>Quite cautious. The report says Wall Street expects revenue to rise 132% in 2027 and sees $0.55 in earnings per share next year, but it also says the average consensus target is only a 50% gain over the next 12 to 18 months, with the highest target 74% above today’s price.</p><p>That is the key trade-off. Anthropic can still justify a higher share price if revenue keeps compounding and the market stays willing to pay up for growth, but the company is already priced as a winner and the business still depends on heavy spending, strong demand, and no major slowdown in AI adoption.</p><p>For now, the report’s one year setup points to a stock that could be higher, but not by a small enough amount to ignore the risks. The implied move to about $118.53 is real, yet it rests on a valuation that assumes the company keeps scaling faster than its costs.</p></h2></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1795880853",
     slug: "how-chatgpt-adoption-has-expanded",
     title: "Analysis: How ChatGPT adoption has expanded",
