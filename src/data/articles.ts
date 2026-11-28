@@ -2,6 +2,67 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1795909613",
+    slug: "introducing-genebench-pro",
+    title: "Introducing GeneBench-Pro",
+    deck: "Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and scientific research using complex, real-world datasets.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-30T00:00:00Z",
+    updatedAt: "2026-06-30T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-astra-for-law.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and scientific researc...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p><strong>SAN FRANCISCO</strong>: OpenAI on June 30, 2026, introduced GeneBench-Pro, a 129-question benchmark for AI agents in genomics, quantitative biology, and translational biomedicine. The company says it is built to test whether models can make judgment-heavy decisions in messy scientific data, not just follow a fixed workflow.</p><h2>What is GeneBench-Pro?</h2><p>GeneBench-Pro is OpenAI’s updated research benchmark for multi-stage scientific reasoning in biology. It expands GeneBench into harder tasks across 10 domains and 21 subdomains, with each problem asking a model to work through multiple dependent decisions before producing a final answer.</p><p>OpenAI says the benchmark is aimed at the part of research that sits between raw data and a downstream decision. Each task gives an agent a realistic dataset, brief experimental context, and a target estimand, then expects it to explore the data, choose an analysis path, revise that plan when early results point elsewhere, and return a numeric answer.</p><h2>How did OpenAI build and vet the tasks?</h2><p>The benchmark is built from synthetic data, not live patient or lab records. That gives OpenAI full control over the causal structure, lets it test wrong-but-plausible analyses, and supports deterministic grading against known targets.</p><p>OpenAI says the design process starts from a real-world analysis pattern, then simulates the data-generating process so the final answer is recoverable from the staged files. The company also says external domain experts reviewed 82 of the 129 problems, looking at realism, target identifiability, estimator choices, and method implementation. The public case-study page shows two concrete examples: a synthetic tumor therapy decision and a CRISPRi transcript-versus-locus task.</p><table><thead><tr><th>Benchmark fact</th><th>Detail</th></tr></thead><tbody><tr><td>Total problems</td><td>129</td></tr><tr><td>Primary domains</td><td>10</td></tr><tr><td>Terminal subdomains</td><td>21</td></tr><tr><td>Externally reviewed problems</td><td>82</td></tr><tr><td>Public release</td><td>10 problems</td></tr><tr><td>Third-party subset</td><td>50 problems for Artificial Analysis</td></tr><tr><td>Internal holdout</td><td>Remaining problems retained by OpenAI</td></tr><tr><td>Public package size</td><td>16.2 MB</td></tr></tbody></table><h2>What do the first results show?</h2><p>The headline result is 28.7 percent for GPT-5.6 Sol at max reasoning, or 31.5 percent with Pro mode. The chart also shows a wide spread across models, with several non-OpenAI systems far lower on the same tasks.</p><p>OpenAI’s chart labels and pass rates are explicit. GPT-5.5 (xhigh) scored 12.0 percent, GPT-5.6 Sol (max) scored 28.7 percent, GPT-5.6 Sol (Pro) scored 31.5 percent, Claude Opus 4.8 scored 16.0 percent, Gemini 3.5 Flash scored 8.1 percent, and GLM 5.2 scored 4.6 percent. OpenAI says the strongest GPT-family rows improve sharply as reasoning depth rises, and that the benchmark could be saturated by the end of the year if the current pace holds.</p><table><thead><tr><th>Chart label</th><th>Pass rate</th></tr></thead><tbody><tr><td>GPT-5.5 (xhigh)</td><td>12.0%</td></tr><tr><td>GPT-5.6 Sol (max)</td><td>28.7%</td></tr><tr><td>GPT-5.6 Sol (Pro)</td><td>31.5%</td></tr><tr><td>Claude Opus 4.8</td><td>16.0%</td></tr><tr><td>Gemini 3.5 Flash</td><td>8.1%</td></tr><tr><td>GLM 5.2</td><td>4.6%</td></tr></tbody></table><h2>What are the limits and next steps?</h2><p>OpenAI says GeneBench-Pro is still a simulated benchmark, so it does not recreate the documentation gaps, data scale, and study-specific irregularities of true real-world analyses. It also says the binary grading scheme hides partial progress, even when a model solves several steps correctly, and that future versions may add stage-level or rubric-based scoring.</p><p>The reviewers’ comments point to the same failure pattern from different angles. Lex Flagel said most agents were not cautious enough about data issues. Alexander Strudwick Young said the problems would be hard for a graduate student to solve without iterated feedback from a supervisor, and Jennifer Grundman said strong performance could improve the pace, thoroughness, and reproducibility of research.</p><p>OpenAI is open-sourcing 10 representative GeneBench-Pro questions on Hugging Face, with prompts, staged data files, grading configuration, and report PDFs included in the public package. The company also says it will provide a 50-question subset to Artificial Analysis for independent benchmarking in the near future, while the rest of the suite stays internal.</p></html_body></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-genebench-pro", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1795909750",
+    slug: "as-anthropic-raises-81-billion-in-ipo-rev-al-sharpton-w",
+    title: "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes",
+    deck: "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion Forbes",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-11-28T23:44:20Z",
+    updatedAt: "2026-11-28T23:44:20Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/the-crucial-things-anthropics-jumbo-risk-factors-wont-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion Forbes...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p>SAN FRANCISCO: Forbes says Rev. Al Sharpton is pressing Wall Street to widen access to AI underwriting work just as Anthropic’s public market debut becomes one of the biggest listings on record. The dispute is not about whether Anthropic can raise capital, it is about who gets invited to share in the fees, the relationships, and the long tail of banking business that follows an IPO.</p> <h2>What did Anthropic’s IPO change?</h2>
+<p>Anthropic priced its base offering at $83 a share, for about $81.34 billion before the underwriters’ option and before the later private placement. The company’s final prospectus says the shares began trading on Nasdaq under ANT on November 19, 2026, and the IPO closed on November 20.</p>
+<p>The final prospectus shows the offer was upsized to 980 million Class A shares before the over-allotment option, with 956,351,354 shares sold by Anthropic and 23,648,646 shares sold by existing holders. It also says the underwriters had a 30 day option for up to 147 million additional shares, and that the broader transaction, including the concurrent private placement, lifted aggregate gross proceeds to about $119.5 billion before expenses.</p> <table> <tr><th>Deal item</th><th>Verified figure</th></tr> <tr><td>Forbes headline</td><td>Anthropic raises $81 billion in IPO</td></tr> <tr><td>IPO price</td><td>$83.00 per share</td></tr> <tr><td>Base public offering</td><td>980,000,000 shares</td></tr> <tr><td>Gross proceeds from IPO</td><td>About $81.34 billion</td></tr> <tr><td>Total gross proceeds with option and private placement</td><td>About $119.5 billion</td></tr> <tr><td>Listing venue</td><td>Nasdaq Global Select Market, symbol ANT</td></tr>
+</table> <h2>Why is Sharpton making this a public issue?</h2>
+<p>Sharpton’s argument is that the AI boom is already drawing on public money, so the banking work around it should not stay closed to minority owned firms. Forbes says he is framing the issue as economic inclusion and transparency, while Equable estimates that as much as $706.6 billion in public pension assets is tied to AI related companies, about 11% of public pension assets.</p>
+<p>In the Forbes interview, Sharpton asked who gets invited when Wall Street assembles an underwriting syndicate and whether the process is based on performance or something more arbitrary. He said, “This is the cash cow,” and added that being included as an underwriter can lead to longer term banking business, while also saying, “Exclusion is not acceptable.”</p> <h2>Which firms does he say can do the work?</h2>
+<p>Sharpton points to Loop Capital Markets and Ramirez &amp; Co. as examples of minority owned firms with real underwriting credentials. Loop says it served as co manager on Jersey Mike’s $1.1 billion IPO in July 2026, while Ramirez says it has handled debt and equity work across hundreds of deals and was a co manager or underwriter in 73 IPOs from 2020 to 2025.</p>
+<p>That matters because the Anthropic syndicate was large and lucrative. The prospectus lists 22 firms, led by Goldman Sachs and Morgan Stanley, and Forbes says none of them were Black or Hispanic owned.</p> <h2>What is the reality check behind the headline?</h2>
+<p>The clean read is that the $81 billion figure describes the base IPO, not the full capital package tied to Anthropic’s market debut. Once the underwriters’ option and the concurrent private placement are counted, the company said the total gross raise reached about $119.5 billion before expenses.</p>
+<p>The fee math is also straightforward. The prospectus shows underwriting discounts and commissions of $0.56122 a share, with $536,723,507 paid by Anthropic and $13,272,093 paid by selling stockholders, for roughly $550 million in total fees.</p>
+<p>That structure leaves little ambiguity about where the money went, but it still leaves Sharpton’s broader point untouched: access to the syndicate is itself a form of power. The bankers who help bring a company public can gain a foothold for future debt deals, follow on offerings, and acquisition financing, so the question is not only who gets paid today, but who gets a seat at the table tomorrow.</p> <h2>What happens next for Sharpton’s campaign?</h2>
+<p>Sharpton is already looking past Anthropic. Forbes says he plans to meet with CEOs of upcoming AI companies before they go public, including OpenAI and Databricks, to press for what he calls fair consideration based on track record.</p>
+<p>OpenAI’s own statement says it has submitted a confidential S-1, has not decided on timing, and may wait because there are things it wants to do that are easier as a private company. For now, that leaves Anthropic as the first major test case, and Wall Street as the venue where the next argument over AI economic inclusion will be fought.</p>
+</html_body></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1795894274",
     slug: "core-dump-epidemiology-fixing-an-18-year-old-bug",
     title: "Core dump epidemiology: fixing an 18-year-old bug",
