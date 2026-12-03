@@ -89,8 +89,30 @@ def write_alert(status, reason, recovered=False, consecutive_failures=0):
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
 
-def run(cmd, cwd=REPO):
-    return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+def run(cmd, cwd=REPO, env=None):
+    return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, env=env)
+
+def build_wire_env():
+    """Merge $0 LLM waterfall keys and endpoints from ~/haos-v1/.env into subprocess env."""
+    merged = os.environ.copy()
+    haos_env = load_env(HAOS_ENV)
+    for key in (
+        "OPENROUTER_API_KEY",
+        "FREELMMAPI_BASE_URL",
+        "FREELLMAPI_BASE_URL",
+        "FREELMMAPI_API_KEY",
+        "FREELLMAPI_API_KEY",
+        "OLLAMA_BASE_URL",
+        "YOU_API_KEY",
+        "YDC_API_KEY",
+        "FINEST_API_KEY",
+        "RESEND_API_KEY",
+    ):
+        if not merged.get(key) and haos_env.get(key):
+            merged[key] = haos_env[key]
+    merged.setdefault("FREELMMAPI_BASE_URL", "http://127.0.0.1:3001/v1")
+    merged.setdefault("OLLAMA_BASE_URL", "http://127.0.0.1:11434")
+    return merged
 
 def newest_article_age_hours():
     p = os.path.join(REPO, "src", "data", "articles.ts")
@@ -165,7 +187,8 @@ def main():
     trigger_reason = gh_reason if gh_failed else f"Feed stale ({age_h:.1f}h since {newest_ts})"
     print(f"[WATCHDOG] Triggering recovery run: {trigger_reason}")
 
-    wire_res = run(["python3", "scripts/newsroom_wire.py", "--limit", "2"])
+    wire_env = build_wire_env()
+    wire_res = run(["python3", "scripts/newsroom_wire.py", "--limit", "2"], env=wire_env)
     audit_res = run(["python3", "scripts/audit_indexing_health.py"])
 
     if wire_res.returncode != 0 or audit_res.returncode != 0:
@@ -201,7 +224,7 @@ def main():
 
         # Origin moved forward with a non-article commit; regenerate cleanly once and retry push
         print("[WATCHDOG] Origin advanced without fresh articles; retrying clean publish...")
-        wire_retry = run(["python3", "scripts/newsroom_wire.py", "--limit", "2"])
+        wire_retry = run(["python3", "scripts/newsroom_wire.py", "--limit", "2"], env=wire_env)
         audit_retry = run(["python3", "scripts/audit_indexing_health.py"])
         if wire_retry.returncode == 0 and audit_retry.returncode == 0:
             status, push_err = commit_and_push()

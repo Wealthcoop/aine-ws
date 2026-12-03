@@ -24,6 +24,7 @@ import sqlite3
 import hashlib
 import urllib.request
 import urllib.parse
+import urllib.error
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -39,28 +40,206 @@ except AttributeError:
     _UNVERIFIED_CTX = _SSL_CTX
 
 FINEST_API_URL = 'https://gateway.finest.so/gateway/openai/v1/chat/completions'
-FINEST_KEYS = [
-    os.environ.get('FINEST_API_KEY', 'fk_GsGMicGoEi-eu5-iWOJyNSaEQHYj1Gmo'),
-    'fk_nZb9pbqyBF80RsTX_Ay1qj3oVH6QZMm6'
+YOU_RESEARCH_URL = 'https://api.you.com/v1/research'
+OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions'
+
+OPENROUTER_FREE_MODELS = [
+    'openrouter/free',
+    'nvidia/nemotron-3.5-lightning:free',
+    'baidu/ernie-5.5-flash-preview:free',
+    'google/gemma-4-31b-it:free',
 ]
 
-YOU_RESEARCH_URL = 'https://api.you.com/v1/research'
-DEFAULT_YOU_API_KEY = 'ydc-sk-ad77719b3933f5e1-YUmlb4x2xLYEJcA7fNqrx2lai04J6Rzd-dd75ddeb'
+OLLAMA_PREFERRED_MODELS = [
+    'hermes3:8b',
+    'huihui_ai/qwen3-abliterated:8b',
+    'dolphin3:8b',
+    'qwen2.5-coder:7b',
+    'llama3.2:latest',
+]
+
+# Process-wide circuit-breaker: providers hitting HTTP 401/402 or unreachable local endpoints
+# are disabled immediately for the rest of the run so a single dead provider never stalls the wire.
+_DISABLED_PROVIDERS: set[str] = set()
+_FREELMMAPI_VERIFIED: set[str] = set()
+_OLLAMA_MODEL_CACHE: dict[str, str] = {}
+
+
+def _trip_provider(provider: str, reason: str) -> None:
+    if provider not in _DISABLED_PROVIDERS:
+        _DISABLED_PROVIDERS.add(provider)
+        print(f"[circuit-breaker] Disabled provider '{provider}' for remainder of run ({reason}).")
+
+
+def _urlopen_json(req: urllib.request.Request, timeout: int):
+    """Execute a JSON HTTP request, retrying with unverified SSL only on SSL certificate errors."""
+    try:
+        with urllib.request.urlopen(req, context=_SSL_CTX, timeout=timeout) as resp:
+            return json.loads(resp.read().decode('utf-8'))
+    except urllib.error.HTTPError:
+        raise
+    except urllib.error.URLError as e:
+        if isinstance(e.reason, ssl.SSLError):
+            with urllib.request.urlopen(req, context=_UNVERIFIED_CTX, timeout=timeout) as resp:
+                return json.loads(resp.read().decode('utf-8'))
+        raise
+    except ssl.SSLError:
+        with urllib.request.urlopen(req, context=_UNVERIFIED_CTX, timeout=timeout) as resp:
+            return json.loads(resp.read().decode('utf-8'))
 
 
 def _clean_generated_html(txt: str) -> str:
     txt = (txt or '').strip()
-    txt = re.sub(r'^```html\s*', '', txt)
+    # Strip reasoning model <think>...</think> blocks cleanly
+    txt = re.sub(r'<think>[\s\S]*?</think>', '', txt, flags=re.IGNORECASE).strip()
+    if txt.lower().startswith('<think>'):
+        return ''
+    txt = re.sub(r'^```(?:html|json)?\s*', '', txt, flags=re.IGNORECASE)
     txt = re.sub(r'\s*```$', '', txt)
+    body_match = re.search(r'<body[^>]*>([\s\S]*?)</body>', txt, flags=re.IGNORECASE)
+    if body_match:
+        txt = body_match.group(1).strip()
+    txt = re.sub(r'<!--[\s\S]*?-->', '', txt)
     # Remove any inline numeric citation brackets emitted by research endpoints (e.g. [[1]], [[1, 2]])
     txt = re.sub(r'\s*\[\[\d+(?:,\s*\d+)*\]\]', '', txt)
     txt = txt.replace('\u2014', ', ').replace('--', ', ')
     return txt.strip()
 
 
-def ask_you_research_generator(system_prompt, user_prompt):
-    """Primary editorial generator backed by You.com Research API (exhaustive -> deep tiers)."""
-    you_key = os.environ.get('YOU_API_KEY') or os.environ.get('YDC_API_KEY') or DEFAULT_YOU_API_KEY
+def _ask_openrouter_free(system_prompt: str, user_prompt: str, max_tokens: int, min_chars: int):
+    """Tier 1 ($0 Cloud): OpenRouter :free model waterfall (GitHub Actions & NUC)."""
+    if 'openrouter' in _DISABLED_PROVIDERS:
+        return None
+    openrouter_key = (os.environ.get('OPENROUTER_API_KEY') or '').strip()
+    if not openrouter_key:
+        return None
+
+    models = list(OPENROUTER_FREE_MODELS)
+    if os.environ.get('ALLOW_PAID_OPENROUTER') == '1':
+        models.append('google/gemini-2.5-flash')
+
+    headers = {
+        'Authorization': f'Bearer {openrouter_key}',
+        'Content-Type': 'application/json',
+        'HTTP-Referer': 'https://aine.ws',
+        'X-Title': 'AINE.WS',
+        'User-Agent': 'AINE-Newsroom/1.0',
+    }
+
+    for model in models:
+        if 'openrouter' in _DISABLED_PROVIDERS:
+            return None
+        payload = {
+            'model': model,
+            'messages': [
+                {'role': 'system', 'content': system_prompt},
+                {'role': 'user', 'content': user_prompt},
+            ],
+            'max_tokens': max_tokens,
+        }
+        req = urllib.request.Request(
+            OPENROUTER_API_URL,
+            data=json.dumps(payload).encode('utf-8'),
+            headers=headers,
+        )
+        try:
+            res = _urlopen_json(req, timeout=75)
+            msg = ((res.get('choices') or [{}])[0].get('message') or {})
+            raw_content = msg.get('content') or ''
+            cleaned = _clean_generated_html(raw_content)
+            if len(cleaned) >= min_chars:
+                routed_model = res.get('model') or model
+                print(f"[✓] Story drafted via OpenRouter $0 Tier 1 ({model} -> {routed_model}).")
+                return cleaned
+            print(f"[!] OpenRouter ({model}) returned short/empty output ({len(cleaned)} chars < {min_chars}); trying next free model.")
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 402):
+                _trip_provider('openrouter', f'HTTP {e.code}')
+                return None
+            print(f"[!] OpenRouter ({model}) returned HTTP {e.code}; advancing to next model.")
+        except Exception as e:
+            print(f"[!] OpenRouter ({model}) attempt failed: {e}")
+
+    return None
+
+
+def _ask_freellmapi(system_prompt: str, user_prompt: str, max_tokens: int, min_chars: int):
+    """Tier 2 ($0 Local/NUC): FreeLLMAPI OpenAI-compatible router."""
+    if 'freellmapi' in _DISABLED_PROVIDERS:
+        return None
+
+    base = (
+        os.environ.get('FREELMMAPI_BASE_URL')
+        or os.environ.get('FREELLMAPI_BASE_URL')
+        or 'http://127.0.0.1:3001/v1'
+    ).strip().rstrip('/')
+    api_key = (
+        os.environ.get('FREELMMAPI_API_KEY')
+        or os.environ.get('FREELLMAPI_API_KEY')
+        or ''
+    ).strip()
+
+    headers = {
+        'Content-Type': 'application/json',
+        'User-Agent': 'AINE-Newsroom/1.0',
+    }
+    if api_key:
+        headers['Authorization'] = f'Bearer {api_key}'
+
+    # Fast 2-second reachability probe once per run
+    if base not in _FREELMMAPI_VERIFIED:
+        probe_req = urllib.request.Request(f"{base}/models", headers=headers)
+        try:
+            with urllib.request.urlopen(probe_req, context=_SSL_CTX, timeout=2):
+                pass
+            _FREELMMAPI_VERIFIED.add(base)
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 402):
+                _trip_provider('freellmapi', f'probe HTTP {e.code}')
+                return None
+            # Non-auth HTTP responses (e.g. 404/405 on /models) still confirm the server is listening
+            _FREELMMAPI_VERIFIED.add(base)
+        except Exception as e:
+            _trip_provider('freellmapi', f'unreachable probe: {e}')
+            return None
+
+    payload = {
+        'model': 'auto',
+        'messages': [
+            {'role': 'system', 'content': system_prompt},
+            {'role': 'user', 'content': user_prompt},
+        ],
+        'max_tokens': max_tokens,
+    }
+    req = urllib.request.Request(
+        f"{base}/chat/completions",
+        data=json.dumps(payload).encode('utf-8'),
+        headers=headers,
+    )
+    try:
+        res = _urlopen_json(req, timeout=90)
+        msg = ((res.get('choices') or [{}])[0].get('message') or {})
+        cleaned = _clean_generated_html(msg.get('content') or '')
+        if len(cleaned) >= min_chars:
+            print("[✓] Story drafted via FreeLLMAPI $0 Tier 2 (model=auto).")
+            return cleaned
+        print(f"[!] FreeLLMAPI returned short/empty output ({len(cleaned)} chars < {min_chars}).")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 402):
+            _trip_provider('freellmapi', f'HTTP {e.code}')
+            return None
+        print(f"[!] FreeLLMAPI returned HTTP {e.code}.")
+    except Exception as e:
+        print(f"[!] FreeLLMAPI attempt failed: {e}")
+
+    return None
+
+
+def ask_you_research_generator(system_prompt, user_prompt, min_chars=1):
+    """Tier 3a (Optional Funded Cloud - Env-Only): You.com Research API."""
+    if 'you' in _DISABLED_PROVIDERS:
+        return None
+    you_key = (os.environ.get('YOU_API_KEY') or os.environ.get('YDC_API_KEY') or '').strip()
     if not you_key:
         return None
 
@@ -80,6 +259,8 @@ def ask_you_research_generator(system_prompt, user_prompt):
     }
 
     for effort in ('exhaustive', 'deep'):
+        if 'you' in _DISABLED_PROVIDERS:
+            return None
         payload = {
             "input": combined_input,
             "research_effort": effort,
@@ -94,77 +275,183 @@ def ask_you_research_generator(system_prompt, user_prompt):
                 'User-Agent': 'AINE-Newsroom/1.0',
             },
         )
-        for ctx in (_SSL_CTX, _UNVERIFIED_CTX):
-            try:
-                with urllib.request.urlopen(req, context=ctx, timeout=150) as resp:
-                    res = json.loads(resp.read().decode('utf-8'))
-                    content = (res.get('output') or {}).get('content')
-                    if isinstance(content, dict):
-                        html_out = _clean_generated_html(content.get('html_body', ''))
-                    else:
-                        html_out = _clean_generated_html(str(content or ''))
-                    if html_out:
-                        print(f"[✓] Story drafted via You.com Research ({effort} tier).")
-                        return html_out
-            except Exception as e:
-                print(f"[!] You.com Research ({effort}) attempt failed: {e}")
-                time.sleep(1)
+        try:
+            res = _urlopen_json(req, timeout=150)
+            content = (res.get('output') or {}).get('content')
+            if isinstance(content, dict):
+                html_out = _clean_generated_html(content.get('html_body', ''))
+            else:
+                html_out = _clean_generated_html(str(content or ''))
+            if len(html_out) >= min_chars:
+                print(f"[✓] Story drafted via You.com Research Tier 3 ({effort} tier).")
+                return html_out
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 402):
+                _trip_provider('you', f'HTTP {e.code}')
+                return None
+            print(f"[!] You.com Research ({effort}) returned HTTP {e.code}.")
+        except Exception as e:
+            print(f"[!] You.com Research ({effort}) attempt failed: {e}")
     return None
 
 
-def ask_editorial_generator(system_prompt, user_prompt, max_tokens=4500):
-    # Primary until further notice: You.com Research API (exhaustive -> deep)
-    you_html = ask_you_research_generator(system_prompt, user_prompt)
-    if you_html:
-        return you_html
+def _ask_finest_env_gateway(system_prompt: str, user_prompt: str, max_tokens: int, min_chars: int):
+    """Tier 3b (Optional Funded Cloud - Env-Only): Finest API gateway."""
+    if 'finest' in _DISABLED_PROVIDERS:
+        return None
+    raw_keys = (os.environ.get('FINEST_API_KEY') or '').strip()
+    if not raw_keys:
+        return None
 
-    # Secondary fallback to OpenRouter if configured
-    openrouter_key = os.environ.get('OPENROUTER_API_KEY')
-    if openrouter_key:
-        try:
-            headers = {
-                'Authorization': f'Bearer {openrouter_key}',
-                'Content-Type': 'application/json'
-            }
-            payload = {
-                'model': 'google/gemini-2.5-flash',
-                'messages': [
-                    {'role': 'system', 'content': system_prompt},
-                    {'role': 'user', 'content': user_prompt}
-                ],
-                'max_tokens': max_tokens
-            }
-            req = urllib.request.Request('https://openrouter.ai/api/v1/chat/completions', data=json.dumps(payload).encode('utf-8'), headers=headers)
-            with urllib.request.urlopen(req, context=_UNVERIFIED_CTX, timeout=60) as resp:
-                res = json.loads(resp.read().decode('utf-8'))
-                return _clean_generated_html(res['choices'][0]['message']['content'])
-        except Exception as e:
-            print(f"[!] OpenRouter fallback failed: {e}")
-
-    # Tertiary fallback: Finest gateway
-    for attempt in range(len(FINEST_KEYS)):
-        key = FINEST_KEYS[attempt]
+    keys = [k.strip() for k in raw_keys.split(',') if k.strip()]
+    for idx, key in enumerate(keys, start=1):
+        if 'finest' in _DISABLED_PROVIDERS:
+            return None
         headers = {
             'Content-Type': 'application/json',
             'Authorization': f'Bearer {key}',
-            'User-Agent': 'AINE-Newsroom/1.0'
+            'User-Agent': 'AINE-Newsroom/1.0',
         }
         data = {
             'model': 'claude-sonnet-5',
             'messages': [
                 {'role': 'system', 'content': system_prompt},
-                {'role': 'user', 'content': user_prompt}
+                {'role': 'user', 'content': user_prompt},
             ],
-            'max_tokens': max_tokens
+            'max_tokens': max_tokens,
         }
-        req = urllib.request.Request(FINEST_API_URL, data=json.dumps(data).encode('utf-8'), headers=headers)
+        req = urllib.request.Request(
+            FINEST_API_URL,
+            data=json.dumps(data).encode('utf-8'),
+            headers=headers,
+        )
         try:
-            with urllib.request.urlopen(req, context=_UNVERIFIED_CTX, timeout=60) as resp:
-                res = json.loads(resp.read().decode('utf-8'))
-                return _clean_generated_html(res['choices'][0]['message']['content'])
+            res = _urlopen_json(req, timeout=60)
+            msg = ((res.get('choices') or [{}])[0].get('message') or {})
+            cleaned = _clean_generated_html(msg.get('content') or '')
+            if len(cleaned) >= min_chars:
+                print("[✓] Story drafted via Finest Gateway Tier 3.")
+                return cleaned
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 402):
+                _trip_provider('finest', f'HTTP {e.code}')
+                return None
+            print(f"[!] Finest API attempt {idx} returned HTTP {e.code}.")
         except Exception as e:
-            print(f"[!] Newsroom wire Finest API attempt {attempt+1} failed: {e}")
-            time.sleep(1)
+            print(f"[!] Finest API attempt {idx} failed: {e}")
+    return None
+
+
+def _ask_ollama_local(system_prompt: str, user_prompt: str, max_tokens: int, min_chars: int):
+    """Tier 4 ($0 Guaranteed Offline Fallback): Local NUC Ollama."""
+    if 'ollama' in _DISABLED_PROVIDERS:
+        return None
+
+    base = (os.environ.get('OLLAMA_BASE_URL') or 'http://127.0.0.1:11434').strip().rstrip('/')
+    selected_model = _OLLAMA_MODEL_CACHE.get(base)
+
+    if not selected_model:
+        tags_req = urllib.request.Request(
+            f"{base}/api/tags",
+            headers={'User-Agent': 'AINE-Newsroom/1.0'},
+        )
+        try:
+            tags_data = _urlopen_json(tags_req, timeout=2)
+        except urllib.error.HTTPError as e:
+            _trip_provider('ollama', f'tags probe HTTP {e.code}')
+            return None
+        except Exception as e:
+            _trip_provider('ollama', f'unreachable probe: {e}')
+            return None
+
+        installed = [
+            (m.get('name') or '').strip()
+            for m in (tags_data.get('models') or [])
+            if (m.get('name') or '').strip()
+        ]
+        if not installed:
+            _trip_provider('ollama', 'no installed models returned by /api/tags')
+            return None
+
+        for preferred in OLLAMA_PREFERRED_MODELS:
+            if preferred in installed:
+                selected_model = preferred
+                break
+        if not selected_model:
+            selected_model = installed[0]
+        _OLLAMA_MODEL_CACHE[base] = selected_model
+
+    payload = {
+        'model': selected_model,
+        'messages': [
+            {'role': 'system', 'content': system_prompt},
+            {'role': 'user', 'content': user_prompt},
+        ],
+        'stream': False,
+        'options': {
+            'num_predict': max_tokens,
+        },
+    }
+    req = urllib.request.Request(
+        f"{base}/api/chat",
+        data=json.dumps(payload).encode('utf-8'),
+        headers={
+            'Content-Type': 'application/json',
+            'User-Agent': 'AINE-Newsroom/1.0',
+        },
+    )
+    try:
+        res = _urlopen_json(req, timeout=180)
+        raw_content = ((res.get('message') or {}).get('content') or '')
+        cleaned = _clean_generated_html(raw_content)
+        if len(cleaned) >= min_chars:
+            print(f"[✓] Story drafted via Local Ollama $0 Tier 4 ({selected_model}).")
+            return cleaned
+        print(f"[!] Local Ollama ({selected_model}) returned short/empty output ({len(cleaned)} chars < {min_chars}).")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 402):
+            _trip_provider('ollama', f'HTTP {e.code}')
+            return None
+        print(f"[!] Local Ollama ({selected_model}) returned HTTP {e.code}.")
+    except Exception as e:
+        print(f"[!] Local Ollama ({selected_model}) attempt failed: {e}")
+
+    return None
+
+
+def ask_editorial_generator(system_prompt, user_prompt, max_tokens=4500):
+    """
+    4-Tier $0 Editorial Generator Waterfall with HTTP 401/402 circuit-breaker:
+      Tier 1 ($0 Cloud): OpenRouter :free models
+      Tier 2 ($0 Local/NUC): FreeLLMAPI
+      Tier 3 (Optional Funded Cloud, Env-Only): You.com Research -> Finest Gateway
+      Tier 4 ($0 Offline Fallback): Local NUC Ollama
+    """
+    min_chars = 120 if max_tokens >= 2500 else 1
+
+    # Tier 1: OpenRouter :free ($0 Cloud)
+    out = _ask_openrouter_free(system_prompt, user_prompt, max_tokens=max_tokens, min_chars=min_chars)
+    if out:
+        return out
+
+    # Tier 2: FreeLLMAPI ($0 Local/NUC)
+    out = _ask_freellmapi(system_prompt, user_prompt, max_tokens=max_tokens, min_chars=min_chars)
+    if out:
+        return out
+
+    # Tier 3: Optional Funded Cloud (Env-Only)
+    out = ask_you_research_generator(system_prompt, user_prompt, min_chars=min_chars)
+    if out:
+        return out
+
+    out = _ask_finest_env_gateway(system_prompt, user_prompt, max_tokens=max_tokens, min_chars=min_chars)
+    if out:
+        return out
+
+    # Tier 4: Local NUC Ollama ($0 Guaranteed Offline Fallback)
+    out = _ask_ollama_local(system_prompt, user_prompt, max_tokens=max_tokens, min_chars=min_chars)
+    if out:
+        return out
 
     return None
 
@@ -681,8 +968,11 @@ def fetch_you_news(query, limit=5):
     """
     Fetches real-time breaking news stories directly from the You.com Search API.
     Uses freshness: day to surface breaking developments across Bloomberg, WSJ, and Reuters.
+    Gracefully returns [] if YOU_API_KEY/YDC_API_KEY is absent or tripped on HTTP 401/402.
     """
-    api_key = os.environ.get("YOU_API_KEY") or os.environ.get("YDC_API_KEY") or "ydc-sk-ad77719b3933f5e1-YUmlb4x2xLYEJcA7fNqrx2lai04J6Rzd-dd75ddeb"
+    if "you" in _DISABLED_PROVIDERS:
+        return []
+    api_key = (os.environ.get("YOU_API_KEY") or os.environ.get("YDC_API_KEY") or "").strip()
     if not api_key:
         return []
 
@@ -702,27 +992,29 @@ def fetch_you_news(query, limit=5):
         }
     )
     items = []
-    for ctx in (_SSL_CTX, _UNVERIFIED_CTX):
-        try:
-            with urllib.request.urlopen(req, timeout=12, context=ctx) as response:
-                payload = json.loads(response.read().decode("utf-8"))
-                results = payload.get("results", {}).get("web", [])
-                for r in results:
-                    title = r.get("title", "").strip()
-                    link = r.get("url", "").strip()
-                    desc = r.get("description", "") or r.get("snippet", "")
-                    pub = r.get("page_age") or datetime.now(timezone.utc).isoformat()
-                    if title and link:
-                        items.append({
-                            "title": title,
-                            "link": link,
-                            "summary": desc.strip(),
-                            "published": str(pub)
-                        })
-                return items
-        except Exception as e:
-            print(f"Notice: You.com Search API attempt failed for '{query}': {e}", file=sys.stderr)
-            continue
+    try:
+        res_payload = _urlopen_json(req, timeout=12)
+        results = res_payload.get("results", {}).get("web", [])
+        for r in results:
+            title = r.get("title", "").strip()
+            link = r.get("url", "").strip()
+            desc = r.get("description", "") or r.get("snippet", "")
+            pub = r.get("page_age") or datetime.now(timezone.utc).isoformat()
+            if title and link:
+                items.append({
+                    "title": title,
+                    "link": link,
+                    "summary": desc.strip(),
+                    "published": str(pub)
+                })
+        return items
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 402):
+            _trip_provider("you", f"Search API HTTP {e.code}")
+        else:
+            print(f"Notice: You.com Search API HTTP {e.code} for '{query}'", file=sys.stderr)
+    except Exception as e:
+        print(f"Notice: You.com Search API attempt failed for '{query}': {e}", file=sys.stderr)
     return items
 
 # ── Hacker News Real-Time AI Firehose ─────────────────────────────────────────
@@ -1124,9 +1416,9 @@ def main():
         except Exception:
             pass
 
-    # 1. Real-Time You.com News API Ingestion
-    you_api_key = os.environ.get("YOU_API_KEY") or os.environ.get("YDC_API_KEY") or "ydc-sk-ad77719b3933f5e1-YUmlb4x2xLYEJcA7fNqrx2lai04J6Rzd-dd75ddeb"
-    if you_api_key:
+    # 1. Real-Time You.com News API Ingestion (Env-Only, circuit-breaker protected)
+    you_api_key = (os.environ.get("YOU_API_KEY") or os.environ.get("YDC_API_KEY") or "").strip()
+    if you_api_key and "you" not in _DISABLED_PROVIDERS:
         print("\n[You.com Search API] Scanning live breaking daily news...")
         you_queries = [
             {
@@ -1145,7 +1437,7 @@ def main():
             }
         ]
         for y_src in you_queries:
-            if len(new_articles) >= limit:
+            if len(new_articles) >= limit or "you" in _DISABLED_PROVIDERS:
                 break
             print(f"  -> Querying You.com for: '{y_src['query'][:45]}...'")
             y_items = fetch_you_news(y_src["query"], limit=3)
