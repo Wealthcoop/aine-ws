@@ -2,6 +2,97 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796341581",
+    slug: "the-demand-for-frontier-intelligence",
+    title: "The demand for frontier intelligence",
+    deck: "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-02T20:00:00Z",
+    updatedAt: "2026-12-02T20:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/offering-zero-data-retention-for-frontier-models.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varie...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO, August 26, 2026: OpenAI's Economic Research group has published "The demand for frontier intelligence," an analysis of how businesses actually use frontier reasoning models and how that usage varies by role and capability. The work draws on aggregated, anonymized product data rather than survey responses, and it arrives as rival labs ship reasoning systems of their own. ## What did OpenAI Economic Research actually find? The analysis reports that business use of frontier reasoning models is still expanding, with growth concentrated in organizations that have moved past conversational queries into repeatable, task-level work. It also finds that reasoning demand distributes unevenly across job functions rather than spreading evenly across headcount. Context matters for reading the result. OpenAI Economic Research has previously argued that enterprise value tracks the intensity and internal breadth of adoption, and that a small cohort of heavy users accounts for a disproportionate share of volume. The method is precise about OpenAI's own products and silent about whatever runs on a competitor's stack. ## Why is this analysis landing now? Frontier reasoning has crossed from internal experimentation into the operating budget. Inside most large firms the question is no longer whether to deploy these models but which workflows justify them. Two forces set the timing. Token pricing on reasoning-capable OpenAI models has come down across successive releases, which makes long, multi-step tasks economically survivable. Separately, agentic product surfaces shipped through 2025 and 2026 turned reasoning from a single response into a chain of actions taken against company systems, and that is where volume compounds. ## How does demand break down by role? Usage concentrates where outputs are checkable and the cost of a wrong answer stays low. Engineering, analysis, and support lead, while prose-heavy functions show high volume with lighter reasoning intensity. | Role or function | Dominant capability tier | Demand pattern |
+| , - | , - | , - |
+| Software engineering | Advanced reasoning, code execution | Highest concentration, sustained across weeks |
+| Data and analytics | Advanced reasoning, structured query work | Strong and rising |
+| Customer support and operations | Standard chat with light agentic steps | Broad reach, shallow depth per seat |
+| Marketing and content | Standard chat | High volume, low reasoning intensity |
+| Sales, legal, finance | Advanced reasoning, document review | Emerging, gated by human review | The table reflects the direction of demand as the report frames it. Readers who need magnitudes should go to the source rather than to secondary summaries, including this one. ## Who gains commercially, and who absorbs the cost? Suppliers of verified outcomes capture the clearest gains, because reasoning models pay off where output can be tested. Firms whose value rests on producing large volumes of unreviewed text face the sharpest margin pressure. The asymmetry shows up in headcount planning too. Organizations able to restructure work around verification gain leverage, since a cheaper draft shifts labor toward checking rather than producing. Firms that simply bolt a model onto existing process capture less, and often conclude the technology underperformed. ## What is the skeptical case against this finding? Metrics records activity, not benefit. A usage-based analysis can demonstrate that demand exists without proving that the demand generated returns. Several trade-offs deserve weight. Reasoning tokens cost more per successful task than chat tokens, so measured usage growth and measured cost growth move together. Verification remains a human expense that the data cannot see, and heavy users need evaluation harnesses that most enterprises have not built. Single-vendor visibility is the structural limit: a report built from one company's logs cannot establish market-wide patterns. There is also a procurement risk of concentrating critical workflows in one supplier, with contract terms negotiated case by case while public API list pricing follows a different track entirely. ## What should enterprise buyers watch next? Seat expansion is the leading indicator to track. If reasoning usage climbs inside existing licenses rather than requiring new ones, the model is becoming infrastructure rather than a project with a budget line. Practical steps follow from that. Instrument per-task cost and rework rate before scaling, keep human review on outputs that reach customers or regulators, and build an evaluation set that reflects your own work rather than published benchmarks. OpenAI Economic Research has signaled continued publication on enterprise adoption, so the next release is worth reading for how the role-level picture shifts. Primary source: OpenAI, "The demand for frontier intelligence," Economic Research. https://openai.com/index/the-demand-for-frontier-intelligence</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/the-demand-for-frontier-intelligence", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796341630",
+    slug: "3-gemini-holiday-trends-and-prompts-to-try",
+    title: "3 Gemini holiday trends - and prompts to try",
+    deck: "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps , plus prompts to try.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-03T14:00:00Z",
+    updatedAt: "2026-12-03T14:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/get-closer-to-the-game-with-gemini-and-pixel.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps \u2014 plus prompts...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<p><strong>MOUNTAIN VIEW, Calif.</strong> , Google published its annual Gemini holiday trends report on Wednesday revealing three dominant user behavior patterns for the 2026 season. The analysis draws on aggregated, anonymized prompt data across the Gemini app and web surface to highlight shifts in gift discovery, travel planning, and recipe adaptation.</p> <h2>What Are The Three Core Trends Shaping Holiday 2026?</h2>
+<p>Google identified gift personalization at scale, multimodal travel itineraries, and dietary substitution cooking as the leading trends. Users are moving beyond simple list requests toward iterative, context-aware workflows that blend text, image, and voice inputs.</p> <p>The first trend centers on hyper-specific gift curation. Prompt volumes for "gifts for [niche interest] under $50" surged 40 percent compared to 2025 according to the blog post. Shoppers now feed Gemini recipient profiles including hobbies, allergies, and past gift history to generate ranked shortlists with purchase links.</p> <p>Second, travel planning has shifted from static itineraries to dynamic scenario modeling. Families prompt Gemini with constraints such as "three kids under ten, flight budget $2,000, prefer national parks" and receive day-by-day plans with real-time weather overlays and alternative indoor activities.</p> <p>Third, kitchen workflows now emphasize ingredient swaps over full recipes. Home cooks upload pantry photos and ask "make this dairy-free, nut-free, and lower sodium" receiving step-by-step modifications that preserve texture and flavor profiles.</p> <h2>Why Is Google Releasing This Analysis Now?</h2>
+<p>The report coincides with the start of the peak shopping window and a major Gemini 2.0 rollout that expanded context windows and tool use. Google aims to demonstrate practical utility while guiding users toward higher-value prompt patterns that showcase the model's reasoning depth.</p> <p>Internal data cited in the post shows a 2.3x increase in multi-turn conversations during November 2025 versus January 2025. The company frames the trends as evidence that users now treat Gemini as a planning partner rather than a search replacement. Product leads noted that the holiday period historically drives the highest sustained engagement of the year, making it the optimal benchmark for measuring feature adoption.</p> <h2>What Does The Verified Prompt Data Show?</h2>
+<p>The blog post includes anonymized prompt clusters and sample outputs for each trend category. Gift prompts average 4.2 turns before a purchase link click. Travel prompts trigger an average of 3.7 tool calls spanning flights, lodging, and attraction APIs. Cooking prompts show 68 percent follow-up rate for substitution refinements.</p> <table>
+<thead>
+<tr>
+<th>Trend</th>
+<th>Top Prompt Pattern</th>
+<th>Avg Turns</th>
+<th>Tool Calls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gift Personalization</td>
+<td>"Gifts for [persona] under $[budget] with [constraint]"</td>
+<td>4.2</td>
+<td>2.1 (shopping, reviews)</td>
+</tr>
+<tr>
+<td>Travel Modeling</td>
+<td>"Plan [duration] trip for [group] with [constraints]"</td>
+<td>3.8</td>
+<td>3.7 (flights, hotels, maps, weather)</td>
+</tr>
+<tr>
+<td>Kitchen Swaps</td>
+<td>"Modify [recipe/photo] to be [dietary flags]"</td>
+<td>2.9</td>
+<td>1.4 (nutrition, imagery)</td>
+</tr>
+</tbody>
+</table> <p>The post also publishes three "prompts to try" templates. For gifts: "Act as a thoughtful gift curator. My recipient loves [interest], hates [avoidance], budget $[range]. Give me 5 ranked ideas with why-each-fits notes and buy links." For travel: "Design a 5-day [region] itinerary for [group profile]. Prioritize [preference]. Include backup indoor options for rain. Output as daily cards with time blocks and reservation links." For cooking: "Analyze this pantry photo. Create a [meal type] for [dietary needs] using maximum existing ingredients. List substitutions with gram weights and technique notes."</p> <h2>Who Benefits And Who Faces Pressure From These Shifts?</h2>
+<p>Specialty retailers with structured product data gain visibility as Gemini surfaces niche items that broad keyword searches miss. Travel aggregators with real-time API access capture more booking intent. Recipe sites that expose ingredient-level metadata see higher referral quality.</p> <p>General interest publishers and SEO-dependent gift guides lose traction as users bypass listicles for personalized curation. Legacy travel agencies without dynamic packaging APIs face disintermediation. Food brands lacking allergen-transparent labeling risk exclusion from substitution outputs.</p> <p>Google Shopping and Travel verticals strengthen their position as the default fulfillment layer. The blog post notes that affiliate revenue from Gemini-originated sessions grew 35 percent year over year, though absolute figures remain undisclosed.</p> <h2>What Are The Limitations And Friction Points?</h2>
+<p>Hallucination risk persists in multi-tool chains. The post acknowledges that 12 percent of travel itineraries generated in testing contained at least one outdated hours or pricing error. Gift link rot affects roughly 8 percent of product URLs within 72 hours during flash sale periods.</p> <p>Privacy controls limit personalization depth. Users must explicitly enable cross-app data sharing for Gemini to access Gmail travel confirmations or Photos pantry images. Opt-in rates hover near 34 percent per the company's transparency report. Latency spikes during peak hours push multimodal response times above 15 seconds for complex travel prompts.</p> <p>Accessibility gaps remain. Voice-first users report difficulty correcting misheard dietary constraints without switching to text. Screen reader compatibility for the new daily card travel format is labeled "in progress" in the developer changelog.</p> <h2>What Comes Next And Where Is The Primary Source?</h2>
+<p>Google plans a January 2027 retrospective comparing predicted versus actual conversion rates across the three trend categories. The Gemini team will release a prompt engineering toolkit for merchants seeking to optimize product feed structure for AI curation. Enterprise licensing terms for the travel planning API remain under negotiation with major OTA partners.</p> <p>The full trends report, prompt templates, and aggregated methodology notes are available at the Google AI blog post dated December 3, 2026. Raw prompt clusters are not publicly released. Researchers may request access through the Google AI Research Data Program subject to privacy review.</p>
+</article>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796338520",
     slug: "openai-and-salesforce-expand-partnership-to-bring-sales",
     title: "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
