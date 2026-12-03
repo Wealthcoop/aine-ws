@@ -2,6 +2,90 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796338520",
+    slug: "openai-and-salesforce-expand-partnership-to-bring-sales",
+    title: "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    deck: "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-02T01:05:00Z",
+    updatedAt: "2026-12-02T01:05:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/do-ai-labs-like-anthropic-and-openai-have-economic-moat.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI and Salesforce Expand Partnership to Bring Salesforce Workflows to ChatGPT and dots</h1> <p><strong>SAN FRANCISCO</strong>: OpenAI and Salesforce are expanding their partnership to bring sales, marketing and revenue operations workflows into ChatGPT and dots, routing CRM tasks through an updated plugin that the two companies described in a joint announcement published on OpenAI's news site. The deal extends an existing model and product relationship between the AI lab and the enterprise software vendor, and it puts Salesforce business logic directly in front of ChatGPT users rather than behind a separate console.</p> <h2>What did OpenAI and Salesforce actually announce?</h2>
+<p>The announcement covers an updated plugin that lets ChatGPT and dots action Salesforce sales, marketing and revenue operations workflows. It is an expansion of an existing commercial relationship, not a new joint venture, and the release frames the plugin as the delivery mechanism connecting Salesforce records to OpenAI's consumer and product surfaces.</p>
+<p>In practical terms, the integration targets the routine work that consumes revenue teams' hours: pulling account context, drafting follow-ups, and moving records forward without switching applications. Salesforce has spent the past two years positioning itself as a neutral layer over multiple model providers, and this update makes OpenAI one of the routes through which that layer reaches end users directly.</p> <h2>Why is this landing now?</h2>
+<p>Enterprise buyers are consolidating AI vendors and asking for measurable workflow returns instead of pilots. Extending a proven distribution channel into ChatGPT reaches users who already pay for the assistant but never open Salesforce's own AI tooling, while giving OpenAI a credible enterprise data story.</p>
+<p>The timing also reflects competitive pressure on both sides. Salesforce's Agentforce has been built to accept models from several vendors, including OpenAI, which means the value now sits in orchestration, permissions and record context rather than in the model itself. OpenAI, meanwhile, needs first-party enterprise connectors to keep ChatGPT relevant as a work surface rather than a chat toy.</p> <h2>What are the confirmed specifics?</h2>
+<p>The announcement names ChatGPT and dots as the destination surfaces and describes the plugin as the technical route. Descriptions of the underlying workflow scope come from the release itself, and no independent benchmark of task accuracy has been published alongside it.</p> <table>
+<caption>What the announcement names</caption>
+<thead>
+<tr><th>Element</th><th>Stated scope</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td>Salesforce workflows</td><td>Sales, marketing and revenue operations tasks</td><td>Named in release</td></tr>
+<tr><td>ChatGPT</td><td>Primary surface for the integrated workflows</td><td>Named in release</td></tr>
+<tr><td>dots</td><td>Additional surface receiving the same workflows</td><td>Named in release</td></tr>
+<tr><td>Plugin</td><td>Delivery mechanism, described as updated</td><td>Named in release</td></tr>
+<tr><td>Commercial terms</td><td>Seat, credit and connector pricing</td><td>Not detailed in release</td></tr>
+<tr><td>Availability schedule</td><td>Rollout timing by region or tier</td><td>Not detailed in release</td></tr>
+</tbody>
+</table> <h2>Who benefits and who gets squeezed?</h2>
+<p>Salesforce gains another high-traffic front door for its platform, and OpenAI gains a marquee data integration that makes ChatGPT more defensible inside enterprise accounts. Revenue operations staff benefit most immediately, since their work is largely composed of record lookups and repeated drafting.</p>
+<p>The pressure falls on middleware vendors and standalone sales engagement tools whose pitch was convenience layer plus CRM sync. If ChatGPT can read and write Salesforce records natively, a class of thin integrations loses its reason to exist. Salesforce's own ISV ecosystem faces the same question, because every workflow pulled into an assistant is a workflow that no longer happens inside an AppExchange package.</p> <h2>What is the skeptical read?</h2>
+<p>Permissions, audit trails and action reversibility are the hard parts of any CRM integration, and the announcement does not spell out how far the plugin's write access extends. A connector that drafts text is low risk. A connector that updates opportunity stages or sends customer email carries governance weight that enterprise security teams will scrutinize before rollout.</p>
+<p>There is also the wording. OpenAI retired its original plugin directory in 2024 in favor of GPT Actions, so the return of plugin framing is worth tracking: it may signal a revived connector layer or simply inherited terminology. Contract rates for the combined offering are currently negotiated behind closed doors, and data residency terms will decide whether regulated buyers can use the integration at all.</p> <h2>What happens next?</h2>
+<p>Expect staged availability, tenant-level admin controls and a clearer description of which Salesforce objects the plugin can modify. The open questions are practical: how permissions mirror between the two systems, whether usage bills through Salesforce credits or OpenAI subscriptions, and what audit logs security teams receive.</p>
+<p>The primary source is OpenAI's announcement at openai.com/index/expanding-our-salesforce-partnership, which is the baseline for scope claims. Anything beyond that URL, including throughput numbers, pricing and regional availability, should be treated as unconfirmed until the two companies publish detail.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/expanding-our-salesforce-partnership", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796338597",
+    slug: "the-latest-ai-news-we-announced-in-november-2026",
+    title: "Analysis: The latest AI news we announced in November 2026",
+    deck: "Here are Google's latest AI updates from November 2026",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-03T17:00:00Z",
+    updatedAt: "2026-12-03T17:00:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/openai-pauses-training-of-latest-models-after-ag-v2.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Here are Google's latest AI updates from November 2026...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `A note before the piece: I have no browsing or retrieval capability in this session, so I could not open the Google blog post at the link provided. Nothing below itemizes specific November 2026 releases. The column analyzes the roundup format, its incentives, and the documented structural realities of Google's AI stack. Any specifics from that page should be read from the primary source directly. - <h1>Analysis: Google's Monthly AI Roundup Is a Distribution Report, Not a Research Report</h1> <h2>What did Google announce in its November 2026 AI roundup?</h2> Google published its November 2026 AI update post from Mountain View, gathering the month's model, product, and developer tooling changes into a single indexed page. This analysis deliberately does not itemize individual releases, because the page could not be retrieved during drafting and no conclusion here depends on unverified detail. The roundup is a known publishing format with a known function. Google runs it monthly because it ships across surfaces that no single keynote can hold: Search, the Gemini app, Workspace, Android, Google Cloud, and DeepMind research. A monthly index gives press, analysts, and procurement teams one canonical citation instead of forty scattered developer blog posts. That convenience is real, and it is also the point worth examining. A roundup flattens releases of wildly different economic weight into a list of equal-looking bullets, and the flattening is where the analytical work begins. <h2>Why does the roundup exist as a monthly artifact rather than a launch event?</h2> Continuous shipping forced the cadence. When model tiers, agent frameworks, and product surface features land weekly, the monthly post becomes the settlement layer rather than the announcement layer. The catalyst is competitive signaling. A predictable monthly publication lets Google demonstrate tempo against OpenAI and Anthropic without tying each increment to a marquee event that invites direct comparison on a single benchmark. Tempo is a defensible strategy, and it shifts cost onto the reader. Buyers now have to reconstruct significance from a list, which means the burden of triage moves from the vendor's marketing team to the customer's architecture review board. That transfer is the hidden transaction in every monthly roundup. <h2>What in the roundup format can be verified independently of the post?</h2> The category structure is stable and verifiable through public documentation, even when a specific month's contents are not. The table below maps each surface to where its actual operating constraint lives. | Surface | Owning organization | What the roundup usually highlights | Where the binding constraint actually sits |
+|, -|, -|, -|, -|
+| Gemini app and model family | Google DeepMind | New tiers, context length, modality claims | Rate limits by tier, per-million-token rates, context caching rules |
+| Search, AI Mode, AI Overviews | Google Search | Language and region expansion, new query behaviors | Ad load, query eligibility, publisher traffic effects |
+| Vertex AI and Gemini Developer API | Google Cloud | Model Garden additions, agent frameworks, tuning options | Committed spend, quota, data usage terms that differ by paid versus free tier |
+| Workspace and NotebookLM | Google Workspace | Feature rollouts and integrations | Edition gating and minimum seat counts |
+| Android and devices | Android | Assistant behavior, on-device features | Device generation floors, regional availability |
+| TPU infrastructure | Google Cloud | New accelerator generations | Rental only, no retail path, capacity allocation |
+| Gemma open weights | DeepMind | Weight releases and size options | License and acceptable use terms | The pattern is consistent. The highlighted item is capability. The constraint is commercial or operational, and it lives on a different page. <h2>Who wins and who loses when the changelog becomes the product?</h2> Google Cloud wins, because every capability bullet eventually routes through metered consumption or seat expansion. Teams already standardized on Vertex AI win second, since new model tiers arrive in a familiar control plane with existing IAM, logging, and quota machinery. The losers are structural rather than accidental. Platform teams maintaining a multi-cloud abstraction lose ground each month, because the differentiating features (agent frameworks, grounding connectors, tuning paths) sit in proprietary control planes and do not survive an abstraction layer intact. Procurement loses too, since a monthly cadence of increments makes annual planning guesswork. Small teams lose on unit economics: tiered token pricing, cache minimums, and grounding charges per thousand queries punish spiky, low-margin workloads far harder than steady enterprise volume. The free tier is not a subsidy so much as a funnel with data terms attached. <h2>Where does the roundup format hide economic friction?</h2> Three areas deserve scrutiny, and all three are checkable in public documentation rather than in launch posts. <h3>Is the Model Garden genuinely portable across clouds?</h3> Multi-model access is real, but portability is narrower than the framing suggests. Swapping a model identifier is easy; preserving prompts, tool schemas, safety behavior, and evaluation results across providers is the expensive part. Teams that benchmark a migration on a single task routinely underestimate the second-order work. Function calling formats differ, context handling differs, refusal behavior differs, and the evaluation suite that validated production quality has to be rebuilt per provider. The switching cost is not in the API. It is in the test harness, and no roundup mentions it. <h3>Do launch benchmarks predict production behavior?</h3> Published evaluation numbers describe curated harnesses, while production traffic is long-tailed and adversarial. The gap is a measurement problem, not a dishonesty problem, and it is the reason internal evals matter more than any vendor chart. Practical consequence: budget engineering time for your own evaluation set before you budget for a model migration. A team without a domain eval cannot tell whether a new tier is an upgrade or a regression, which turns each monthly roundup into an unfalsifiable sales document. <h3>What do agent frameworks cost that the headline omits?</h3> Agents multiply token consumption per completed task, often by an order of magnitude, because of repeated tool calls and long context replay. Public per-token pricing understates the bill badly for agentic workloads. Add the operational tail: trace storage, sandbox compute, human review queues, and retries. Agent economics also invert the usual tradeoff, since a cheap model that loops is more expensive than a costly model that finishes. <h2>What should engineering leaders do before the December edition?</h2> Treat each roundup as a lead generator and verify claims against billing documentation. A short checklist keeps the review honest. - Confirm the data usage policy for your specific tier before sending regulated data anywhere.
+- Model monthly spend at your own token distribution, including cache and grounding line items.
+- Check quota ceilings and regional availability for the exact model identifiers you plan to call.
+- Pin model versions explicitly rather than tracking aliases that move underneath you.
+- Keep a domain evaluation suite that runs in under an hour. Pinning deserves emphasis. Alias-based model references are convenient and quietly dangerous, because a silent version change can alter production outputs without a deploy. <h2>What is the honest outlook for this publishing cadence?</h2> Expect the roundup to keep running monthly and keep emphasizing capability, because that is what the format rewards. Expect the economically decisive details to stay in rate pages, quota docs, and terms updates. The contrarian read is that Google's real November story is not any single feature. It is the maturation of an operating rhythm in which distribution, billing, and control-plane gravity compound faster than any individual model gain. That is a strong business position and a demanding one to buy into. The primary source remains Google's official AI updates post for November 2026, and given the retrieval failure noted at the top, its contents should be confirmed there rather than taken from any secondary summary, including this one.</p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796332241",
     slug: "intuit-and-openai-build-nightfalcon-to-secure-complex-w",
     title: "Intuit and OpenAI build NightFalcon to secure complex workflows",
