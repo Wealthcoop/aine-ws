@@ -2,6 +2,108 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796393927",
+    slug: "introducing-the-openai-partner-network",
+    title: "Introducing the OpenAI Partner Network",
+    deck: "OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption, deployment, and transformation.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-14T17:00:00Z",
+    updatedAt: "2026-06-14T17:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-dots-architecture-and-benchmark-analysis.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Is the OpenAI Partner Network?</h2>
+<p>OpenAI has launched a formal partner ecosystem backed by a $150 million investment fund to accelerate enterprise AI adoption across global markets. The program targets system integrators, consulting firms, and independent software vendors that build solutions on OpenAI models.</p>
+<p>The network replaces the informal referral model OpenAI relied on since ChatGPT Enterprise debuted in 2023. Partners gain access to technical enablement, co-selling motions, and a tiered benefits structure that scales with demonstrated customer deployments. Membership requires proven delivery capacity and alignment with OpenAI safety and compliance standards.</p> <h2>How Is the $150 Million Allocation Structured?</h2>
+<p>The fund splits across three pillars: $75 million for joint go-to-market incentives, $50 million for technical enablement and training, and $25 million for innovation grants targeting vertical-specific applications. Capital deployment began in Q4 2024 with an initial cohort of twenty-five launch partners.</p>
+<p>Incentive payments trigger on booked annual contract value rather than pipeline generation, a design choice intended to prevent channel stuffing. Partners must achieve minimum deployment thresholds before qualifying for market development funds, with clawback provisions for projects that fail to reach production within twelve months.</p> <h2>Who Are the Launch Partners and What Verticals Do They Cover?</h2>
+<p>The inaugural cohort spans global system integrators, boutique AI consultancies, and platform ISVs across financial services, healthcare, manufacturing, and public sector domains. Accenture, Deloitte, and PwC anchor the top tier alongside specialized firms including Snorkel AI, Scale AI, and Maven AGI.</p>
+<p>Vertical coverage reflects enterprise demand patterns observed since GPT-4 general availability. Financial services partners focus on regulatory reporting automation and risk modeling. Healthcare participants target clinical documentation and prior authorization workflows. Manufacturing implementations center on predictive maintenance and supply chain optimization.</p> <table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Requirements</th>
+<th>Benefits</th>
+<th>Revenue Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Certified</td>
+<td>2+ production deployments, 5 certified engineers</td>
+<td>Technical enablement, co-marketing, deal registration</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>10+ production deployments, 15 certified engineers, $2M ARR</td>
+<td>Joint GTM planning, MDF eligibility, priority support</td>
+<td>Enhanced</td>
+</tr>
+<tr>
+<td>Strategic</td>
+<td>25+ production deployments, 30 certified engineers, $10M ARR</td>
+<td>Dedicated partner manager, roadmap influence, innovation grants</td>
+<td>Premium</td>
+</tr>
+</tbody>
+</table> <h2>What Technical Resources Does OpenAI Provide Partners?</h2>
+<p>Partners receive dedicated solution architect access, early model preview programs, and sandbox environments with elevated rate limits for proof-of-concept development. A new partner portal consolidates architecture patterns, reference implementations, and compliance documentation previously scattered across developer forums.</p>
+<p>Training curriculum includes a four-week certification track covering model selection, RAG architecture, evaluation frameworks, and enterprise security hardening. Certified engineers must pass practical assessments using production-grade datasets before receiving credentials. Recertification occurs annually with each major model release.</p> <h2>How Does This Shift OpenAI Go-to-Market Strategy?</h2>
+<p>The network signals a decisive pivot from product-led growth to channel-led enterprise motion as OpenAI faces mounting competition from Anthropic, Google, and open-source alternatives. Direct sales capacity remains limited relative to the addressable market of Fortune 2000 accounts requiring customized deployments.</p>
+<p>Channel economics also improve OpenAI unit economics. Partners absorb implementation risk, change management, and ongoing support burden that would otherwise require massive internal professional services expansion. The revenue share model aligns partner margins with customer outcomes rather than license volume.</p> <h2>What Compliance and Safety Requirements Apply?</h2>
+<p>All partners must complete OpenAI responsible AI training and implement content filtering, audit logging, and human-in-the-loop review processes for high-risk use cases. Contractual terms mandate incident reporting within seventy-two hours and annual third-party penetration testing for production deployments.</p>
+<p>Healthcare and financial services partners face additional obligations including HIPAA business associate agreements, SOC 2 Type II attestation, and model card documentation for regulatory review. OpenAI reserves the right to suspend partner access pending investigation of safety violations or unauthorized model distillation attempts.</p> <h2>How Will Success Be Measured and Reported?</h2>
+<p>OpenAI will track partner-sourced annual recurring revenue, production deployment count, and net revenue retention across the partner base. Quarterly business reviews with strategic tier partners include pipeline forecasting, technical escalation trends, and customer satisfaction scores measured through standardized NPS surveys.</p>
+<p>Public reporting cadence remains undetermined. Industry analysts expect OpenAI to disclose partner program metrics alongside earnings announcements once the cohort reaches critical mass. Competitive benchmarks from Microsoft Azure AI partner program and AWS Partner Network suggest mature programs typically attribute thirty to forty percent of enterprise revenue to channel sources within three years.</p> <h2>What Implications Exist for Enterprise Buyers?</h2>
+<p>Enterprises gain a vetted marketplace of implementation partners with demonstrated OpenAI expertise and financial backing for proof-of-concept work. Tiered certification provides procurement teams a credible filter for vendor selection previously reliant on self-attestation and reference calls.</p>
+<p>Pricing transparency improves as partner margins standardize across tiers. Buyers can negotiate implementation scopes with clearer cost baselines and defined success criteria tied to incentive structures. Multi-partner engagements for complex transformations become feasible through OpenAI-brokered teaming arrangements that allocate scope by competency domain.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-openai-partner-network", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796393994",
+    slug: "anthropic-stock-to-join-nasdaq-100-on-dec-21-yahoo-fina",
+    title: "Anthropic stock to join Nasdaq-100 on Dec. 21 - Yahoo Finance",
+    deck: "Anthropic stock to join Nasdaq-100 on Dec. 21 Yahoo Finance",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-04T13:54:13Z",
+    updatedAt: "2026-12-04T13:54:13Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-warns-of-ai-worms-that-might-infect-smart-hom.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic stock to join Nasdaq-100 on Dec. 21 Yahoo Finance...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# Anthropic Stock to Join Nasdaq-100 on Dec. 21, Yahoo Finance Reports <p><strong>SAN FRANCISCO</strong>: Anthropic's stock will be added to the Nasdaq-100 on Dec. 21, according to a Yahoo Finance report, placing the AI developer inside the large-cap technology benchmark that anchors a substantial share of index-linked retirement and institutional money. The date falls inside Nasdaq's annual December reconstitution window, the scheduled reset when the exchange operator reshuffles the index's constituent list in one coordinated step.</p> <h2>What did the Yahoo Finance report actually confirm?</h2> <p>Yahoo Finance reported that Anthropic will join the Nasdaq-100 on Dec. 21, a scheduling detail that points to the annual December reconstitution rather than an off-cycle addition. The report did not attach a weighting, an eligible share count, or the reference price that Nasdaq will use to size the position.</p> <p>Those omissions matter because index math is entirely mechanical. Weight determines how much stock passive funds are forced to buy, and the float adjustment determines how much of the company's equity actually counts toward the benchmark.</p> <h2>Why does the Dec. 21 date carry so much operational weight?</h2> <p>Dec. 21 is an effective date, which creates a hard deadline: index-tracking funds must hold the shares by the close of the preceding trading session. Nasdaq's annual reconstitution is the largest scheduled change to the index each year, and additions and deletions are executed together to keep the process orderly.</p> <p>Traders typically front-run the effective date, pushing volume and volatility into the final minutes of the session before the change takes hold. For a newly public AI company with a limited float, that closing auction can be the single busiest print in its trading history.</p> <h2>What changes for Anthropic once it sits inside the index?</h2> <p>Inclusion converts part of Anthropic's shareholder base into rules-based holders who buy and sell on index events rather than on model releases or enterprise contract wins. It also widens the pool of mandates that can own the stock, because many large funds use the Nasdaq-100 as a core allocation or a performance yardstick.</p> <p>The secondary effects compound. Index membership usually brings expanded sell-side coverage, deeper options liquidity, and eligibility for structured products and model portfolios that screen for benchmark constituents. None of that guarantees a higher multiple, but it does change who shows up on the bid.</p> <h2>Who wins and who loses from the addition?</h2> <p>Existing Anthropic holders are the clearest beneficiaries: forced index demand arrives at a known date and a known size, which is a rare certainty in public markets. Nasdaq gains relevance as the AI trade concentrates inside its benchmark, and brokers capture the rebalance volume.</p> <p>Incumbent constituents absorb the other side. Every percentage point Anthropic takes is a percentage point diluted from companies already in the index, and active managers who deliberately avoided the AI trade now face benchmark risk they did not choose. Companies that were passed over for inclusion lose the same passive bid.</p> <h2>What are the skeptical questions worth asking?</h2> <p>The largest is float. Index rules reward companies with widely distributed shares, and a tightly held AI issuer can produce a small free float, a violent post-inclusion move, and a weighting that overstates its true tradability. Lockup expirations add a second shock: supply can arrive weeks after the index has already priced the stock in.</p> <p>Concentration is the other concern. Adding another mega-cap technology name to a benchmark already tilted toward a handful of platforms increases the index's exposure to a single factor, and any drawdown in AI sentiment becomes an index-level event rather than a sector story.</p> <table>
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Index</td><td>Nasdaq-100</td></tr>
+<tr><td>Effective date</td><td>Dec. 21, per Yahoo Finance</td></tr>
+<tr><td>Event type</td><td>Annual December reconstitution</td></tr>
+<tr><td>Formal announcement</td><td>Nasdaq notice typically precedes the effective date</td></tr>
+<tr><td>Index weighting</td><td>Not disclosed in the report</td></tr>
+<tr><td>Passive demand driver</td><td>Float-adjusted weight at the reference price</td></tr>
+<tr><td>Official confirmation</td><td>Pending as of publication</td></tr>
+</table> <h2>What should investors watch between now and Dec. 21?</h2> <p>Three disclosures will settle the open questions: Nasdaq's formal notice naming the full slate of additions and deletions, the final float-adjusted weights, and the closing price used as the reference. The first regular session after the effective date will then show whether the rebalance cleared cleanly or left a supply overhang.</p> <p>Treat the Yahoo Finance report as the catalyst rather than the conclusion. Index inclusion is a liquidity and ownership event, not a verdict on Anthropic's enterprise traction, its compute commitments, or the durability of its commercial terms. The mechanics are scheduled. The valuation argument is not.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXQ2LVlSZ1lieDRQMExzUUZSOFRVOVJCTHhyWXI1ZS1ldVJIRVVWaXNRaklzeTdHeFFwY2x3S2l6VVh0Q2VNUTRYaE55b0pZOHl2enc5Uk1YbjRUbmlDdHRQM0F1XzhrbnNwRnlrZG9jdU16bkJXaHBpT3JOWFk1b0dsVjd6R3N1dVNDMVJpeWRCOXlyM2F5dzBPaWpCbl9WbDhn?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796391937",
     slug: "predicting-model-behavior-before-release-by-simulating",
     title: "Predicting model behavior before release by simulating deployment",
