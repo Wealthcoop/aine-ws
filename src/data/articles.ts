@@ -2,6 +2,105 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796355989",
+    slug: "how-godaddy-brings-openai-daybreak-into-everyday-securi",
+    title: "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    deck: "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-02T00:00:00Z",
+    updatedAt: "2026-12-02T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/radisson-hotel-group-brings-hotel-discovery-into-chatgp.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and i...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO. GoDaddy has moved OpenAI's Daybreak into the daily machinery of its security program, applying the model to code review and vulnerability triage, using it to press harder in red team exercises, and folding security testing earlier into product development. OpenAI laid out the deployment this week in the customer stories section of its business site, adding a hosting and domain registrar to a roster that mostly features software and financial companies. <h2>Why is GoDaddy pushing AI into security work now?</h2>
+GoDaddy operates a large and permanently exposed footprint spanning domain registration, hosting, and website tooling sold to millions of small businesses. The volume of code that needs review grows with every product shipped, while the number of engineers who can read a patch and judge whether it opens an exploitable path does not grow at the same rate. The timing tracks a broader shift in how large operators staff security. Application security groups have spent years drowning in static analyzer output and container advisories, and the useful signal sits buried under findings that any competent engineer would close as noise. Daybreak gives GoDaddy a way to compress the first pass, the part of the work that is mostly reading and sorting, so scarce senior attention lands on the cases that actually warrant it. <h2>What does OpenAI's account actually document?</h2>
+OpenAI says GoDaddy uses Daybreak across four functions: accelerating code review, triaging vulnerabilities, strengthening red teaming, and integrating security testing into the development cycle. The published summary attaches no defect counts, time savings, or headcount figures to those claims, which means they should be read as a description of workflow rather than a measured result. <table> <caption>Daybreak deployment at GoDaddy, as described by OpenAI</caption> <tr><th>Workflow stage</th><th>Role assigned to Daybreak</th><th>Human accountability</th><th>Quantitative detail published</th></tr> <tr><td>Code review</td><td>First-pass reading of changes, flagging suspicious patterns for engineers</td><td>Merging engineer signs off</td><td>None disclosed</td></tr> <tr><td>Vulnerability triage</td><td>Sorting and prioritizing incoming findings by likely impact</td><td>AppSec owner sets severity</td><td>None disclosed</td></tr> <tr><td>Red teaming</td><td>Generating and varying attack scenarios during exercises</td><td>Red team leads scope and rules of engagement</td><td>None disclosed</td></tr> <tr><td>Testing in product development</td><td>Bringing security checks into the build cycle before release</td><td>Product and security teams jointly gate shipping</td><td>None disclosed</td></tr>
+</table> <h2>Who gains capacity, and who has to change how they work?</h2>
+Junior engineers and product developers gain the most immediate leverage, because the model gives them something closer to a senior reviewer's second opinion at the moment a change is written. Security teams gain time back on the sorting work that nobody enjoys and everybody resents. The losers are the parts of the old process that depended on scarcity. Vendors selling standalone scanning dashboards lose some of their reason for existing, and any internal workflow built around a human queue as the bottleneck has to be rebuilt around model output as the starting draft. Reviewers also inherit a new obligation: they now have to check the model's claims, including its silences. <h3>Where does human judgment still sit in the loop?</h3>
+At GoDaddy the engineer remains the accountable party for merged code, and security staff still decide what counts as a real vulnerability. The model produces candidates and drafts, not verdicts. That distinction matters more than it sounds. A triage queue sorted by a model can look authoritative while quietly burying a genuine issue under a confident ranking, and nothing in the interface announces that a judgment was machine-made. <h2>What are the unresolved risks of model-assisted triage?</h2>
+Three problems remain open, and none of them are specific to GoDaddy. False negatives are the expensive failure mode, since a missed flaw in a hosting control plane reaches every customer on that platform. Second, model behavior shifts between versions, so a triage process tuned this quarter may drift next quarter without anyone changing a setting. Third, security teams now hold an audit obligation: regulators and enterprise customers increasingly ask how a finding was reached, and "the model flagged it" is not an answer that survives scrutiny. There is also a concentration cost. Building the review path around a single model vendor ties a critical internal workflow to one company's roadmap, its pricing decisions, and its uptime. Commercial terms of the GoDaddy deployment have not been detailed in the material OpenAI published. <h2>What does this tell us about OpenAI's security strategy?</h2>
+GoDaddy functions as a reference account for a use case OpenAI wants more enterprises to buy into, security work being the clearest example of high value work with too few qualified people. Publishing the story signals that OpenAI is courting infrastructure operators, not only application software companies. Watch for whether GoDaddy or OpenAI attach numbers to the program later, since that is what turns an announcement into evidence. The source remains OpenAI's own customer story at openai.com/business/customer-stories/godaddy, which is a vendor-published account rather than an independent audit. GoDaddy has not released its own technical writeup of the deployment, so the internal detail behind these four use cases stays inside the company for now.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/godaddy", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796356373",
+    slug: "openai-slapped-with-a-human-rights-complaint-over-its-c",
+    title: "OpenAI slapped with a human rights complaint over its climate pollution",
+    deck: "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-03T20:22:46Z",
+    updatedAt: "2026-12-03T20:22:46Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/paul-christiano-joins-openai-foundation-board.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers o...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What human rights complaint has been filed against OpenAI at the United Nations?</h2>
+<p>A coalition of climate justice groups has submitted a formal complaint to the UN Human Rights Council alleging that OpenAI's energy-intensive data centers contribute to climate harms that violate fundamental human rights. The filing argues that the company's rapid expansion of compute infrastructure directly undermines rights to health, a clean environment, and intergenerational equity.</p> <h2>Who filed the complaint and what legal framework do they invoke?</h2>
+<p>The complaint was lodged by the Center for International Environmental Law, the Global Initiative for Economic Social and Cultural Rights, and several grassroots organizations from regions already experiencing severe climate impacts. They cite the UN Guiding Principles on Business and Human Rights and the recently recognized human right to a clean, healthy, and sustainable environment as the basis for holding a private AI developer accountable for downstream emissions.</p> <h2>How does the complaint link AI compute demand to specific rights violations?</h2>
+<p>The filing traces a causal chain from surging electricity consumption at hyperscale data centers to increased fossil fuel combustion, rising global temperatures, and concrete harms such as heat-related mortality, crop failure, and displacement in vulnerable communities. It emphasizes that training and deploying large language models requires orders of magnitude more energy than traditional software, creating a novel responsibility for frontier AI labs to assess and mitigate these systemic effects.</p> <h2>What evidence does the complaint present about OpenAI's energy footprint?</h2>
+<p>Researchers estimate that a single large model training run can consume as much electricity as hundreds of U.S. households use in a year, while inference at scale adds continuous load across thousands of GPUs. The complaint references public disclosures from Microsoft, OpenAI's primary cloud partner, showing that data center emissions rose 30 percent between 2020 and 2023 even as the company pledged carbon negativity. Independent analysts note that renewable procurement often fails to match hourly consumption, leaving grids reliant on gas and coal during peak compute windows.</p> <h3>What specific remedies are the complainants seeking?</h3>
+<p>The groups are asking the UN Human Rights Council to recommend that OpenAI conduct and publish a human rights impact assessment covering the full lifecycle of its models, adopt binding emissions reduction targets aligned with 1.5°C pathways, and establish a grievance mechanism for affected communities. They also urge the Council to clarify that the UN Guiding Principles apply equally to AI developers whose products drive infrastructure expansion.</p> <h2>How has OpenAI responded to the allegations?</h2>
+<p>OpenAI acknowledged receipt of the complaint and stated that it takes climate responsibility seriously, pointing to efficiency research such as sparse model architectures and its partnership with Microsoft on renewable energy procurement. The company said it is reviewing the filing and will engage constructively with the UN process, though it stopped short of committing to the specific assessment or targets demanded by the complainants.</p> <h2>What does this complaint mean for the broader AI industry?</h2>
+<p>The filing sets a precedent by treating compute-driven emissions as a human rights issue rather than a purely environmental or ESG concern, potentially exposing other frontier labs to similar challenges. Legal scholars suggest that if the Council issues a supportive opinion, it could strengthen climate litigation against tech firms in domestic courts and pressure investors to demand stricter sustainability disclosures from AI portfolios.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Estimated Range</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Annual data center electricity (global, 2023)</td>
+<td>460 TWh</td>
+<td>IEA</td>
+</tr>
+<tr>
+<td>Projected AI share of data center load by 2027</td>
+<td>20 to 25 percent</td>
+<td>SemiAnalysis</td>
+</tr>
+<tr>
+<td>Microsoft Scope 3 emissions increase (2020-2023)</td>
+<td>30 percent</td>
+<td>Microsoft Sustainability Report</td>
+</tr>
+<tr>
+<td>Typical large model training run (GPU-hours)</td>
+<td>1 to 3 million</td>
+<td>MLCommons</td>
+</tr>
+<tr>
+<td>Renewable matching gap (hourly, U.S. grids)</td>
+<td>30 to 50 percent</td>
+<td>Princeton ZERO Lab</td>
+</tr>
+</tbody>
+</table> <h2>What happens next in the UN process?</h2>
+<p>The Human Rights Council's Advisory Committee will review the complaint and may request a formal response from OpenAI and the U.S. government, which has a duty to protect against business-related rights abuses within its jurisdiction. A public hearing could be scheduled within twelve months, after which the Council may adopt a resolution outlining expectations for AI developers worldwide.</p> <h2>Why does this complaint matter for climate policy and AI governance?</h2>
+<p>By framing compute emissions as a human rights violation, the complaint bridges two regulatory domains that have largely operated in parallel, forcing policymakers to consider energy accountability when drafting AI safety rules. The outcome could reshape how governments condition public research funding, export controls, and procurement contracts on verified climate performance, making sustainability a core pillar of responsible AI development rather than an afterthought.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796345123",
     slug: "joint-statement-on-transition-to-post-quantum-cryptogra",
     title: "Joint statement on transition to post-quantum cryptography",
