@@ -2,6 +2,125 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796359569",
+    slug: "momentic-builds-software-tests-that-adapt-as-products-c",
+    title: "Momentic builds software tests that adapt as products change",
+    deck: "Using GPT-6.2 Sol and GPT-6 Luna, Momentic's agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-02T00:00:00Z",
+    updatedAt: "2026-12-02T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/polimill-builds-japans-next-generation-public-ai-infras.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Using GPT-6.2 Sol and GPT-6 Luna, Momentic's agents test workflows, bug-bash apps, diagnose failures, and more...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Momentic Builds Software Tests That Adapt as Products Change, Running on GPT-6.2 Sol and GPT-6 Luna</h1> <p><strong>SAN FRANCISCO:</strong> Momentic is running its software testing agents on two OpenAI models, GPT-6.2 Sol and GPT-6 Luna, according to a customer story published by OpenAI. The agents write and run workflow tests, conduct adversarial "bug-bash" passes against applications, and diagnose why a test or a build failed, with the stated goal of freeing engineers to spend their hours building rather than repairing test scripts.</p> <h2>Why is adaptive testing the right problem for AI agents to attack right now?</h2>
+<p>Test suites rot faster than the products they are meant to protect. A renamed field, a moved button, or a reordered checkout flow can break dozens of hand-written selectors overnight, and someone has to fix all of them before the pipeline goes green again.</p> <p>That maintenance tax is the oldest complaint in quality engineering. End-to-end browser tests are famously brittle: they fail for reasons unrelated to the change under review, get muted by teams tired of false alarms, and slowly lose the trust that made them worth writing. The result is a familiar pattern in which coverage looks healthy on a dashboard while the tests themselves verify less and less.</p> <p>Momentic's approach treats a test as something an agent can re-derive from intent rather than something a human must patch line by line. When the interface shifts, the agent re-reads the application, re-locates the elements the test depends on, and keeps the scenario intact. That is the adaptation the product name promises, and it is the reason the OpenAI case study frames the work as reclaimed engineering time rather than raw test volume.</p> <h2>What do the two models actually do inside Momentic's stack?</h2>
+<p>OpenAI's customer story credits Momentic's agents with four jobs: testing workflows, bug-bashing applications, diagnosing failures, and freeing engineers to build. Both GPT-6.2 Sol and GPT-6 Luna are named as the models behind that work.</p> <p>The story does not itemize which model handles which step, and neither company has published per-task model routing, latency figures, or accuracy benchmarks for the arrangement. What is disclosed is the shape of the workflow: an agent reads an application, plans a sequence of interactions, executes them, and then interprets the result when something breaks. Diagnosis is the harder half, since a failing test can mean a genuine regression, a stale selector, or an environment problem, and separating those cases is exactly where a reasoning model earns its inference bill.</p> <table> <tr> <th>Agent function</th> <th>What it produces</th> <th>Model credit</th> </tr> <tr> <td>Workflow testing</td> <td>Multi-step scenarios that follow user journeys through the app</td> <td>GPT-6.2 Sol, GPT-6 Luna</td> </tr> <tr> <td>Bug-bash runs</td> <td>Adversarial passes that probe edge cases and unexpected input</td> <td>GPT-6.2 Sol, GPT-6 Luna</td> </tr> <tr> <td>Failure diagnosis</td> <td>Explanations of what broke and why, routed back to engineers</td> <td>GPT-6.2 Sol, GPT-6 Luna</td> </tr> <tr> <td>Maintenance</td> <td>Tests that adjust when the interface or flow changes</td> <td>Not itemized</td> </tr>
+</table> <p><em>Note: the OpenAI customer story names both models for Momentic's testing work but does not publish a function-by-function mapping.</em></p> <h2>Who wins and who loses when tests repair themselves?</h2>
+<p>Small engineering teams gain the most, because they carry the heaviest test-maintenance load relative to headcount. Manual QA shops and record-and-playback testing vendors face the sharper pressure, since the work being automated is precisely the script upkeep they bill for.</p> <p>Inside customer organizations, the shift moves quality engineers from authoring toward judgment: deciding what deserves coverage, reviewing agent-generated scenarios, and owning the release decision. That is a genuine upgrade in the work, but it also demands a different skill set, and teams that treat the agent as a replacement for test strategy rather than an accelerator of it will find themselves with more tests and no better answers about risk.</p> <h2>What are the trade-offs of letting an agent judge a failure?</h2>
+<p>An agent that writes a test can also write a test that passes for the wrong reason. Self-healing assertions risk masking a real regression by quietly redefining what "correct" looks like, which converts a loud failure into a silent one.</p> <p>Three practical hurdles stand out. First, auditability: regulated teams need a record of what changed in a test and why, not just a green check. Second, inference cost at pipeline scale, where a suite that runs on every commit multiplies model calls across every branch. Third, model drift, since an agent tuned against one model version can behave differently after an upgrade, and test infrastructure is the last place a team wants unexplained behavioral change. The story also leaves commercial terms, seat counts, and deployment details undisclosed.</p> <h2>What happens next for Momentic and OpenAI?</h2>
+<p>Expect this case study to function as proof-of-concept marketing for OpenAI's business tier, with software quality as the showcase vertical. Momentic's next test is whether adaptive tests hold up against messy production applications rather than demo flows.</p> <p>The primary source is OpenAI's customer story at openai.com/business/customer-stories/momentic, which describes the deployment without publishing benchmark data or contract values. For engineering leaders, the signal is directional: agentic testing has moved from experiment to named vendor deployment, and the evaluation question is no longer whether agents can write tests, but whether their failures are trustworthy enough to act on at 2 a.m. before a release.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/momentic", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796359677",
+    slug: "google-has-a-new-game-making-tool-for-co-creation-with",
+    title: "Analysis: Google has a new game-making tool for 'co-creation' with AI",
+    deck: "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-03T18:00:00Z",
+    updatedAt: "2026-12-03T18:00:00Z",
+    readingTimeMinutes: 7,
+    featuredImage: "/news/editorial/google-gemini-3-8-flash-low-latency-reasoning-autonomous-loops.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Analysis: Google has a new game-making tool for co-creation with AI</h1> <p>Google announced Pillowfort, an experimental AI game-making tool built for collaborative creation between developers and generative models, in a blog post published on July 17, 2025. The system sits inside Google Labs and targets hobbyists, educators, and indie studios who want to prototype interactive experiences without writing traditional engine code.</p> <h2>What is Pillowfort and who is it for?</h2> <p>Pillowfort is a browser-based sandbox that lets users describe game mechanics, level layouts, and narrative beats in natural language while a Gemini-class model generates playable prototypes in real time. The tool is aimed at non-programmers and small teams who need rapid iteration cycles rather than production-grade asset pipelines.</p> <h3>How does the co-creation loop work in practice?</h3> <p>The user types a prompt such as "top-down dungeon crawler with procedurally locked doors and a stamina system" and Pillowfort returns a playable scene with movement, collision, and basic UI hooked up. Subsequent prompts refine mechanics, swap art styles, or add dialogue trees without forcing the creator to touch a code editor.</p> <h2>Why is Google releasing this experiment now?</h2> <p>Generative coding assistants have matured enough to handle full-stack gameplay logic, yet existing tools still require developers to stitch together disparate outputs from chat, image, and audio models. Google wants to own the integration layer that turns fragmented model calls into a single live preview, positioning itself ahead of Unity Muse, Unreal Verse, and Roblox Assistant.</p> <h3>What market pressure triggered the Labs launch?</h3> <p>Indie developers have flooded Discord and Reddit with workflows that chain Cursor, Midjourney, and ElevenLabs into fragile pipelines that break on every model update. Google observed that friction and built Pillowfort to capture the mindshare of creators who would otherwise standardize on competitor ecosystems.</p> <h2>What core capabilities does the blog post confirm?</h2> <p>The announcement confirms a live preview pane, versioned prompt history, and export to a lightweight HTML5 bundle that runs on mobile browsers without a build step. It also notes that asset generation covers sprites, tilemaps, sound effects, and narrative text, all sourced from Gemini 1.5 Pro and Imagen 3 behind a unified API.</p> <h3>Which technical details remain undisclosed?</h3> <p>Google has not published token limits per session, latency targets for the preview loop, or whether the exported bundle includes obfuscated model weights. Enterprise licensing terms remain undisclosed, and the blog post is silent on data retention policies for prompts uploaded during the experiment.</p> <table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Confirmed Detail</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model backbone</td>
+<td>Gemini 1.5 Pro + Imagen 3</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Output format</td>
+<td>HTML5 bundle (WebGL2)</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Prompt history</td>
+<td>Versioned, revertible</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Asset types</td>
+<td>Sprites, tilemaps, SFX, dialogue</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Token budget per session</td>
+<td>Not published</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td>Export licensing</td>
+<td>Experimental, non-commercial</td>
+<td>Stated in blog</td>
+</tr>
+<tr>
+<td>Data retention policy</td>
+<td>Not detailed</td>
+<td>Unknown</td>
+</tr>
+</tbody>
+</table> <h2>Who wins and who loses if Pillowfort graduates from Labs?</h2> <p>Educators and game-jam participants win immediate access to a zero-setup environment that turns lesson plans into playable demos within a single class period. Indie studios that rely on contractor pipelines for prototyping lose leverage because a solo founder can now validate core loops before spending budget on artists or engineers.</p> <h3>Which incumbents face the sharpest displacement risk?</h3> <p>Low-code engines such as Buildbox and GDevelop risk irrelevance if Pillowfort's natural-language interface proves more expressive than their visual node graphs. Asset marketplaces like Unity Asset Store and itch.io see reduced demand for starter kits when generators produce bespoke sprites and soundscapes on demand.</p> <h2>What hurdles could stall adoption beyond the experiment phase?</h2> <p>Determinism is the primary blocker: generative models still produce non-reproducible physics edge cases that break speedruns, competitive balance, or accessibility compliance. Debugging a prompt-driven codebase remains opaque because the model does not expose intermediate representation, stack traces, or profiling hooks.</p> <h3>How does the economics of inference affect long-term viability?</h3> <p>Each preview iteration consumes multimodal tokens across text, image, and audio models, creating a variable cost curve that scales with session length. If Google shifts from free Labs access to metered pricing, hobbyists will hit budget walls before they reach a shippable vertical slice, pushing them back to local LLMs or traditional engines.</p> <h2>What does the primary source context reveal about Google's strategy?</h2> <p>The blog post frames Pillowfort as a research vehicle for "multimodal creative collaboration" rather than a product launch, signaling that Google treats the experiment as a data flywheel for improving Gemini's reasoning about interactive systems. The Verge's AI Wire coverage notes that the Labs team explicitly avoids committing to a roadmap, leaving commercialization decisions to a later review cycle.</p> <h3>What should practitioners watch for in the next six months?</h3> <p>Watch for a waitlist-to-general-access transition, the addition of a plugin SDK that lets external tools inject custom logic into the generation loop, and any mention of on-device distillation that would let exported bundles run without cloud inference. Procurement costs will depend on volume agreements negotiated through Google Cloud Marketplace if the service graduates to GA.</p> <h2>Contrarian take: The tool is a feature, not a platform</h2> <p>Pillowfort solves the blank-page problem but inherits the hallucination problem, and no amount of prompt engineering fixes physics glitches that only appear at 60 frames per second. The real moat in game development remains deterministic simulation, version-controlled assets, and deterministic builds , three things a generative sandbox cannot guarantee without reverting to traditional engineering discipline.</p> <h3>Where does that leave developers evaluating the experiment today?</h3> <p>Treat Pillowfort as a high-fidelity sketchpad for design validation, not a replacement for Godot, Unity, or custom C++ pipelines. Use it to answer "is this mechanic fun?" in minutes instead of days, then port the validated design into a deterministic engine where you control the runtime, the costs, and the shipping schedule.</p> <p>Google has a new game-making tool for co-creation with AI. The experiment is genuine, the demo is impressive, and the strategic intent is clear. The industry should watch the data flywheel spin, but no studio should bet its next release on a Labs project that may pivot, price, or deprecate before the first commercial license ships.</p> <h2>What enterprise hurdles actually block production adoption?</h2>
+<p>Identity, asset rights, and build reproducibility are the hard gates. Most failures will come from integration debt across security review, procurement, and legacy content pipelines.</p>
+<p>Pillowfort-style tools must fit SSO, SCIM, role-based access, audit logging, and regional data residency before a studio can connect them to real projects. They also need contractual clarity on prompt retention, generated asset ownership, model training opt out, indemnity, and export rights. If those controls are absent, legal and security teams will keep the tool in a sandbox.</p> <h3>Does the experiment create acceptable data governance and compliance posture?</h3>
+<p>It depends on whether prompts, meshes, and metrics stay inside contractual boundaries. If those artifacts can train future models or leave the tenant, enterprise review will require explicit controls before production use.</p>
+<p>Operators should map data flows from prompt entry to generated asset, then to source control, then to build and metrics. Treat model output as untrusted until a human owner commits it with tests. Keep player data and proprietary design documents out of any training path unless the contract says otherwise.</p> <table>
+<caption>Architecture and operational comparison</caption>
+<thead><tr><th>Layer</th><th>Generative co-creation sandbox</th><th>Deterministic production stack</th><th>Trade-off</th></tr></thead>
+<tbody>
+<tr><td>Iteration speed</td><td>Minutes for graybox concepts</td><td>Hours to days for tuned prototypes</td><td>Speed versus control</td></tr>
+<tr><td>Runtime determinism</td><td>Approximate and model dependent</td><td>Fixed timestep and reproducible tests</td><td>Fun validation versus ship confidence</td></tr>
+<tr><td>Asset provenance</td><td>Prompt and generation history</td><td>Versioned binaries and source art</td><td>Audit burden versus pipeline maturity</td></tr>
+<tr><td>Build path</td><td>Export dependent on vendor surface</td><td>Local or CI builds under team control</td><td>Lock-in risk versus maintenance cost</td></tr>
+<tr><td>Governance</td><td>Tenant terms, retention, model training</td><td>Existing security and legal controls</td><td>Novel review cycles versus known policy</td></tr>
+</tbody>
+</table> <h2>How should operators plan the next twelve months?</h2>
+<p>Run a two quarter evaluation with explicit exit criteria and no production dependency. Keep the sandbox in design validation while building a deterministic export path into your existing engine and source control.</p>
+<p>Quarter one: inventory use cases, threat model, legal review. Quarter two: two pilots, export stress tests, cost model. Quarter three: internal tool only if provenance and builds pass. Quarter four: scale only if a reproducible pipeline is proven.</p> <h3>What are the tactical rules for engineering and procurement?</h3>
+<p>Require export to open formats and a reproducible local build before signing. Make model outputs provisional until a human owner commits them to source control with tests.</p>
+<p>Use the sandbox for graybox levels, mechanic probes, animation blocking, and concept pitches. Keep Godot, Unity, or C++ as the shipping path. Budget for QA labor, egress, storage, and credit consumption, not just seats.</p> <h2>What is the concluding verdict for AI co-creation in games?</h2>
+<p>Pillowfort is a promising design accelerant, not a replacement for deterministic engines and mature content pipelines. Its strategic value is faster iteration and broader participation, while its operational risk is lock-in and non-deterministic output.</p>
+<p>The pragmatic move is to harvest validated ideas, port them into controlled pipelines, and keep the generative layer optional. Watch the data flywheel, but do not let a Labs experiment own your roadmap.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796355989",
     slug: "how-godaddy-brings-openai-daybreak-into-everyday-securi",
     title: "How GoDaddy brings OpenAI Daybreak into everyday security work",
