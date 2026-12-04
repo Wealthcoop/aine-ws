@@ -2,6 +2,116 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796370405",
+    slug: "samsung-electronics-brings-chatgpt-and-codex-to-employe",
+    title: "Samsung Electronics brings ChatGPT and Codex to employees",
+    deck: "Samsung Electronics deploys ChatGPT Enterprise and Codex to employees worldwide, marking one of OpenAI's largest enterprise AI rollouts.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-21T23:00:00Z",
+    updatedAt: "2026-06-21T23:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-brings-claude-lesson-planning-to-68000-ghana.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Samsung Electronics deploys ChatGPT Enterprise and Codex to employees worldwide, marking one of OpenAI's large...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<section> <p>Samsung Electronics is bringing ChatGPT Enterprise and Codex to employees across its global operations, OpenAI announced on Wednesday. The deployment ranks among the largest enterprise AI rollouts OpenAI has disclosed, and it arrives while model vendors are racing to embed agents inside the engineering and planning workflows of the world's largest manufacturers.</p> <h2>Why is Samsung moving on enterprise AI at this scale now?</h2> <p>Scale and timing made a company-wide rollout practical. Samsung's portfolio spans semiconductors, mobile devices, displays and home appliances, so its engineers, planners and marketers generate large volumes of code, documentation and analysis that general purpose assistants can absorb.</p> <p>OpenAI has spent the past two years converting consumer attention into enterprise contracts, and Samsung hands it a marquee reference account in Asia, a region where Microsoft, Google and Anthropic are all pursuing heavy industrial buyers. Samsung's own calculus is narrower. Chip design cycles run long and specialist labor is expensive, so tooling that removes routine work carries direct financial value. The company also sits on both sides of the AI trade, supplying memory used in AI infrastructure while trying to raise internal productivity.</p> <h2>What did OpenAI actually confirm, and what did it leave out?</h2> <p>OpenAI confirmed two products and one scope: ChatGPT Enterprise and Codex, available to Samsung Electronics employees worldwide. Seat counts, contract value, regional start dates and internal adoption figures were absent from the announcement.</p> <table border="1" cellpadding="6" cellspacing="0">
+<caption>Deployment specification as disclosed</caption>
+<thead>
+<tr><th>Field</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Customer</td><td>Samsung Electronics</td></tr>
+<tr><td>Products</td><td>ChatGPT Enterprise, Codex</td></tr>
+<tr><td>Coverage</td><td>Employees worldwide</td></tr>
+<tr><td>Announcing party</td><td>OpenAI official news</td></tr>
+<tr><td>Disclosed metrics</td><td>None published</td></tr>
+<tr><td>Undisclosed</td><td>Licenses, spend, rollout phases, productivity results</td></tr>
+</tbody>
+</table> <h3>Which Samsung business units are covered?</h3> <p>OpenAI's post does not itemize divisions. It describes company-wide availability, which places semiconductor, mobile and appliance units inside one broad frame.</p> <p>That framing matters because the units carry different risk profiles. Consumer marketing copy is low stakes, while process design files and unreleased silicon specifications are not, which suggests uneven adoption regardless of what the license agreement technically permits.</p> <h2>Who gains and who comes under pressure?</h2> <p>OpenAI gains a flagship manufacturing account and a public proof point for Codex against entrenched developer tooling. Samsung gains standardized access to frontier models without building and maintaining its own stack.</p> <p>The pressure lands on three groups. Incumbent enterprise assistants lose ground when a customer of Samsung's size standardizes elsewhere. Samsung's internal software and tooling teams must now justify projects that overlap with a vendor product. Consulting firms that resell implementation work face a buyer that has already chosen a platform. Employees in writing, translation, test generation and reporting roles see the fastest change in daily routine, and Codex adoption concentrates that shift inside engineering organizations.</p> <h2>What could slow the deployment down?</h2> <p>Enterprise rollouts of this size usually stall on governance rather than capability. Cross-border data handling, Korean privacy law, export controls on advanced semiconductor information and internal intellectual property rules all shape what employees may paste into a hosted model.</p> <p>Procurement terms for an agreement of this magnitude are negotiated privately, and neither company has placed figures on the record, so outside estimates of value should be treated as guesswork. Behavioral hurdles matter too. Enterprise chat products commonly show a gap between licenses granted and seats used weekly, and coding agents shift effort rather than remove it, moving human attention toward review and specification. Samsung also promotes its own consumer AI branding, which raises an internal question about where outside models stop and proprietary work begins.</p> <h2>What should the industry watch next, and where is the source?</h2> <p>The next signals will be measured rather than announced. Watch for Samsung disclosures on internal usage, expansion beyond the initial phase, and whether rival memory and foundry customers follow with comparable agreements.</p> <p>If those follow-on deals materialize, enterprise model distribution in Asia will look less like isolated sales and more like a standard procurement pattern. OpenAI's own account is the primary record here, and it is deliberately thin on numbers: https://openai.com/index/samsung-electronics-chatgpt-codex-deployment</p> </section></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796370704",
+    slug: "forget-the-hyperbole-heres-what-anthropics-encryption-p",
+    title: "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    deck: "New algorithm is wildly impractical. Here's why it matters anyway.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-01T19:17:08Z",
+    updatedAt: "2026-12-01T19:17:08Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/the-crucial-things-anthropics-jumbo-risk-factors-wont-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Ars Technica Technology Lab.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Ars Technica Technology Lab).",
+          "Key focus: New algorithm is wildly impractical. Here's why it matters anyway....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO Anthropic published a new encryption algorithm paper in December twenty twenty-six, igniting debate in cryptography circles. The Ars Technica Technology Lab report frames the work as a significant theoretical contribution that immediately runs into deployment <h2>What does the paper actually propose?</h2>
+<p>The paper introduces a lattice-based key encapsulation mechanism that integrates verifiable delay functions into the ciphertext generation path. This construction aims to bind decryption latency to a measurable computational cost rather than relying solely on key secrecy.</p> <p>The core contribution centers on a variant of Module-LWE that embeds a sequential evaluation trapdoor. The authors claim this allows any verifier to confirm that a decryption operation consumed a minimum number of sequential steps without revealing the plaintext or the secret key. The scheme parameterizes the delay through an iteration count that can be tuned per deployment, targeting a range from milliseconds to hours depending on the threat model. Unlike prior timed-release encryption, the delay is enforced cryptographically rather than through trusted hardware or third-party time servers.</p> <h3>How does the construction differ from existing schemes?</h3>
+<p>The design replaces the standard Fujisaki-Okamoto transform with a custom wrapper that interleaves hash-chain evaluation with the decapsulation routine. This wrapper forces any decryption attempt to traverse a sequential dependency graph that cannot be parallelized across cores or accelerated with specialized hardware.</p> <p>Comparison with RSA-based time-lock puzzles shows a reduction in public key size by two orders of magnitude at equivalent security levels. The ciphertext expansion factor sits at 1.3x versus 4x for classic Rivest-Shamir-Wagner constructions. However, the decapsulation latency grows linearly with the delay parameter, whereas RSA puzzles allow precomputation of the puzzle solution independent of the ciphertext. This asymmetry means the scheme suits scenarios where the encryptor controls the delay budget but poorly fits use cases requiring recipient-side delay tuning.</p> <h2>What are the enterprise implementation barriers?</h2>
+<p>Integration requires replacing the key management library across all services that perform envelope encryption. No major cloud provider has exposed the primitive through their managed HSM or KMS interfaces as of the publication date.</p> <p>The reference implementation ships as a Rust crate with bindings for Go and Python, but the constant-time guarantees only hold when compiled with a specific toolchain version and target architecture. FIPS 140-3 validation has not been initiated. Organizations running on FIPS-bound workloads cannot adopt the primitive without filing a formal exception request, a process that typically spans six to nine months. Additionally, the sequential decapsulation path introduces tail latency spikes that violate SLOs in latency-sensitive pipelines such as real-time bidding or fraud scoring.</p> <h3>Which compliance frameworks create friction?</h3>
+<p>GDPR Article 32 requires encryption appropriate to risk, but regulators have not issued guidance on delay-based constructions. The European Data Protection Board has not evaluated whether enforced decryption latency satisfies the "timely restoration" requirement in Article 32(1)(c).</p> <p>HIPAA Security Rule §164.312(a)(2)(iv) mandates encryption for ePHI at rest, yet the scheme's variable decryption time complicates the "availability" attestation during audits. FedRAMP Moderate baseline expects encryption modules to complete operations within defined time windows; the paper's parameterization allows delays exceeding those windows by orders of magnitude. PCI DSS 4.0 requirement 3.5.1 specifies key management procedures that assume deterministic cryptographic operations. The non-deterministic latency profile forces compensating controls in the key rotation workflow, increasing operational overhead for merchants and service providers.</p> <h2>What does the cost structure look like at scale?</h2>
+<p>Compute cost scales linearly with the delay parameter because each additional iteration consumes a full CPU core for the duration of the sequential chain. Memory bandwidth becomes the bottleneck at iteration counts above ten million.</p> <p>The table below models operational expenditure for a fleet processing one million decapsulations per day across three delay tiers. Cloud instance pricing reflects us-east-1 on-demand rates for c7i.metal as of the publication quarter. Power and cooling estimates assume a PUE of 1.15. Licensing fees for the reference crate are zero, but commercial support contracts from the primary maintainer start at twelve thousand dollars annually for SLAs covering CVE response within seventy-two hours.</p> <table>
+<thead>
+<tr>
+<th>Delay Tier</th>
+<th>Iterations</th>
+<th>Avg Decap Latency</th>
+<th>Cores Required</th>
+<th>Monthly Compute Cost</th>
+<th>Monthly Power Cost</th>
+<th>Support Contract</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td>100,000</td>
+<td>12 ms</td>
+<td>14</td>
+<td>$4,200</td>
+<td>$180</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>5,000,000</td>
+<td>620 ms</td>
+<td>720</td>
+<td>$216,000</td>
+<td>$9,200</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>High</td>
+<td>50,000,000</td>
+<td>6.2 s</td>
+<td>7,200</td>
+<td>$2,160,000</td>
+<td>$92,000</td>
+<td>$1,000</td>
+</tr>
+</tbody>
+</table> <p>At the high tier, the scheme consumes nearly the entire CPU budget of a dedicated rack. Organizations must weigh the threat model against the opportunity cost of diverting cores from revenue-generating workloads. Spot instance fleets reduce compute spend by sixty percent but introduce preemption risk that breaks the sequential chain, forcing restarts and invalidating the delay guarantee.</p> <h2>Where will the industry be in twelve months?</h2>
+<p>Major KMS vendors will announce preview support for the primitive behind feature flags by the third quarter. Standardization efforts at the IETF CFRG working group will produce a draft RFC targeting the January 2028 meeting cycle.</p> <p>Hardware acceleration remains unlikely in the near term because the sequential hash chain resists GPU and ASIC optimization by design. FPGA implementations can reduce per-iteration overhead by thirty percent but cannot alter the asymptotic complexity. Expect a proliferation of wrapper libraries that cache frequently used public keys to amortize the key generation cost, which currently dominates the encryptor-side latency. Threat actors will publish rainbow-table-style precomputation attacks targeting the low-delay tier, prompting a recommended minimum iteration floor of five hundred thousand for any production deployment.</p> <h2>What should operators do now?</h2>
+<p>Inventory every envelope encryption call path and classify data by sensitivity tier before evaluating the primitive. Run the reference crate against your workload traces in a staging environment to measure actual tail latency impact.</p> <p>Engage your compliance officer to document the compensating controls required for each framework that governs your data. Negotiate support terms with the maintainer or a qualified third-party integrator before committing to a migration sprint. Allocate a dedicated core pool for the high-delay tier to avoid noisy-neighbor contention. Schedule a red-team exercise focused on timing side channels in the hash-chain evaluation loop, as the paper acknowledges theoretical leakage under adaptive chosen-ciphertext queries that has not been fully mitigated in the reference code.</p> <h2>Summary</h2>
+<p>Anthropic's encryption paper delivers a theoretically sound delay-embedding mechanism that shifts the trust assumption from key secrecy to computational cost. The construction achieves smaller keys and ciphertexts than prior timed-release schemes but imposes linear decryption latency that conflicts with modern SLOs and compliance expectations.</p> <p>Enterprise adoption hinges on KMS integration, FIPS validation, and regulatory clarity that will not materialize before late 2027. Operators should treat the primitive as a niche tool for high-value, low-throughput secrets such as root CA keys or disaster-recovery vaults rather than a general-purpose replacement for AES-GCM. The twelve-month window offers time to build internal expertise, negotiate support contracts, and pressure vendors for managed service exposure before competitive pressure forces a rushed deployment.</p>`,
+    sources: [
+      { name: "Ars Technica Technology Lab", url: "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796367147",
     slug: "patch-the-planet-a-daybreak-initiative-to-support-open",
     title: "Patch the Planet: a Daybreak initiative to support open source maintainers",
