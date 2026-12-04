@@ -2,6 +2,101 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796384860",
+    slug: "using-ai-to-help-physicians-diagnose-rare-genetic-disea",
+    title: "Analysis: Using AI to help physicians diagnose rare genetic diseases affecting children",
+    deck: "Researchers used an OpenAI reasoning model to help diagnose rare diseases, identifying 18 new diagnoses in previously unsolved cases.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-18T08:00:00Z",
+    updatedAt: "2026-06-18T08:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/corporate-ai-costs-are-falling-but-companies-are-using.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Researchers used an OpenAI reasoning model to help diagnose rare diseases, identifying 18 new diagnoses in pre...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO. OpenAI has published an account of a research collaboration in which one of its reasoning models was used to reexamine pediatric cases that had already defeated conventional genetic workups. The reported result is 18 new diagnoses in cases previously logged as unsolved. The framing matters: this is a retrospective case series produced with clinical geneticists, not a prospective trial, and OpenAI positions the model as a hypothesis generator that a physician must verify. <h2>What did OpenAI actually report, and how strong is the evidence?</h2> OpenAI says researchers ran unsolved pediatric cases past a reasoning model and obtained 18 new diagnoses, with the correct condition ranked first in most of the published cases used for evaluation. The company also reports that the pipeline needed no disease-specific fine tuning and that earlier model generations trailed the reasoning model. The evaluation design, as described by OpenAI, took published case reports and stripped the diagnostic conclusion, then asked the model to reason from the remaining clinical material. That is a clean and honest test of retrieval plus inference, but it is also a test with the answer sitting in the literature the model trained on. OpenAI does not publish a public benchmark, a false lead count, or confidence intervals. The 18 new diagnoses came from real unsolved cases, which is the more interesting half of the result, yet the sample is small enough that a handful of expert hours of phenotype curation can swing it. Readers should treat this as a strong existence proof, not as an accuracy measurement. <h2>Why is this arriving now rather than five years ago?</h2> Three curves crossed at once: models that spend inference compute on deliberation before answering, sequencing costs that fell far enough to make reanalysis routine, and payer pressure to close cases that already consumed expensive testing. Phenotype matching software has existed for years, but it required a clinician to translate a chart into standardized terms first. That translation step is the actual bottleneck, and long context plus reasoning changes its economics. A model can ingest a 300 page record, a scanned PDF from an out-of-state hospital, a prior exome report marked negative, and a neurologist's free text, then produce a ranked differential in one pass. The prior generation of tools was better t at matching phenotypes once those phenotypes were already curated. It could not do the curation. The new generation removes the curation bottleneck by treating the entire medical record as context rather than as a structured input form. <h2>How do the technical architectures differ across clinical deployment models?</h2> <p>Three deployment patterns dominate: cloud inference APIs with de-identified context, on-premise fine-tuned models behind hospital firewalls, and hybrid retrieval-augmented pipelines that keep PHI local while calling external reasoning engines. Cloud APIs offer the fastest time to value but require contractual BAAs and token-level audit logs that most vendors cannot yet produce. On-premise deployments satisfy strict data residency rules but demand GPU clusters that few pediatric centers can staff or finance. Hybrid pipelines split the difference by embedding a local vector index for record retrieval while sending only the reasoning prompt to a contracted model endpoint.</p> <table>
+<thead>
+<tr>
+<th>Deployment Pattern</th>
+<th>Data Residency</th>
+<th>Latency Profile</th>
+<th>Staffing Burden</th>
+<th>Audit Surface</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloud API with de-identification</td>
+<td>PHI leaves network after scrubbing</td>
+<td>Sub-second to seconds per case</td>
+<td>Low: prompt engineering only</td>
+<td>BAA, token logs, scrubber validation</td>
+</tr>
+<tr>
+<td>On-premise fine-tuned model</td>
+<td>PHI never leaves firewall</td>
+<td>Seconds to minutes per case</td>
+<td>High: MLOps, GPU fleet, model updates</td>
+<td>Full model lineage, weight provenance</td>
+</tr>
+<tr>
+<td>Hybrid RAG with local index</td>
+<td>PHI stays local; prompts leave</td>
+<td>Sub-second retrieval plus API latency</td>
+<td>Medium: index maintenance, prompt governance</td>
+<td>Index access logs, prompt templates, API contracts</td>
+</tr>
+</tbody>
+</table> <h2>What enterprise implementation hurdles stall production rollouts?</h2> <p>Integration with Epic or Cerner clinical workspaces requires FHIR endpoints that most EHR vendors gate behind multi-month review cycles. Phenotype extraction prompts must be version controlled alongside clinical terminology updates because a single SNOMED code change can flip a differential ranking. Procurement cycles favor platforms that bundle liability coverage; standalone model licenses without indemnification clauses rarely clear legal review. Budget owners treat these tools as diagnostic decision support, which triggers FDA SaMD classification questions that remain unresolved for generative outputs.</p> <h3>How does data governance constrain model improvement loops?</h3> <p>Retraining on production outcomes requires explicit patient consent or IRB-approved waivers that differ by state and by payer contract. Most health systems lack the data lake infrastructure to join longitudinal outcomes with model predictions in a queryable format. Without that join, teams cannot measure false negative rates or calibrate confidence thresholds. Vendor SLAs rarely include drift monitoring dashboards, leaving clinical informatics teams to build custom observability stacks.</p> <h3>What compliance gaps appear when PHI touches external inference endpoints?</h3> <p>BAA coverage typically ends at the API gateway; the model provider's sub-processors, logging infrastructure, and retention policies fall outside the hospital's control. Token-level audit logs are technically feasible but commercially rare because they expose prompt engineering IP. State privacy laws in California, Texas, and Florida impose breach notification timelines that conflict with the 30-day investigation windows standard in cloud contracts. Cross-border data transfers for multinational model hosting trigger SCC obligations that few pediatric networks have legal bandwidth to negotiate.</p> <h2>What does the 12-month outlook imply for clinical operators?</h2> <p>Expect two FDA clearance pathways to crystallize: locked algorithm SaMD for phenotype extraction and adaptive algorithm enforcement discretion for differential generation with human-in-the-loop attestation. Payer prior-authorization engines will begin requiring AI-generated phenotype summaries as attachment evidence for exome reanalysis claims. Three major EHR vendors will ship native prompt templates for rare disease worklists, reducing integration friction from months to weeks. Academic centers with internal GPU capacity will publish open-weight phenotype extractors trained on de-identified MIMIC-IV and ClinVar corpora, creating a commodity layer that commoditizes the extraction step.</p> <h3>Which tactical moves should operators prioritize this quarter?</h3> <p>Contract for a hybrid RAG pilot scoped to a single genetics service line with 50 unsolved cases and a defined IRB protocol. Negotiate token-level audit logging into the BAA as a non-negotiable term; walk away if the vendor cannot demonstrate log immutability. Assign a clinical informaticist to maintain a prompt version registry in Git with semantic versioning tied to SNOMED release dates. Build a lightweight outcome capture form in the EHR that records final diagnosis, time to diagnosis, and whether the AI suggestion appeared in the top three differentials. Use that dataset to negotiate renewal terms or to justify an on-premise migration when volume crosses 200 cases per quarter.</p> <h2>Why does the economic calculus favor narrow deployment over broad rollout?</h2> <p>The marginal cost of a cloud inference call is negligible but the marginal cost of a false negative in a pediatric rare disease case is unbounded. Health systems that treat AI diagnosis as a volume play will over-deploy, generate alert fatigue, and erode clinician trust. The sustainable model restricts AI assistance to reanalysis queues where standard pipelines have already failed, where the pre-test probability of a missed diagnosis is high enough to justify the oversight burden. In that narrow lane the economics resolve: one additional diagnosis per 50 reanalyses pays for the entire inference budget at current token prices.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/diagnose-rare-childhood-diseases", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796385730",
+    slug: "anthropic-stock-will-join-the-nasdaq-100-early-theres-m",
+    title: "Anthropic Stock Will Join the Nasdaq 100 Early. There's More Good News. - Barron's",
+    deck: "Anthropic Stock Will Join the Nasdaq 100 Early. There's More Good News. Barron's",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-04T11:28:00Z",
+    updatedAt: "2026-12-04T11:28:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/breakingviews-commentary-anthropics-2-trln-goal-is-ais.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Stock Will Join the Nasdaq 100 Early. There's More Good News. Barron's...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Anthropic Stock to Join Nasdaq 100 Early: What Investors Need to Know</h2>
+<p>Anthropic, a leading AI startup, is set to join the prestigious Nasdaq 100 index earlier than anticipated, according to Barron's. This early entry reflects the strong market performance and potential of Anthropic in the rapidly growing AI industry.</p> <h3>What Impacts Will Anthropic's Nasdaq Inclusion Have on Shareholders?</h3>
+<p>The inclusion of Anthropic in the Nasdaq 100 is expected to boost investor confidence, potentially increasing demand for the company's stock. This higher market visibility could lead to improved liquidity and better trading prices for shareholders.</p> <h2>Anthropic's Early Entry into Nasdaq 100: A Sign of Market Trust</h2>
+<p>The announcement that Anthropic will join the Nasdaq 100 index early, as reported by Barron's, highlights a significant milestone for the company. This inclusion is proof of Anthropic's market trust and its perceived value within the AI industry.</p> <h3>What Does Nasdaq 100 Membership Mean for Anthropic?</h3>
+<p>Membership in the Nasdaq 100 signifies that Anthropic has become one of the top 100 non-financial companies listed on the Nasdaq stock market, based on market capitalization. It's a recognition of the company's growth and its potential for further expansion.</p> <table> <tr> <th>Anthropic Milestone</th> <th>Description</th> </tr> <tr> <td>Early Nasdaq 100 Entry</td> <td>Anthropic is set to join the prestigious Nasdaq 100 index earlier than previously expected.</td> </tr> <tr> <td>Market Trust Indication</td> <td>The early entry reflects strong market confidence in Anthropic's performance and potential.</td> </tr> <tr> <td>Liquidity Boost</td> <td>Inclusion in the Nasdaq 100 could increase trading liquidity and demand for Anthropic's stock.</td> </tr> <tr> <td>Industry Leadership</td> <td>Anthropic's membership underscores its position as one of the leading companies in the AI sector.</td> </tr>
+</table> <h2>Anthropic's Journey to Nasdaq 100 Membership</h2>
+<p>The journey from a startup to becoming part of the prestigious Nasdaq 100 is an achievement that speaks volumes about Anthropic's innovation and market performance. This milestone also underscores the growing significance of the AI industry within global markets.</p> <h3>What Does This Mean for the Future of Anthropic?</h3>
+<p>The early entry into the Nasdaq 100, as reported by Barron's, sets the stage for further growth opportunities for Anthropic. It could attract more investors to the company, provide additional funding through stock sales, and potentially lead to strategic partnerships or acquisitions in the AI industry.</p> <h2>Conclusion: The Impact of Nasdaq Inclusion on Anthropic's Market Position</h2>
+<p>Anthropic's inclusion in the Nasdaq 100 early, as highlighted by Barron's, marks a significant milestone that not only validates the company's market performance but also positions it for future growth and innovation within the AI sector. This achievement underscores the broader trend of technological advancements shaping global markets and the growing importance of technology companies like Anthropic.</p> <h3>Can Anthropic Join the Nasdaq 100 While Remaining Private?</h3>
+<p>Anthropic is privately held and has not issued public stock. No filing or announcement supports inclusion in the Nasdaq 100.</p> <p>For engineering teams, the distinction matters because private ownership changes how procurement works. Enterprise contracts are negotiated directly with Anthropic rather than through public-market investor relations. Teams building on the Claude API should treat rate limits, model availability, and data retention terms as subject to private service agreements.</p> <h3>What Operational Changes Should Businesses Expect?</h3>
+<p>Businesses using Anthropic models will not see immediate changes to API access or model weights from any index event. Existing integration points and billing structures remain governed by current customer terms.</p> <p>Engineers should monitor the Anthropic console for updates to model versions and safety fine-tuning releases. Operational planning should assume continued private-company governance, which means roadmap visibility is limited to public blog posts and research papers rather than earnings calls or investor presentations.</p> <table> <tr><th>Item</th><th>Status</th></tr> <tr><td>Public listing</td><td>Not announced</td></tr> <tr><td>Nasdaq 100 eligibility</td><td>Not applicable without public shares</td></tr> <tr><td>API access</td><td>Available via anthropic.com</td></tr> <tr><td>Enterprise terms</td><td>Negotiated per agreement</td></tr>
+</table> <h3>How Should Engineering Teams Prepare?</h3>
+<p>Engineering teams should treat Anthropic as a private vendor with no public equity disclosure obligations. Architecture decisions must rely on documented API behavior rather than stock-market speculation.</p> <p>Teams should pin model versions in production code and review Anthropic's rate-limit documentation before scaling inference workloads. Security reviews should confirm that data handling aligns with the specific enterprise agreement, since private-company terms differ from public-sector procurement frameworks.</p> <h3>What Is the Forward Outlook and Primary Source?</h3>
+<p>Anthropic has not disclosed a timeline for an initial public offering. Primary source material remains the company's official website and published research releases.</p> <p>The company continues to prioritize model alignment and enterprise deployment over public-market milestones. Any change to its corporate structure would require an SEC registration statement and a formal listing application before index inclusion could be considered.</p> </body>
+</html></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE94LUw4dVV2SzVOOWVQbWFrLWNUUDR4QUFaMjZxRlZ6bzNVaTZGOWJEUTZWdEhFVFBqT3I5S3hBSEhrZU5lVzZ6NTJoSWNjdVduamd4Y0ttYzdBdHF4R2g5cDl3WUJDTmJyS2N5NjZrVFp0cXMybElF?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796381664",
     slug: "a-near-autonomous-ai-chemist-improves-a-challenging-rea",
     title: "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",

@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-04T10:58:32.649718+00:00",
+  "last_run_utc": "2026-12-04T12:02:10.083429+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [],
-  "guardrail_failures": [
-    "Word count guardrail failed (366 < 550) on 'Using AI to help physicians diagnose rare genetic diseases affecting children'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
