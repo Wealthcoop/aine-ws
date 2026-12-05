@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-05T15:19:45.654184+00:00",
+  "last_run_utc": "2026-12-05T20:04:11.744749+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: PRC-linked influence operations are targeting AI debates in the US' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Joint statement from OpenAI and Anthropic on recent advances in cryptography' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
