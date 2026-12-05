@@ -1,10 +1,14 @@
 {
-  "last_run_utc": "2026-12-05T02:56:47.873095+00:00",
+  "last_run_utc": "2026-12-05T06:20:12.217152+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic AI capability metrics: why loss falls short - NeoTeo' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: BBVA puts AI at the core of banking with OpenAI' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic to join Nasdaq-100, triggering up to $12B in buying - Dealroom' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. - The Motley Fool' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (15 < 550) on 'Anthropic Discovers Post-Quantum Cryptography Attack - BankInfoSecurity'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }

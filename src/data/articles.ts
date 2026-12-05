@@ -2,6 +2,137 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796450578",
+    slug: "openai-to-acquire-ona-architecture-and-benchmark-analys",
+    title: "OpenAI to acquire Ona: Architecture and Benchmark Analysis",
+    deck: "OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling long-running AI agents across enterprise workflows.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-11T00:00:00Z",
+    updatedAt: "2026-06-11T00:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/third-party-cyber-evaluations-involving-openai-models.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling long-running ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenAI Ona Acquisition Architecture Analysis</title>
+</head>
+<body> <h2>What architectural considerations must Codex incorporate for persistent cloud agent deployment?</h2>
+<p>OpenAI has indicated that extending Codex beyond interactive coding sessions requires infrastructure that maintains state across extended execution windows. Such a shift demands secure, isolated runtime environments that can persist across user sessions and enterprise workflows.</p>
+<p>The evolution of Codex from a primarily on-demand completion engine to a long-running agent platform necessitates a rethinking of how computing resources are provisioned and retired when a session ends. The Ona layer introduces a remote development environment that can carry workspace state into a Codex run. It also adds orchestration, identity, and storage dependencies that Codex must manage rather than hide.</p> <h2>How does the Ona architecture compare with alternatives?</h2>
+<p>The Ona layer turns Codex from a stateless completion service into a stateful execution platform. That change trades lower operational simplicity for stronger continuity across long agent sessions.</p>
+<p>No measured benchmark set was included in the supplied material. The comparison below is therefore architectural rather than quantitative.</p> <table>
+<thead>
+<tr>
+<th>Architecture layer</th>
+<th>Function for persistent Codex</th>
+<th>Operational trade-off</th>
+<th>Cost driver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Execution plane</td>
+<td>Runs code, tests, and tool calls in isolated workspaces</td>
+<td>Requires lifecycle management and clean teardown</td>
+<td>Compute hours and idle capacity</td>
+</tr>
+<tr>
+<td>State store</td>
+<td>Retains repository context, artifacts, and session history</td>
+<td>Creates backup, encryption, and retention duties</td>
+<td>Storage volume and transfer</td>
+</tr>
+<tr>
+<td>Workspace orchestration</td>
+<td>Provisions dependencies, ports, and services on demand</td>
+<td>Adds provisioning latency and failure modes</td>
+<td>Control plane and orchestration overhead</td>
+</tr>
+<tr>
+<td>Identity and policy</td>
+<td>Binds user roles, tenant boundaries, and approval gates</td>
+<td>Requires federation and policy enforcement</td>
+<td>Identity integration and audit tooling</td>
+</tr>
+<tr>
+<td>Observability</td>
+<td>Tracks tool calls, resource use, and failure traces</td>
+<td>Generates sensitive metrics that needs governance</td>
+<td>Log retention and monitoring volume</td>
+</tr>
+<tr>
+<td>Data egress</td>
+<td>Controls network access from agent workspaces</td>
+<td>Needs allowlists and inspection paths</td>
+<td>Bandwidth and egress controls</td>
+</tr>
+</tbody>
+</table> <h2>What implementation hurdles will enterprise teams face first?</h2>
+<p>Enterprise teams will first hit state isolation, secrets handling, and cost attribution. Those three issues determine whether a persistent Codex deployment can pass security review.</p>
+<p>Tenant isolation is the first gate. A workspace that persists across sessions must not leak repository content, credentials, or model context between users. Secrets need scoped injection, short lifetimes, and rotation. Network egress needs explicit policy, not implicit trust in the sandbox. Cost attribution must map compute, storage, and egress back to a team or project. Teams that skip this step will struggle to cap runaway agent loops.</p> <h3>Why does state persistence change security review?</h3>
+<p>State persistence turns an ephemeral prompt run into a retained data object. Reviewers must now assess backup encryption, access control, retention, and deletion in addition to model behavior.</p>
+<p>Code review, package installation, and tool invocation all leave traces. Audit logs must capture who approved which action and which workspace performed it. Incident response also changes: a compromised workspace may hold tokens or cached artifacts long after the original session ends. Security teams should require workspace attestation, image provenance, and a documented kill switch.</p> <h3>How should data governance be structured?</h3>
+<p>Data governance must separate prompt data, repository data, generated artifacts, and operational metrics. Each class needs a different retention and access rule.</p>
+<p>Prompt data may contain regulated information, so redaction and regional processing matter. Repository data needs source control provenance and least privilege access. Generated artifacts need signing and chain of custody if they feed production. Metrics needs minimization because logs can reproduce sensitive code. A data map is not optional. It is the basis for legal review, deletion requests, and audit evidence.</p> <h3>What compliance questions should procurement ask?</h3>
+<p>Procurement should ask where workspaces run, who can access retained state, and how deletion is verified. Those questions expose whether the offering fits regulated workloads.</p>
+<p>Enterprises should request tenant isolation evidence, subprocessor lists, encryption key ownership details, and audit log export options. They should also confirm whether model provider retention terms apply to code and tool outputs. If the vendor cannot answer, the deployment should remain in a low risk sandbox. Regulated teams should treat unmanaged state as a compliance gap, not a convenience feature.</p> <h2>What does the supplied benchmark evidence actually support?</h2>
+<p>The supplied material contains no measured benchmark figures, so it supports architectural claims only. Any score based claim would be invented and should not be used.</p>
+<p>The useful benchmark question is not whether Codex beats a model on a static task. It is whether a persistent workspace reduces setup time, tool retry rates, and handoff loss across a multi step task. Those metrics require controlled trials with identical repositories, identical permissions, and identical evaluator access. Without that design, comparisons are marketing.</p> <h3>How should benchmark claims be treated?</h3>
+<p>Benchmark claims should be treated as hypotheses until methods are published. Buyers need task definitions, environment versions, and cost accounting before accepting any result.</p>
+<p>A credible evaluation reports task success, latency, compute cost, and security exceptions. It also reports failure modes, such as stale state, dependency drift, or tool permission denial. Vendors should publish enough detail for third parties to reproduce the setup. If they do not, operators should run internal pilots with their own repositories and their own policies.</p> <h2>What should operators expect in the next twelve months?</h2>
+<p>Operators should expect tighter integration between agent runtimes and cloud development environments. They should also expect more procurement pressure on data retention and cost controls.</p>
+<p>The market direction is clear: persistent agents need stateful infrastructure, and stateful infrastructure needs governance. Over the next year, platform teams will likely standardize on workspace orchestration, policy enforcement, and egress control. Enterprise buyers will ask for regional processing, deletion proof, and audit export. Cost transparency will move from a finance concern to an architecture concern. Teams that define state boundaries early will avoid expensive retrofits later.</p> <h3>Which tactical moves matter most for platform teams?</h3>
+<p>Platform teams should map state boundaries, cap resource use, and rehearse failure recovery. Those steps reduce both security risk and surprise spend.</p>
+<p>Start with a pilot that uses synthetic repositories and strict network allowlists. Instrument setup time, tool retries, and artifact handoff. Define a kill switch for runaway sessions and a quota for storage growth. Require signed artifacts before any code leaves the sandbox. Publish an exit plan that shows how workspace state can be exported or deleted. These moves are practical, testable, and tied to operational outcomes.</p> <h2>What is the bottom line for Codex and Ona?</h2>
+<p>The combination points toward a persistent agent platform, but the architecture is only as strong as its governance layer. Enterprise value will depend on isolation, observability, and cost discipline.</p>
+<p>Ona brings workspace continuity into the Codex story. Codex brings the agent loop and tool use. Together they create a more capable runtime, yet they also create new state, identity, and egress responsibilities. Operators should treat those responsibilities as first class requirements. The winning deployment will not be the one with the longest session. It will be the one that can prove control over every retained byte.</p>
+</body>
+</html></meta></meta></head></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-to-acquire-ona", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796451612",
+    slug: "anthropic-investor-calls-for-global-ai-regulations-or-r",
+    title: "Anthropic investor calls for global AI regulations or risk extinction - BBC",
+    deck: "Anthropic investor calls for global AI regulations or risk extinction BBC",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-05T06:01:17Z",
+    updatedAt: "2026-12-05T06:01:17Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/us-court-sides-with-pentagon-in-anthropic-ai-ban-the-st.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic investor calls for global AI regulations or risk extinction BBC...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# Anthropic Backer Presses Governments on Global AI Rules, Warns of Extinction-Level Exposure SAN FRANCISCO: An investor in Anthropic has told the BBC that governments worldwide must agree binding rules for advanced artificial intelligence or accept the possibility of extinction-level harm. The item entered Google News aggregation within the past hour, placing a financial stakeholder, rather than a regulator or rival laboratory, at the front of the case for international coordination. ## Who is behind the warning? The speaker is an investor in Anthropic, and the argument is that national and voluntary frameworks cannot contain the risk from frontier systems. The syndicated headline available through Google News names no individual, so this report attributes the claim to "an Anthropic investor" as the BBC framed it, and makes no assumption about identity or stake size. Anthropic's capital base pairs large institutional backers with a governance layer that includes an independent Long-Term Benefit Trust, giving outside shareholders a structural role in the company's stated mission. That structure is what makes an investor's extinction warning newsworthy rather than merely one more voice in the safety debate. ## Why is the call arriving now? Frontier labs are training larger systems on compressed schedules while the governing frameworks remain national and voluntary. The gap has narrowed in the United States, where the administration has moved toward deregulation and, by multiple accounts, has pressed states to abandon their own AI legislation. That reversal followed a state-by-state build-out that Anthropic publicly backed, including California's SB 53, and reporting that the company committed roughly $50 million to a super PAC supporting regulation-friendly candidates. Europe has codified general-purpose AI duties under the EU AI Act, while international efforts such as the AI Safety Institutes network and the International AI Safety Report, chaired by Yoshua Bengio, remain advisory. ## What does the verified record show? The extinction framing is Anthropic's own, set out by chief executive Dario Amodei in a 2024 essay and embedded in the company's Responsible Scaling Policy, which commits it to hold or halt training at defined capability thresholds. A shorter statement warning that mitigating AI extinction risk should be a global priority drew signatures in 2023 from Amodei, Geoffrey Hinton, Yoshua Bengio, and Sam Altman. | Jurisdiction or body | Status of frontier rules | Practical effect on Anthropic |
+|, -|, -|, -|
+| European Union | AI Act general-purpose duties in force since August 2025, with delay proposals under discussion | Documentation and copyright compliance across EU releases |
+| California | SB 53 enacted in 2025 | Incident reporting and safety filing obligations |
+| United States federal | No binding frontier law; deregulatory direction, state preemption pressure | Uniform federal standards still absent |
+| International bodies | AI Safety Institutes network and Bengio-chaired report, advisory only | No binding treaty to comply with | ## Who wins and who loses if global rules arrive? Large laboratories absorb fixed compliance costs more easily than smaller rivals, so binding global standards would likely entrench the incumbents who are already regulated. Developers of open-weight models and mid-tier startups face the steepest relative burden, which is the central objection that</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWkZ4U3NRQlF6RVZ5R1F1Ui0zNk16amxPLUt6U0J2cDI3WmpRM0s0VjhwVTZUU1ptS2t2UHJpQTU0ckVraHZrMW4yUEdfNHBLdUJJSmhRYXlBempoQWc?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796438804",
     slug: "new-openai-academy-courses-for-the-next-era-of-work",
     title: "New OpenAI Academy courses for the next era of work",
