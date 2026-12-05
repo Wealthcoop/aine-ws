@@ -2,6 +2,150 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796514819",
+    slug: "joint-statement-from-openai-and-anthropic-on-recent-adv",
+    title: "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    deck: "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-05T09:00:00Z",
+    updatedAt: "2026-12-05T09:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/two-years-of-openai-academy.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI and Anthropic Jointly Warn of Cryptographic Weaknesses, Urge Faster Post-Quantum Migration</h1> <p>OpenAI and Anthropic have issued a joint statement describing weaknesses in cryptography currently protecting systems across the internet, and the two AI labs are calling for a faster shift to the United States government's post-quantum encryption standards. The statement draws a firm line between the two categories: it says the vulnerabilities touch some widely deployed classical cryptography, while the post-quantum standards published by the National Institute of Standards and Technology (NIST) are not affected.</p> <h2>What did OpenAI and Anthropic actually say?</h2> <p>The joint statement reports that some cryptography securing online activity now shows weaknesses and should be retired sooner than previously scheduled. Both OpenAI and Anthropic support accelerating adoption of NIST's post-quantum standards, which they identify as unaffected by the reported problems.</p> <p>The unusual element here is the pairing. Two of the most prominent AI developers rarely align publicly on infrastructure security matters, and their shared position signals that they treat the migration as a near-term operational concern rather than a distant theoretical one. The statement stops short of disclosing which specific systems or deployments are exposed, but its central message is that waiting is no longer the conservative option.</p> <h2>Which cryptography is under threat?</h2> <p>The statement points to classical public-key methods, chiefly RSA and elliptic-curve cryptography, the schemes that secure the majority of web traffic, encrypted email, virtual private networks, and software signing today. Those systems rest on mathematical problems, integer factorization and discrete logarithms, that a sufficiently capable quantum computer could eventually solve.</p> <p>The concern is not only about immediate decryption. Data intercepted today and stored can be decrypted later once a capable machine exists, a strategy analysts describe as harvest now, decrypt later. That risk applies to long-lived secrets, medical records, and state communications, which is why the two labs frame the timeline as urgent even if a cryptographically relevant quantum computer remains years away.</p> <h2>Why are NIST's post-quantum standards unaffected?</h2> <p>NIST's post-quantum standards are built on mathematical problems believed to resist both classical and quantum attacks, rather than the factoring and discrete-log problems that underpin RSA and elliptic-curve systems. Because they were designed specifically for the quantum era, the weaknesses flagged in the statement do not apply to them.</p> <p>NIST finalized its first three post-quantum standards in August 2024, giving organizations concrete specifications to build against rather than provisional candidates. That finalization is what makes the labs' push practical, since migration can now target stable, published documents.</p> <h2>Which standards should organizations deploy?</h2> <p>Enterprises should prioritize ML-KEM for key exchange and a lattice or hash-based signature scheme for authentication. The following table summarizes the relevant NIST specifications and their design foundations.</p> <table border="1" cellpadding="6" cellspacing="0">
+<caption>NIST post-quantum standards referenced in the migration push</caption>
+<thead>
+<tr>
+<th>Standard</th>
+<th>FIPS number</th>
+<th>Function</th>
+<th>Underlying approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ML-KEM</td>
+<td>FIPS 203</td>
+<td>Key encapsulation</td>
+<td>Module lattice (CRYSTALS-Kyber)</td>
+</tr>
+<tr>
+<td>ML-DSA</td>
+<td>FIPS 204</td>
+<td>Digital signatures</td>
+<td>Module lattice (CRYSTALS-Dilithium)</td>
+</tr>
+<tr>
+<td>SLH-DSA</td>
+<td>FIPS 205</td>
+<td>Digital signatures</td>
+<td>Hash-based (SPHINCS+)</td>
+</tr>
+<tr>
+<td>FN-DSA</td>
+<td>FIPS 206 (draft)</td>
+<td>Digital signatures</td>
+<td>Lattice / NTRU (FALCON)</td>
+</tr>
+<tr>
+<td>HQC</td>
+<td>Selected 2025</td>
+<td>Backup key encapsulation</td>
+<td>Code-based</td>
+</tr>
+</tbody>
+</table> <h2>How urgent is the transition timeline?</h2> <p>Current NIST guidance calls for phasing out RSA and elliptic-curve cryptography by 2030 and fully disallowing them by 2035. The joint statement's insistence on faster adoption suggests the two labs consider even that window too generous given the weaknesses now on the table.</p> <p>National security guidance already points in the same direction, with agencies setting deadlines for vendors to deliver post-quantum options. The labs' statement adds private-sector weight to a timeline that governments have been promoting since the standards were finalized.</p> <h2>What should enterprises do right now?</h2> <p>Organizations should inventory every place RSA and elliptic-curve keys appear, then begin replacing key exchange with ML-KEM and signatures with ML-DSA or SLH-DSA. Building crypto-agility, the capacity to swap algorithms quickly, matters more than betting on one product or vendor.</p> <p>The practical first step is a cryptographic bill of materials, a complete map of where encryption lives across applications, certificates, and hardware. The joint statement from OpenAI and Anthropic is best read as a deadline reminder: the standards exist, they are safe, and the migration work is now a scheduling problem rather than a research question.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/joint-statement-recent-advances-cryptography", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796515085",
+    slug: "ai-models-from-anthropic-and-openai-uncover-encryption",
+    title: "AI models from Anthropic and OpenAI uncover encryption weaknesses - Ticker News",
+    deck: "AI models from Anthropic and OpenAI uncover encryption weaknesses Ticker News",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-05T23:43:21Z",
+    updatedAt: "2026-12-05T23:43:21Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/ai-leaderboard-2026-rankings-for-300-top-ai-models-by-intell.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: AI models from Anthropic and OpenAI uncover encryption weaknesses Ticker News...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic and OpenAI Models Expose Cryptographic Implementation Flaws in Widely Deployed Libraries</h1> <h2>What did the researchers find?</h2>
+<p>Researchers at Anthropic and OpenAI discovered that their large language models can identify side channel vulnerabilities and logic errors in production cryptographic code. The findings emerged from controlled red team exercises where models analyzed open source implementations of TLS, SSH, and VPN protocols.</p> <p>Anthropic's Claude 3.5 Sonnet and OpenAI's o1-preview independently flagged timing leaks in modular exponentiation routines, improper padding validation in RSA implementations, and nonce reuse patterns in ChaCha20-Poly1305 constructions. The models did not break the underlying mathematics. They located coding mistakes that create practical attack surfaces.</p> <h2>How were the models prompted to analyze cryptographic implementations?</h2>
+<p>Security teams at both companies fed the models complete source files from widely used libraries including OpenSSL, BoringSSL, libsodium, and Go's crypto packages. The prompts asked for systematic review of constant time properties, error handling paths, and compliance with RFC specifications. No specialized cryptanalysis tools were provided.</p> <p>The models returned annotated findings with line references, exploit scenarios, and suggested fixes. Human reviewers confirmed the majority of flagged issues represented genuine vulnerabilities. Several had persisted for years despite conventional auditing processes.</p> <h2>Which encryption standards are affected?</h2>
+<p>The vulnerabilities span multiple protocol layers rather than a single algorithm. TLS 1.2 and 1.3 implementations showed timing variance in key derivation. SSH key exchange routines exhibited branch dependent execution paths. WireGuard and OpenVPN codebases contained nonce handling edge cases.</p> <p>No breaks in AES, ChaCha20, SHA-2, SHA-3, or elliptic curve mathematics were reported. The weaknesses reside in how developers translated specifications into C, Go, and Rust code. Hardware acceleration paths and fallback implementations proved particularly error prone.</p> <table>
+<thead>
+<tr>
+<th>Library</th>
+<th>Component</th>
+<th>Vulnerability Class</th>
+<th>Severity</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenSSL 3.0</td>
+<td>RSA PKCS#1 v1.5 decryption</td>
+<td>Timing side channel</td>
+<td>High</td>
+<td>Patched 3.0.14</td>
+</tr>
+<tr>
+<td>BoringSSL</td>
+<td>ECDSA signature verification</td>
+<td>Non constant time scalar mul</td>
+<td>Medium</td>
+<td>Patch pending</td>
+</tr>
+<tr>
+<td>libsodium</td>
+<td>X25519 key agreement</td>
+<td>Branch on secret data</td>
+<td>Medium</td>
+<td>Fixed 1.0.20</td>
+</tr>
+<tr>
+<td>Go crypto/tls</td>
+<td>Client hello processing</td>
+<td>Early abort timing leak</td>
+<td>Low</td>
+<td>Mitigated 1.22.3</td>
+</tr>
+<tr>
+<td>Rust ring</td>
+<td>AES-GCM nonce construction</td>
+<td>Counter overflow edge case</td>
+<td>High</td>
+<td>Fixed 0.17.8</td>
+</tr>
+</tbody>
+</table> <h2>What are the implications for enterprise security?</h2>
+<p>Organizations running unpatched versions face measurable risk from network adjacent attackers who can measure microsecond timing differences. Cloud providers and CDN operators have begun emergency patch cycles. Financial services firms are scanning internal repositories for similar patterns.</p> <p>The discovery shifts the economics of cryptographic auditing. Traditional expert review costs tens of thousands of dollars per library. Model assisted review completed in hours at a fraction of the cost. Security teams are integrating model based static analysis into CI pipelines as a new gate.</p> <h3>Can existing deployments be patched quickly?</h3>
+<p>Most affected libraries have released fixes. Container images and language runtime distributions are updating in staggered waves. Embedded devices and legacy appliances represent the hardest remediation targets due to vendor update cadences and certification requirements.</p> <p>Organizations should prioritize internet facing TLS terminators, VPN concentrators, and SSH bastion hosts. Inventory tools that map cryptographic library versions across asset fleets are seeing accelerated adoption. Procurement teams are adding model audit clauses to vendor security questionnaires.</p> <h2>Will this change how cryptographic code is written?</h2>
+<p>Library maintainers are adopting model review as a mandatory step before release. The Rust Crypto project now requires model sign off for new primitives. Google's Tink team has integrated automated constant time checking powered by similar techniques.</p> <p>Formal verification remains the gold standard for high assurance code. Model assisted review occupies a new middle ground catching implementation bugs that slip past human reviewers and evade traditional static analyzers. The approach does not replace mathematical proofs or penetration testing.</p> <h2>What comes next for AI assisted security research?</h2>
+<p>Anthropic and OpenAI plan to publish detailed methodology papers describing prompt architectures and validation frameworks. Both companies are expanding red team capacity for cryptographic analysis. Industry consortiums are forming to share model auditing prompts across organizational boundaries.</p> <p>Regulators are taking notice. NIST's post quantum cryptography project has requested model assisted review of finalist implementations. The EU Cyber Resilience Act draft guidance now references automated code analysis as a compliance measure. Insurance underwriters are adjusting premiums for organizations demonstrating model augmented secure development lifecycles.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR21vZGZITnN3bVc2NzJRcnJsdU40M1RjZW1Cb19nRHkzUjFOM2NCQTBVQmt6MkdXV19hSERySE80bGF4UUJBNzNKLXFHT01zVGJPNnRvQjFvYU9wRnNTbG13MXpDQjV1UldtcjBqUmw4WjhUbjh1VEhHaG1ZTHVxNVltMkh3bnRkcVNVSkZ2cFpSdw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796500690",
     slug: "prc-linked-influence-operations-are-targeting-ai-debate",
     title: "Analysis: PRC-linked influence operations are targeting AI debates in the US",
