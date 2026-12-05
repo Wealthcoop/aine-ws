@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-04T22:21:58.588403+00:00",
+  "last_run_utc": "2026-12-05T02:56:47.873095+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'New OpenAI Academy courses for the next era of work' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic AI capability metrics: why loss falls short - NeoTeo' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."

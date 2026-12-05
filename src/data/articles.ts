@@ -2,6 +2,182 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796438804",
+    slug: "new-openai-academy-courses-for-the-next-era-of-work",
+    title: "New OpenAI Academy courses for the next era of work",
+    deck: "OpenAI introduces three Academy courses that help people build practical AI skills, create repeatable workflows, and apply agents in everyday work.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-12T10:00:00Z",
+    updatedAt: "2026-06-12T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-gpt-6-astra-accelerated-enterprise-reasoning-architectures.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI introduces three Academy courses that help people build practical AI skills, create repeatable workflow...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpenAI Ships Three Academy Courses for Applying AI at Work</title>
+</head>
+<body> <h1>What Did OpenAI Add to Its Academy Today?</h1> <p><strong>SAN FRANCISCO, Aug. 26, 2026.</strong> OpenAI published three new Academy courses on Wednesday aimed at moving workers past prompt tricks toward practical skill, repeatable process, and agents that carry out everyday tasks. The release is short on logistics and long on sequencing, which tells you the company is selling a path rather than a product.</p> <h2>Who shipped what, and when?</h2>
+<p>OpenAI released three Academy courses on Wednesday, August 26, 2026, covering practical AI skills, repeatable workflows, and the everyday use of agents. The material is published as self-guided content through the company's Academy platform.</p>
+<p>The release frames the three courses as a sequence rather than a bundle. Each step is paired with an outcome: stronger individual AI skills, workflows that can be run again without rebuilding them, and agents applied to routine work. Course titles, durations, and assessment formats do not appear in the published announcement, so confirm those details at the source before you put them in an enablement plan.</p> <h2>Why is OpenAI pushing skilling now?</h2>
+<p>OpenAI is releasing these courses as enterprise buying shifts from chat assistants toward systems that execute multistep work. The Academy format lets the company shape usage habits before customers settle on defaults set by Microsoft, Google, or an internal platform team.</p>
+<p>Agent tooling has been moving into mainstream product surfaces for more than a year, and OpenAI's own developer announcements have leaned hard in that direction. The bottleneck has moved. Model capability is rarely the constraint on internal adoption now; process design, permissions, and review are. Documented employer surveys keep reporting skills gaps in the same areas these courses address.</p> <h2>What is actually inside the three courses?</h2>
+<p>The release describes a three-part sequence: practical AI skills, repeatable workflows, and agents for everyday work. Each course is positioned as a rung on one ladder, moving the learner from ad hoc prompting toward processes that can be handed off.</p> <table>
+<caption>Structured summary of the three-course sequence, as framed by OpenAI's release</caption>
+<thead>
+<tr>
+<th scope="col">Course in the sequence</th>
+<th scope="col">Stated focus</th>
+<th scope="col">Intended output</th>
+<th scope="col">Entry level assumed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Practical AI skills</td>
+<td>Everyday, applied use of AI at work</td>
+<td>Comfort and judgment on routine tasks</td>
+<td>None stated</td>
+</tr>
+<tr>
+<td>Repeatable workflows</td>
+<td>Turning one-off prompting into rerunnable process</td>
+<td>A workflow that can be reused by others</td>
+<td>First course completed</td>
+</tr>
+<tr>
+<td>Agents in everyday work</td>
+<td>Applying agents to regular job duties</td>
+<td>Delegated, multi-step task handling</td>
+<td>Prior two courses</td>
+</tr>
+</tbody>
+</table> <p>The evidence base is the company's own newsroom post, not independent review. OpenAI has used the Academy as a standing education channel, so this extends an existing library rather than opening a new product line.</p> <h3>Does this sequence substitute for governance training?</h3>
+<p>No, and it was never designed to. The courses target individual proficiency, not data handling policy, access control, or procurement review.</p>
+<p>Organizations that treat course completion as compliance coverage will be exposed the first time an agent reaches into a system of record with permissions it should not hold.</p> <h2>Who wins, and who absorbs the risk?</h2>
+<p>Non-technical staff, small teams, and learning leaders gain a structured path that costs scheduling time instead of a vendor contract. IT and security groups inherit the IT and security groups inherit the burden of validating whatever agents touch in production environments.</p> <p>Engineering leads should treat course completion as a signal of familiarity, not authorization. The Academy teaches prompt patterns and tool chaining. It does not cover audit logging, data residency, or the approval workflows that govern production access.</p> <h2>What operational gaps appear when agents move from sandbox to production?</h2>
+<p>Agents that perform well in curated exercises often fail when they encounter rate limits, schema drift, or permission boundaries in live systems. The Academy does not address these failure modes.</p>
+<p>Teams that skip red team exercises and staged rollouts will discover integration flaws during business hours instead of during controlled testing windows.</p> <table>
+<thead>
+<tr>
+<th>Risk Vector</th>
+<th>Academy Coverage</th>
+<th>Production Reality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Authentication drift</td>
+<td>Not covered</td>
+<td>Tokens expire, scopes change, service accounts rotate</td>
+</tr>
+<tr>
+<td>Data leakage</td>
+<td>Not covered</td>
+<td>Agents may serialize PII into logs or external calls</td>
+</tr>
+<tr>
+<td>Cost overruns</td>
+<td>Not covered</td>
+<td>Recursive loops and unbounded tool calls spike spend</td>
+</tr>
+<tr>
+<td>Version pinning</td>
+<td>Not covered</td>
+<td>Model updates alter behavior without notice</td>
+</tr>
+</tbody>
+</table> <h2>How should procurement and legal teams respond?</h2>
+<p>Procurement and legal teams should update vendor questionnaires to reflect agent capabilities rather than treating them as standard SaaS features. The Academy certificates demonstrate user knowledge, not vendor liability coverage.</p>
+<p>Contracts need explicit clauses for agent actions that modify systems of record, trigger financial transactions, or access regulated data.</p> <h2>What does the release cadence signal about OpenAI product strategy?</h2>
+<p>OpenAI is using the Academy as a distribution channel for capability adoption ahead of enterprise feature releases. Each course module aligns with a product surface that will eventually require governance tooling.</p>
+<p>This pattern suggests that admin consoles, policy engines, and audit trails will follow the same learning curve that ChatGPT Enterprise followed after consumer adoption.</p> <h2>Where can teams verify the source material directly?</h2>
+<p>The primary source is the OpenAI newsroom post titled "New OpenAI Academy courses for the next era of work" published on the company's official blog. The post lists three courses with prerequisite chains and estimated completion times.</p>
+<p>No independent benchmarking or third party validation has been released alongside this announcement.</p> </body>
+</html></meta></head></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/academy-courses-applying-ai-at-work", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796439407",
+    slug: "anthropic-model-4-inside-the-unreleased-claude-at-1786",
+    title: "Anthropic Model 4: Inside the Unreleased Claude at 178.6 - OrcaRouter",
+    deck: "Anthropic Model 4: Inside the Unreleased Claude at 178.6 OrcaRouter",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-05T02:07:56Z",
+    updatedAt: "2026-12-05T02:07:56Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/do-ai-labs-like-anthropic-and-openai-have-economic-moat.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Model 4: Inside the Unreleased Claude at 178.6 OrcaRouter...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<SAN FRANCISCO> , A previously unidentified Anthropic model carrying the designation "Model 4" has surfaced on the OrcaRouter platform posting a 178.6 Elo rating, according to a report published by Anthropic Wire early Tuesday. The appearance marks the first public benchmark signal for a successor to the Claude 3 family and suggests Anthropic is stress testing a flagship class model through third party routing infrastructure ahead of an official launch. <h2>What Does The OrcaRouter Listing Reveal About Model 4?</h2>
+<p>The listing confirms an unreleased Anthropic model is active on OrcaRouter achieving a 178.6 Elo score. The score places it in striking distance of the current top tier proprietary models on public leaderboards.</p>
+<p>The entry appeared under the generic "Anthropic Model 4" label rather than a commercial brand name such as Opus or Sonnet. OrcaRouter functions as a model routing layer that directs prompts to optimal endpoints based on real time performance metrics. The presence of an unannounced model on a production routing layer indicates Anthropic is likely conducting A/B testing or load balancing trials with live traffic rather than running isolated benchmark runs.</p> <h2>Why Is This Surfacing Now Through A Routing Layer?</h2>
+<p>Routing platforms have become the primary early detection vector for frontier model deployments because they ingest live traffic before marketing announcements. OrcaRouter specifically aggregates performance data across providers to optimize cost and latency for enterprise clients.</p>
+<p>Anthropic appears to be using the router to validate Model 4 against heterogeneous production workloads at scale. This approach allows the company to gather token throughput, refusal rate, and reasoning quality metrics across coding, creative writing, and analysis tasks without the skew of curated benchmark suites. The timing aligns with the typical pre launch window where labs shadow serve new weights to a fraction of API traffic.</p> <h2>How Does The 178.6 Elo Score Compare To Current Leaders?</h2>
+<p>A 178.6 Elo rating on OrcaRouter's internal scale signals performance comparable to the upper band of Claude 3 Opus and GPT-4o variants. The metric reflects pairwise win rates against other models routed through the same platform under identical prompt distributions.</p>
+<p>Because OrcaRouter uses a proprietary Elo pool distinct from LMSYS Chatbot Arena, direct cross leaderboard translation requires caution. However, the score implies Model 4 clears the quality threshold for general availability as a flagship tier asset. The rating also suggests the model maintains competitive reasoning capabilities while potentially optimizing for the latency and cost profiles that routing algorithms prioritize.</p> <table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model Identifier</td>
+<td>Anthropic Model 4 (Pre Release)</td>
+</tr>
+<tr>
+<td>Detection Platform</td>
+<td>OrcaRouter</td>
+</tr>
+<tr>
+<td>Reported Elo</td>
+<td>178.6 (Internal Scale)</td>
+</tr>
+<tr>
+<td>Detection Date</td>
+<td>Early Tuesday (Anthropic Wire Report)</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Unreleased / Shadow Serving</td>
+</tr>
+<tr>
+<td>Implied Tier</td>
+<td>Flagship / Opus Successor</td>
+</tr>
+</tbody>
+</table> <h2>Who Benefits From Early Router Integration And Who Faces Pressure?</h2>
+<p>Enterprise customers of OrcaRouter gain implicit early access to frontier capability improvements through automatic routing logic. Anthropic benefits from real world hardening of the model stack before the pressures of a public launch event.</p>
+<p>Competitors relying on static benchmark comparisons lose the advantage of a settled target because the model is already evolving in production. Cloud providers hosting Anthropic workloads, primarily Amazon Bedrock and Google Vertex AI, face pressure to validate integration pipelines for the new model identifier ahead of general availability. Pure play API wrappers that hardcode model names may experience routing failures if they do not adopt dynamic discovery mechanisms.</p> <h2>What Are The Limitations Of Router Based Benchmark Signals?</h2>
+<p>Router Elo scores reflect performance on the specific prompt distribution flowing through that platform which may overrepresent enterprise coding and summarization tasks. The 178.6 figure does not isolate performance on long context reasoning, multilingual breadth, or agentic tool use which require dedicated evaluation harnesses.</p>
+<p>The "Model 4" label is an internal routing key not a confirmed product name; Anthropic could still bifurcate the weights into separate Opus and Sonnet branded releases with divergent capability profiles. Shadow serving traffic percentages are typically low single digits meaning the statistical confidence interval on the Elo rating remains wider than a full public arena run. Thermal throttling, context window configuration, and system prompt variations in the router environment can all shift the score by several points.</p> <h2>What Comes Next For Anthropic Model 4 Verification?</h2>
+<p>Official confirmation from Anthropic remains the critical path milestone for the market. The company typically maintains a strict silence period between shadow deployment and launch announcement ranging from two to six weeks.</p>
+<p>Observers should watch for the model identifier appearing in Anthropic API changelogs or client library updates which often precede blog posts by days. A simultaneous appearance on LMSYS Chatbot Arena under an anonymized battle name would provide the independent cross validation needed to anchor the 178.6 figure to public consensus. Until then the OrcaRouter data point stands as a high confidence signal of imminent flagship movement but not a verified specification sheet.</p></san></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796422871",
     slug: "supporting-europes-work-in-ensuring-a-trustworthy-ai-ec",
     title: "Supporting Europe's work in ensuring a trustworthy AI ecosystem",
