@@ -2,6 +2,87 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796586375",
+    slug: "introducing-new-capabilities-to-gpt-rosalind",
+    title: "Introducing new capabilities to GPT-Rosalind",
+    deck: "GPT-Rosalind advances life sciences research with enhanced biological reasoning, medicinal chemistry expertise, genomics analysis, and experimental workflow capabilities.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-03T13:15:00Z",
+    updatedAt: "2026-06-03T13:15:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-mentalhealthbench.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GPT-Rosalind advances life sciences research with enhanced biological reasoning, medicinal chemistry expertise...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Adds Biological Reasoning, Chemistry, and Genomics Depth to GPT-Rosalind</h1> SAN FRANCISCO: OpenAI this week published an update to GPT-Rosalind, its model line aimed at life sciences work, adding four capability areas: stronger biological reasoning, medicinal chemistry expertise, genomics analysis, and support for experimental workflows. The announcement went up on the company's official news index, and the materials available at publication describe capability scope rather than evaluation results. Commercial and access terms were not part of the published summary. <h2>What did OpenAI actually change in GPT-Rosalind?</h2> <p>OpenAI expanded GPT-Rosalind along four axes: biological reasoning, medicinal chemistry, genomics analysis, and experimental workflow assistance. The framing is a shift from single question answering toward support that spans hypothesis formation, molecule design, sequence interpretation, and lab execution.</p> <p>Those four areas map onto separate stages of the discovery pipeline, which is why the release matters more as a workflow play than as a single feature drop. Biological reasoning covers mechanism interpretation and reading experimental results back into a model of disease. Medicinal chemistry points at compound design and structure activity reasoning. Genomics analysis addresses sequence and variant interpretation. Workflow support targets the operational layer: protocol drafting, experiment tracking, and handoffs between bench and computation.</p> <table>
+<thead>
+<tr><th>Capability area</th><th>Research stage addressed</th><th>Primary users</th></tr>
+</thead>
+<tbody>
+<tr><td>Biological reasoning</td><td>Target validation, mechanism of action, result interpretation</td><td>Discovery biologists, translational researchers</td></tr>
+<tr><td>Medicinal chemistry</td><td>Hit to lead optimization, compound triage</td><td>Medicinal and computational chemists</td></tr>
+<tr><td>Genomics analysis</td><td>Sequence and variant interpretation</td><td>Genomics groups, clinical research teams</td></tr>
+<tr><td>Experimental workflows</td><td>Protocol design, lab operations, documentation</td><td>Principal investigators, lab operations staff</td></tr>
+</tbody>
+</table> <p>Stage mappings above reflect standard industry practice applied to the four areas OpenAI named. OpenAI did not publish per capability technical documentation alongside the summary.</p> <h2>Why is OpenAI moving on life sciences now?</h2> <p>Life sciences has become one of the most contested verticals in applied AI, with protein structure prediction, generative molecule design, and lab automation all drawing heavy investment. OpenAI's update lands in a market where research groups already run multiple specialized models and want one interface across them.</p> <p>The catalyst is consolidation pressure. Academic labs and small biotechs generate sequencing, imaging, and assay data faster than they can hire computational staff. Meanwhile, large language models have already been absorbed into literature review and grant writing, which makes expansion into analysis and protocol work a natural next sale. The same shift raises biosecurity questions, since capability that accelerates legitimate research also lowers the effort required for misuse, and screening practices are now a standard part of how model developers discuss biology focused releases.</p> <h2>Who gains and who loses from this release?</h2> <p>Smaller research organizations gain the most immediate leverage, because the update targets work that usually requires a dedicated bioinformatics or computational chemistry hire. Larger pharmaceutical companies gain less in raw capability and more in standardization across sites.</p> <p>Pressure lands on point solution vendors. Tools that do variant annotation, compound filtering, or ELN documentation as standalone products now face a general model that covers several of those jobs in one interface. Contract research organizations should expect margin pressure on the analysis heavy portions of study packages, while wet lab execution stays defensible. Individual researchers who build custom pipelines may find their internal tooling competing with a vendor maintained alternative they do not control.</p> <h2>What are the trade-offs nobody has quantified yet?</h2> <p>Independent evaluation is the largest gap. A capability announcement is not a benchmark, and the published material contains no third party accuracy figures, so claims about genomics or chemistry performance should be treated as unverified until external groups test them.</p> <p>Three concrete constraints follow. First, error cost is asymmetric: a plausible but wrong variant interpretation or an unstable proposed compound sends bench time and reagent budget in the wrong direction, and wet lab validation remains the bottleneck no model removes. Second, data governance is unresolved for genomic data, which is frequently subject to consent limits and health privacy regimes that restrict what can be sent to a hosted endpoint. Third, regulated environments require validated, auditable systems, and general purpose models require additional controls before they can sit inside a GxP workflow. Reproducibility also suffers if model versions change under a fixed protocol.</p> <h2>What should readers watch next, and where is the primary source?</h2> <p>The next signals to track are independent evaluations, published access arrangements for institutional labs, and whether OpenAI documents data handling for genomic inputs. Those three items will determine whether the update changes procurement decisions or stays a capability note.</p> <p>The primary source is OpenAI's official news index at openai.com/index/introducing-new-capabilities-to-gpt-rosalind. Procurement cost for laboratory deployments remains undisclosed in the release materials, and availability specifics for individual institutions will likely be settled through direct agreements rather than public documentation. Until peer review groups and enterprise customers publish results, the honest read is straightforward: the scope of GPT-Rosalind widened across the research loop, and the evidence base has not caught up with the announcement.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796586714",
+    slug: "apple-could-build-an-app-store-for-ai-agents",
+    title: "Apple could build an App Store for AI agents",
+    deck: "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-06T19:11:59Z",
+    updatedAt: "2026-12-06T19:11:59Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/apple-is-getting-this-wrong.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `Apple's Agentic Siri Push Revives Talk of an App Store for AI Agents Apple is racing to rebuild Siri into a fully agentic assistant that can take real actions across apps, and that ambition has revived speculation that the company could open a dedicated marketplace for AI agents. The idea rests on documented groundwork rather than any confirmed product plan. <h2>What has Apple actually confirmed about a more agentic Siri?</h2>
+<p>Apple has publicly committed to a smarter, more capable Siri powered by large language models. The company has also shipped the developer frameworks that let third-party apps expose actions to the assistant.</p>
+<p>At WWDC 2024, Apple introduced Apple Intelligence and a ChatGPT integration that lets Siri hand off complex requests to OpenAI's model with user permission. Central to the agentic pitch is App Intents, a framework Apple first introduced at WWDC 2022 and has expanded since, which lets developers surface specific app functions to Siri, Spotlight, and Shortcuts. That plumbing is what would let an assistant move past answering questions and start doing things on a user's behalf.</p> <h2>Could Apple turn this into an App Store for AI agents?</h2>
+<p>No such marketplace has been confirmed by Apple. The speculation rests on the company's history of pairing new platform capabilities with a curated store, plus its existing App Intents foundation.</p>
+<p>Apple's playbook is well established. The original App Store opened in July 2008 with 500 applications and became the template for how the company distributes and monetizes software. An agent marketplace would extend that logic to software that acts rather than software that merely displays. Industry observers have pointed to rival moves as a signal of direction: Anthropic published its Model Context Protocol in late 2024 to standardize how models connect to external tools, and OpenAI introduced Operator in January 2025 to let an agent perform tasks in a browser. Any Apple equivalent would likely sit behind the same review, privacy, and consent controls that define its current store.</p> <table>
+<caption>Apple Agentic Siri: confirmed facts versus speculation</caption>
+<thead>
+<tr><th>Area</th><th>Status</th><th>Source basis</th></tr>
+</thead>
+<tbody>
+<tr><td>LLM-based Siri rebuild</td><td>Reported</td><td>Bloomberg reporting</td></tr>
+<tr><td>App Intents framework</td><td>Shipping</td><td>Apple, WWDC 2022 and later</td></tr>
+<tr><td>ChatGPT integration</td><td>Announced</td><td>Apple, WWDC 2024</td></tr>
+<tr><td>Action-taking Siri delay</td><td>Confirmed</td><td>Apple statement, March 2025</td></tr>
+<tr><td>App Store for AI agents</td><td>Unconfirmed</td><td>Industry speculation</td></tr>
+<tr><td>Agent store revenue split</td><td>Undisclosed</td><td>No official terms</td></tr>
+</tbody>
+</table> <h2>How would developers plug into an agentic Siri?</h2>
+<p>Developers already have a documented on-ramp through App Intents. Apple has not announced any additional agent marketplace terms, review rules, or revenue splits.</p>
+<p>App Intents lets a developer define the actions an app supports and the parameters those actions accept, which Siri and the system can then invoke. Because that mechanism exists today, extending it into a broader agent economy would be an engineering and policy step rather than a ground-up rebuild. How Apple would vet agent behavior, resolve disputes, or share revenue in that model remains under wraps, and procurement terms for any such program have not been detailed in official release notes.</p> <h2>What has Apple delayed along the way?</h2>
+<p>Apple confirmed in March 2025 that the more personalized, action-taking Siri features previewed a year earlier would slip beyond 2025. The company said it needed more time to reach the quality it expects.</p>
+<p>That delay followed criticism when the 2024 demonstrations showed capabilities that were not ready to ship. Reporting from Bloomberg's Mark Gurman has since described an internal effort to rebuild Siri on large language models, with a target window in 2026 tied to a coming iOS update. Apple has framed the work as a durable commitment to the assistant rather than a quick patch.</p> <h2>What should readers watch next?</h2>
+<p>Watch Apple's developer conference for whether agent tooling grows beyond App Intents. Watch too for any language about store policy, because that is where a marketplace becomes concrete.</p>
+<p>The technical pieces are largely in place through App Intents and the Apple Intelligence stack. The open questions are commercial and procedural: who approves an agent, what an agent is permitted to do, and how money changes hands. Until Apple addresses those directly, an App Store for AI agents belongs in the column of informed speculation, not shipping roadmap.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796569955",
     slug: "introducing-the-openai-economic-research-exchange",
     title: "Introducing the OpenAI Economic Research Exchange",

@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-06T15:18:42.603733+00:00",
+  "last_run_utc": "2026-12-06T19:51:54.109899+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic expands access to powerful AI cyber tools for vetted security teams - Small Business Trends' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
