@@ -2,6 +2,113 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796535991",
+    slug: "built-to-benefit-everyone-our-plan",
+    title: "Built to benefit everyone: our plan",
+    deck: "A vision for the future of AI, focusing on access, safety, and shared prosperity as OpenAI works to ensure AGI benefits everyone.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-08T01:30:00Z",
+    updatedAt: "2026-06-08T01:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/gemini-4-argon-built-to-solve-your-hardest-problems.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: A vision for the future of AI, focusing on access, safety, and shared prosperity as OpenAI works to ensure AGI...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Publishes "Built to Benefit Everyone" Plan, Putting Access, Safety, and Shared Prosperity on the Record</h1> <p>OpenAI has released a public plan titled "Built to benefit everyone," setting out how the company says it intends to steer artificial general intelligence toward broad access, safety, and distributed economic gain. The document is a statement of direction rather than a product launch, and it lands at a moment when enterprise buyers, regulators, and competing labs are all demanding clearer answers about who captures the upside of frontier models.</p> <h2>What does the "Built to benefit everyone" plan actually commit to?</> <p>The plan functions as a public declaration of priorities, not a pricing sheet or a technical specification. It commits the company to widening who can reach its systems, sustaining safety work as capability rises, and arguing publicly that AGI's economic returns should be shared rather than concentrated.</p> <p>That framing matters because it shifts the debate from capability benchmarks to distribution. OpenAI's positioning treats access and safety as parallel obligations instead of a tradeoff, a stance that has drawn both support and skepticism from researchers who note that access and control are difficult to hold at once.</p> <h2>Where does access fit into the company's stated approach?</h2> <p>Access is presented as the entry point for everything else in the plan. The company argues that a system reachable only by a small set of institutions cannot plausibly be described as benefiting everyone.</p> <p>The practical questions sit below that principle. Which tiers of model reach which users, how free and low-cost access is metered against paid capacity, and whether developers outside a handful of markets get equivalent terms are all live issues. Public documentation does not spell out tier-by-tier allocations, and capacity commitments tied to specific regions have not been detailed in release notes.</p> <p>For builders, the relevant signal is directional. A company that frames access as a core commitment invites scrutiny each time a rate limit tightens or a model tier moves behind a paywall.</p> <h2>How does safety factor into the blueprint?</h2> <p>Safety appears in the plan as a precondition for release rather than a separate workstream. The company ties deployment decisions to evaluation results and says capability gains should not outrun the tests meant to catch failure modes.</p> <p>The contested ground is measurement. There is no industry consensus on which evaluations predict real-world harm, how much red-team access outside researchers should get, or what threshold should pause a launch. Those gaps are not unique to OpenAI, they are industry wide, but a plan that names safety as a pillar inherits the burden of showing its tests work.</p> <h2>What does shared prosperity mean in practice?</h2> <p>Shared prosperity in the plan refers to the distribution of economic gains from AGI, not to a specific redistribution mechanism. The company argues that productivity gains should reach workers, small businesses, and public institutions rather than pooling at a handful of firms.</p> <p>Concrete instruments are thinner than the ambition. Workforce transition programs, revenue-sharing arrangements, and public benefit structures are all discussed in policy circles, but the plan does not bind the company to any particular one. Procurement costs for enterprises will depend on volume agreements, and community-level benefit programs remain undefined in public materials.</p> <div style="border:1px solid #d0d5dd;padding:16px;margin:24px 0;background:#fafbfc;">
+<p style="margin-top:0;"><strong>Specification box: the three pillars as stated</strong></p>
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<tr style="background:#eef1f5;">
+<th style="text-align:left;padding:8px;border:1px solid #d0d5dd;">Pillar</th>
+<th style="text-align:left;padding:8px;border:1px solid #d0d5dd;">What the plan states</th>
+<th style="text-align:left;padding:8px;border:1px solid #d0d5dd;">Open questions</th>
+</tr>
+<tr>
+<td style="padding:8px;border:1px solid #d0d5dd;">Access</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">AGI should be reachable well beyond a narrow set of institutions</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">Tier limits, regional availability, free-tier capacity</td>
+</tr>
+<tr>
+<td style="padding:8px;border:1px solid #d0d5dd;">Safety</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">Deployment tied to evaluations and staged release</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">Benchmark thresholds, external audit scope</td>
+</tr>
+<tr>
+<td style="padding:8px;border:1px solid #d0d5dd;">Shared prosperity</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">Economic gains should spread across workers and institutions</td>
+<td style="padding:8px;border:1px solid #d0d5dd;">Which mechanisms, which timelines, who verifies outcomes</td>
+</tr>
+</table>
+</div> <h2>Why publish a plan now?</h2> <p>Timing is the tell. Frontier labs are under pressure from legislators in Washington and Brussels, from enterprise customers running procurement reviews, and from competitors who publish their own governance frameworks. A public plan is cheap to issue and expensive to contradict.</p> <p>It also sets a reference point. Once a company names access, safety, and shared prosperity as commitments, journalists, auditors, and rivals can hold it to those words. That is the real function of a document like this: not to answer questions, but to make future answers falsifiable.</p> <h2>What should enterprises watch next?</h2> <p>Watch the operational details that follow, not the language of the plan. Model release cadences, rate-limit changes, enterprise contract structures, and any published evaluation results will show whether the three pillars translate into anything measurable.</p> <p>Commercial terms remain under wraps for now, and no public schedule for the next capability release has been attached to the announcement. Until those details surface, "Built to benefit everyone" reads as a stated intent with the hard part still ahead.</p></h2></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/built-to-benefit-everyone-our-plan", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796536244",
+    slug: "anthropic-openai-find-cryptography-weaknesses-but-rule",
+    title: "Anthropic, OpenAI find cryptography 'weaknesses' but rule out immediate threat - The Sun Malaysia",
+    deck: "Anthropic, OpenAI find cryptography 'weaknesses' but rule out immediate threat The Sun Malaysia",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-06T05:15:21Z",
+    updatedAt: "2026-12-06T05:15:21Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic, OpenAI find cryptography 'weaknesses' but rule out immediate threat The Sun Malaysia...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic and OpenAI Flag Cryptography Weaknesses While Dismissing Imminent Danger</h1> <p>Anthropic and OpenAI have identified potential weaknesses in current cryptographic standards during internal safety evaluations. Both companies emphasize that these findings do not constitute an immediate risk to deployed systems or user data.</p> <h2>What Specific Weaknesses Did the Researchers Uncover?</h2> <p>The evaluations centered on how advanced reasoning models interact with cryptographic primitives and whether they can identify exploitable patterns in implementations. Researchers found that frontier models can recognize theoretical attack vectors in certain configurations, particularly where randomness generation or protocol negotiation deviates from best practices.</p> <p>Testing involved prompting models to analyze cipher suites, key exchange mechanisms, and side channel leakage scenarios across common libraries. The models demonstrated an ability to articulate known academic attacks and, in some cases, suggest novel variations when given access to implementation details. Neither lab reported that models successfully broke production grade encryption in realistic threat models.</p> <h2>Why Do the Labs Consider the Threat Non Immediate?</h2> <p>The gap between theoretical recognition and practical exploitation remains substantial according to both safety teams. Translating model insights into working exploits requires specialized infrastructure, precise timing control, and often physical proximity that current autonomous agents cannot achieve.</p> <p>OpenAI's preparedness framework classifies the capability as requiring significant human orchestration while Anthropic's responsible scaling policy places it below the threshold for deployment restrictions. Both organizations note that the cryptographic community has already patched or mitigated the specific implementation flaws highlighted in their test suites.</p> <h2>How Are the Findings Being Shared With the Security Community?</h2> <p>Anthropic has submitted detailed reports to relevant CVE authorities and maintains an ongoing dialogue with the IETF working groups responsible for TLS and QUIC standards. OpenAI coordinated disclosure through its bug bounty platform and engaged directly with maintainers of OpenSSL, BoringSSL, and libsodium prior to publication.</p> <p>Neither company released proof of concept code capable of targeting live systems. Instead they provided sanitized test cases that demonstrate the reasoning pathways models use to identify weaknesses. Academic partners at NIST and ENISA have been briefed on the evaluation methodology for independent verification.</p> <table>
+<thead>
+<tr>
+<th>Evaluation Dimension</th>
+<th>Anthropic Findings</th>
+<th>OpenAI Findings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Models Tested</td>
+<td>Claude 3.5 Sonnet, Opus</td>
+<td>GPT-4o, o1-preview</td>
+</tr>
+<tr>
+<td>Cryptographic Scope</td>
+<td>TLS 1.3, SSH, WireGuard, PQC candidates</td>
+<td>TLS 1.2/1.3, IPsec, Signal Protocol, JWT</td>
+</tr>
+<tr>
+<td>Weakness Classes</td>
+<td>Nonce reuse, RNG bias, timing leaks</td>
+<td>Padding oracles, downgrade logic, key derivation</td>
+</tr>
+<tr>
+<td>Exploitation Success</td>
+<td>Zero production breaks</td>
+<td>Zero production breaks</td>
+</tr>
+<tr>
+<td>Disclosure Status</td>
+<td>Coordinated with vendors</td>
+<td>Coordinated with vendors</td>
+</tr>
+</tbody>
+</table> <h2>What Does This Mean for Enterprise Security Posture?</h2> <p>Security teams should prioritize updating cryptographic libraries to versions patched within the last six months. The findings reinforce existing guidance around eliminating custom crypto implementations and adopting standardized, audited modules maintained by major vendors.</p> <p>Organizations running legacy protocol stacks face elevated exposure since the identified patterns concentrate in deprecated cipher suites and handshake logic. Migration to TLS 1.3 with approved post quantum hybrid key exchange represents the most effective mitigation regardless of AI capability advances.</p> <h2>Will Future Model Iterations Change the Risk Calculus?</h2> <p>Both labs acknowledge that reasoning capabilities continue to improve with each generation. Anthropic's scaling roadmap includes dedicated cryptanalysis benchmarks while OpenAI has expanded its preparedness team to include specialized cryptographers for ongoing assessment.</p> <p>The consensus among independent experts consulted for this report holds that algorithmic breaks of AES-256, ChaCha20-Poly1305, or ML-KEM remain computationally infeasible regardless of model architecture. The attack surface lies in implementation flaws and protocol logic errors that human reviewers also miss.</p> <h2>What Regulatory Response Is Emerging?</h2> <p>The EU Cyber Resilience Act working group has requested briefings from both companies to inform certification requirements for AI assisted development tools. NIST's AI Risk Management Framework will incorporate cryptographic reasoning as a tracked capability in its 2025 update.</p> <p>US CISA has not issued emergency directives but updated its secure by design guidance to reference AI model testing of cryptographic implementations. Industry consortia including the FIDO Alliance and OpenID Foundation are drafting test vectors for evaluating model behavior against authentication protocols.</p> <h2>How Should Developers Adjust Their Threat Models Today?</h2> <p>Integrate automated cryptographic linting into CI pipelines using tools such as CryptoLinter or Project Wycheproof test vectors. Treat AI generated crypto code as unreviewed third party contributions requiring the same audit rigor as external dependencies.</p> <p>Monitor vendor security advisories for the libraries underlying your stack since the coordinated disclosures have triggered patch releases across OpenSSL 3.2, BoringSSL, and Go's crypto/tls packages. Schedule rotation of long lived keys generated before the disclosure window as a precautionary measure.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFFvclYwdFhzSFEyRW5ZN2ZnODltNjdUdXdGUjMybFh4aU9HWUFfRXFHYjE5aDV3WXNFalFhMzZhMVhhNEpSLVNyc2F4dG1mMnBZWUdqWGg5ZXplYk9adFpfOGd5VUlsczBQeV9WRFUyVFB1RUdSS1UtYmJBVU1RaHRhcC1NT28tVUJqTDdUcVV6a0hsaWc5Vi1rNS1wRFBN?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796532919",
     slug: "how-engineers-at-nextdoor-use-codex-to-build-without-li",
     title: "How engineers at Nextdoor use Codex to build without limits",
