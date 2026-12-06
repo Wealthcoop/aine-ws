@@ -2,6 +2,68 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796569955",
+    slug: "introducing-the-openai-economic-research-exchange",
+    title: "Introducing the OpenAI Economic Research Exchange",
+    deck: "OpenAI launches the Economic Research Exchange to study AI's impact on jobs, productivity, and the economy. Applications are now open for selected research projects.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-08T00:00:00Z",
+    updatedAt: "2026-06-08T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-chatgpt-for-financial-services.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI launches the Economic Research Exchange to study AI's impact on jobs, productivity, and the economy. Ap...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO <h2>What Is the OpenAI Economic Research Exchange?</h2>
+<p>OpenAI has announced a new initiative called the Economic Research Exchange. The program aims to investigate how artificial intelligence affects employment patterns and macroeconomic productivity.</p> <h2>Why Is OpenAI Launching the Economic Research Exchange Now?</h2>
+<p>The announcement coincides with growing institutional and governmental attention on AI’s labor market effects. OpenAI stated the exchange was created to provide a structured platform for academic and industry researchers to analyze productivity shifts, wage impacts, and sector-specific changes. By formalizing research access, the company seeks to align its product development with broader economic data.</p> <h2>Which Research Projects Will Benefit From the Exchange?</h2>
+<p>Applications are now open for selected research projects focused on AI’s role in job creation, displacement, and skill transformation. OpenAI said preferred topics include productivity measurement across occupations, generative AI adoption rates in small and large enterprises, and longitudinal studies of workforce reskilling. The selection process will prioritize proposals with clear methodological frameworks and partnerships with labor research organizations.</p> <h2>What Are the Economic and Labor Implications?</h2>
+<p>OpenAI’s exchange is designed to fill a gap in real-time, large-scale data on how deployed models influence hiring, task automation, and wage structures. By aggregating project findings, the initiative could produce publicly accessible insights for policymakers, educators, and business leaders. The scope explicitly covers productivity gains, sectoral reallocation of labor, and the dynamics of AI-augmented workflows.</p> <h2>What Challenges Does the Initiative Face?</h2>
+<p>Research access depends on participant eligibility, data sharing boundaries, and the pace at which academic peer review can keep up with rapid model deployment. OpenAI has not disclosed specific licensing terms or compensation structures for researchers. Industry observers note that translating proprietary model behavior into generalizable economic findings requires rigorous validation and transparent methodology.</p> <h2>What Comes Next for AI Economic Research?</h2>
+<p>OpenAI said the first cohort of selected projects will be announced within the coming months, with quarterly progress reports planned. The exchange will operate alongside the company’s broader safety and alignment research efforts, aiming to ensure that economic analyses inform both deployment practices and policy recommendations. Industry analysts will be watching for the types of partnerships formed and the speed at which data is published.</p> <table>
+<tr><th>Attribute</th><th>Detail</th></tr>
+<tr><td>Initiative</td><td>OpenAI Economic Research Exchange</td></tr>
+<tr><td>Purpose</td><td>Study AI impact on jobs, productivity, and the economy</td></tr>
+<tr><td>Application Status</td><td>Open for selected research projects</td></tr>
+<tr><td>Lead Organization</td><td>OpenAI</td></tr>
+</table> <p>The OpenAI Economic Research Exchange represents a formal step toward institutionalizing AI economic study. By opening applications and framing research around measurable labor and productivity outcomes, the company positions itself at the intersection of technology deployment and economic analysis. The initiative’s success will depend on the quality of selected projects, the transparency of published findings, and the degree to which stakeholders adopt the insights for workforce planning and policy design.</p> <p>For further details, see the official OpenAI index page: <a href="https://openai.com/index/introducing-the-openai-economic-research-exchange">https://openai.com/index/introducing-the-openai-economic-research-exchange</a>. <h2>What does this mean for businesses and engineering teams?</h2>
+<p>The exchange gives companies a structured channel to request and review economic studies tied to AI deployment</p></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-the-openai-economic-research-exchange", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796570322",
+    slug: "ai-models-from-anthropic-and-openai-found-weaknesses-in",
+    title: "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Sentinel",
+    deck: "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Sentinel Colorado",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-06T14:21:04Z",
+    updatedAt: "2026-12-06T14:21:04Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-warns-small-ai-models-could-self-replicate-th.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Sentinel Col...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>AI Models From Anthropic and OpenAI Identify Weaknesses in Online Data Protection</h1> <p>AI models built by Anthropic and OpenAI have identified weaknesses in some of the ways data is protected online, according to reporting from Sentinel. The result lands at a moment when software agents are moving from staged demos to live vulnerability discovery, and it adds fresh weight to an old debate: who finds security flaws first, defenders or everyone else.</p> <h2>What did the AI models actually find?</h2> <p>Models from Anthropic and OpenAI reportedly identified weaknesses in some of the ways data is protected online. Details on affected systems, the number of issues, and any vendor notifications were not laid out in the available material, so claims about named products or protocols would be guesswork.</p> <p>The reported finding is also deliberately narrow. It does not describe a single catastrophic break in web security, and it does not say that encryption as a whole has failed. It says that specific protections were weaker than assumed, which is a more common and more mundane category of security problem.</p> <p>Precision matters here because security reporting degrades fast when specifics are missing. A vague claim that models "found weaknesses" invites two distortions: vendors dismissing the work as unspecific, and readers concluding the entire internet is exposed. Neither follows from the reported outcome.</p> <h2>How significant is this for everyday internet users?</h2> <p>For typical users, this kind of finding usually changes nothing visible in the short term. Data protection on the web is a stack of shared components, and a weakness in one layer is typically corrected through routine updates rather than through any action a person takes at home.</p> <p>The practical consequences land on operators rather than individuals. Any weakness that affects transport encryption, session handling, or token issuance becomes a patching problem for whoever runs the affected service. Users inherit the fix or inherit the exposure, depending on how quickly that operator moves.</p> <h2>What is the wider context for AI-driven vulnerability discovery?</h2> <p>AI-assisted flaw discovery is no longer a thought experiment, and several programs are publicly documented. That track record makes the Sentinel report unsurprising to working security teams, though the specifics of each program remain distinct from this particular finding.</p> <table> <caption>Documented AI-assisted security research programs</caption> <thead> <tr> <th scope="col">Program or effort</th> <th scope="col">Operator</th> <th scope="col">Focus</th> </tr> </thead> <tbody> <tr> <td>Big Sleep</td> <td>Project Zero with DeepMind</td> <td>Agent-driven discovery of flaws in widely used real-world software</td> </tr> <tr> <td>Aardvark</td> <td>OpenAI</td> <td>Security researcher agent that analyzes codebases and attempts to validate exploits</td> </tr> <tr> <td>Code security review tooling</td> <td>Anthropic</td> <td>Automated review of pull requests for security issues</td> </tr> <tr> <td>AI-assisted bug bounty traffic</td> <td>HackerOne and similar platforms</td> <td>Surging volume of submissions generated with machine assistance</td> </tr> </tbody>
+</table> <p>The direction of travel is consistent. As models get better at reading large codebases and reasoning about protocols, they become cheap labor for a task that has always been scarce. The constraint on vulnerability discovery has historically been skilled human hours, and that constraint is loosening.</p> <h2>What should security teams do right now?</h2> <p>Teams should assume that weaknesses in their data protection stack will be surfaced faster than before, and that machine-speed reporting will arrive whether or not anyone has triaged it. The response is procedural: make sure dependency inventory is current, that authentication and session handling are reviewed, and that someone owns incoming reports.</p> <p>Intake is the step most organizations underrate. A published disclosure policy, a monitored security contact, and a named owner for validation convert an unexpected report into a patch. Without those pieces, an AI-generated finding becomes an inbox item nobody claims.</p> <h2>What happens next?</h2> <p>Disclosure terms, timelines, and any vendor coordination remain undisclosed in the material available so far. Follow-on reporting from Sentinel and the involved labs will determine whether this becomes a narrow fix or a broader reckoning with how online data protection is built and tested.</p> <p>Two trends will shape the response. Coordinated disclosure will matter more as automated reporting scales up, since the gap between discovery and notification is where most damage happens. And testing will move earlier into development, because teams that find weaknesses before deployment pay far less than teams that find them afterward.</p> <p>The larger signal is that data protection is now being audited continuously by machines that do not sleep, get bored, or miss a subtle logic error in an authentication flow. Organizations that treat that as a resource rather than a threat will fix problems first. The findings from Anthropic and OpenAI are a preview of how often that choice will present itself.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTUl3SDB0SDBZZ0VfNmItdWdoVmctYWs1MTNjbm8za25BcHlfMHFNZVVmQlZ6U2hzTXduTnRWenBaeTViWXhVMzJ0dVg2T0VtaThvdWE1cjVYeGU4anNBNUNXckhMWFhJZXd6Vl9DeGJmUGZ2SDR0dENTTkVxRC1zaGNFdzVrSVZGV3FWNE4tbGtHTTBfbVRXOGlVOEc4WThfQmJmNVNSVlRWUndmelRmdndkaEtVMXhpclRRLV8yYWtQbk9MbHZZa0diU1hBT0xzVGx0bl9xLWtoWU5sSEtYSQ?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796553983",
     slug: "confidential-submission-of-draft-s-1-to-the-sec",
     title: "Confidential submission of draft S-1 to the SEC",
