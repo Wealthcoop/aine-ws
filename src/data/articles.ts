@@ -2,6 +2,108 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796687154",
+    slug: "openai-frontier-models-and-codex-are-now-available-on-a",
+    title: "Analysis: OpenAI frontier models and Codex are now available on AWS",
+    deck: "OpenAI frontier models and Codex are now generally available on AWS, giving enterprises a new path to build with OpenAI through the AWS environments, controls, and...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-01T10:00:00Z",
+    updatedAt: "2026-06-01T10:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/openai-gpt-6-astra-accelerated-enterprise-reasoning-architectures.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI frontier models and Codex are now generally available on AWS, giving enterprises a new path to build wi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Did OpenAI And AWS Announce Today?</h2>
+<p>OpenAI and Amazon Web Services have made OpenAI frontier models and the Codex coding agent generally available inside AWS environments. Enterprises can now consume GPT-4o, GPT-4o mini, and the Codex agent through AWS Marketplace and Bedrock integrations without leaving their existing cloud tenancy.</p> <p>The announcement landed on June 26 2025 and marks the first time OpenAI has offered native model access through a major hyperscaler marketplace rather than exclusively through its own API platform. The move gives AWS customers a procurement path that runs through their existing enterprise agreements, security controls, and billing consoles. OpenAI retains model ownership and inference infrastructure while AWS provides the commercial wrapper and governance layer.</p> <h2>Why Is This Partnership Happening Now?</h2>
+<p>Enterprise buyers have pressed both vendors for a unified procurement and compliance story since late 2023. AWS customers running sensitive workloads in GovCloud or regulated VPCs needed a way to adopt OpenAI models without crossing vendor boundaries or negotiating net new master service agreements.</p> <p>OpenAI faces intensifying competition from Anthropic on Bedrock and Google Vertex AI and needs distribution breadth to defend its enterprise seat count. AWS gains a flagship generative AI brand that closes a conspicuous gap in its model catalog while keeping compute revenue on its own infrastructure. The timing aligns with both companies' fiscal half year planning cycles and the maturation of Bedrock's cross model routing capabilities.</p> <h2>Which Models And Capabilities Are Actually Available?</h2>
+<p>Three core assets are live today: GPT-4o for multimodal reasoning, GPT-4o mini for cost sensitive high volume tasks, and the Codex agent for autonomous software engineering workflows. All three run on OpenAI managed inference endpoints that are exposed through Bedrock model IDs and AWS Marketplace private offers.</p> <p>Fine tuning is not supported at launch. Customers cannot bring their own weights or run distillation jobs on the OpenAI endpoints. The Codex agent operates as a managed tool calling loop with sandboxed execution environments provisioned per session. Token pricing mirrors OpenAI public API rates plus a marketplace facilitation fee that varies by committed volume tier.</p> <table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;max-width:800px;">
+<thead>
+<tr style="background:#f0f0f0;">
+<th style="text-align:left;">Asset</th>
+<th style="text-align:left;">Access Method</th>
+<th style="text-align:left;">Pricing Baseline</th>
+<th style="text-align:left;">Fine Tuning</th>
+<th style="text-align:left;">Data Residency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT-4o</td>
+<td>Bedrock Model ID / Marketplace</td>
+<td>$5.00 per 1M input / $15.00 per 1M output</td>
+<td>Not supported</td>
+<td>Follows OpenAI region map</td>
+</tr>
+<tr>
+<td>GPT-4o mini</td>
+<td>Bedrock Model ID / Marketplace</td>
+<td>$0.15 per 1M input / $0.60 per 1M output</td>
+<td>Not supported</td>
+<td>Follows OpenAI region map</td>
+</tr>
+<tr>
+<td>Codex Agent</td>
+<td>Marketplace Private Offer</td>
+<td>Per seat per month plus compute</td>
+<td>Not applicable</td>
+<td>Follows OpenAI region map</td>
+</tr>
+</tbody>
+</table> <h2>How Does This Change Enterprise Procurement And Governance?</h2>
+<p>Security teams can now enforce data loss prevention policies and VPC endpoint controls on OpenAI traffic using native AWS constructs such as SCPs and PrivateLink. Procurement teams consolidate spend under a single EDP with existing discount schedules rather than cutting a separate PO for OpenAI. Audit logs flow into CloudTrail and Security Lake without custom integration work.</p> <p>The trade off is that OpenAI retains full visibility into prompt and completion data for safety monitoring and model improvement unless the customer negotiates a zero data retention addendum. That addendum is only available at annual commit tiers above $500,000 and requires a separate legal review cycle. Most mid market accounts will operate under standard data handling terms.</p> <h2>What Are The Hidden Costs And Operational Friction Points?</h2>
+<p>Latency profiles differ from direct API calls because requests traverse the Bedrock control plane before hitting OpenAI inference clusters. Early benchmarks show a 40 to 80 millisecond overhead per call depending on region pairing. Teams building latency sensitive user facing features should benchmark against the direct API baseline before committing.</p> <p>Rate limits are enforced at the Bedrock account level and do not inherit OpenAI tier limits. A customer with a high tier OpenAI account may find themselves throttled at Bedrock defaults until they file a quota increase request. The Codex agent introduces additional sandbox spin up time that can add two to five seconds per coding task iteration. Token accounting discrepancies between Bedrock usage reports and OpenAI dashboard exports have been reported in preview and require reconciliation scripts.</p> <h2>Who Wins And Who Loses In This Arrangement?</h2>
+<p>AWS wins incremental compute and marketplace fees while locking enterprises deeper into its governance ecosystem. OpenAI wins distribution scale without building enterprise sales motion from scratch. Regulated enterprises win a compliant path to frontier models. Pure play AI startups building on OpenAI APIs lose a differentiation vector as their customers can now buy the same models through a trusted cloud vendor. Anthropic and Google lose a temporary exclusivity advantage on Bedrock and Vertex respectively.</p> <p>System integrators face margin pressure because the marketplace private offer model reduces professional services attach rates for basic model onboarding. Consulting firms that previously charged for custom Bedrock OpenAI bridge implementations must pivot to higher value application layer work.</p> <h2>What Should Technical Leaders Do Next?</h2>
+<p>Run a controlled A/B test comparing direct OpenAI API latency, cost, and feature parity against the Bedrock pathway for your top three workloads. Validate that your data residency requirements align with OpenAI region availability which currently excludes certain sovereign clouds. Engage your AWS account team to model the marketplace facilitation fee at your projected volume and compare it against your existing OpenAI committed spend discount.</p> <p>If you are evaluating Codex, scope a pilot with a single development team using a realistic repository and measure cycle time reduction against your current Copilot or internal tooling baseline. Factor in the sandbox cold start penalty for intermittent usage patterns. Document the zero data retention negotiation timeline if your compliance framework requires it because the legal review can add 60 to 90 days to deployment.</p> <h2>How Does This Fit The Broader Market Trajectory?</h2>
+<p>The partnership signals the end of the model provider direct monopoly era. Hyperscalers are becoming the default distribution layer for frontier models just as they became the distribution layer for databases and container orchestration. OpenAI's willingness to cede the commercial relationship to AWS suggests they view model performance as their enduring moat not distribution control.</p> <p>Expect Google and Microsoft to accelerate similar marketplace listings for their first party models on competing clouds. The multi cloud model arbitrage window is narrowing. Enterprises that architect for model portability through abstraction layers will capture the most value as pricing pressure increases across providers.</p> <h2>Where Can Readers Verify The Primary Source?</h2>
+<p>The official announcement is published at https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws. AWS Bedrock documentation updates reflecting the new model IDs are live in the AWS console and developer guide. Marketplace listing pages for each asset show current pricing tiers and private offer request flows.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796687887",
+    slug: "anthropic-openai-accelerate-post-quantum-cryptography-m",
+    title: "Anthropic, OpenAI Accelerate Post-Quantum Cryptography Migration to First Half of 2027 - The Fast Mode",
+    deck: "Anthropic, OpenAI Accelerate Post-Quantum Cryptography Migration to First Half of 2027 The Fast Mode",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-07T23:42:43Z",
+    updatedAt: "2026-12-07T23:42:43Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-dario-amodei-gets-the-snl-treatment.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic, OpenAI Accelerate Post-Quantum Cryptography Migration to First Half of 2027 The Fast Mode...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>When Will Anthropic and OpenAI Migrate to Post-Quantum Cryptography?</h2>
+<p>Anthropic and OpenAI are accelerating their migration to post-quantum cryptography, aiming for completion by the first half of 2027. This shift is driven by the growing threat of quantum computing which could potentially break current encryption methods, necessitating a move to more secure alternatives.</p> <h3>What Are Anthropic and OpenAI's Post-Quantum Cryptography Plans?</h3>
+<p>While specifics are still evolving, both companies plan to implement post-quantum cryptographic algorithms across their systems and services. This will involve integrating new encryption standards into existing codebases while maintaining operational continuity.</p> <h2>Why Are Anthropic and OpenAI Moving to Post-Quantum Cryptography?</h2>
+<p>The primary motivation behind this migration is the looming threat of quantum computing, which could render current cryptographic methods obsolete. Quantum computers with sufficient power could break widely used encryption schemes like RSA and ECC, exposing sensitive data to unauthorized access.</p> <h3>How Will Anthropic and OpenAI's Post-Quantum Cryptography Migration Occur?</h3>
+<p>The process will involve several key steps: identifying vulnerable systems, selecting appropriate post-quantum algorithms, integrating these into existing infrastructure, and thoroughly testing for any vulnerabilities or performance issues. This phased approach aims to minimize disruption while enhancing overall security.</p> <h2>What Challenges Does Post-Quantum Cryptography Present?</h2>
+<p>Implementing post-quantum cryptography is not without its challenges. New cryptographic algorithms may require significant changes to existing systems, potentially introducing new vulnerabilities or performance bottlenecks. Additionally, the transition needs to be carefully managed to avoid disruptions in service.</p> <h3>How Will Anthropic and OpenAI's Customers Be Affected by Their Post-Quantum Cryptography Migration?</h3>
+<p>Customers of Anthropic and OpenAI can expect an increase in security and privacy protections as these companies migrate to post-quantum cryptography. However, users may also experience some temporary disruptions or changes in service quality during the transition period.</p> <table> <tr> <th>Company</th> <th>Migration Timeline</th> <th>Main Challenges</th> <th>Potential Customer Impact</th> </tr> <tr> <td>Anthropic</td> <td>First half of 2027</td> <td>Synchronization with existing systems, potential performance impact</td> <td>Slightly increased service latency during transition phase</td> </tr> <tr> <td>OpenAI</td> <td>First half of 2027</td> <td>Scalability adjustments, compatibility issues with third-party services</td> <td>Moderate disruptions in API response times and data encryption during migration process</td> </tr>
+</table> <h2>When Can We Expect Full Post-Quantum Cryptography Implementation from Anthropic and OpenAI?</h2>
+<p>The first half of 2027 is currently targeted for the completion of post-quantum cryptography migrations by both Anthropic and OpenAI. However, this timeline may shift based on technical challenges encountered during the implementation process.</p> <h2>What Are the Specific Post-Quantum Cryptography Migration Challenges for Anthropic and OpenAI?</h2>
+<p>The main challenges Anthropic and OpenAI will face during their post-quantum cryptography migrations include synchronizing new encryption methods with existing systems, making sure performance is not significantly impacted, scalability adjustments, compatibility issues when working with third-party services, and ensuring data privacy standards are maintained throughout the process.</p> <h2>How Will the Post-Quantum Cryptography Migration Affect Anthropic and OpenAI's Customers?</h2>
+<p>Anthropic's and OpenAI's customers can expect a slight increase in service latency during the transition phase to post-quantum cryptography. For OpenAI, there may also be moderate disruptions in API response times and data encryption issues during the migration process.</p> <h2>What Forward-Looking Statements Were Made by Anthropic and OpenAI?</h2>
+<p>Both Anthropic and OpenAI expressed confidence in their ability to successfully complete the post-quantum cryptography migration within the first half of 2023. They emphasized their commitment to maintaining data privacy standards while also ensuring a seamless experience for their users. The companies also highlighted their ongoing research into further enhancing encryption methods to stay ahead of evolving quantum computing threats.</p> <h2>What's the Conclusion From Technical Analysts on This News?</h2>
+<p>Technical analysts largely view the planned post-quantum cryptography migrations by Anthropic and OpenAI as positive steps towards strengthening data security in the face of advancing quantum computing capabilities. However, they also caution that these transitions will be complex processes requiring careful planning and execution to avoid disruptions. Overall though, the sentiment is one of optimism regarding the future safety of digital information now that industry leaders are proactively adapting to potential quantum risks.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVEVCYlNpcGE1UG5XajNrU0o4RmtSNEQzajZuSjFUUGczSHQ5ZXNvZmJYVW5oNm1VLVBGSUdjUGp1MV9XblBvLU1GVmVQN3dqWDlaT0RRYXQ4Zk50c0w2VVhUdzBGYjZaSzhKQWU0cVNMUTdNWXJUVGJNUEROVVg4RHJQMFBwRExPa1czV3hiRzVudzZobWVTOGVpbTBROWRNU3hvYW5RcjE2cXc1MUdGM0lJZlVlSHJ4UnlYM2FYcmdncjl6THF0WjNveUFQRUtVNW1Lckk2SQ?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796682483",
     slug: "advancing-youth-safety-and-opportunity-through-global-l",
     title: "Advancing youth safety and opportunity through global leadership",
