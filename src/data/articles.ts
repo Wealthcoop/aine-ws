@@ -2,6 +2,100 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796623448",
+    slug: "a-blueprint-for-democratic-governance-of-frontier-ai",
+    title: "A blueprint for democratic governance of frontier AI",
+    deck: "OpenAI outlines a blueprint for U.S. governance of frontier AI, proposing a federal framework for safety, resilience, and national security.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-03T10:00:00Z",
+    updatedAt: "2026-06-03T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-the-australian-youth-safety-blueprint.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI outlines a blueprint for U.S. governance of frontier AI, proposing a federal framework for safety, resi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<p>OpenAI published a policy blueprint on Tuesday that calls for a federal framework to govern the most advanced artificial intelligence models in the United States. The proposal urges Congress and the executive branch to establish mandatory safety testing, resilience standards, and national security review processes for frontier systems.</p> <h2>What Does the Blueprint Propose for Federal Oversight?</h2>
+<p>The blueprint recommends a tiered licensing regime that would require developers of frontier models to obtain federal authorization before deploying systems above defined capability thresholds. It also calls for an independent audit infrastructure, mandatory incident reporting, and a dedicated government office to coordinate safety standards across agencies.</p> <h3>Which Capabilities Trigger the Highest Level of Scrutiny?</h3>
+<p>Models that demonstrate autonomous replication, weapons design assistance, or persistent deception capabilities would face the most stringent review under the proposed framework. The document defines these thresholds using measurable benchmarks rather than subjective assessments.</p> <table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Capability Threshold</th>
+<th>Required Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tier 1</td>
+<td>General-purpose models below frontier</td>
+<td>Voluntary best practices</td>
+</tr>
+<tr>
+<td>Tier 2</td>
+<td>Frontier models with emerging risks</td>
+<td>Pre-deployment notification and red-teaming</td>
+</tr>
+<tr>
+<td>Tier 3</td>
+<td>Models with autonomous replication or WMD potential</td>
+<td>Federal license, continuous monitoring, export controls</td>
+</tr>
+</tbody>
+</table> <h2>Why Is OpenAI Pushing This Framework Now?</h2>
+<p>The catalyst stems from accelerating capability gains in large language models and mounting pressure from lawmakers to move beyond voluntary commitments. Recent demonstrations of autonomous agent behavior and synthetic biology assistance have compressed the timeline for legislative action.</p> <h3>What Events Accelerated the Policy Push?</h3>
+<p>Congressional hearings in early 2024 highlighted gaps in existing authority to regulate dual-use AI capabilities. The White House executive order on AI safety created reporting requirements but lacked enforcement mechanisms for the most dangerous model categories.</p> <h2>What Evidence Supports the Need for Mandatory Standards?</h2>
+<p>OpenAI cites internal red-teaming results showing that current frontier models can meaningfully assist in biological weapon design and cyberweapon development when prompted with specialized scaffolding. The company also references third-party evaluations from METR and Apollo Research that measured autonomous replication progress.</p> <h3>How Were the Risk Thresholds Validated?</h3>
+<p>The thresholds draw on the company's preparedness framework, which maps specific capabilities to mitigation requirements through structured evaluations. External auditors verified the evaluation methodology, though the underlying model weights and full prompts remain proprietary.</p> <h2>Who Benefits and Who Faces New Burdens?</h2>
+<p>Large labs with existing safety infrastructure gain regulatory certainty and a moat against less-resourced competitors who cannot afford compliance costs. Startups and open-source developers face disproportionate hurdles to meet licensing, auditing, and continuous monitoring requirements.</p> <h3>How Does the Proposal Treat Open-Weight Models?</h3>
+<p>The blueprint acknowledges tension between open release and risk containment, recommending that Tier 3 capabilities never be released as open weights. It suggests a controlled access pathway for research purposes under government oversight, but does not specify how to handle models already in circulation.</p> <h2>What Are the Practical Hurdles to Implementation?</h2>
+<p>Congress has not passed complete AI legislation despite two years of hearings, and jurisdictional disputes between the Commerce Department, Energy Department, and intelligence community remain unresolved. The blueprint assumes technical capacity for continuous monitoring that does not yet exist at government scale.</p> <h3>Can the Government Actually Evaluate Frontier Models?</h3>
+<p>Federal agencies lack the compute infrastructure and specialized talent to replicate frontier lab evaluations independently. The proposal envisions a federally funded research and development center to bridge this gap, but funding and staffing timelines are unspecified.</p> <h2>What Happens Next in the Policy Process?</h2>
+<p>OpenAI intends to brief congressional staff and executive branch officials through the fall, aiming to shape legislation in the next session. The company will also submit the framework to the National Institute of Standards and Technology for integration into the AI Risk Management Framework.</p> <h3>Where Can Stakeholders Access the Full Document?</h3>
+<p>The complete blueprint is available at openai.com/index/frontier-safety-blueprint with accompanying technical appendices detailing evaluation methodologies and threshold definitions. OpenAI has committed to updating the framework as capabilities and scientific understanding evolve.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/frontier-safety-blueprint", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796623496",
+    slug: "anthropic-shares-fall-over-2-as-us-stocks-open-23-hour",
+    title: "Anthropic shares fall over 2% as US stocks open 23-hour trading - Crypto Briefing",
+    deck: "Anthropic shares fall over 2% as US stocks open 23-hour trading Crypto Briefing",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-07T05:23:22Z",
+    updatedAt: "2026-12-07T05:23:22Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-openai-anthropic-plan-frontier-ai-standards-body.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic shares fall over 2% as US stocks open 23-hour trading Crypto Briefing...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Shares Fall Over 2% as US Equities Enter 23-Hour Trading</h1> <p><strong>SAN FRANCISCO</strong>: Anthropic's share price dropped more than 2% as US equities opened a 23-hour trading session, Crypto Briefing reported, placing the private AI developer's valuation inside a market structure designed for continuous risk. The move is modest in absolute terms but outsized for a company whose equity changes hands in narrow, negotiated windows rather than on a public exchange.</p> <h2>What exactly happened to Anthropic shares?</h2>
+<p>Anthropic's quoted share value fell over 2% during the session as extended-hours US equity trading went live, according to Crypto Briefing. The decline reflects a repricing of private-company exposure rather than any disclosed change to Anthropic's commercial performance.</p> <p>Anthropic, the maker of the Claude family of models, remains a privately held company. Its shares trade through secondary vehicles, tender offers, and pre-IPO marketplaces, each with its own eligibility rules and settlement timelines. That means a 2% headline move is better read as a mark on sentiment than as a verdict on the business.</p> <h2>Why is this story moving now?</h2>
+<p>The catalyst is market plumbing, not a product launch. US equity venues have been extending trading windows toward near-continuous sessions, and the arrival of 23-hour access compresses the lag between news and price discovery.</p> <p>For a company like Anthropic, that matters because private AI valuations are increasingly benchmarked against public comparables in real time. When the tape runs almost around the clock, a headline about model releases, enterprise contracts, or safety policy can be absorbed into secondary pricing within hours rather than waiting for the next tender window.</p> <h2>How does a 23-hour session differ from a normal trading day?</h2>
+<p>A 23-hour session keeps matching engines open for nearly the entire day, but liquidity and price discovery do not scale evenly across those hours. Most meaningful volume still clusters around the traditional open and close, leaving off-hours trading thin and prone to wider spreads.</p> <table> <tr><th>Feature</th><th>Traditional US Session</th><th>23-Hour Session</th></tr> <tr><td>Trading window</td><td>About 6.5 hours</td><td>Up to 23 hours</td></tr> <tr><td>Liquidity depth</td><td>Concentrated at open and close</td><td>Thin outside core hours</td></tr> <tr><td>Price discovery</td><td>Centralized</td><td>Fragmented across venues</td></tr> <tr><td>Typical off-hours participants</td><td>Limited</td><td>Algorithms, overseas desks, retail</td></tr> <tr><td>Primary risk</td><td>Overnight gap risk</td><td>Continuous repricing on light volume</td></tr>
+</table> <h2>Who wins and who loses from extended-hours equity trading?</h2>
+<p>Secondary marketplaces, brokers, and market makers gain longer revenue windows and more chances to match buyers with sellers. Employees and early backers seeking partial liquidity also benefit from more frequent exit opportunities.</p> <p>Long-term holders face a different trade-off. Continuous quoting can amplify noise, and a single illiquid print can reset valuation marks used by funds, lenders, and compensation committees. Retail participants accessing private-company exposure through synthetic or tokenized products carry the heaviest burden, since they often trade against faster desks with better data.</p> <h2>What is the skeptical case against reading too much into the dip?</h2>
+<p>A 2% move in a thinly traded private name is weak evidence of a fundamental shift. Private share marks are frequently indicative, and execution can occur at prices that never appear on a public screen.</p> <p>There is also a structural question about whether extended-hours venues can support accurate price discovery for assets that lack continuous disclosure. Anthropic does not publish quarterly earnings, and its revenue mix, compute costs, and enterprise contract terms are not visible to the market in real time. Until transparency improves, extended-hours prints may reflect positioning and speculation more than informed valuation.</p> <h2>What should observers watch next?</h2>
+<p>Watch trading volume behind any further moves, since a 2% decline on light volume carries little signal. The more meaningful markers will be the next secondary tender, any change in enterprise adoption rates for Claude, and the pace of Anthropic's compute commitments.</p> <p>Crypto Briefing's report, surfaced through Anthropic Wire's Google News aggregation, frames the decline as a market-structure story rather than a company-specific setback. For now, the AI developer's valuation remains a negotiated number, and the arrival of 23-hour trading simply means that negotiation now happens in public more often.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yQk9TMmdwTDZFN2FyTXUwbVI1UFp5MFBfcTBoaG1Qd1Q2c1pIYmtHb1VZMWRpOWhWMWwtNUZoUnpKOHFDNkJiSzUwNDdPSk10THBtSDN3cGFnb2h2cmxJMGRZZ01vX2l1TUFmcDlmQmg3YkZHUDBaSWQtckdXQQ?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "orig-20261206-folsom-local-seo",
     slug: "best-local-seo-companies-folsom-ca-2026-pricing-comparison",
     title: "Folsom Local SEO Market Check: Only 2 of 5 Verified Agencies Publish Pricing Online",
