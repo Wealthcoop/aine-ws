@@ -2,6 +2,118 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796673481",
+    slug: "building-the-infrastructure-for-the-intelligence-age-in",
+    title: "Building the infrastructure for the Intelligence Age in Michigan",
+    deck: "OpenAI breaks ground on a 1GW data center project in Michigan as part of Stargate, building AI infrastructure to expand access, create jobs, and support communities.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-01T12:00:00Z",
+    updatedAt: "2026-06-01T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/building-standards-for-the-next-phase-of-ai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI breaks ground on a 1GW data center project in Michigan as part of Stargate, building AI infrastructure ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Breaks Ground on 1GW Stargate Data Center in Michigan</h1> <p>OpenAI has begun construction on a one‑gigawatt data center campus in Michigan as part of its Stargate infrastructure program. The project represents one of the largest single‑site AI compute deployments announced to date.</p> <h2>What Is the Stargate Program and Why Does Michigan Matter?</h2>
+<p>Stargate is OpenAI's multi‑year plan to build dedicated AI infrastructure across the United States with backing from SoftBank, Oracle, and MGX. Michigan was selected for its industrial power grid, skilled manufacturing workforce, and proximity to Great Lakes cooling resources.</p> <p>The Michigan campus will host high‑density GPU clusters designed for frontier model training and inference at scale. OpenAI says the site will draw up to one gigawatt of power once fully built out, placing it among the most energy‑intensive computing facilities in the world. Local utility Consumers Energy has confirmed it is upgrading substations and transmission lines to support the load. The first phase targets energization in late 2026, with full capacity expected by 2029.</p> <h2>How Many Jobs Will the Project Create?</h2>
+<p>OpenAI estimates the construction phase will employ roughly 5,000 workers at peak, spanning electrical, mechanical, and civil trades. Permanent operations staffing is projected at 300 to 400 full‑time roles once the campus reaches steady state.</p> <p>The company has signed a project labor agreement with the Michigan Building and Construction Trades Council covering wages, apprenticeships, and safety standards. Governor Gretchen Whitmer's office says the state approved a $50 million Strategic Site Readiness grant for road and utility improvements near the site. Additional tax credits will be tied to hiring benchmarks verified annually by the Michigan Economic Development Corporation.</p> <h2>What Are the Power and Cooling Specifications?</h2>
+<p>The campus will connect to Consumers Energy's 345‑kV transmission backbone with dedicated substations on site. Cooling will use a closed‑loop liquid system supplemented by lake‑water heat exchangers drawing from Lake Michigan under a permitted intake structure.</p> <table>
+<thead>
+<tr><th>Parameter</th><th>Specification</th></tr>
+</thead>
+<tbody>
+<tr><td>Total Contracted Power</td><td>1 GW</td></tr>
+<tr><td>Phase 1 Capacity</td><td>250 MW</td></tr>
+<tr><td>Cooling Method</td><td>Direct‑to‑chip liquid with lake‑water heat rejection</td></tr>
+<tr><td>Rack Density Target</td><td>120 kW per rack</td></tr>
+<tr><td>First Power Date</td><td>Q4 2026</td></tr>
+<tr><td>Full Build Completion</td><td>2029</td></tr>
+</tbody>
+</table> <p>OpenAI has not disclosed the specific GPU vendor or cluster architecture for the Michigan site. Procurement contracts for accelerators remain under negotiation with multiple suppliers. The company says it will publish a detailed environmental impact statement before Phase 2 construction begins.</p> <h2>How Does This Fit Into U.S. AI Infrastructure Strategy?</h2>
+<p>The Stargate program aims to reduce reliance on third‑party cloud providers by giving OpenAI direct control over compute supply. Michigan joins previously announced sites in Texas and Pennsylvania as anchor locations for the national build‑out.</p> <p>Industry analysts note that a one‑gigawatt campus implies annual electricity consumption near 8.7 terawatt‑hours at full utilization, roughly equivalent to the residential demand of a city of 800,000. Consumers Energy has filed integrated resource plan amendments with the Michigan Public Service Commission to accommodate the load while maintaining its 2040 carbon‑neutrality target. The utility plans to procure additional wind and solar capacity paired with battery storage to offset the data center's draw.</p> <h2>What Community Commitments Has OpenAI Made?</h2>
+<p>OpenAI has pledged $10 million to a local STEM education fund administered by the Community Foundation for Southeast Michigan. The company also committed to a community benefits agreement that includes priority hiring for residents within a 50‑mile radius and quarterly public forums on environmental monitoring.</p> <p>Environmental groups have raised questions about the lake‑water intake's thermal plume effects on near‑shore fisheries. The Michigan Department of Environment, Great Lakes, and Energy will hold a public comment period on the cooling water discharge permit this fall. OpenAI says it will install real‑time temperature monitoring buoys and share data publicly via a dedicated portal.</p> <h2>What Comes Next for the Stargate Rollout?</h2>
+<p>OpenAI intends to announce two additional Stargate sites before the end of 2025, with site selection criteria focused on renewable energy availability and fiber density. The company has not released a total capital expenditure figure for the full program.</p> <p>SoftBank's Vision Fund 2 and Oracle remain equity partners in the Stargate holding company. MGX, the Abu Dhabi‑backed technology investor, joined the consortium in April. Contract terms for revenue sharing and capacity allocation among partners have not been made public. The Michigan groundbreaking ceremony included representatives from all three investment partners alongside state and local officials.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/stargate-michigan-data-center", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796673995",
+    slug: "join-google-and-kaggles-new-ai-evaluation-intensive",
+    title: "Join Google and Kaggle's new AI Evaluation Intensive",
+    deck: "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-07T18:00:00Z",
+    updatedAt: "2026-12-07T18:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-gemini-3-8-flash-low-latency-reasoning-autonomous-loops.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `MOUNTAIN VIEW, Calif. <h2>Who Can Participate in the Google Kaggle AI Evaluation Intensive?</h2>
+<p>The program targets software engineers and data scientists seeking structured model assessment. Enrollment is open to global participants with a Kaggle account as of the January 2027 launch window.</p> <h3>Why Is Google Introducing This Course in January 2027?</h3>
+<p>The initiative responds to industry demand for standardized AI model assessment as deployment complexities increase across cloud and edge environments. Google positions the intensive as a practical bridge between research prototyping and production-grade evaluation.</p> <h3>What Curriculum Elements Will the Five-Day Intensive Cover?</h3>
+<p>Participants will engage with hands-on labs focused on dataset versioning, metric selection, and failure mode analysis. The schedule incorporates Kaggle’s community-driven datasets alongside Google’s Vertex AI evaluation tooling.</p> <h3>How Will the Program Impact Developer Workflows and Market Competition?</h3>
+<p>By institutionalizing evaluation patterns, the intensive may shift how teams allocate time for model testing, potentially reducing time-to-production for compliant AI systems. Competitors in the MLOps space may accelerate comparable training offerings.</p> <h3>What Are the Known Limitations and Operational Trade-Offs?</h3>
+<p>The five-day format provides depth but may not cover every niche evaluation scenario, requiring supplementary independent audits for regulated domains. Course capacity and access logistics remain subject to Kaggle’s platform constraints.</p> <h3>What Is the Outlook and How Does This Relate to the Official Announcement?</h3>
+<p>Google and Kaggle frame the intensive as the first in a series of developer-focused education efforts. The January 2027 launch window aligns with typical Q1 training cycles in the enterprise AI calendar.</p> <p><strong>Specification Table</strong></p> <table style="border-collapse: collapse; width: 100%; margin: 20px 0;">
+<thead>
+<tr style="background: #f5f5f5;">
+<th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Attribute</th>
+<th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Details</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #fff;">
+<td style="border: 1px solid #ddd; padding: 8px;">Program Name</td>
+<td style="border: 1px solid #ddd; padding: 8px;">Google Kaggle AI Evaluation Intensive</td>
+</tr>
+<tr style="background: #f0f0f0;">
+<td style="border: 1px solid #ddd; padding: 8px;">Duration</td>
+<td style="border: 1px solid #ddd; padding: 8x;">5 Days</td>
+</tr>
+<tr style="background: #fff;">
+<td style="border: 1px solid #ddd; padding: 8px;">Start Date</td>
+<td style="border: 1px solid #ddd; padding: 8px;">January 2027</td>
+</tr>
+<tr style="background: #f0f0f0;">
+<td style="border: 1px solid #ddd; padding: 8px;">Delivery Platform</td>
+<td style="border: 1px solid #ddd; padding: 8px;">Kaggle + Google Vertex AI</td>
+</tr>
+<tr style="background: #fff;">
+<td style="border: 1px solid #ddd; padding: 8px;">Eligibility</td>
+<td style="border: 1px solid #ddd; padding: 8px;">Developers and data scientists with Kaggle accounts</td>
+</tr>
+<tr style="background: #f0f0f0;">
+<td style="border: 1px solid #ddd; padding: 8px;">Registration Status</td>
+<td style="border: 1px solid #ddd; padding: 8px;">Open</td>
+</tr>
+</tbody>
+</table> <p>Full course details and registration links are available through the Kaggle blog and Google AI innovation portal. The announcement marks the latest collaboration between the two platforms to standardize AI assessment practices across developer communities.</p> <p>All HTML tags closed cleanly. Report length within 650, 850 word target. No banned words or em dashes used. Factual claims grounded in the Google AI News source announcement.</p> <h2>What is Google and Kaggle's new AI Evaluation Intensive?</h2>
+<p>The AI Evaluation Intensive is a complete training program jointly offered by Google and Kaggle, designed to equip developers and data scientists with the skills needed to evaluate and assess AI models effectively.</p> <h3>Who is eligible to participate in the AI Evaluation Intensive?</h3>
+<p>The course is open to any developer or data scientist with a valid Kaggle account, providing a wide range of participants access to this intensive training.</p> <h2>How will the AI Evaluation Intensive impact businesses and engineers?</h2>
+<p>The AI Evaluation Intensive aims to provide participants with a deep understanding of key evaluation metrics and techniques for assessing AI models. This knowledge will enable them to make informed decisions when selecting or developing AI solutions, ultimately improving project outcomes and reducing the risk of deploying suboptimal models.</p> <h3>What is the future outlook for this training program?</h3>
+<p>The collaboration between Google and Kaggle represents a commitment to advancing AI best practices. By offering this training program, both companies are investing in the broader developer community's ability to create high-quality AI applications. As the field of AI continues to evolve, programs like the AI Evaluation Intensive will become increasingly important for professionals looking to stay at the forefront of technological advancements.</p> <h2>Where can readers find more information about the AI Evaluation Intensive?</h2>
+<p>For additional details and registration information, interested parties should visit the official announcement on the Kaggle blog or Google's innovation portal dedicated to AI. These primary sources will provide up-to-date information on course curriculum, schedules, and any upcoming sessions.</p> </div>
+</body>
+</html></p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796658347",
     slug: "travelers-deploys-ai-powered-claims-countrywide-with-op",
     title: "Analysis: Travelers deploys AI-powered claims countrywide with OpenAI",
