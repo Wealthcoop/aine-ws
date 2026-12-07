@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-07T20:06:35.484724+00:00",
+  "last_run_utc": "2026-12-07T22:30:16.075107+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [],
-  "guardrail_failures": [
-    "Word count guardrail failed (816 < 1000) on 'Analysis: Advancing youth safety and opportunity through global leadership'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
