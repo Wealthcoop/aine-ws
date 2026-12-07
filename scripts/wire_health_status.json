@@ -1,13 +1,8 @@
 {
-  "last_run_utc": "2026-12-07T11:36:30.719514+00:00",
+  "last_run_utc": "2026-12-07T15:59:04.734048+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Harry Potter publisher gets initial \u20ac8.6m payout from Anthropic in record copyright settlement - Euronews' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic CEO says US shouldn't pause AI unless China joins (ANT:NASDAQ) - Seeking Alpha' after multiple attempts."
-  ],
-  "guardrail_failures": [
-    "Word count guardrail failed (372 < 550) on 'Anthropic and OpenAI Accelerate Quantum-Safe Security Plans After AI Uncovers Encryption Vulnerabilities - citybiz'"
-  ],
+  "errors": [],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
