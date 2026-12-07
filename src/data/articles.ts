@@ -2,6 +2,123 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "orig-20261206-sac-roofing-seo",
+    slug: "best-roofing-seo-companies-sacramento-2026-pricing-comparison",
+    title: "Sacramento Roofing SEO Pricing Check: 5 Local Agencies Compared for 2026",
+    deck: "A verified December 2026 pricing and scope review of five Greater Sacramento search agencies working with roofing contractors, covering flat monthly tiers, enterprise retainers, and city exclusivity.",
+    category: "local-business",
+    authorId: "molly-perkins",
+    publishedAt: "2026-12-06T17:00:00-08:00",
+    updatedAt: "2026-12-06T17:00:00-08:00",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/sacramento-roofing-seo-agencies-cost-comparison-2026.jpg",
+    featuredImageCaption: "Published monthly starting SEO pricing across five Greater Sacramento agencies verified December 6, 2026. Sources: agency websites.",
+    isBreaking: false,
+    isFeatured: true,
+    is_original: true,
+    keyTakeaways: [
+      "Verified monthly roofing SEO starting prices in Greater Sacramento run from $297/mo up to $8,000/mo, a nearly 27x spread driven by company size and deliverable scope.",
+      "Two reviewed firms list explicit local market exclusivity options (Huddle Web Works and Gold Standard Local SEO's top lockout tier).",
+      "Four of five agencies publish at least a starting dollar figure on their live websites; one (Huddle Web Works) quotes after checking territory availability.",
+      "FTC Disclosure: Gold Standard Local SEO shares common ownership with AINE.WS; every firm is ordered alphabetically using live public data verified December 6, 2026."
+    ],
+    contentHtml: `<p><strong>Editorial &amp; Ownership Disclosure:</strong> Gold Standard Local SEO and Traffik.Monster share common ownership with AINE.WS (see our <a href="/ownership">Ownership &amp; Ethics page</a>). In line with <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC Endorsement Guides (16 CFR Part 255)</a>, this review orders all five firms alphabetically rather than assigning a subjective "#1" badge, uses only live publicly published claims verified on December 6, 2026, and notes where peer agencies may better suit specific buyer profiles.</p>
+<p>SACRAMENTO, CA. Roofing contractors comparing local search agencies in the Greater Sacramento metro face a confusing gap on price. Two phone calls in the same zip code can bring back quotes of $297 a month on one end and $8,000 a month on the other.</p>
+<p>To document what drives that spread, AINE.WS reviewed the live websites of five agencies actively serving Sacramento, Folsom, Roseville, Citrus Heights, and surrounding foothill roofers: Gold Standard Local SEO, Huddle Web Works, Kova Team, Sierra Exclusive, and Strive Marketing.</p>
+<h2>Why Do Roofing SEO Quotes Vary So Widely in Sacramento?</h2>
+<p>Monthly retainers reflect business model more than city geography: productized Google Business Profile plans handle maps and reviews at low flat rates, while enterprise retainers bundle full web builds, deep content teams, and multi-market reporting for $3M+ roofing operators.</p>
+<p>A two-truck repair company trying to rank around Folsom or Rancho Cordova usually wants immediate phone calls from Google Maps. A multi-crew replacement firm covering three counties often wants high-spend paid social alongside multi-city organic search. Paying enterprise fees too early drains cash flow; buying bare-bones management at $5M/year can cap growth.</p>
+<h2>Verified December 2026 Comparison Table (Alphabetical)</h2>
+<p>All details below were verified directly from each agency's public website on December 6, 2026. Entries show published ranges verbatim where disclosed.</p>
+<table>
+<thead>
+<tr>
+<th>Agency</th>
+<th>Metro Base</th>
+<th>Published Starting Price</th>
+<th>Core Focus</th>
+<th>Exclusivity Noted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gold Standard Local SEO</strong> (affiliated)</td>
+<td>Folsom, CA</td>
+<td>$297/mo Core GBP; $997/mo 30-Site Growth; $1,497/mo City Lockout*</td>
+<td>Google Maps 3-Pack, automated past &amp; future customer 5-star review campaigns, managed city websites</td>
+<td>Optional Single-City Trade Lock* on $1,497/mo tier</td>
+</tr>
+<tr>
+<td><strong>Huddle Web Works</strong></td>
+<td>Citrus Heights, CA</td>
+<td>Custom quote (not posted on homepage)</td>
+<td>Roofing marketing system, database reactivation, lead follow-up</td>
+<td>One roofer per defined market</td>
+</tr>
+<tr>
+<td><strong>Kova Team</strong></td>
+<td>Sacramento, CA</td>
+<td>SEO starts at $8,000/mo; Meta ads from $10,000/mo; sites from $3,000</td>
+<td>Roofing &amp; construction SEO, high-budget Meta ads, growth sites</td>
+<td>Not stated on roofing page</td>
+</tr>
+<tr>
+<td><strong>Sierra Exclusive</strong></td>
+<td>Sacramento, CA</td>
+<td>$1,500 to $3,500/mo (typical single-location); $500 AI audit</td>
+<td>Local SEO, Map Pack geo-grids, AI search answers, web design</td>
+<td>Confirm during consultation</td>
+</tr>
+<tr>
+<td><strong>Strive Marketing</strong></td>
+<td>Sacramento, CA</td>
+<td>From $350/mo up to a few thousand/mo</td>
+<td>Full-service SEO, PPC, graphic design, video production, social media</td>
+<td>Not stated on homepage</td>
+</tr>
+</tbody>
+</table>
+<h2>Closer Look at Each Agency's Published Position</h2>
+<h3>Gold Standard Local SEO (Folsom, CA) - Affiliated</h3>
+<p>Operating from 705 Gold Lake Dr Ste 250 in Folsom and serving California statewide, Gold Standard Local SEO publishes flat month-to-month pricing with no annual lock-in. Its entry tier ($297/mo, or $29 Month 1 trial) covers 49-point Google Business Profile cleanup, weekly updates, geo-grid scans, and automated past and future customer 5-star review requests. Its $997/mo tier adds 30+ managed city and trade websites rolled out at 10 websites per month over 90 days; the $1,497/mo tier adds a Single-City Trade Lock* for one primary city while active. Phone: (916) 234-8884. Reference: <a href="https://www.gslocalseo.com/best-roofing-seo-companies-sacramento" target="_blank" rel="noopener noreferrer">Gold Standard Sacramento Comparison Page</a>.</p>
+<p><strong>Trade-off to weigh:</strong> Focused strictly on Google Maps, reviews, AI visibility, and local websites. Roofers seeking video production, branding shoots, or full social media feeds will want a full-service creative shop instead.</p>
+<h3>Huddle Web Works (Citrus Heights, CA)</h3>
+<p>Located in Citrus Heights (huddlewebworks.com, (916) 458-5050), Huddle Web Works frames its flagship service as a Roofing Marketing System linking visibility, past-estimate reactivation, and automated follow-up. On its homepage, the company reports a roughly 90-day client example of $66,452 in booked roofing work (9 jobs sold) plus $22,390 in open estimates, and commits to one roofer per defined market.</p>
+<p><strong>Trade-off to weigh:</strong> Exact monthly retainer tiers are not displayed on the homepage, so contractors must submit a territory check to confirm pricing and local slot availability.</p>
+<h3>Kova Team (Sacramento, CA)</h3>
+<p>Sacramento-based Kova Team (kova.team, (916) 436-3286) publishes uncommon pricing clarity for the upper end of the market. Its dedicated roofing page states the firm typically partners with established roofing companies generating $3 million or more in annual revenue. Published pricing starts at $8,000/month for SEO and $10,000/month for Meta ads (including management plus ad spend), with one-time websites starting at $3,000 ($8,000 to $12,000 for roofing growth sites). The firm notes BBB Accreditation and states "No contracts to start" on its inquiry section.</p>
+<p><strong>Trade-off to weigh:</strong> Built specifically for high-revenue shops with dedicated estimators. Smaller crews spending under $5,000/month across marketing will likely fall outside its stated entry budget.</p>
+<h3>Sierra Exclusive (Sacramento, CA)</h3>
+<p>With over 9 years in business, Sierra Exclusive (sierraexclusive.com, (916) 846-9662) works across Sacramento local service trades and professional practices. Its local SEO page cites 4.9 stars from 20+ client reviews and notes a Rio Linda roofing website reaching Google's first page in under 30 days on a new domain. Published guidance places most single-location Sacramento campaigns between $1,500 and $3,500/month, plus a standalone $500 AI Opportunity Audit.</p>
+<p><strong>Trade-off to weigh:</strong> Serves multiple categories beyond roofing (medical, legal, real estate, and home services), making it well suited for broader local campaigns but less specialized than a pure roofing-only vendor.</p>
+<h3>Strive Marketing (Sacramento, CA)</h3>
+<p>Strive Marketing (strivemarketing.com) operates as a multi-discipline Sacramento agency offering SEO, pay-per-click advertising, graphic design, video production, and social media management. Its homepage displays a 5.0 out of 5.0 client rating and lists flexible engagement pricing ranging from $350/month up to several thousand dollars per month depending on campaign goals and pace.</p>
+<p><strong>Trade-off to weigh:</strong> Strong fit for companies bundling creative media with search, though roofing contractors looking strictly for trade exclusivity should verify competitor policies before signing.</p>
+<h2>4 Practical Checks Before Hiring a Roofing Search Agency</h2>
+<ol>
+<li><strong>Primary GBP ownership:</strong> Per <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google Business Profile guidelines</a>, keep your business email set as Primary Owner so an agency exit never locks out your reviews.</li>
+<li><strong>CSLB licensing accuracy:</strong> Confirm every landing page and ad displays your active Class C-39 or Class B license number cleanly under <a href="https://www.cslb.ca.gov/" target="_blank" rel="noopener noreferrer">California Contractors State License Board</a> rules.</li>
+<li><strong>Call-level attribution:</strong> Ask to measure real booked inspection calls and quote requests rather than raw clicks or impressions.</li>
+<li><strong>Written exit terms:</strong> Verify cancellation notice periods, domain ownership, and what happens to any agency-built websites if you pause.</li>
+</ol>
+<h2>Frequently Asked Questions</h2>
+<h3>How much does roofing SEO cost per month in Sacramento?</h3>
+<p>Published monthly starting rates among the five reviewed Greater Sacramento agencies range from $297/mo for focused Google Business Profile and review management and $350/mo+ for entry-level packages, to $1,500 to $3,500/mo for single-location custom SEO, and $8,000/mo starting retainers for large $3M+ roofing companies.</p>
+<h3>Do Sacramento roofing SEO agencies require annual contracts?</h3>
+<p>Not always. Gold Standard Local SEO publishes month-to-month terms across all plans, Kova Team states "No contracts to start" on its roofing inquiry page, and contractors interviewing Strive Marketing, Sierra Exclusive, or Huddle Web Works should request written cancellation terms before signing.</p>
+<h3>Does a roofing SEO agency have to be located in downtown Sacramento?</h3>
+<p>No. Google Maps rankings depend on the roofing company's own verified business location, categories, reviews, and local website relevance rather than where its marketing agency rents an office. Neighboring metro firms in Folsom and Citrus Heights regularly serve Sacramento roofers.</p>
+<h3>How can an agency listed here submit a factual update?</h3>
+<p>Representatives of any agency cited in this report can submit verified pricing, phone, or scope updates via our <a href="/corrections-policy">Corrections Policy</a> page or <a href="/contact">Contact Desk</a>.</p>
+<p><em>*Note on Gold Standard Local SEO city lockouts: Single-City Trade Lock applies strictly to one primary locked city while active. Ownership reminder: AINE.WS shares common ownership with Gold Standard Local SEO (<a href="/ownership">full disclosure</a>).</em></p>`,
+    sources: [
+      { name: "FTC Endorsement Guides (16 CFR Part 255)", url: "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking", context: "Disclosure standard for affiliated publisher comparisons." },
+      { name: "California Contractors State License Board (CSLB)", url: "https://www.cslb.ca.gov/", context: "California C-39 roofing contractor licensing and advertising verification." },
+      { name: "Google Business Profile Local Ranking Help", url: "https://support.google.com/business/answer/7091", context: "Official documentation on relevance, distance, and prominence." },
+      { name: "Gold Standard Local SEO Comparison Guide (Affiliated)", url: "https://www.gslocalseo.com/best-roofing-seo-companies-sacramento", context: "Affiliated agency pricing and tier specifications." }
+    ]
+  },
+  {
     id: "wire-1796601403",
     slug: "how-wasmer-used-codex-to-build-a-nodejs-runtime-for-the",
     title: "How Wasmer used Codex to build a Node.js runtime for the edge",
