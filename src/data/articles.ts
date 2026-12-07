@@ -2,6 +2,127 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "orig-20261206-folsom-local-seo",
+    slug: "best-local-seo-companies-folsom-ca-2026-pricing-comparison",
+    title: "Folsom Local SEO Market Check: Only 2 of 5 Verified Agencies Publish Pricing Online",
+    deck: "A December 2026 review of five local SEO agencies serving Folsom, CA businesses reveals uniform 5.0 Google Maps ratings, wide differences in review count and tenure, and sharp splits on price transparency.",
+    category: "local-business",
+    authorId: "molly-perkins",
+    publishedAt: "2026-12-06T20:30:00-08:00",
+    updatedAt: "2026-12-06T20:30:00-08:00",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/folsom-local-seo-agencies-comparison-2026.jpg",
+    featuredImageCaption: "Verified December 6, 2026 snapshot comparing base location, Google Maps ratings, listed tenure, and published monthly pricing across five Folsom-area local SEO agencies.",
+    isBreaking: false,
+    isFeatured: true,
+    is_original: true,
+    keyTakeaways: [
+      "Only two of five active Folsom-area SEO agencies publish a starting monthly price directly on their public website: Gold Standard Local SEO ($297 to $1,497/mo) and True Social Marketing (from $475/mo).",
+      "Four reviewed offices sit inside Folsom (95630), while Front Street Media operates roughly ten minutes east off Highway 50 in El Dorado Hills (95762) and serves both cities.",
+      "Every firm reviewed holds a 5.0-star average on Google Maps as of December 6, 2026, though review volume stretches from 1 review to 58 reviews.",
+      "FTC Disclosure: AINE.WS shares common ownership with Gold Standard Local SEO; all five agencies are sorted strictly alphabetically from verified public records."
+    ],
+    contentHtml: `<p><strong>Editorial &amp; Ownership Disclosure:</strong> AINE.WS shares common ownership with Gold Standard Local SEO and Traffik.Monster (details posted on our <a href="/ownership">Ownership &amp; Ethics page</a>). Consistent with <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC Endorsement Guides (16 CFR Part 255)</a>, this market report ranks zero winners, orders every agency alphabetically, cites strictly live public records verified on December 6, 2026, and documents where unaffiliated competitors outperform the affiliated firm on tenure and review volume.</p>
+<p>FOLSOM, CA. Small business owners shopping for search visibility along Folsom's Highway 50 corridor quickly run into a familiar friction point: most local agencies ask for a discovery call before quoting a single dollar.</p>
+<p>In a December 6, 2026 check of five verified agencies actively serving Folsom companies, AINE.WS found that 60 percent (three of five) keep monthly retainer numbers off their homepages. The two firms posting public entry pricing list starting figures below $500 per month, giving buyers a clear benchmark before scheduling consultations.</p>
+<h2>What Did Our Folsom Agency Audit Cover?</h2>
+<p>Our review included four agencies headquartered inside Folsom's 95630 zip code (Champion Online Marketing, Gold Standard Local SEO, Summit Business Marketing, and True Social Marketing) plus one border firm in El Dorado Hills (Front Street Media) that openly serves Folsom businesses.</p>
+<p>AINE.WS checked each firm's live Google Maps profile, street address, local telephone number, website copyright or stated founding year, and homepage pricing visibility. Directory listings tied to out-of-state area codes or missing verifiable local domains were excluded from the dataset so readers see active regional operators only.</p>
+<h2>Alphabetical Comparison Table (Verified December 6, 2026)</h2>
+<p>Every star rating, review total, street address, and price range below mirrors public data captured on December 6, 2026. Buyers should confirm current scope and availability directly before committing funds.</p>
+<table>
+<thead>
+<tr>
+<th>Agency</th>
+<th>Office Base</th>
+<th>Google Maps Rating</th>
+<th>Listed Tenure</th>
+<th>Published Starting Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Champion Online Marketing</strong></td>
+<td>Folsom, CA 95630</td>
+<td>5.0 (31 reviews)</td>
+<td>Since 2011</td>
+<td>Custom quote (not posted)</td>
+</tr>
+<tr>
+<td><strong>Front Street Media</strong></td>
+<td>El Dorado Hills, CA 95762 (Hwy 50 border)</td>
+<td>5.0 (28 reviews)</td>
+<td>Established regional shop</td>
+<td>Custom quote (not posted)</td>
+</tr>
+<tr>
+<td><strong>Gold Standard Local SEO</strong> (affiliated)</td>
+<td>Folsom, CA 95630</td>
+<td>5.0 (1 review)</td>
+<td>Est. 2022 (4 yrs BBB)</td>
+<td>$297/mo Core; $997/mo Growth; $1,497/mo Lockout*</td>
+</tr>
+<tr>
+<td><strong>Summit Business Marketing</strong></td>
+<td>Folsom, CA 95630</td>
+<td>5.0 (14 reviews)</td>
+<td>Since 2005 (copyright)</td>
+<td>Custom quote (not posted)</td>
+</tr>
+<tr>
+<td><strong>True Social Marketing</strong></td>
+<td>Folsom, CA 95630</td>
+<td>5.0 (58 reviews)</td>
+<td>15+ years experience</td>
+<td>From $475/month</td>
+</tr>
+</tbody>
+</table>
+<h2>Why Price Transparency Splits the Folsom Market</h2>
+<p>Agencies offering custom web builds, graphic design, or tailored multi-channel retainers usually resist posting fixed prices because project hours swing widely between a five-page plumber site and a 40-page multi-doctor clinic build. By contrast, firms packaging standardized Google Business Profile maintenance, recurring review automation, or starter social bundles can publish predictable flat tiers online.</p>
+<p>Folsom's household growth around Broadstone, Empire Ranch, Historic Folsom, and new Folsom Ranch housing pushes local ad clicks upward every quarter. With more than 85,000 residents documented by <a href="https://www.census.gov/quickfacts/folsomcitycalifornia" target="_blank" rel="noopener noreferrer">U.S. Census QuickFacts</a>, winning one of the three visible Map Pack slots often cuts cost per booked job compared with relying exclusively on paid clicks or shared lead marketplaces.</p>
+<h2>Profiles of All Five Reviewed Firms (Alphabetical)</h2>
+<h3>Champion Online Marketing (Folsom, CA 95630)</h3>
+<p>Operating from 705 E Bidwell St #2319 (championonlinemarketing.com, (916) 467-9482), Champion Online Marketing describes itself as a founder-led digital marketing agency rooted in Folsom since 2011. Its Google Maps listing reflects a 5.0-star average across 31 reviews, giving it the second-highest review count in our snapshot. Prospective clients request a custom quote rather than picking an off-the-shelf web package.</p>
+<p><strong>Key consideration:</strong> Strong longevity and founder continuity for buyers comfortable requesting tailored quotes.</p>
+<h3>Front Street Media (El Dorado Hills, CA 95762)</h3>
+<p>Situated at 4970 Windplay Dr Unit 7 in neighboring El Dorado Hills (frontstreetmedia.com, (916) 250-2121), Front Street Media earns a place in most Folsom searches due to its immediate proximity along Highway 50. The shop handles website design, graphic design, and SEO for clients on both sides of the county line and carries a 5.0-star Google Maps rating from 28 reviews. Monthly retainers are custom-quoted.</p>
+<p><strong>Key consideration:</strong> Office address sits inside El Dorado Hills rather than Folsom city limits, which matters only to buyers seeking strictly a 95630 street address.</p>
+<h3>Gold Standard Local SEO (Folsom, CA 95630) - Affiliated</h3>
+<p>Based at 705 Gold Lake Dr Ste 250 (gslocalseo.com, (916) 234-8884; hours Mon-Sat 7 AM to 7 PM, Sun closed), Gold Standard Local SEO launched in 2022 and logs four years on its Better Business Bureau listing alongside profiles on Clutch and DesignRush. It publishes flat month-to-month pricing: $297/mo for Core Google Maps &amp; Reviews (with a $29 Month 1 trial), $997/mo for 30-Website Local Growth (10 managed city and trade websites launched per month over 90 days while active, non-exclusive), and $1,497/mo for Exclusive City Lockout Takeover (adding Single-City Trade Lock* for one primary city while active). See its companion breakdown at <a href="https://www.gslocalseo.com/best-local-seo-companies-folsom" target="_blank" rel="noopener noreferrer">Gold Standard's Folsom SEO Comparison Guide</a>.</p>
+<p><strong>Key consideration:</strong> Holds the lowest Google Maps review count in this cohort (1 five-star review on its active Folsom listing) and newest founding year (2022). Built strictly for local service contractors pursuing Google Maps, reviews, and local websites rather than creative branding or social media posting.</p>
+<h3>Summit Business Marketing (Folsom, CA 95630)</h3>
+<p>Located at 111 Natoma St Ste 111 near Historic Folsom (summitbusinessmarketing.com, (530) 426-8404), Summit Business Marketing carries the oldest listed timeline in the dataset, with site copyright records spanning 2005 through 2026. The company delivers website design, marketing guidance, and SEO and holds a 5.0-star average across 14 Google Maps reviews. Fixed monthly pricing is not published on its homepage.</p>
+<p><strong>Key consideration:</strong> Deepest local calendar history among the five reviewed offices; requires a consultation for rate specifics.</p>
+<h3>True Social Marketing (Folsom, CA 95630)</h3>
+<p>Based at 1750 Prairie City Rd (truesocialmarketing.com, (916) 496-8798), True Social Marketing tops the five-firm review table with 58 Google Maps reviews at a 5.0-star average and cites 15+ years of industry experience. Its team keeps SEO, web design, and social media work in-house and stands out alongside Gold Standard by publishing entry pricing directly online, starting from $475/month for digital and social marketing services.</p>
+<p><strong>Key consideration:</strong> Leading choice in this sample for buyers prioritizing large verified review proof combined with social media management and disclosed entry pricing.</p>
+<h2>Four Questions Folsom Owners Should Ask Before Signing</h2>
+<ol>
+<li><strong>Account ownership:</strong> Per <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google Business Profile Help</a>, insist on keeping Primary Owner control of your own GBP listing, domain registrar, and analytics property under a company email you control.</li>
+<li><strong>Deliverable count per billing cycle:</strong> Request exact monthly counts for profile updates, published pages, technical fixes, review follow-ups, and geo-grid ranking snapshots.</li>
+<li><strong>Cancellation notice and exit rights:</strong> Verify whether agreements renew month-to-month or lock in for 6 to 12 months, and clarify in writing what happens to any agency-hosted websites or tracking lines if you leave.</li>
+<li><strong>Trade compliance checks:</strong> Licensed contractors operating in Sacramento and El Dorado counties should ensure landing pages follow <a href="https://www.cslb.ca.gov/" target="_blank" rel="noopener noreferrer">California CSLB</a> rules requiring active license numbers on advertising.</li>
+</ol>
+<h2>Frequently Asked Questions</h2>
+<h3>How much does SEO cost for a small business in Folsom, CA?</h3>
+<p>Among the five Folsom-area agencies reviewed on December 6, 2026, published starting rates run $297/month at Gold Standard Local SEO (month-to-month Core GBP &amp; Reviews) and from $475/month at True Social Marketing. Multi-website managed campaigns run up to $1,497/month locally, while three agencies quote custom fees after discovery.</p>
+<h3>Which Folsom SEO agency has the most Google Maps reviews?</h3>
+<p>True Social Marketing holds the highest review count among the five reviewed local offices, with 58 reviews at a 5.0-star rating as of December 6, 2026, followed by Champion Online Marketing (31 reviews), Front Street Media in neighboring El Dorado Hills (28 reviews), Summit Business Marketing (14 reviews), and affiliated publisher Gold Standard Local SEO (1 review).</p>
+<h3>Is an agency in El Dorado Hills considered local to Folsom?</h3>
+<p>Geographically, El Dorado Hills sits directly east of Folsom across Highway 50 and serves many of the same customers. For ranking purposes, Google weighs your own business's verified address, categories, review cadence, and website signals rather than where your marketing vendor leases desk space.</p>
+<h3>How can a listed agency request a correction or updated pricing?</h3>
+<p>Any representative of the five firms above can submit updated rates, addresses, phone numbers, or service descriptions through our <a href="/corrections-policy">Corrections Policy</a> or <a href="/contact">Contact Desk</a>.</p>
+<p><em>*Note on Gold Standard Local SEO exclusivity: Single-City Trade Lock applies strictly to one primary locked city while active. Ownership reminder: AINE.WS shares common ownership with Gold Standard Local SEO (<a href="/ownership">full disclosure</a>).</em></p>`,
+    sources: [
+      { name: "FTC Endorsement Guides (16 CFR Part 255)", url: "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking", context: "Disclosure standard for affiliated publisher market comparisons." },
+      { name: "U.S. Census Bureau QuickFacts - Folsom, CA", url: "https://www.census.gov/quickfacts/folsomcitycalifornia", context: "Population and local market context for Folsom, California." },
+      { name: "Google Business Profile Local Ranking Help", url: "https://support.google.com/business/answer/7091", context: "Official documentation on relevance, distance, prominence, and listing control." },
+      { name: "California Contractors State License Board (CSLB)", url: "https://www.cslb.ca.gov/", context: "California contractor licensing and advertising display rules." },
+      { name: "Gold Standard Local SEO Folsom Guide (Affiliated)", url: "https://www.gslocalseo.com/best-local-seo-companies-folsom", context: "Affiliated agency pricing tiers and side-by-side matrix." }
+    ]
+  },
+  {
     id: "orig-20261206-sac-roofing-seo",
     slug: "best-roofing-seo-companies-sacramento-2026-pricing-comparison",
     title: "Sacramento Roofing SEO Pricing Check: 5 Local Agencies Compared for 2026",
