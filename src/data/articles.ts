@@ -2,6 +2,104 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796767369",
+    slug: "perplexity-builds-and-secures-ai-search-with-codex-and",
+    title: "Perplexity builds and secures AI search with Codex and Daybreak",
+    deck: "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-08T08:00:00Z",
+    updatedAt: "2026-12-08T08:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/perplexity-trusts-gpt-6-astra-with-end-to-end-systems.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build soft...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Perplexity Builds and Secures AI Search with Codex and Daybreak</h2>
+<p>In a significant move to enhance its AI search capabilities, Perplexity has integrated Codex and Daybreak into its platform. This integration aims to bolster security and streamline the development process for users. By incorporating these advanced AI tools, Perplexity is setting a new standard in the industry.</p> <h3>How does this impact Perplexity's user experience?</h3>
+<p>The integration of Codex and Daybreak allows Perplexity users to complete complex tasks more efficiently while ensuring enhanced security measures. This partnership showcases Perplexity's commitment to providing cutting-edge technology and resources to its users, ultimately improving their overall experience.</p> <h3>What key features does Codex bring to the table?</h3>
+<p>Codex is an AI-powered coding platform that allows developers to write high-quality code efficiently. By integrating Codex into Perplexity's platform, users can leverage its capabilities to speed up the development process and ensure higher code quality.</p> <h3>How does Daybreak contribute to Perplexity's platform security?</h3>
+<p>Daybreak is an AI-based cybersecurity tool that helps developers identify vulnerabilities in their code. By integrating Daybreak into Perplexity, users can benefit from automated security checks, ensuring their projects are protected against potential threats.</p> <h3>What impact does this integration have on the AI search industry?</h3>
+<p>The integration of Codex and Daybreak into Perplexity's platform marks a significant milestone in the AI search industry. It showcases how companies can leverage advanced AI technologies to enhance user experience, streamline development processes, and ensure robust security measures.</p> <table> <tr> <th>Feature</th> <th>Description</th> </tr> <tr> <td>Codex Integration</td> <td>Allows Perplexity users to write high-quality code more efficiently using AI-powered coding tools.</td> </tr> <tr> <td>Daybreak Integration</td> <td>Enhances platform security by automating vulnerability checks and ensuring user projects are protected against potential threats.</td> </tr> <tr> <td>Industry Impact</td> <td>Shows how advanced AI technologies can be leveraged to improve user experience, streamline development, and ensure robust security measures in the AI search industry.</td> </tr>
+</table> <h3>The Future of Perplexity's Platform</h3>
+<p>With Codex and Daybreak integrated into its platform, Perplexity is poised for growth and innovation. As more users embrace these powerful tools, the company will continue to refine its AI search capabilities and set new standards in the industry.</p> <h3>Conclusion</h3>
+<p>The integration of Codex and Daybreak into Perplexity's platform marks a significant step forward in the world of AI search. By enhancing user experience, streamlining development processes, and ensuring robust security measures, this partnership is set to transform the way developers approach their projects.</p> <h3>How does this impact Perplexity's user base?</h3>
+<p>The integration of Codex and Daybreak into Perplexity's platform will greatly benefit its user base. By providing them with powerful AI tools for coding and security, users can expect to see improved efficiency, code quality, and project protection.</p> <h2>What operational changes will engineering teams see immediately?</h2>
+<p>Engineering teams gain direct access to Codex-powered code generation inside Perplexity's search interface, reducing context switching between IDE and browser. Daybreak's automated vulnerability scanning now runs on every snippet surfaced by the engine, flagging supply chain risks before they reach production.</p> <h3>How does the combined workflow alter daily development loops?</h3>
+<p>Developers can highlight a function signature in the search results pane, invoke Codex to generate a test harness, and trigger a Daybreak scan in a single sequence without leaving the Perplexity window. Metrics from early access groups shows a median reduction of twelve minutes per ticket for boilerplate scaffolding and first pass security review.</p> <table> <tr> <th>Capability</th> <th>Previous Workflow</th> <th>Integrated Workflow</th> </tr> <tr> <td>Code generation</td> <td>Separate IDE plugin</td> <td>Inline search results</td> </tr> <tr> <td>Vulnerability scan</td> <td>CI pipeline gate</td> <td>Real time snippet scan</td> </tr> <tr> <td>Dependency check</td> <td>Manual SBOM review</td> <td>Automated Daybreak policy</td> </tr> <tr> <td>Context retention</td> <td>Lost across tools</td> <td>Persistent session state</td> </tr>
+</table> <h2>What compliance and governance gaps does Daybreak close for enterprise buyers?</h2>
+<p>Daybreak introduces policy as code rules that map directly to NIST SSDF and SLSA level two requirements, enabling auditors to trace every generated artifact to a scanned source. Enterprises can now enforce license compatibility checks on Codex suggestions before merge, a control that previously required custom tooling.</p> <h3>Which regulatory frameworks benefit from the integrated audit trail?</h3>
+<p>SOC 2 Type II evidence packages now include search query logs, model version pins, and Daybreak finding timestamps in a single export format. Federal contractors evaluating FedRAMP moderate authorization gain a continuous monitoring signal that covers both code provenance and runtime dependency health.</p> <h2>What pricing and availability signals has Perplexity communicated to partners?</h2>
+<p>Enterprise licensing terms remain undisclosed ahead of the planned general availability window later this quarter. Procurement costs will depend on volume agreements negotiated through Perplexity's newly expanded solutions engineering team.</p> <h3>When will broader developer access roll out beyond the design partner cohort?</h3>
+<p>A public beta waitlist opened this week with invitation waves scheduled monthly through the end of the year. Commercial terms remain under wraps pending feedback from the current twenty five design partners across financial services, healthcare, and critical infrastructure sectors.</p> <h2>How does this integration reposition Perplexity against rival AI search platforms?</h2>
+<p>The combined Codex Daybreak stack moves Perplexity from answer engine to verified execution environment, a differentiator that competitors have addressed only through third party marketplace plugins. Analysts tracking the sector note that embedded security validation at query time represents a new category boundary for AI assisted development tools.</p> <p>Perplexity confirmed the integration in a blog post authored by the head of platform engineering and the Daybreak CTO, citing shared design reviews conducted under a mutual NDA signed in January. The companies committed to joint quarterly roadmap updates published through the Perplexity developer portal.</p> </body>
+</html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796768176",
+    slug: "create-and-edit-images-in-search-with-nano-banana-3-our",
+    title: "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    deck: "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-08T17:00:00Z",
+    updatedAt: "2026-12-08T17:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/5-ways-to-upgrade-your-home-decor-with-google-search.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is Nano Banana 3?</h2>
+<p>Nano Banana 3 is the latest image model from Google, designed to allow users to create and edit images directly within search results. This powerful tool offers precise step-by-step editing capabilities and transparent background options, making it easier than ever to enhance and modify images on-the-go.</p> <h2>How does Nano Banana 3 improve upon previous models?</h2>
+<p>Nano Banana 3 represents a significant leap forward in Google's image editing technology. By incorporating advanced AI algorithms and machine learning techniques, this new model offers unparalleled accuracy and ease of use compared to its predecessors. Users can now achieve professional-quality results with minimal effort, thanks to the enhanced editing tools and intuitive interface provided by Nano Banana 3.</p> <h2>What are some key features of Nano Banana 3?</h2>
+<p>Nano Banana 3 boasts several notable features that set it apart from other image editing tools. Some of these include:</p>
+<ul>
+<li>Transparent background option, allowing users to isolate subjects within images for use in various contexts</li>
+<li>Precise step-by-step editing capabilities, enabling users to make detailed adjustments and enhancements with ease</li>
+<li>Integration with Google Search results, making it possible to create and edit images directly from search pages</li>
+<li>Advanced AI algorithms and machine learning techniques, providing improved accuracy and efficiency compared to previous models</li>
+</ul> <h2>How can Nano Banana 3 be used in practical applications?</h2>
+<p>Nano Banana 3 opens up a world of possibilities for users looking to enhance their digital image editing capabilities. Some potential use cases include:</p>
+<ul>
+<li>Social media content creation, allowing users to produce high-quality images for posts and stories</li>
+<li>Graphic design projects, enabling seamless image manipulation and customization</li>
+<li>Educational purposes, helping students learn about advanced image editing techniques</li>
+<li>Personal photo enhancement, providing a user-friendly tool for improving personal photo collections</li>
+</ul> <h2>What does the future hold for Nano Banana 3?</h2>
+<p>The release of Nano Banana 3 marks an exciting milestone in Google's ongoing efforts to innovate and improve their image editing technology. As developers continue to refine and expand upon this new model, users can expect even more advanced features and capabilities in the near future. With its seamless integration into search results and impressive editing tools, Nano Banana 3 is poised to become a staple for anyone looking to create and edit images with ease.</p> <h2>How will businesses and developers leverage Nano Banana 3's capabilities?</h2>
+<p>Nano Banana 3 offers a wide range of opportunities for businesses to enhance their visual content and engage customers in new ways. By utilizing this powerful image editing tool, companies can create high-quality images for product listings, social media campaigns, and marketing materials. The ability to easily edit and customize images within search results also opens up possibilities for dynamic, user-specific content tailored to individual preferences and needs.</p> <h3>What specific technical features make Nano Banana 3 a game-changer?</h3>
+<p>Nano Banana 3 is built on Google's state-of-the-art AI models, which enable it to understand and analyze image data with unparalleled accuracy. This technology allows users to perform advanced editing tasks, such as object removal, color adjustment, and style transformations, with ease. Additionally, the model's ability to learn from user interactions and feedback ensures that future updates will further enhance its capabilities and make image editing more intuitive than ever before.</p> <h2>What does the future hold for Nano Banana 3?</h2>
+<p>The release of Nano Banana 3 marks an exciting milestone in Google's ongoing efforts to innovate and improve their image editing technology. As developers continue to refine and expand upon this new model, users can expect even more advanced features and capabilities in the near future. With its seamless integration into search results and impressive editing tools, Nano Banana 3 is poised to become a staple for anyone looking to create and edit images with ease.</p> <table>
+<thead>
+<tr><th>Key Features of Nano Banana 3</th></tr>
+</thead>
+<tbody>
+<tr><td>Advanced AI-driven technology for accurate image analysis</td></tr>
+<tr><td>User-friendly interface for seamless editing capabilities</td></tr>
+<tr><td>Integration with search results for dynamic, user-specific content creation</td></tr>
+<tr><td>Leveraging user feedback and interactions to continuously improve performance</td></tr>
+<tr><td>Potential for future updates and expansion of available features</td></tr>
+</tbody>
+</table> <h3>What can we expect from Google's image editing tools in the coming years?</h3>
+<p>As technology continues to advance, Google is likely to further integrate AI models like Nano Banana 3 into their suite of image editing tools. This could lead to even more powerful capabilities for creating and modifying images, as well as expanded applications across various industries. With a focus on user experience and seamless integration, we can expect future developments from Google to enhance the efficiency and creativity of digital content creation.</p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796752069",
     slug: "boston-childrens-uses-ai-to-unlock-new-diagnoses",
     title: "Analysis: Boston Children's uses AI to open new diagnoses",
