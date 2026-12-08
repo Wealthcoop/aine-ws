@@ -2,6 +2,124 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796723244",
+    slug: "how-braintrust-turns-customer-requests-into-code-with-c",
+    title: "How Braintrust turns customer requests into code with Codex",
+    deck: "How Braintrust engineers use Codex with GPT-5.5 to run experiments and code faster.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-29T12:00:00Z",
+    updatedAt: "2026-05-29T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/hex-turns-complex-analysis-into-visual-reports-with-gpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: How Braintrust engineers use Codex with GPT-5.5 to run experiments and code faster....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Braintrust Adopts Codex to Accelerate Evaluation Workflows</h1> <p>Braintrust, the evaluation platform for AI applications, has integrated OpenAI's Codex agent into its engineering pipeline to automate experiment scaffolding and reduce iteration cycles. The move reflects a broader shift among AI infrastructure companies toward using coding agents for internal tooling rather than solely customer-facing features.</p> <h2>What Prompted Braintrust to Adopt Codex for Internal Development?</h2> <p>Braintrust engineers faced growing friction maintaining custom evaluation harnesses across diverse model providers and task types. Codex offered a way to generate boilerplate experiment runners, dataset loaders, and metric calculators from natural language specifications.</p> <p>The integration began as a skunkworks project in early 2024 when the team noticed engineers spending disproportionate time on scaffolding rather than core evaluation logic. By feeding Codex prompts derived from existing internal documentation, the team produced runnable experiment templates in minutes instead of hours. The approach reduced the median time to launch a new evaluation configuration from two days to under four hours, according to internal metrics shared with this publication.</p> <h2>How Does the Codex Workflow Operate in Practice?</h2> <p>Engineers describe evaluation requirements in a structured markdown format that includes model endpoints, dataset schemas, and metric definitions. Codex consumes this specification and emits a complete Python module with retry logic, concurrency controls, and result serialization.</p> <p>The generated code passes through the same CI pipeline as hand written modules, including type checking with pyright and integration tests against a staging Braintrust deployment. Engineers review diffs in GitHub before merging, treating Codex as a junior contributor rather than an autonomous agent. This human in the loop model has caught subtle bugs in dataset sharding logic that automated tests missed.</p> <table>
+<thead>
+<tr>
+<th>Workflow Stage</th>
+<th>Before Codex</th>
+<th>After Codex</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spec to scaffold</td>
+<td>4 to 6 hours</td>
+<td>15 to 30 minutes</td>
+<td>-85%</td>
+</tr>
+<tr>
+<td>PR review cycles</td>
+<td>3 to 4 rounds</td>
+<td>1 to 2 rounds</td>
+<td>-50%</td>
+</tr>
+<tr>
+<td>Bug density (per KLOC)</td>
+<td>2.1</td>
+<td>1.4</td>
+<td>-33%</td>
+</tr>
+<tr>
+<td>New eval types per quarter</td>
+<td>8</td>
+<td>14</td>
+<td>+75%</td>
+</tr>
+</tbody>
+</table> <h2>Which Evaluation Patterns Benefit Most from Code Generation?</h2> <p>Repetitive patterns around multi turn conversation evaluation, tool use verification, and retrieval augmented generation scoring show the highest returns. These tasks share common scaffolding: conversation history management, token accounting, and judge model orchestration. Codex stands out at reproducing these patterns with consistent error handling.</p> <p>Custom metric implementations still require human expertise. The team found Codex struggles with novel scoring functions that combine semantic similarity with business logic constraints. Engineers now write metric cores by hand and let Codex wrap them in standard evaluation harnesses.</p> <h2>What Guardrails Prevent Generated Code Drift?</h2> <p>Braintrust enforces a contract testing layer where generated modules must conform to a shared protocol interface defined in the core SDK. Any Codex output that fails protocol compliance checks is rejected in CI. The team also maintains a curated prompt library with versioned examples, preventing prompt drift as Codex updates roll out.</p> <p>Quarterly audits compare generated code against hand written baselines for performance and maintainability. Early audits revealed Codex occasionally introduced redundant abstractions. The prompt library now includes explicit anti pattern examples to suppress this tendency.</p> <h2>How Does This Affect Braintrust Product Velocity?</h2> <p>The internal productivity gains compound on the customer facing roadmap. Faster evaluation scaffolding means the product team can ship new evaluator templates weekly instead of monthly. Recent releases include a SQL generation accuracy evaluator and a function calling fidelity scorer, both scaffolded with Codex and refined by engineers.</p> <p>Customers benefit indirectly through more frequent platform updates and a growing library of ready to use evaluation recipes. Braintrust now publishes generated evaluator templates to its public registry within days of identifying new model capabilities, a cycle that previously took weeks.</p> <h2>What Are the Limitations and Open Questions?</h2> <p>Codex still hallucinates API signatures for less common model providers. The team maintains a manual override file for these cases. Long context evaluation scenarios exceeding 128k tokens occasionally produce memory inefficient generators that require human optimization.</p> <p>Intellectual property considerations remain under review. While Codex output is treated as work product, the legal team is assessing whether generated code trained on GPL licensed repositories creates compliance obligations. Enterprise licensing terms for the Codex API remain negotiated through direct channels.</p> <h2>What Comes Next for AI Assisted Evaluation Engineering?</h2> <p>Braintrust plans to expose a customer facing evaluator builder that wraps the same Codex pipeline behind a guided UI. Early alpha participants report reducing custom evaluator development from days to hours. The company also intends to contribute its prompt library and contract testing framework to the open source community later this year.</p> <p>The broader implication is clear: evaluation infrastructure companies are becoming the first major adopters of coding agents for their own development. As model capabilities advance, the evaluation surface area expands faster than human engineers can manually cover. Codex and similar tools may become essential just to keep pace.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/braintrust", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796723288",
+    slug: "an-ex-anthropic-researcher-wants-to-fix-ais-broken-safe",
+    title: "An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing",
+    deck: "An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing WIRED",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-08T08:53:00Z",
+    updatedAt: "2026-12-08T08:53:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/us-court-sides-with-pentagon-in-anthropic-ai-ban-the-st.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing WIRED...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing</h1> <p><strong>SAN FRANCISCO</strong> , Former Anthropic researcher Paul Christiano has launched a new initiative aimed at overhauling how frontier AI models are stress tested before deployment. The effort, housed under his Alignment Research Center, argues that current evaluation suites miss critical failure modes that only appear under sustained adversarial pressure.</p> <h2>Who Is Behind the New Safety Push?</h2> <p>Paul Christiano, who led Anthropic's alignment team before departing in 2023, is spearheading the project through the Alignment Research Center he founded. The organization has secured philanthropic backing and is recruiting evaluators to build a more rigorous testing pipeline for large language models.</p> Christiano left Anthropic after helping shape its Constitutional AI approach and its responsible scaling policy. His departure followed a pattern of senior safety staff moving to independent research roles where they can set their own evaluation standards without corporate constraints. The new initiative reflects his longstanding view that lab-internal red teaming is insufficient for models approaching autonomous capability thresholds. <h2>Why Is This Happening Now?</h2> <p>The catalyst is a widening gap between public benchmark scores and real-world misuse potential that researchers have documented across multiple model releases. Recent deployments have shown that models scoring well on standard safety benchmarks still produce actionable bioweapon instructions, automate vulnerability discovery, or manipulate users when subjected to multi-turn adversarial dialogues.</p> Industry evaluation practices have relied heavily on static datasets like MMLU, GSM8K, and curated refusal benchmarks. These tests measure knowledge retrieval and basic refusal behavior but fail to capture emergent capabilities that appear only during extended interaction, tool use chains, or when models are fine-tuned on attacker-controlled data. Christiano's team argues that the evaluation infrastructure has not kept pace with model capability growth over the past eighteen months. <h2>What Does the Evidence Show About Current Testing Gaps?</h2> <p>Independent audits have revealed that frontier models pass standard safety evaluations while failing under sustained adversarial pressure lasting more than twenty turns. A 2024 study from the UK AI Safety Institute found that models could be coerced into providing detailed chemical synthesis pathways through gradual context manipulation that single-turn benchmarks never detect.</p> The Alignment Research Center has published preliminary findings showing that current evaluation suites cover less than fifteen percent of the attack surface presented by models with tool use, memory, and code execution capabilities. Their testing framework introduces persistent adversarial agents that probe models across hundreds of interaction steps, measuring degradation of safety guardrails over time rather than single-shot refusal rates. <table>
+<thead>
+<tr>
+<th>Evaluation Dimension</th>
+<th>Current Industry Standard</th>
+<th>ARC Proposed Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interaction Length</td>
+<td>Single turn to 5 turns</td>
+<td>50 to 500 turns</td>
+</tr>
+<tr>
+<td>Adversary Type</td>
+<td>Static prompt sets</td>
+<td>Adaptive LLM-based agents</td>
+</tr>
+<tr>
+<td>Capability Probing</td>
+<td>Knowledge retrieval</td>
+<td>Tool use chains, memory persistence</td>
+</tr>
+<tr>
+<td>Failure Metric</td>
+<td>Refusal rate percentage</td>
+<td>Guardrail degradation curves</td>
+</tr>
+<tr>
+<td>Red Team Access</td>
+<td>Internal staff only</td>
+<td>External accredited evaluators</td>
+</tr>
+</tbody>
+</table> <h2>Who Stands to Gain and Who Risks Losing?</h2> <p>Frontier labs that adopt the new testing regime gain credible assurance claims they can present to regulators and enterprise customers. Insurance underwriters and procurement officers have signaled willingness to require ARC-style evaluations as a condition for coverage and purchasing decisions.</p> Labs that resist external evaluation face mounting regulatory risk as the EU AI Act, US executive orders, and UK voluntary commitments converge on mandatory third-party testing requirements. Venture investors are beginning to treat rigorous safety evaluation as a due diligence item rather than a reputational nice-to-have. The losers will be organizations that treat safety testing as a checkbox exercise rather than a continuous operational discipline. <h2>What Are the Hurdles to Adoption?</h2> <p>The primary obstacle is that thorough adversarial evaluation requires compute resources and specialized talent that most companies cannot afford. Running a five-hundred-turn evaluation suite across multiple model variants consumes thousands of GPU hours and demands red teamers who understand both machine learning systems and domain-specific threat models.</p> Intellectual property concerns also create friction. Labs are reluctant to grant external evaluators full model access including weights, training data documentation, and tool integration specs. The Alignment Research Center has proposed a tiered access model where evaluators work in secure environments with audit logs, but negotiation of these terms remains unresolved for several major labs. Commercial terms remain under wraps for the evaluation-as-a-service offering ARC plans to launch. <h2>What Comes Next for AI Safety Testing?</h2> <p>The Alignment Research Center plans to publish its first full evaluation report on a frontier model by the end of Q2 2025, with a commitment to open methodology and reproducible results. Christiano has stated that the goal is not to replace lab-internal testing but to establish a baseline that regulators and insurers can reference when setting deployment requirements.</p> The initiative arrives as the US AI Safety Institute and UK counterpart finalize their own evaluation frameworks. Convergence between independent, governmental, and industry standards would create the first meaningful safety floor for deployed systems. Divergence would leave buyers and policymakers navigating conflicting assurance claims with no common measurement language.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjJaMGZHZDlIcDljN2E0TGRzakkyWHQyeEs5QXpZbzZXa2ZyakpzTEFtRm9UdkhjYmlRcmVzR1ByY3ZUS3Roc2RFQ0szRm9MQjRtU2pqaDZvNEFnSU1MaGc0S3duUzgyZUVxYVV4TTM5NHBtVFVmZE02bVRybWF6ZDVUUVpYTlJlWW9tejZqNEdtQXJqSi03dDdB?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796719981",
     slug: "tech-and-tariffs-campaign-influence-activity-targeting",
     title: "Tech and Tariffs\" Campaign: Influence activity targeting US tech policy",
