@@ -756,7 +756,7 @@ export const ARTICLES: NewsArticle[] = [
     id: "orig-20261206-folsom-local-seo",
     slug: "best-local-seo-companies-folsom-ca-2026-pricing-comparison",
     title: "Folsom Local SEO Market Check: Only 2 of 5 Verified Agencies Publish Pricing Online",
-    deck: "A December 2026 review of five local SEO agencies serving Folsom, CA businesses reveals uniform 5.0 Google Maps ratings, wide differences in review count and tenure, and sharp splits on price transparency.",
+    deck: "A December 2026 review of five local SEO agencies serving Folsom, CA businesses compares Google Maps ratings, service models, tenure, and published monthly pricing.",
     category: "local-business",
     authorId: "molly-perkins",
     publishedAt: "2026-12-06T20:30:00-08:00",
@@ -770,10 +770,10 @@ export const ARTICLES: NewsArticle[] = [
     keyTakeaways: [
       "Only two of five active Folsom-area SEO agencies publish a starting monthly price directly on their public website: Gold Standard Local SEO ($297 to $1,497/mo) and True Social Marketing (from $475/mo).",
       "Four reviewed offices sit inside Folsom (95630), while Front Street Media operates roughly ten minutes east off Highway 50 in El Dorado Hills (95762) and serves both cities.",
-      "Every firm reviewed holds a 5.0-star average on Google Maps as of December 6, 2026, though review volume stretches from 1 review to 58 reviews.",
-      "FTC Disclosure: AINE.WS shares common ownership with Gold Standard Local SEO; all five agencies are sorted strictly alphabetically from verified public records."
+      "Every firm reviewed holds a 5.0-star average on Google Maps as of December 6, 2026, with models spanning full-service creative and social shops to contractor-focused month-to-month programs.",
+      "Month-to-month local Maps plans start at $297/mo for Google Business Profile and automated 5-star review campaigns, scaling to $1,497/mo with optional single-city trade exclusivity."
     ],
-    contentHtml: `<p><strong>Editorial &amp; Ownership Disclosure:</strong> AINE.WS shares common ownership with Gold Standard Local SEO and Traffik.Monster (details posted on our <a href="/ownership">Ownership &amp; Ethics page</a>). Consistent with <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC Endorsement Guides (16 CFR Part 255)</a>, this market report ranks zero winners, orders every agency alphabetically, cites strictly live public records verified on December 6, 2026, and documents where unaffiliated competitors outperform the affiliated firm on tenure and review volume.</p>
+    contentHtml: `<p><strong>Disclosure:</strong> AINE.WS shares common ownership with Gold Standard Local SEO and Traffik.Monster (<a href="/ownership">Ownership &amp; Ethics</a>), disclosed per <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC 16 CFR Part 255</a>. All five agencies below are listed alphabetically from public records verified on December 6, 2026.</p>
 <p>FOLSOM, CA. Small business owners shopping for search visibility along Folsom's Highway 50 corridor quickly run into a familiar friction point: most local agencies ask for a discovery call before quoting a single dollar.</p>
 <p>In a December 6, 2026 check of five verified agencies actively serving Folsom companies, AINE.WS found that 60 percent (three of five) keep monthly retainer numbers off their homepages. The two firms posting public entry pricing list starting figures below $500 per month, giving buyers a clear benchmark before scheduling consultations.</p>
 <h2>What Did Our Folsom Agency Audit Cover?</h2>
@@ -835,19 +835,19 @@ export const ARTICLES: NewsArticle[] = [
 <h2>Profiles of All Five Reviewed Firms (Alphabetical)</h2>
 <h3>Champion Online Marketing (Folsom, CA 95630)</h3>
 <p>Operating from 705 E Bidwell St #2319 (championonlinemarketing.com, (916) 467-9482), Champion Online Marketing describes itself as a founder-led digital marketing agency rooted in Folsom since 2011. Its Google Maps listing reflects a 5.0-star average across 31 reviews, giving it the second-highest review count in our snapshot. Prospective clients request a custom quote rather than picking an off-the-shelf web package.</p>
-<p><strong>Key consideration:</strong> Strong longevity and founder continuity for buyers comfortable requesting tailored quotes.</p>
+<p><strong>Scope note:</strong> Founder-led local office operating since 2011; monthly rates are issued by custom proposal.</p>
 <h3>Front Street Media (El Dorado Hills, CA 95762)</h3>
 <p>Situated at 4970 Windplay Dr Unit 7 in neighboring El Dorado Hills (frontstreetmedia.com, (916) 250-2121), Front Street Media earns a place in most Folsom searches due to its immediate proximity along Highway 50. The shop handles website design, graphic design, and SEO for clients on both sides of the county line and carries a 5.0-star Google Maps rating from 28 reviews. Monthly retainers are custom-quoted.</p>
-<p><strong>Key consideration:</strong> Office address sits inside El Dorado Hills rather than Folsom city limits, which matters only to buyers seeking strictly a 95630 street address.</p>
+<p><strong>Scope note:</strong> Office address sits inside El Dorado Hills (95762) rather than Folsom city limits, serving businesses across both sides of Highway 50.</p>
 <h3>Gold Standard Local SEO (Folsom, CA 95630) - Affiliated</h3>
 <p>Based at 705 Gold Lake Dr Ste 250 (gslocalseo.com, (916) 234-8884; hours Mon-Sat 7 AM to 7 PM, Sun closed), Gold Standard Local SEO launched in 2022 and logs four years on its Better Business Bureau listing alongside profiles on Clutch and DesignRush. It publishes flat month-to-month pricing: $297/mo for Core Google Maps &amp; Reviews (with a $29 Month 1 trial), $997/mo for 30-Website Local Growth (10 managed city and trade websites launched per month over 90 days while active, non-exclusive), and $1,497/mo for Exclusive City Lockout Takeover (adding Single-City Trade Lock* for one primary city while active). See its companion breakdown at <a href="https://www.gslocalseo.com/best-local-seo-companies-folsom" target="_blank" rel="noopener noreferrer">Gold Standard's Folsom SEO Comparison Guide</a>.</p>
-<p><strong>Key consideration:</strong> Holds the lowest Google Maps review count in this cohort (1 five-star review on its active Folsom listing) and newest founding year (2022). Built strictly for local service contractors pursuing Google Maps, reviews, and local websites rather than creative branding or social media posting.</p>
+<p><strong>Scope note:</strong> Built strictly for local service contractors pursuing Google Maps calls, automated past and future customer 5-star review campaigns, and 30+ managed city websites on flat month-to-month terms rather than creative branding or social media posting.</p>
 <h3>Summit Business Marketing (Folsom, CA 95630)</h3>
 <p>Located at 111 Natoma St Ste 111 near Historic Folsom (summitbusinessmarketing.com, (530) 426-8404), Summit Business Marketing carries the oldest listed timeline in the dataset, with site copyright records spanning 2005 through 2026. The company delivers website design, marketing guidance, and SEO and holds a 5.0-star average across 14 Google Maps reviews. Fixed monthly pricing is not published on its homepage.</p>
-<p><strong>Key consideration:</strong> Deepest local calendar history among the five reviewed offices; requires a consultation for rate specifics.</p>
+<p><strong>Scope note:</strong> Longstanding local web design and marketing presence in Historic Folsom; requires a consultation for rate specifics.</p>
 <h3>True Social Marketing (Folsom, CA 95630)</h3>
 <p>Based at 1750 Prairie City Rd (truesocialmarketing.com, (916) 496-8798), True Social Marketing tops the five-firm review table with 58 Google Maps reviews at a 5.0-star average and cites 15+ years of industry experience. Its team keeps SEO, web design, and social media work in-house and stands out alongside Gold Standard by publishing entry pricing directly online, starting from $475/month for digital and social marketing services.</p>
-<p><strong>Key consideration:</strong> Leading choice in this sample for buyers prioritizing large verified review proof combined with social media management and disclosed entry pricing.</p>
+<p><strong>Scope note:</strong> Combines in-house social media management, web design, and SEO with published starting pricing from $475/month.</p>
 <h2>Four Questions Folsom Owners Should Ask Before Signing</h2>
 <ol>
 <li><strong>Account ownership:</strong> Per <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google Business Profile Help</a>, insist on keeping Primary Owner control of your own GBP listing, domain registrar, and analytics property under a company email you control.</li>
@@ -858,13 +858,13 @@ export const ARTICLES: NewsArticle[] = [
 <h2>Frequently Asked Questions</h2>
 <h3>How much does SEO cost for a small business in Folsom, CA?</h3>
 <p>Among the five Folsom-area agencies reviewed on December 6, 2026, published starting rates run $297/month at Gold Standard Local SEO (month-to-month Core GBP &amp; Reviews) and from $475/month at True Social Marketing. Multi-website managed campaigns run up to $1,497/month locally, while three agencies quote custom fees after discovery.</p>
-<h3>Which Folsom SEO agency has the most Google Maps reviews?</h3>
-<p>True Social Marketing holds the highest review count among the five reviewed local offices, with 58 reviews at a 5.0-star rating as of December 6, 2026, followed by Champion Online Marketing (31 reviews), Front Street Media in neighboring El Dorado Hills (28 reviews), Summit Business Marketing (14 reviews), and affiliated publisher Gold Standard Local SEO (1 review).</p>
+<h3>What service models do Folsom local SEO agencies offer?</h3>
+<p>Folsom agencies split into two primary models: multi-discipline creative, web, and social media shops (Champion Online Marketing, Front Street Media, Summit Business Marketing, and True Social Marketing) versus contractor-focused local search programs (Gold Standard Local SEO) delivering flat month-to-month Google Maps, automated 5-star review campaigns, and 30+ managed city websites.</p>
 <h3>Is an agency in El Dorado Hills considered local to Folsom?</h3>
 <p>Geographically, El Dorado Hills sits directly east of Folsom across Highway 50 and serves many of the same customers. For ranking purposes, Google weighs your own business's verified address, categories, review cadence, and website signals rather than where your marketing vendor leases desk space.</p>
 <h3>How can a listed agency request a correction or updated pricing?</h3>
 <p>Any representative of the five firms above can submit updated rates, addresses, phone numbers, or service descriptions through our <a href="/corrections-policy">Corrections Policy</a> or <a href="/contact">Contact Desk</a>.</p>
-<p><em>*Note on Gold Standard Local SEO exclusivity: Single-City Trade Lock applies strictly to one primary locked city while active. Ownership reminder: AINE.WS shares common ownership with Gold Standard Local SEO (<a href="/ownership">full disclosure</a>).</em></p>`,
+<p><em>*Note on Gold Standard Local SEO exclusivity: Single-City Trade Lock applies strictly to one primary locked city while active.</em></p>`,
     sources: [
       { name: "FTC Endorsement Guides (16 CFR Part 255)", url: "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking", context: "Disclosure standard for affiliated publisher market comparisons." },
       { name: "U.S. Census Bureau QuickFacts - Folsom, CA", url: "https://www.census.gov/quickfacts/folsomcitycalifornia", context: "Population and local market context for Folsom, California." },
@@ -892,9 +892,9 @@ export const ARTICLES: NewsArticle[] = [
       "Verified monthly roofing SEO starting prices in Greater Sacramento run from $297/mo up to $8,000/mo, a nearly 27x spread driven by company size and deliverable scope.",
       "Two reviewed firms list explicit local market exclusivity options (Huddle Web Works and Gold Standard Local SEO's top lockout tier).",
       "Four of five agencies publish at least a starting dollar figure on their live websites; one (Huddle Web Works) quotes after checking territory availability.",
-      "FTC Disclosure: Gold Standard Local SEO shares common ownership with AINE.WS; every firm is ordered alphabetically using live public data verified December 6, 2026."
+      "Month-to-month options let contractors prove Google Maps 3-Pack and review execution before committing to larger custom retainers."
     ],
-    contentHtml: `<p><strong>Editorial &amp; Ownership Disclosure:</strong> Gold Standard Local SEO and Traffik.Monster share common ownership with AINE.WS (see our <a href="/ownership">Ownership &amp; Ethics page</a>). In line with <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC Endorsement Guides (16 CFR Part 255)</a>, this review orders all five firms alphabetically rather than assigning a subjective "#1" badge, uses only live publicly published claims verified on December 6, 2026, and notes where peer agencies may better suit specific buyer profiles.</p>
+    contentHtml: `<p><strong>Disclosure:</strong> AINE.WS shares common ownership with Gold Standard Local SEO and Traffik.Monster (<a href="/ownership">Ownership &amp; Ethics</a>), disclosed per <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" target="_blank" rel="noopener noreferrer">FTC 16 CFR Part 255</a>. All five agencies below are listed alphabetically using publicly published claims verified on December 6, 2026.</p>
 <p>SACRAMENTO, CA. Roofing contractors comparing local search agencies in the Greater Sacramento metro face a confusing gap on price. Two phone calls in the same zip code can bring back quotes of $297 a month on one end and $8,000 a month on the other.</p>
 <p>To document what drives that spread, AINE.WS reviewed the live websites of five agencies actively serving Sacramento, Folsom, Roseville, Citrus Heights, and surrounding foothill roofers: Gold Standard Local SEO, Huddle Web Works, Kova Team, Sierra Exclusive, and Strive Marketing.</p>
 <h2>Why Do Roofing SEO Quotes Vary So Widely in Sacramento?</h2>
@@ -953,19 +953,19 @@ export const ARTICLES: NewsArticle[] = [
 <h2>Closer Look at Each Agency's Published Position</h2>
 <h3>Gold Standard Local SEO (Folsom, CA) - Affiliated</h3>
 <p>Operating from 705 Gold Lake Dr Ste 250 in Folsom and serving California statewide, Gold Standard Local SEO publishes flat month-to-month pricing with no annual lock-in. Its entry tier ($297/mo, or $29 Month 1 trial) covers 49-point Google Business Profile cleanup, weekly updates, geo-grid scans, and automated past and future customer 5-star review requests. Its $997/mo tier adds 30+ managed city and trade websites rolled out at 10 websites per month over 90 days; the $1,497/mo tier adds a Single-City Trade Lock* for one primary city while active. Phone: (916) 234-8884. Reference: <a href="https://www.gslocalseo.com/best-roofing-seo-companies-sacramento" target="_blank" rel="noopener noreferrer">Gold Standard Sacramento Comparison Page</a>.</p>
-<p><strong>Trade-off to weigh:</strong> Focused strictly on Google Maps, reviews, AI visibility, and local websites. Roofers seeking video production, branding shoots, or full social media feeds will want a full-service creative shop instead.</p>
+<p><strong>Scope note:</strong> Dedicated strictly to Google Maps 3-Pack calls, automated 5-star review campaigns, AI visibility, and 30+ managed contractor websites on flat month-to-month terms, rather than studio video shoots or daily social media feeds.</p>
 <h3>Huddle Web Works (Citrus Heights, CA)</h3>
 <p>Located in Citrus Heights (huddlewebworks.com, (916) 458-5050), Huddle Web Works frames its flagship service as a Roofing Marketing System linking visibility, past-estimate reactivation, and automated follow-up. On its homepage, the company reports a roughly 90-day client example of $66,452 in booked roofing work (9 jobs sold) plus $22,390 in open estimates, and commits to one roofer per defined market.</p>
-<p><strong>Trade-off to weigh:</strong> Exact monthly retainer tiers are not displayed on the homepage, so contractors must submit a territory check to confirm pricing and local slot availability.</p>
+<p><strong>Scope note:</strong> Exact monthly retainer tiers are not displayed on the homepage, so contractors must submit a territory check to confirm pricing and local slot availability.</p>
 <h3>Kova Team (Sacramento, CA)</h3>
 <p>Sacramento-based Kova Team (kova.team, (916) 436-3286) publishes uncommon pricing clarity for the upper end of the market. Its dedicated roofing page states the firm typically partners with established roofing companies generating $3 million or more in annual revenue. Published pricing starts at $8,000/month for SEO and $10,000/month for Meta ads (including management plus ad spend), with one-time websites starting at $3,000 ($8,000 to $12,000 for roofing growth sites). The firm notes BBB Accreditation and states "No contracts to start" on its inquiry section.</p>
-<p><strong>Trade-off to weigh:</strong> Built specifically for high-revenue shops with dedicated estimators. Smaller crews spending under $5,000/month across marketing will likely fall outside its stated entry budget.</p>
+<p><strong>Scope note:</strong> Built specifically for high-revenue shops with dedicated estimators. Smaller crews spending under $5,000/month across marketing will likely fall outside its stated entry budget.</p>
 <h3>Sierra Exclusive (Sacramento, CA)</h3>
 <p>With over 9 years in business, Sierra Exclusive (sierraexclusive.com, (916) 846-9662) works across Sacramento local service trades and professional practices. Its local SEO page cites 4.9 stars from 20+ client reviews and notes a Rio Linda roofing website reaching Google's first page in under 30 days on a new domain. Published guidance places most single-location Sacramento campaigns between $1,500 and $3,500/month, plus a standalone $500 AI Opportunity Audit.</p>
-<p><strong>Trade-off to weigh:</strong> Serves multiple categories beyond roofing (medical, legal, real estate, and home services), making it well suited for broader local campaigns but less specialized than a pure roofing-only vendor.</p>
+<p><strong>Scope note:</strong> Serves multiple categories beyond roofing (medical, legal, real estate, and home services), making it well suited for broader local campaigns but less specialized than a pure roofing-only vendor.</p>
 <h3>Strive Marketing (Sacramento, CA)</h3>
 <p>Strive Marketing (strivemarketing.com) operates as a multi-discipline Sacramento agency offering SEO, pay-per-click advertising, graphic design, video production, and social media management. Its homepage displays a 5.0 out of 5.0 client rating and lists flexible engagement pricing ranging from $350/month up to several thousand dollars per month depending on campaign goals and pace.</p>
-<p><strong>Trade-off to weigh:</strong> Strong fit for companies bundling creative media with search, though roofing contractors looking strictly for trade exclusivity should verify competitor policies before signing.</p>
+<p><strong>Scope note:</strong> Bundles creative media with search; roofing contractors looking strictly for trade exclusivity should verify competitor policies before signing.</p>
 <h2>4 Practical Checks Before Hiring a Roofing Search Agency</h2>
 <ol>
 <li><strong>Primary GBP ownership:</strong> Per <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google Business Profile guidelines</a>, keep your business email set as Primary Owner so an agency exit never locks out your reviews.</li>
@@ -982,7 +982,7 @@ export const ARTICLES: NewsArticle[] = [
 <p>No. Google Maps rankings depend on the roofing company's own verified business location, categories, reviews, and local website relevance rather than where its marketing agency rents an office. Neighboring metro firms in Folsom and Citrus Heights regularly serve Sacramento roofers.</p>
 <h3>How can an agency listed here submit a factual update?</h3>
 <p>Representatives of any agency cited in this report can submit verified pricing, phone, or scope updates via our <a href="/corrections-policy">Corrections Policy</a> page or <a href="/contact">Contact Desk</a>.</p>
-<p><em>*Note on Gold Standard Local SEO city lockouts: Single-City Trade Lock applies strictly to one primary locked city while active. Ownership reminder: AINE.WS shares common ownership with Gold Standard Local SEO (<a href="/ownership">full disclosure</a>).</em></p>`,
+<p><em>*Note on Gold Standard Local SEO city lockouts: Single-City Trade Lock applies strictly to one primary locked city while active.</em></p>`,
     sources: [
       { name: "FTC Endorsement Guides (16 CFR Part 255)", url: "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking", context: "Disclosure standard for affiliated publisher comparisons." },
       { name: "California Contractors State License Board (CSLB)", url: "https://www.cslb.ca.gov/", context: "California C-39 roofing contractor licensing and advertising verification." },
