@@ -1,8 +1,10 @@
 {
-  "last_run_utc": "2026-12-08T13:56:29.847151+00:00",
+  "last_run_utc": "2026-12-08T18:01:51.875567+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "Google AI News: Failed to generate story content for 'Create and edit images in Search with Nano Banana 3, our best image model yet.' after multiple attempts."
+  ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
