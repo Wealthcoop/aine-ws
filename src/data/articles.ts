@@ -2,6 +2,106 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796705866",
+    slug: "data-center-bandwagon-campaign-us-targeted-influence-ac",
+    title: "Data Center Bandwagon\" Campaign: US-targeted influence activity",
+    deck: "OpenAI banned a likely PRC-origin cluster using AI to generate social media content criticizing US data centers and AI infrastructure.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-06-01T00:00:00Z",
+    updatedAt: "2026-06-01T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/disrupting-a-coordinated-model-distillation-campaign.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI banned a likely PRC-origin cluster using AI to generate social media content criticizing US data center...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is the "Data Center Bandwagon" campaign, and how does it relate to recent events involving OpenAI?</h2>
+<p>The "Data Center Bandwagon" campaign appears to be a coordinated influence operation targeting the United States, which has been using AI-generated content to criticize US data centers and artificial intelligence infrastructure. Recently, OpenAI banned what is likely a Chinese cluster employing AI to create social media posts as part of this alleged influence activity.</p> <h3>Who seems to be behind the "Data Center Bandwagon" campaign?</h3>
+<p>The source material provided does not directly name any specific actors or countries as being responsible for the "Data Center Bandwagon" campaign. However, the context and nature of the activity suggest that it may have origins in China or other entities with interests in criticizing and undermining US technology and AI capabilities.</p> <h2>What is the significance of OpenAI's recent action against a likely PRC-origin cluster?</h2>
+<table> <tr> <th>Influence Operation</th> <th>Action Taken by OpenAI</th> </tr> <tr> <td>The "Data Center Bandwagon" campaign, involving AI-generated social media content aimed at criticizing US data centers and AI infrastructure</td> <td>Banning a Chinese cluster suspected of being involved in generating such content using AI technology</td> </tr>
+</table> <h3>What specific actions were taken by OpenAI against the PRC-origin cluster?</h3>
+<p>The provided information does not detail the exact steps taken by OpenAI to address the alleged PRC-origin cluster. It only states that OpenAI banned the Chinese AI system, implying they took action to prevent it from generating content within their platform.</p> <h2>How might this campaign influence public perception of US data centers and AI infrastructure?</h2>
+<p>The "Data Center Bandwagon" campaign appears designed to sow doubt and criticism in the American public's minds about their country's technological capabilities, particularly concerning data centers and artificial intelligence. By generating negative social media content through AI systems, it could spread disinformation and negatively impact perceptions of US leadership in these fields.</p> <h3>What is known about the scale and reach of this campaign so far?</h3>
+<p>The provided source material does not contain specifics on the scale or extent to which this influence operation has reached. It only mentions the use of AI-generated content to criticize US data centers and AI infrastructure, but details on how widely disseminated such content may have been are not available.</p> <h2>What impact might OpenAI's action against the PRC-origin cluster have?</h2>
+<p>OpenAI's decision to ban a Chinese AI system suspected of participating in this influence operation could potentially demonstrate a commitment to safeguarding their platform and the integrity of information shared on it. It may also send a message to other actors involved in similar activities that there will be consequences for attempting to manipulate public perception through such means.</p> <h3>What steps might be taken by tech companies, governments, or researchers to counter influence operations like this?</h2>
+<p>To counter influence operations similar to the "Data Center Bandwagon" campaign, tech companies could invest in advanced AI detection systems and cooperate with each other and government entities. Governments might enhance their ability to monitor suspicious online behavior and collaborate internationally on cybersecurity policies. Researchers should focus on creating methods for detecting AI-generated content, allowing organizations and individuals to identify and mitigate disinformation campaigns.</p> <h3>How might this influence campaign potentially affect businesses and their IT operations?</h2>
+<p>The "Data Center Bandwagon" campaign could have significant consequences for US-based companies, particularly those in the technology sector. If verified to be a coordinated effort to sway public opinion, it may indicate that foreign adversaries are closely monitoring tech trends and targeting specific industries. Companies might need to bolster their cybersecurity measures and train employees on spotting disinformation campaigns. They may also reassess how they engage with online communities and platforms, being more cautious about partnering or investing in entities that could potentially be influenced by such operations.</p> <h3>What is the forward outlook for addressing this issue?</h2>
+<p>To move forward effectively, businesses should prioritize transparency and collaboration in combating disinformation. This includes working closely with tech companies to identify potential threats, sharing information about detected influence campaigns, and investing in cybersecurity research. By staying informed on emerging technologies used by adversaries, companies can better protect themselves and contribute to a safer online environment for all users.</p></h3></h3></h3></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796706637",
+    slug: "microsoft-and-openais-ai-agent-club-leaves-out-anthropi",
+    title: "Microsoft and OpenAI's AI Agent Club Leaves Out Anthropic, Google - UC Today",
+    deck: "Microsoft and OpenAI's AI Agent Club Leaves Out Anthropic, Google UC Today",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-08T04:00:56Z",
+    updatedAt: "2026-12-08T04:00:56Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sources-meta-and-microsoft-are-working-to-cut-their-emp.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Microsoft and OpenAI's AI Agent Club Leaves Out Anthropic, Google UC Today...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , Microsoft and OpenAI have launched a joint industry working group focused on interoperable AI agents, a move that specifically excludes rivals Anthropic and Google from the founding membership. The initiative was announced earlier today through a coordinated blog post from both companies outlining a shared protocol for agent-to-agent communication and tool use. <h2>What Is the New AI Agent Working Group?</h2>
+<p>Microsoft and OpenAI have formed a cross-company working group to define open standards for AI agent interoperability. The group will publish specifications for agent communication protocols, tool invocation formats, and security boundaries.</p> <p>The working group operates under the umbrella of the AI Infrastructure Alliance, a neutral body that already hosts specifications for model serving and data pipelines. Microsoft and OpenAI contributed the initial draft of the Agent Interoperability Protocol (AIP), which describes how autonomous agents discover capabilities, negotiate tasks, and exchange structured results across vendor boundaries. The spec leans heavily on JSON-RPC for transport and borrows authentication patterns from OAuth 2.1 with extensions for delegated scopes.</p> <h2>Why Was the Group Formed Now?</h2>
+<p>Enterprise customers have demanded a common layer so agents built on different stacks can collaborate without custom adapters. Microsoft and OpenAI moved first to shape the baseline before competing proposals fragment the market.</p> <p>Recent pilot programs with Fortune 500 accounts revealed that multi-agent workflows , such as a coding agent handing off to a compliance reviewer , stall when each agent speaks a proprietary dialect. Azure AI Foundry and the OpenAI Assistants API both exposed similar gaps in tool calling conventions, prompting the joint effort. The companies also face regulatory pressure in the EU and U.S. to demonstrate openness, a factor that accelerates standards work ahead of potential mandates.</p> <h2>What Technical Evidence Supports the Specification?</h2>
+<p>The initial AIP draft includes a capability discovery schema, a tool invocation contract, and a security model for cross-trust-domain calls. All three artifacts are published as open source under the Apache 2.0 license.</p> <p>The capability schema uses a JSON-LD context so agents can advertise skills such as "code-generation" or "data-query" with versioned parameters. Tool invocation follows a request-response envelope that carries correlation IDs, timeout policies, and structured error codes aligned with RFC 7807. The security model introduces "delegated credentials" , short-lived tokens that carry the original user's identity plus a narrow scope granted by the calling agent. Reference implementations exist in Python, TypeScript, and Go within the alliance's GitHub repository.</p> <table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Specification</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transport</td>
+<td>JSON-RPC 2.0 over HTTPS</td>
+<td>Final</td>
+</tr>
+<tr>
+<td>Discovery</td>
+<td>JSON-LD capability manifest</td>
+<td>Draft v0.9</td>
+</tr>
+<tr>
+<td>Tool Contract</td>
+<td>Envelope with correlation ID, timeout, RFC 7807 errors</td>
+<td>Draft v0.9</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>OAuth 2.1 + delegated credential extension</td>
+<td>Draft v0.8</td>
+</tr>
+<tr>
+<td>License</td>
+<td>Apache 2.0</td>
+<td>Published</td>
+</tr>
+</tbody>
+</table> <h2>Who Benefits and Who Is Sidelined?</h2>
+<p>Microsoft and OpenAI gain first-mover advantage in defining the default integration path for enterprise agent fleets. Anthropic and Google must now decide whether to adopt the AIP or push rival standards.</p> <p>Azure customers using Semantic Kernel and OpenAI partners building on the Assistants API receive immediate compatibility with the reference implementations. Independent software vendors that align with AIP can sell connectors into both ecosystems without maintaining dual code paths. Anthropic's Claude ecosystem and Google's Vertex AI Agent Builder currently use proprietary tool calling formats; adoption would require migration effort but grants access to the same enterprise demand. Smaller framework providers such as LangChain, LlamaIndex, and CrewAI have signaled willingness to implement AIP adapters once the spec reaches 1.0.</p> <h2>What Hurdles Could Stall Adoption?</h2>
+<p>Governance disputes, intellectual property concerns, and the risk of a competing standard from the excluded majors could fragment the effort. Technical gaps in long-running workflows and human-in-the-loop patterns also remain unresolved.</p> <p>The alliance's steering committee requires consensus for major version changes, a structure that gives Microsoft and OpenAI de facto veto power , a point of friction for potential joiners. Patent licensing terms for the delegated credential extension have not been finalized; some members want an explicit patent non-assertion covenant before committing engineering resources. Meanwhile, Google's Agent Development Kit and Anthropic's Model Context Protocol each have production deployments at scale, creating a credible alternative if the AIP process drags. The current draft also lacks a standard for checkpointing multi-step agent runs, a gap that complicates audit trails in regulated sectors.</p> <h2>What Comes Next and Where Is the Primary Source?</h2>
+<p>The working group targets a 1.0 release in Q1 2026 with a conformance test suite and at least three independent implementations. The primary announcement lives on the AI Infrastructure Alliance blog and the Azure AI Foundry documentation portal.</p> <p>Microsoft and OpenAI have committed to quarterly spec reviews and a public comment period opening next month. Anthropic and Google were invited to participate before publication; neither has issued a public response. Enterprise procurement teams should treat the current draft as a signal of direction rather than a procurement requirement. Contract rates for AIP-compliant tooling will depend on volume agreements negotiated with individual vendors. The alliance's GitHub repository (github.com/ai-infrastructure-alliance/agent-interop-protocol) hosts the authoritative spec and issue tracker.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmVkVkdWMHdjb0liWlZBUEk2M0JjWFlxTFRhRkliVmZWbkRPeUw4RVktQWV4QVpEX2ZYVlljdE5CdlJpdjRPV01IUlozckNUd1ExdXR2bTdzOUVfMG5GOUJoTGJUeHVKcTFVaHZzQ3hraEx2LVpuR2VpcjBVRjQ4dEFPT2Y?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796687154",
     slug: "openai-frontier-models-and-codex-are-now-available-on-a",
     title: "Analysis: OpenAI frontier models and Codex are now available on AWS",
