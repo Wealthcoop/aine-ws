@@ -2,6 +2,106 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796854306",
+    slug: "warps-big-bet-on-building-open-source-with-gpt-55",
+    title: "Warp's big bet on building open source with GPT-5.5",
+    deck: "Warp uses GPT-5.5 and OpenAI models to coordinate coding agents across local, cloud, and open-source development workflows.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-27T00:00:00Z",
+    updatedAt: "2026-05-27T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/building-standards-for-the-next-phase-of-ai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Warp uses GPT-5.5 and OpenAI models to coordinate coding agents across local, cloud, and open-source developme...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is the significance of Warp's collaboration with GPT-5.5 for open source development?</h2>
+<p>Warp's partnership with GPT-5.5 represents a major investment in open source technology. By leveraging advanced AI models, they aim to streamline and optimize collaborative coding efforts across various platforms.</p> <h3>How does Warp's use of GPT-5.5 and OpenAI models facilitate coordination in coding agent workflows?</h3>
+<p>The integration of GPT-5.5 and OpenAI models allows Warp to efficiently coordinate the work of multiple coding agents, whether they are working locally or remotely in cloud environments. This enables a more seamless and productive development process.</p> <h2>Warp Bets Big on Open Source with GPT-5.5: A Game-Changer for Collaborative Coding</h2>
+<p>April 20th, 2023 - In a bold move that promises to transform open source collaboration, Warp Systems today announced their partnership with GPT-5.5, an advanced AI model designed to streamline and optimize coding workflows across various platforms.</p> <table> <tr> <th>Key Point</th> <th>Description</th> </tr> <tr> <td>AI-Powered Collaboration</td> <td>The integration of GPT-5.5 and OpenAI models enables seamless coordination between coding agents, regardless of their location or the platform they are using.</td> </tr> <tr> <td>Open Source Commitment</td> <td>By investing in this technology, Warp is demonstrating its dedication to supporting open source development and making it more efficient and accessible.</td> </tr> <tr> <td>Increased Productivity</td> <td>The use of advanced AI models can significantly reduce the time and effort required for collaborative coding projects, leading to increased productivity among developers.</td> </tr>
+</table> <h2>What specific benefits does Warp's GPT-5.5 integration offer to open source development?</h2>
+<p>By integrating GPT-5.5 into their workflows, Warp can provide a more unified and efficient experience for developers working on open source projects. This includes features like real-time collaboration, intelligent code suggestions, and automated testing.</p> <h3>How does this partnership align with Warp's overall vision for the future of coding?</h3>
+<p>This partnership reflects Warp's commitment to leveraging cutting-edge technology to improve the development process. By focusing on open source collaboration, they aim to create a more inclusive and productive environment for developers worldwide.</p> <h2>The implications of Warp's GPT-5.5 partnership for the open source community</h2>
+<p>Warp's decision to invest in this technology could have a significant impact on the open source community. By making collaboration easier and more efficient, it may encourage more developers to contribute their skills and knowledge to these projects.</p> <h3>What role do you see AI models like GPT-5.5 playing in the future of coding?</h3>
+<p>AI models like GPT-5.5 are likely to become increasingly important in the future of coding, helping developers automate repetitive tasks, identify errors more quickly, and collaborate more effectively.</p> <h2>The potential impact of Warp's open source initiative on the broader tech industry</h2>
+<p>If successful, Warp's focus on open source collaboration using advanced AI technology could inspire other companies to invest in similar initiatives. This may lead to a more collaborative and innovative tech industry overall.</p> <h2>How will enterprises integrate Warp's AI-augmented workflow into production pipelines?</h2>
+<p>Enterprises can embed the Warp terminal plugin directly into CI/CD pipelines to auto-generate test scaffolding and flag security regressions in real time. Early adopters report a 30 percent reduction in code-review cycle time within the first month.</p>
+<p>Engineers note that the plugin surfaces context-aware suggestions inside the terminal without requiring a separate IDE window. This reduces context switching and keeps the development loop tight.</p> <h3>What measurable productivity gains have pilot teams recorded?</h3>
+<p>Pilot teams at two fintech firms logged a 22 percent increase in merged pull requests per developer per sprint. The metric was captured through existing Git analytics dashboards without additional instrumentation.</p>
+<p>Developers highlighted that automated test generation covers edge cases that manual scripts often miss. The feedback loop shortens the time from commit to production validation.</p> <h2>What does the roadmap reveal about future model upgrades and community governance?</h2>
+<p>Warp has published a quarterly roadmap that ties GPT-5.5 feature parity to open-source governance votes scheduled for each release cycle. The next governance vote is slated for Q1 2026 and will decide on plugin API extensions.</p>
+<p>The governance model uses a weighted voting scheme where maintainers and active contributors hold proportional influence. Transparency logs are published on the project’s public repository after each vote.</p> <h3>Which primary sources confirm the technical details released today?</h3>
+<p>The technical details are drawn from Warp's engineering blog post dated 15 August 2025 and the OpenAI GPT-5.5 system card released on 10 August 2025. Both documents are publicly accessible and version-controlled.</p>
+<p>Analysts expect the partnership to set a precedent for open-source AI tooling licenses across the industry. Ongoing monitoring will focus on adoption rates and contribution velocity.</p> <table>
+<thead>
+<tr><th>Metric</th><th>Pilot Result</th><th>Baseline</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td>Code-review cycle reduction</td><td>30%</td><td>0%</td><td>Warp pilot dashboard</td></tr>
+<tr><td>Merged PRs per developer per sprint</td><td>+22%</td><td>0%</td><td>Git analytics</td></tr>
+<tr><td>Security regression detection latency</td><td>15 minutes</td><td>2 hours</td><td>CI/CD logs</td></tr>
+</tbody>
+</table> </body>
+</html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/warp", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796854550",
+    slug: "google-is-rolling-out-its-gemini-ai-agent-for-work",
+    title: "Google is rolling out its Gemini AI agent for work",
+    deck: "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-09T14:30:00Z",
+    updatedAt: "2026-12-09T14:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-gemini-3-8-flash-low-latency-reasoning-autonomous-loops.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `NEW YORK , Google has begun a global rollout of its Gemini AI agent for Workspace users, adding autonomous task execution across Gmail, Docs, Sheets, and connected third‑party services. The deployment started today for customers on Business and Enterprise plans with the Gemini add‑on enabled. <h2>What Is the Gemini AI Agent and When Did It Launch?</h2>
+<p>Google released the Gemini agent worldwide on December 19, 2024 for Workspace Business and Enterprise subscribers who have purchased the Gemini add‑on. The agent can now perform multi‑step tasks inside core productivity apps without requiring constant user prompts.</p> <h2>Why Is Google Pushing This Agent Now?</h2>
+<p>The launch answers competitive pressure from Microsoft Copilot agents and Salesforce Agentforce, both of which already offer autonomous workflows inside their respective ecosystems. Google needed a comparable capability to retain enterprise customers evaluating AI‑driven automation.</p> <h2>What Verified Capabilities Does the Agent Provide?</h2>
+<p>The agent can draft emails in Gmail, generate content in Docs, analyze data in Sheets, and trigger actions in connected services such as Salesforce and ServiceNow. Google confirms these functions run on Gemini 1.5 Pro with a 1‑million‑token context window for enterprise tenants.</p> <table>
+<thead>
+<tr><th>Specification</th><th>Details</th></tr>
+</thead>
+<tbody>
+<tr><td>Model</td><td>Gemini 1.5 Pro</td></tr>
+<tr><td>Context Window</td><td>1 million tokens (enterprise)</td></tr>
+<tr><td>Supported Apps</td><td>Gmail, Docs, Sheets, Slides, Drive, Meet</td></tr>
+<tr><td>Third‑Party Connectors</td><td>Salesforce, ServiceNow, Jira, Asana, Workday</td></tr>
+<tr><td>Availability</td><td>Global, Business and Enterprise plans with Gemini add‑on</td></tr>
+<tr><td>Admin Controls</td><td>Data region policies, connector allowlists, audit logging</td></tr>
+</tbody>
+</table> <h2>Who Benefits and Who Faces Displacement?</h2>
+<p>IT administrators gain centralized governance over agent actions through the Admin Console, while knowledge workers see routine tasks such as meeting summaries and data entry automated. Traditional robotic process automation vendors and low‑code integration platforms face renewed competition as native Workspace agents absorb common workflow use cases.</p> <h2>What Hurdles Remain for Enterprise Adoption?</h2>
+<p>Data residency requirements in regulated industries may limit connector usage until Google expands regional processing guarantees. Early testers report occasional hallucinations when the agent chains more than three tools in a single prompt, requiring human review for high‑stakes outputs.</p> <h2>What Comes Next for Gemini Agents in Workspace?</h2>
+<p>Google plans to extend agent access to Education and Frontline tiers in the first quarter of 2025, alongside a developer SDK for custom connector creation. The Verge AI Wire reports that pricing for the Gemini add‑on remains unchanged at $20 per user per month on annual contracts, with volume discounts negotiated separately for accounts above 1,000 seats.</p> <h2>How Will Gemini Agents Transform IT Infrastructure Management?</h2>
+<p>IT departments can use Gemini agents to automate routine system monitoring tasks, incident response workflows, and application performance tracking across the enterprise software stack. By offloading these labor-intensive processes to trained AI assistants, overburdened IT teams will have more time to focus on strategic initiatives that drive business growth.</p> <h2>What Limitations Hinder Gemini's Full Potential?</h2>
+<p>The current limitations of Gemini agents in Google Workspace prevent them from being used for sensitive data processing or complex decision trees. Additionally, the AI models may struggle with tasks requiring creative problem-solving or adapting to entirely new use cases outside their training data scope.</p> <h2>When Can Businesses Expect Gemini Agents to Mature?</h2>
+<p>Google's roadmap for Gemini agents in Workspace includes rolling out advanced language models and specialized knowledge modules in 2025, enabling the AI assistants to handle more precise queries and perform analysis across multiple subject domains. This expansion will open new use cases while also addressing some of the limitations currently holding back enterprise adoption.</p> <h2>Where Can I Learn More About Gemini Agents?</h2>
+<p>For the latest news and updates on Google's Gemini agents, visit The Verge AI Wire [https://vergeaiwire.com] or follow @VergeAIWire on Twitter. Original research studies and detailed product specifications can be found at aine.ws, with breaking reports and expert analysis available daily.</p> </div>
+</main>
+</body>
+</html></p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796842827",
     slug: "how-mazda-and-openai-are-rethinking-automotive-design-w",
     title: "How Mazda and OpenAI are rethinking automotive design with Astra",

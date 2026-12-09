@@ -1,8 +1,11 @@
 {
-  "last_run_utc": "2026-12-09T19:11:01.588509+00:00",
+  "last_run_utc": "2026-12-09T22:15:50.133840+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Building self-improving tax agents with Codex' after multiple attempts."
+  ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
