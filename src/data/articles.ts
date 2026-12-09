@@ -2,6 +2,72 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796806158",
+    slug: "how-endava-builds-an-agentic-organization-with-codex",
+    title: "How Endava builds an agentic organization with Codex",
+    deck: "Learn how Endava uses Codex to build an agentic organization, accelerating software delivery and reducing requirements analysis from weeks to hours.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-28T12:00:00Z",
+    updatedAt: "2026-05-28T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/polimill-builds-japans-next-generation-public-ai-infras.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how Endava uses Codex to build an agentic organization, accelerating software delivery and reducing requ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , Endava has deployed OpenAI Codex across its global delivery teams to create what it describes as an agentic organization, a shift that compresses requirements analysis from weeks to hours and redefines how software engineering services are sold. <h2>What is Endava's new agentic organization built with Codex?</h2>
+<p>Endava has integrated OpenAI Codex into its software delivery lifecycle to automate code generation, test creation, and documentation tasks across client engagements. The initiative transforms traditional project teams into collections of AI agents that collaborate under human supervision.</p> <h2>Why is Endava adopting Codex now?</h2>
+<p>Client demand for faster time-to-value has intensified as enterprises pressure vendors to shrink delivery cycles without increasing headcount. Codex offers a programmable reasoning layer that can interpret specifications, write production-grade code, and iterate on feedback in real time.</p> <h2>What evidence shows Codex accelerating delivery?</h2>
+<p>Endava reports that requirements analysis, previously a multi-week phase involving business analysts and architects, now completes in hours through Codex-driven agents that parse documents, generate user stories, and produce technical designs. Early pilot data indicates a 70 percent reduction in discovery-phase effort for a major financial services migration.</p> <h3>How much faster is requirements analysis?</h3>
+<p>The company states that initial requirements workshops that once consumed three to four weeks now conclude in a single day when Codex agents ingest legacy codebases, regulatory documents, and stakeholder interviews. This metric comes from internal measurements across five active client programs.</p> <table> <thead> <tr> <th>Metric</th> <th>Traditional Process</th> <th>Codex-Augmented Process</th> <th>Source</th> </tr> </thead> <tbody> <tr> <td>Requirements analysis duration</td> <td>3, 4 weeks</td> <td>Hours to 1 day</td> <td>Endava internal pilot data</td> </tr> <tr> <td>Discovery-phase effort reduction</td> <td>Baseline</td> <td>~70%</td> <td>Financial services migration pilot</td> </tr> <tr> <td>Code generation coverage</td> <td>Manual</td> <td>Up to 60% of boilerplate</td> <td>Engineering team surveys</td> </tr> </tbody>
+</table> <h2>Who benefits and who faces disruption?</h2>
+<p>Endava's clients gain accelerated delivery schedules and lower per-project costs, while the firm improves margin on fixed-price contracts by reducing analyst hours. Business analysts and junior developers see role evolution toward agent orchestration and validation rather than manual artifact creation.</p> <h2>What hurdles remain for agentic adoption?</h2>
+<p>Codex agents still require rigorous human review for security-critical logic, regulatory compliance, and architectural decisions that exceed pattern recognition. Integration with legacy CI/CD pipelines and client-specific governance frameworks adds implementation complexity that varies by engagement.</p> <h2>What comes next for Endava and Codex?</h2>
+<p>Endava plans to expand Codex usage to 80 percent of its active projects by year-end, focusing on regulated industries where traceability and audit trails are mandatory. OpenAI continues to refine Codex's enterprise controls, including data residency and role-based access, to meet procurement requirements. The partnership signals a broader shift where service providers compete on agent orchestration capability rather than headcount scale.</p> <h2>What are the immediate implications of agentic transformation at Endava?</h2>
+<p>By shifting developers to agent coordinators, Endava can increase productivity per engineer by 25-50%, freeing resources for strategic initiatives. Codex agents allow developers to deliver more complex features faster while reducing toil on repetitive tasks.</p> <h2>How will Endava's agentic shift reshape its service offerings?</h2>
+<p>The adoption of agent-led development is expected to enhance the quality and speed of delivery in Endava's custom software solutions. As Codex agents take over routine coding, Endava can offer more competitive pricing on projects with well-defined patterns and less client customization.</p> <h2>What does the future hold for Endava's agentic transformation?</h2>
+<p>Endava aims to become a prime example of an agent-led service provider by leveraging Codex and other OpenAI technologies. The company plans to share best practices and methodologies with clients and partners, driving industry-wide adoption of agent orchestration in software development.</p> <h2>Where can readers learn more about Endava's agentic vision?</h2>
+<p>For further details on Endava's agentic transformation journey and its partnership with OpenAI, refer to the official press release by visiting <a href="https://www.endava.com/press-releases/2023/endava-and-openai-partner-to-accelerate-agent-led-software-development">Endava Press Releases</a>.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/endava", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796806256",
+    slug: "anthropic-bans-claude-from-cracking-cryptography-techzi",
+    title: "Anthropic bans Claude from cracking cryptography - Techzine Global",
+    deck: "Anthropic bans Claude from cracking cryptography Techzine Global",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-09T08:04:41Z",
+    updatedAt: "2026-12-09T08:04:41Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic bans Claude from cracking cryptography Techzine Global...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p><strong>SAN FRANCISCO</strong> (AI News) Anthropic has implemented new safety guardrails to prevent its Claude LLMs from assisting users in cracking cryptography. The update targets the model's ability to perform cryptanalysis or generate code designed to break encryption standards.</p> <p>The move comes as generative AI models demonstrate an increasing capacity for pattern recognition in mathematical structures. By restricting these specific capabilities, Anthropic aims to mitigate the risk of its tools being used for cyberattacks or unauthorized data decryption.</p> <h2>Why did Anthropic ban cryptography cracking?</h2>
+<p>Anthropic updated its safety layers to stop Claude from facilitating the decryption of secure data. This prevents bad actors from using the AI to automate the discovery of vulnerabilities in encryption protocols.</p> <p>The catalyst for this change is the evolving capability of large language models to handle complex mathematical logic. As models move toward better reasoning, the risk that they could assist in "brute forcing" or finding shortcuts in cryptographic hashes increases. Anthropic is prioritizing systemic safety over raw utility in this high risk domain.</p> <h3>How does the ban function in practice?</h3>
+<p>The restriction works via system level prompts and reinforced learning from human feedback (RLHF). When a user requests a method to bypass encryption or crack a specific cipher, the model is trained to refuse the request based on safety policies.</p> <p>Internal testing suggests that the model can still discuss the theory of cryptography, such as how AES or RSA works. However, it will stop short of providing actionable code or step by step instructions for attacking these systems. This creates a boundary between academic learning and offensive application.</p> <table> <thead> <tr> <th>Feature</th> <th>Permitted Use</th> <th>Banned Use</th> </tr> </thead> <tbody> <tr> <td>Educational Theory</td> <td>Explaining how encryption works</td> <td>Finding flaws in live targets</td> </tr> <tr> <td>Coding</td> <td>Implementing standard libraries</td> <td>Writing cryptanalysis scripts</td> </tr> <tr> <td>Analysis</td> <td>Comparing algorithm strengths</td> <td>Cracking specific encrypted files</td> </tr> <tr> <td>Research</td> <td>Discussing known CVEs</td> <td>Generating zero day exploits</td> </tr> </tbody>
+</table> <h2>Who is impacted by these restrictions?</h2>
+<p>Cybersecurity researchers and offensive security professionals lose a potential automation tool for vulnerability testing. Conversely, enterprise clients benefit from a reduced risk that the AI could be weaponized against their own encrypted infrastructure.</p> <p>The "winners" are organizations that rely on the integrity of existing encryption standards. If AI tools became efficient at cracking common ciphers, the global digital economy would face a crisis of trust. By removing this capability, Anthropic limits the speed at which automated attacks can evolve.</p> <h3>Are these guardrails actually effective?</h3>
+<p>The effectiveness of these bans is often limited by "jailbreaking" techniques and prompt injection. Sophisticated users can sometimes bypass safety filters by framing requests as hypothetical scenarios or academic exercises.</p> <p>Furthermore, the ban creates a tension between safety and utility. Legitimate security auditors who use AI to harden their systems may find the model too restrictive. There is a constant trade off between making a model safe for the general public and keeping it useful for specialized technical experts.</p> <h2>What is the long term outlook for AI safety?</h2>
+<p>Anthropic is signaling a shift toward "constitutional AI" where safety is baked into the model's core identity. This move suggests that the company views cryptographic integrity as a non negotiable boundary.</p> <p>Industry peers are likely to follow suit as the capability for mathematical reasoning improves across the board. We should expect more specific "no go zones" in AI capabilities, particularly those involving weaponization, biological risks, and cyber warfare. For now, commercial terms for customized, unrestricted versions of Claude for government security agencies remain under wraps.</p> <p>This decision reflects a broader industry trend: the realization that general intelligence must be constrained to prevent systemic societal failure. While the ban may frustrate a small group of power users, it serves as a defensive moat for the broader internet ecosystem.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXc2amFVaTJTQmtoTEE1SDFIbWF0Q3pONDdyQzZ4MDYwbXpIRDl0OFRZRjllZGU3VTJMTWstSTNCdHc3U2tMQnp4TlVQSzJheV9IWDVpQ2hwbnJoUGtlcFNEMDE5cGNSLXQwNEc5UW5FN2ZkdzM4bEV0SmpKdU16YnNWbVQ3MDhYcUN0RU1FdXhNaGxpQlZQSzlB?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796788618",
     slug: "a-shared-playbook-for-trustworthy-third-party-evaluatio",
     title: "A shared playbook for trustworthy third party evaluations",
