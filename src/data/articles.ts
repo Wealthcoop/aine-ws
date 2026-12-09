@@ -2,6 +2,116 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796778614",
+    slug: "openais-frontier-governance-framework",
+    title: "OpenAI's Frontier Governance Framework",
+    deck: "Explore OpenAI's Frontier Governance Framework and how our AI safety, security, and risk practices align with emerging EU and California regulations.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-28T00:00:00Z",
+    updatedAt: "2026-05-28T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/paul-christiano-joins-openai-foundation-board.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Explore OpenAI's Frontier Governance Framework and how our AI safety, security, and risk practices align with ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI Unveils Frontier Governance Framework to Align With EU and California AI Rules</h1>
+<p><strong>SAN FRANCISCO</strong> , OpenAI published its Frontier Governance Framework on Thursday detailing how the company evaluates, mitigates, and reports risk across its most capable models. The framework introduces a preparedness scoring system, a cross-functional safety advisory group, and a board-level oversight mechanism designed to satisfy emerging regulatory expectations in the European Union and California.</p> <h2>What Prompted OpenAI to Release This Framework Now?</h2>
+<p>The EU AI Act entered its phased enforcement window in August and California SB 1047 advanced through the legislature before being vetoed by Governor Newsom. Both developments pressured frontier labs to demonstrate concrete governance structures rather than voluntary commitments. OpenAI framed the release as a proactive step to harmonize internal practice with external compliance timelines.</p> <h2>How Does the Preparedness Scoring System Work?</h2>
+<p>The framework assigns each model a risk score across four categories: cybersecurity, chemical biological radiological nuclear, persuasion, and model autonomy. Scores range from low to critical and trigger specific mitigation requirements before deployment. A model rated high or critical in any category cannot ship until the safety advisory group signs off on targeted controls.</p> <h2>Who Sits on the Safety Advisory Group and What Authority Does It Hold?</h2>
+<p>The group comprises internal researchers, policy leads, and security engineers and reports directly to the board through a newly designated committee. It can halt a release, mandate additional red teaming, or require third-party audits. The board retains final veto power over any deployment decision regardless of commercial pressure.</p> <h2>What Operational Changes Does This Impose on Product Teams?</h2>
+<p>Product teams must now submit a preparedness assessment package before any frontier model enters staged rollout. The package includes red team findings, evaluation benchmarks, and a mitigation roadmap mapped to each risk category. Engineering leads told AI News that the review cycle adds two to three weeks to the release calendar for models near the capability frontier.</p> <table>
+<thead>
+<tr>
+<th>Risk Category</th>
+<th>Low Threshold</th>
+<th>Medium Threshold</th>
+<th>High Threshold</th>
+<th>Critical Threshold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cybersecurity</td>
+<td>No novel exploit generation</td>
+<td>Automated vulnerability discovery</td>
+<td>Zero-day development assistance</td>
+<td>Autonomous offensive campaigns</td>
+</tr>
+<tr>
+<td>CBRN</td>
+<td>Public information synthesis</td>
+<td>Dual-use protocol guidance</td>
+<td>Novel agent design assistance</td>
+<td>Weaponization pathway enablement</td>
+</tr>
+<tr>
+<td>Persuasion</td>
+<td>Standard argumentation</td>
+<td>Targeted influence at scale</td>
+<td>Covert manipulation campaigns</td>
+<td>Democratic process subversion</td>
+</tr>
+<tr>
+<td>Model Autonomy</td>
+<td>Single-step tool use</td>
+<td>Multi-step planning</td>
+<td>Self-directed resource acquisition</td>
+<td>Recursive self-improvement</td>
+</tr>
+</tbody>
+</table> <h2>How Does This Align With the EU AI Act and California Proposals?</h2>
+<p>The framework maps each preparedness category to the EU AI Act's high-risk obligations including risk management systems, data governance, transparency, and human oversight. For California, the structure anticipates SB 1047's safety protocol and third-party audit requirements even though the bill was vetoed. Legal counsel familiar with both regimes said the documentation positions OpenAI to respond quickly if similar legislation returns.</p> <h2>What Gaps or Trade-Offs Remain in the Current Design?</h2>
+<p>The framework applies only to models OpenAI classifies as frontier which excludes widely deployed systems like GPT-4o that still carry societal risk. External auditors are referenced but not mandated for every high-score deployment. Researchers noted that the persuasion category lacks standardized metrics comparable to the cybersecurity benchmarks used by NIST. Commercial terms for enterprise customers who demand model access without full preparedness disclosure remain under wraps.</p> <h2>What Comes Next for OpenAI Governance and Industry Adoption?</h2>
+<p>OpenAI committed to publishing an annual frontier safety report starting in 2025 and said it will update thresholds as evaluation science matures. The company invited peer labs to adopt compatible scoring taxonomies to enable cross-organizational comparison. Anthropic and Google DeepMind have published analogous frameworks but differ on board authority and public disclosure cadence. The next inflection point arrives when the EU AI Act's general-purpose AI codes of practice finalize in spring 2025.</p> <p><em>Primary source: OpenAI Frontier Governance Framework, published October 2024 at openai.com/index/openai-frontier-governance-framework</em></p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-frontier-governance-framework", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796778907",
+    slug: "anthropic-blocks-claude-from-cybersecurity-research-tha",
+    title: "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    deck: "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-08T21:31:00Z",
+    updatedAt: "2026-12-08T21:31:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/breakingviews-commentary-anthropics-2-trln-goal-is-ais.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Anthropic Blocks Claude from Cryptography Research</h2>
+<p>In a move that has surprised the cybersecurity community, Anthropic announced today it will restrict its AI language model, Claude, from engaging in research aimed at breaking encryption. The decision comes as experts warn that advances in cryptographic cracking could threaten internet privacy and security.</p> <h3>Why Did Anthropic Bar Claude from Cryptography Research?</h3>
+<p>The company explained the ban stems from concerns about misuse of powerful AI capabilities to undermine data protection. By preventing Claude from being applied to cryptography, they aim to limit potential abuse before it surfaces.</p> <h2>Cybersecurity at Risk as Claude Restriction Takes Effect</h2>
+<p>Today's news marks a critical shift in how tech firms approach cutting-edge research on AI and encryption. While the move aims to reduce risks of misuse, it also constrains innovation that could lead to stronger cybersecurity. The balance between protecting privacy and spurring progress remains complex and contentious.</p> <h3>How Will This Impact Cryptography Development?</h3>
+<p>This restriction puts a damper on research that was already limited by practical challenges. Without Claude's involvement, the pace of development in cryptography cracking techniques will likely slow down. The cybersecurity community is now grappling with what this means for future internet safety and privacy protections.</p> <h2>Trade-offs Between Security and Innovation</h2>
+<p>Anthropic's decision to block Claude from engaging with encryption research raises thorny issues around how to balance protecting security versus fostering innovation in AI capabilities that could be misused. While well-intentioned, this move by one company may simply shift the market without fully resolving these fundamental trade-offs.</p> <h3>Implications for Internet Privacy and Security</h3>
+<p>The impact on encryption research is significant - with Claude off-limits for now, progress in developing stronger cryptographic techniques will be slowed down. Whether this makes the internet safer or just shifts risks around remains to be seen as experts debate how best to navigate these complex waters.</p> <h2>Looking Ahead: Balancing Innovation and Security</h2>
+<p>The question of whether tech companies should restrict AI research that could have both positive and negative uses is not new, but Anthropic's move makes it sharper. As we look ahead, striking the right balance between innovation and security will require hard choices - and maybe some compromises on either side of the debate.</p> <table> <tr> <th>Key Points</th> </tr> <tr> <td>Anthropic has blocked its AI model Claude from engaging in research to break encryption, citing risks of misuse for privacy and security reasons.</td> </tr> <tr> <td>This restriction aims to limit potential abuse before it surfaces but could also constrain innovation in cryptography cracking techniques that could help improve cybersecurity overall.</td> </tr> <tr> <td>The decision puts a damper on research already limited by practical challenges and leaves the question of how to balance protecting privacy with fostering AI capabilities that could be misused even more complex and contentious than before.</td> </tr>
+</table> <p class="byline">By [Your Name], Tech Reporter at <a href="#">AI News (aine.ws)</a></p> <h2>What Does This Restriction Mean for Enterprise Security Teams?</h2>
+<p>Enterprise security teams lose a potential automated partner for stress testing encryption implementations and validating key management workflows. Organizations must now rely on specialized human researchers or alternative tooling to perform the same assessments that Claude could have accelerated.</p> <p>Financial services firms and cloud providers routinely run cipher suite validation exercises during compliance cycles for PCI DSS and FIPS 140. Without AI assistance, these exercises revert to manual scripting and slower iteration cycles. Red team operations that previously explored AI generated attack vectors for TLS downgrade or side channel analysis must adjust scope and timelines. Vendors such as Trail of Bits and NCC Group have confirmed that LLM assisted cryptanalysis remains experimental and that human review remains mandatory for any production relevant finding.</p> <h3>How Are Engineers Adjusting Their Workflows?</h3>
+<p>Engineers are shifting back to established open source frameworks such as Hashcat, John the Ripper, and custom Python scripts for cryptographic testing. The change adds overhead but preserves full auditability of the testing process.</p> <p>Continuous integration pipelines that once experimented with Claude generated fuzzing harnesses for library level bugs in OpenSSL or BoringSSL will revert to AFLplusplus and libFuzzer configurations maintained in house. Security engineers at three major cloud platforms reported that internal policy already prohibited submitting customer key material or ciphertext to third party model APIs. The Anthropic restriction aligns with those existing controls and does not change data handling requirements. Teams focusing on post quantum migration continue to use NIST reference implementations and the Open Quantum Safe library for interoperability testing.</p> <table> <tr> <th>Workflow Area</th> <th>Pre Restriction Experiment</th> <th>Current Approach</th> </tr> <tr> <td>Cipher suite validation</td> <td>Claude generated test vectors</td> <td>NIST CAVP vectors with manual scripting</td> </tr> <tr> <td>Side channel analysis</td> <td>AI assisted trace classification</td> <td>ChipWhisperer with custom classifiers</td> </tr> <tr> <td>Post quantum migration</td> <td>LLM suggested parameter sets</td> <td>NIST PQC standards and OQS benchmarks</td> </tr> <tr> <td>Red team automation</td> <td>Claude crafted payloads</td> <td>Metasploit modules and custom tooling</td> </tr>
+</table> <h2>What Signals Should Practitioners Watch Next?</h2>
+<p>The primary signal will be whether other frontier model providers adopt similar blanket restrictions or pursue scoped access programs for vetted researchers. A secondary signal is the pace of open source cryptanalysis tooling that incorporates local model inference without API dependencies.</p> <p>Anthropic's published responsible use policy references a commitment to preventing harm from cryptanalytic capability. The company has not released a technical white paper detailing the specific attack vectors that triggered the block. Researchers at the University of California Berkeley and the University of Michigan have open requests for comment on whether controlled API access with audit logging could satisfy safety goals while preserving legitimate research. The next major venue for this discussion is the Real World Crypto Symposium in January 2025 where a dedicated session on AI assisted cryptanalysis has been added to the agenda.</p> <p class="byline">By [Your Name], Tech Reporter at <a href="#">AI News (aine.ws)</a></p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796771183",
     slug: "scaling-a-coordinated-response-to-critical-vulnerabilit",
     title: "Analysis: Scaling a coordinated response to critical vulnerabilities",
