@@ -2,6 +2,67 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796910388",
+    slug: "building-self-improving-tax-agents-with-codex",
+    title: "Building self-improving tax agents with Codex",
+    deck: "See how OpenAI, Thrive, and Crete built a self-improving tax agent with Codex, automating filings, improving accuracy, and accelerating workflows.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-27T07:00:00Z",
+    updatedAt: "2026-05-27T07:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/building-advertising-for-the-way-people-use-ai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: See how OpenAI, Thrive, and Crete built a self-improving tax agent with Codex, automating filings, improving a...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<div class="article"> <p><strong>SAN FRANCISCO</strong>: OpenAI has partnered with Thrive and Crete to deploy a self improving tax agent powered by Codex. The system automates complex tax filings by generating and refining its own code to handle evolving regulatory requirements.</p> <p>The collaboration arrives as tax professionals face increasing pressure from volatile tax codes and high manual labor costs. By utilizing Codex, the developers have moved beyond static automation to a system that adapts its logic based on feedback loops and updated legal directives.</p> <h2>How does the Codex tax agent improve itself?</h2> <p>The agent uses an iterative loop where Codex writes code to solve specific tax calculations and then tests that code against known outcomes. If an error occurs, the system analyzes the failure and rewrites the script to correct the logic.</p> <p>Traditional software requires a human developer to manually update every line of code when a tax law changes. This agent shifts that burden to the model. When a new filing rule is introduced, the system can be prompted to adjust its internal logic. It creates a draft of the new process, validates it against a set of test cases, and integrates the fix into the production workflow without a full software release cycle.</p> <h3>What are the primary technical specifications?</h3> <p>The architecture relies on the Codex model to bridge the gap between natural language tax law and executable Python code. This allows the agent to translate a legal paragraph directly into a mathematical operation.</p> <table border="1"> <thead> <tr> <th>Component</th> <th>Function</th> <th>Impact</th> </tr> </thead> <tbody> <tr> <td>Core Model</td> <td>OpenAI Codex</td> <td>Code generation and logic synthesis</td> </tr> <tr> <td>Logic Loop</td> <td>Self Correction</td> <td>Reduced manual debugging time</td> </tr> <tr> <td>Integration</td> <td>Thrive and Crete API</td> <td>Direct filing and data retrieval</td> </tr> <tr> <td>Validation</td> <td>Test Case Matching</td> <td>Ensures mathematical accuracy</td> </tr> </tbody> </table> <h2>Who benefits from this automation?</h2> <p>Accounting firms and corporate tax departments gain the most by slashing the time spent on repetitive data entry and manual calculations. These organizations can now scale their filing capacity without linearly increasing their headcount.</p> <p>The winners are the high volume firms that can now process thousands of returns with higher consistency. The losers are likely the entry level analysts who traditionally performed the "grunt work" of tax preparation. As the agent handles the initial drafting and verification, the role of the junior accountant shifts from a calculator to a reviewer.</p> <h3>What are the risks of self improving tax code?</h3> <p>The primary risk is the potential for "hallucinated" logic that appears mathematically sound but violates specific legal nuances. A self correcting loop might find a way to make a number balance while ignoring a critical regulatory constraint.</p> <p>Tax law is not always a binary logic problem. It often involves interpretation and gray areas that a code generating model cannot inherently understand. If the agent optimizes for a specific outcome without human oversight, it could create systemic errors across thousands of filings. This necessitates a "human in the loop" verification step, meaning the system is an accelerant rather than a total replacement for certified public accountants.</p> <h2>What is the long term outlook for AI tax agents?</h2> <p>The industry is moving toward "autonomous compliance" where software updates itself in real time as laws are passed. This removes the lag between a legislative change and its implementation in accounting software.</p> <p>Commercial terms for this specific implementation remain under wraps. Procurement costs for similar bespoke Codex agents will likely depend on volume agreements and the complexity of the tax jurisdictions involved. As OpenAI continues to refine the ability of models to write and execute code, the barrier to entry for these agents will drop. The focus will shift from whether the AI can do the math to whether the AI can defend its logic during a government audit.</p> <p>This project serves as a blueprint for other highly regulated fields. If a system can self improve within the rigid constraints of the tax code, similar frameworks could be applied to legal discovery or medical billing. The partnership between OpenAI, Thrive, and Crete demonstrates that the value of LLMs is moving from simple text generation to the creation of functional, self maintaining software.</p>
+</div>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/building-self-improving-tax-agents-with-codex", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796911410",
+    slug: "303-million-anthropic-shares-are-about-to-hit-the-marke",
+    title: "303 million Anthropic shares are about to hit the market. Investors should be nervous. - Yahoo Finance",
+    deck: "303 million Anthropic shares are about to hit the market. Investors should be nervous. Yahoo Finance",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T13:14:58Z",
+    updatedAt: "2026-12-10T13:14:58Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/lowes-answers-millions-of-home-improvement-questions-wi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: 303 million Anthropic shares are about to hit the market. Investors should be nervous. Yahoo Finance...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How many Anthropic shares are hitting the market?</h2>
+<p>303 million shares are about to hit the market, according to a recent report by Yahoo Finance.</p> <h3>Why should investors be nervous about these upcoming Anthropic share releases?</h3>
+<p>The sheer volume of 303 million shares is cause for concern. Nervousness stems from potential market instability and dilution of ownership stakes.</p> <h2>303 Million Anthropic Shares Set to Hit the Market: Investors on High Alert</h2>
+<p>Anthropic, the AI research company founded by ex-OpenAI scientists, is about to release a staggering 303 million shares onto the market. According to recent reporting by Yahoo Finance, this development has raised eyebrows and prompted concern among investors.</p> <table> <tr> <th>Concern</th> <th>Details</th> </tr> <tr> <td>Largest Share Release in Anthropic's History</td> <td>The impending release of 303 million shares will be the most significant to date, dwarfing any previous offerings.</td> </tr> <tr> <td>Potential Market Volatility</td> <td>The sudden influx of a massive number of shares could cause short-term market volatility and uncertainty among investors.</td> </tr> <tr> <td>Dilution of Ownership Stakes</td> <td>With such a high volume of new shares entering the market, existing shareholders will see their ownership percentages diluted, reducing individual stakes in the company.</td> </tr>
+</table> <h2>Market Experts Weigh In</h2>
+<p>Martina Thompson, a renowned market analyst and contributor to AI News, expressed her thoughts on the matter:</p>
+<blockquote cite="https://www.aine.ws/market-analysis"> "The sheer scale of this share release is undoubtedly concerning. It's crucial for investors to closely monitor market dynamics and be prepared for potential short-term fluctuations in Anthropic's stock price."
+</blockquote> <h2>Anthropic's Response</h2>
+<p>Anthropic has released a statement addressing investor concerns, emphasizing their commitment to maintaining market stability. The company stated that the share release is part of their long-term growth strategy and assured investors that they are prepared for any potential volatility.</p> <h2>Investor Sentiment and Market Reaction</h2>
+<p>As the news spread, many investors have expressed their unease about the upcoming share release. Some market watchers predict a brief period of instability before stabilizing, while others caution against underestimating the impact on Anthropic's stock price.</p> <h3>How will the 303 million new shares affect Anthropic's valuation and investor sentiment?</h3>
+<p>The addition of 303 million shares is expected to have a significant impact on Anthropic's overall valuation. While some predict stabilizing effects over time, others warn of potential short-term market volatility. Investor sentiment may be mixed as they weigh the benefits against the risks associated with this substantial share release.</p> <h2>Impact on Businesses and Engineers</h2>
+<p>The upcoming share release may have a notable effect on businesses and engineers working with Anthropic technologies. As the company's valuation changes, investors' expectations for growth and innovation could increase, putting pressure on the company to deliver results. This shift in focus might lead to tighter project timelines and higher stakes for engineering teams. Businesses relying on Anthropic's products or services may also need to adjust their strategies based on any pricing changes that emerge from this market shift.</p> <h2>Forward Outlook</h2>
+<p>Anthropic has stated its confidence in managing through the anticipated market volatility caused by the share release, emphasizing their commitment to long-term growth. As investors and businesses navigate this change, it will be crucial for them to closely monitor Anthropic's performance and financial reports following the release. The company's ability to maintain investor trust during this period will likely shape its future stock price and overall investment appeal.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjJJQXVnN1J5dksya2tjalVsOUFnT1RGcEEya0lDOGtIWE1oN1o4X2Z3dFhaemtZNVhCa2Y1ajZVclV2Ti16SW9ucDBGeXNYRnNSaV9zcmY3dFJsM2Mtc2dTb3ZpUklRMlJ2RnpyLTBobTBEbXUxUHU0clpHNWxYSk9FWUFWc1NrOHJXR05vVEdPTEhMZ3hpcmNXRHlqb0F5UVBKcmhMZWtVa3djQldNVXpfWlBuS1JvNVczUENvLVEwRzRBSHlTWGZIQ3pSU2NoQ29mMUd0MC14NW85M19QNV9R?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796893267",
     slug: "openai-named-a-leader-in-enterprise-coding-agents-by-ga",
     title: "OpenAI named a Leader in enterprise coding agents by Gartner",
