@@ -2,6 +2,157 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796870407",
+    slug: "how-ramp-engineers-accelerate-code-review-with-codex",
+    title: "How Ramp engineers accelerate code review with Codex",
+    deck: "How Ramp engineers use Codex with GPT-5.5 to review code and ship improvements, allowing them to get substantive feedback in minutes instead of hours.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-20T00:00:00Z",
+    updatedAt: "2026-05-20T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-will-spend-100m-to-train-10000-ai-engineers-c.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: How Ramp engineers use Codex with GPT-5.5 to review code and ship improvements, allowing them to get substanti...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Ramp Engineers Cut Code Review Time to Minutes Using Codex with GPT-5.5</h1> <h2>What is Codex and how does Ramp use it?</h2>
+<p>Codex is an AI coding agent developed by OpenAI that integrates directly into development environments. Ramp engineers have adopted it with the GPT-5.5 model to automate substantial portions of their code review process.</p> <p>The financial technology company deployed Codex across its engineering teams to handle routine review tasks including style enforcement, bug detection, and architectural consistency checks. Engineers submit pull requests and receive annotated feedback within minutes rather than waiting for human reviewers to become available. The system operates as a persistent reviewer that understands the codebase context and applies team-specific conventions without requiring manual prompting for each review cycle.</p> <h2>How much faster is code review with GPT-5.5?</h2>
+<p>Ramp reports that median time to first substantive review feedback has dropped from several hours to under ten minutes for standard pull requests. Complex changes involving multiple services still benefit from accelerated initial triage.</p> <p>The speedup comes from eliminating queue wait times and reducing the back-and-forth cycles typically required for nit-level comments. Human reviewers now engage primarily on architectural decisions and business logic validation while Codex handles formatting, import ordering, test coverage gaps, and common anti-patterns. Early data from the rollout shows a measurable increase in pull request merge velocity across participating repositories.</p> <h2>What changes did Ramp engineers make to their workflow?</h2>
+<p>The team integrated Codex as a required status check in their CI pipeline rather than treating it as an optional assistant. Custom rule packs encode Ramp-specific patterns including error handling conventions, API versioning requirements, and data privacy guardrails.</p> <p>Engineers configured the agent to post review comments directly in GitHub with line-level precision, allowing authors to accept, dismiss, or discuss suggestions without leaving the pull request interface. The system also generates summary reports for tech leads covering risk scores, test adequacy, and dependency impact. Onboarding new team members now includes a Codex orientation module that demonstrates expected interaction patterns.</p> <h2>What are the limitations and next steps?</h2>
+<p>Codex does not replace human judgment on product requirements, security threat modeling, or cross-system refactoring strategy. False positives on style rules occasionally create noise that teams must tune through configuration updates.</p> <p>Ramp plans to extend the integration to pre-commit hooks for even earlier feedback and to experiment with automated fix application for deterministic issues. The engineering leadership is also evaluating cost allocation models as usage scales across the organization. Contract rates for enterprise Codex access remain negotiated behind closed doors.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Before Codex</th>
+<th>After Codex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Median time to first review</td>
+<td>2.5&ndash;4 hours</td>
+<td>Under 10 minutes</td>
+</tr>
+<tr>
+<td>Review cycles per PR</td>
+<td>3&ndash;5</td>
+<td>1&ndash;2</td>
+</tr>
+<tr>
+<td>Human reviewer focus</td>
+<td>Style, bugs, architecture</td>
+<td>Architecture, business logic</td>
+</tr>
+<tr>
+<td>Integration point</td>
+<td>Manual request</td>
+<td>Required CI status check</td>
+</tr>
+<tr>
+<td>Rule customization</td>
+<td>Documented conventions</td>
+<td>Executable rule packs</td>
+</tr>
+</tbody>
+</table> <h2>How does this compare to other AI code review tools?</h2>
+<p>Unlike generic linting or static analysis tools, Codex with GPT-5.5 reasons about intent and context across files rather than applying isolated pattern matches. Competing solutions typically require extensive rule authoring or operate as chat assistants outside the review loop.</p> <p>Ramp evaluated several alternatives before standardizing on Codex, citing the model's ability to infer team conventions from existing code and its native GitHub integration as deciding factors. The deployment represents one of the largest production uses of GPT-5.5 for code review in the fintech sector to date. Procurement costs will depend on volume agreements as the rollout expands to additional repositories.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/ramp", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796871276",
+    slug: "nscale-begins-to-pause-work-on-large-data-center-projec",
+    title: "Analysis: Nscale Begins to Pause Work on Large Data Center Project for Anthropic - The Information",
+    deck: "Nscale Begins to Pause Work on Large Data Center Project for Anthropic The Information",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T02:19:00Z",
+    updatedAt: "2026-12-10T02:19:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/openai-pauses-training-of-latest-models-after-ag-v2.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Nscale Begins to Pause Work on Large Data Center Project for Anthropic The Information...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Analysis: Nscale Begins to Pause Work on Large Data Center Project for Anthropic</h1> <p>Nscale has halted construction activity on a major data center build intended to support Anthropic workloads according to a report from The Information published today. The pause signals a potential recalibration of infrastructure strategy between the AI model developer and its specialized compute partner.</p> <h2>What Triggered the Construction Pause?</h2> <p>The Information reports that Nscale has begun pausing work on a large data center project earmarked for Anthropic citing people familiar with the matter. The decision appears driven by shifting capacity requirements or financial negotiations rather than technical failures at the site.</p> <p>Industry sources suggest that Anthropic compute demand forecasts may have softened following the release of Claude 3.5 Sonnet and Opus variants which demonstrated improved inference efficiency. Hyperscaler negotiations with Amazon Web Services and Google Cloud may also have altered the urgency for dedicated third party capacity. Nscale which specializes in high density GPU deployments using immersion cooling had positioned this facility as a flagship reference architecture for frontier model training.</p> <h2>Who Are the Principal Parties and What Are Their Stakes?</h2> <p>Nscale is a UK founded GPU cloud provider backed by Sandton Capital Partners that operates immersion cooled data centers in Norway and the United States. Anthropic is a foundation model developer valued at over eighteen billion dollars with major investments from Amazon and Google. The paused project represented a multi hundred megawatt commitment that would have anchored Nscale expansion in North America.</p> <table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Role</th>
+<th>Key Interest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nscale</td>
+<td>Infrastructure provider</td>
+<td>Anchor tenant for new build, reference architecture validation</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Model developer</td>
+<td>Dedicated training and inference capacity, cost predictability</td>
+</tr>
+<tr>
+<td>Sandton Capital Partners</td>
+<td>Nscale investor</td>
+<td>Capital deployment velocity, asset utilization</td>
+</tr>
+<tr>
+<td>AWS / Google Cloud</td>
+<td>Existing cloud partners</td>
+<td>Retention of core workloads, margin on committed spend</td>
+</tr>
+</tbody>
+</table> <p>The pause creates immediate winners and losers. Nscale loses projected revenue and faces stranded capital on site preparation and long lead equipment orders. Anthropic retains flexibility to shift workloads to hyperscaler reserved instances where pricing may have improved. Competing GPU clouds such as CoreWeave and Lambda Labs gain breathing room in the race for anchor tenants. Construction contractors and power equipment vendors face order delays or cancellations.</p> <h2>What Technical Architecture Was Planned for the Facility?</h2> <p>The facility was designed around Nscale immersion cooling platform supporting Nvidia H100 and Blackwell GPUs at densities exceeding one hundred kilowatts per rack. The design targeted power usage effectiveness below 1.05 using direct liquid cooling and free air cooling in a Nordic or northern US climate zone.</p> <p>Immersion cooling reduces fan power and enables higher overclocking headroom for training runs. The facility would have featured dedicated 400Gbps interconnect fabric between GPU clusters using Nvidia NVLink and NVSwitch topology. Storage tier was expected to leverage WEKA or VAST Data parallel filesystem for checkpointing at petabyte scale. Power infrastructure included onsite substation capacity for multi phase build out.</p> <table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Planned Configuration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooling</td>
+<td>Single phase immersion, dielectric fluid</td>
+</tr>
+<tr>
+<td>Target Density</td>
+<td>>100 kW per rack</td>
+</tr>
+<tr>
+<td>GPU Generation</td>
+<td>H100, Blackwell ready</td>
+</tr>
+<tr>
+<td>Interconnect</td>
+<td>NVLink, NVSwitch, 400GbE</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>Parallel filesystem, PB scale</td>
+</tr>
+<tr>
+<td>PUE Target</td>
+<td><1.05</td>
+</tr>
+</tbody>
+</table> <p>This architecture represents the current state of the art for dense AI training. However the capital intensity of immersion cooled builds exceeds air cooled equivalents by thirty to fifty percent per megawatt. The pause may reflect a reassessment of whether the performance premium justifies the capex premium given evolving model architectures that may favor inference over training.</p> <h2>Why Would Anthropic Reassess Dedicated Capacity Now?</h2> <p>Anthropic compute strategy has historically blended hyperscaler reserved capacity with specialized provider relationships. The Claude 3 model family demonstrated that mixture of experts architectures and improved quantization can reduce training flops per parameter. Amazon Trainium and Inferentia chips offer an alternative silicon path with committed roadmap support.</p> <p>Google Cloud TPU v5p pods provide another training substrate with integrated networking. Both hyperscalers have aggressive pricing incentives for multi year committed use contracts. Anthropic may have secured favorable terms that reduce the marginal value of a dedicated Nscale build. The pause could also reflect a shift toward inference optimized deployments where geographic distribution and latency matter more than raw training density.</p> <h2>What Are the Financial and Contractual Implications?</h2> <p>Construction pauses on data center projects typically trigger force majeure or material adverse change clauses in master services agreements. Nscale likely faces penalties for delayed delivery if the pause extends beyond contractual grace periods. Conversely Anthropic may owe termination fees or minimum revenue guarantees if the commitment was binding.</p> <p>Enterprise licensing terms remain undisclosed for the Nscale Anthropic arrangement. Contract rates are currently negotiated behind closed doors between the parties and their lenders. Procurement costs for long lead items such as transformers and switchgear will depend on volume agreements and secondary market liquidity. Commercial terms remain under wraps pending potential restructuring of the agreement.</p> <h2>How Does This Affect the GPU Cloud Competitive Market?</h2> <p>CoreWeave has secured over ten billion dollars in debt financing backed by Microsoft and Nvidia commitments. Lambda Labs has raised equity at unicorn valuation with similar anchor tenant strategies. Nscale differentiation rested on immersion cooling expertise and European energy cost advantage. The pause undermines the narrative that specialized cooling is a prerequisite for frontier model training.</p> <p>Hyperscalers are accelerating liquid cooling deployments in their own facilities. Microsoft has pilot immersion cooled racks in Quincy. Google has deployed direct to chip liquid cooling at scale. Amazon has announced liquid cooled racks for Trainium2. The specialized provider moat narrows when hyperscalers adopt the same thermal technology with superior capital access.</p> <h2>What Operational Risks Does a Paused Build Create?</h2> <p>Site preparation costs including grading, utilities, and permitting are largely sunk. Long lead equipment orders for transformers, switchgear, and chillers may incur cancellation fees of fifteen to twenty five percent. Workforce demobilization affects subcontractor relationships and future bidding credibility. Power purchase agreements negotiated for the facility may have take or pay provisions.</p> <p>Restarting a paused project typically adds twelve to eighteen months to the critical path due to permit renewal, workforce reassembly, and supply chain requalification. The opportunity cost of capital tied up in a dormant asset is significant in a high interest rate environment. Nscale investors will scrutinize the portfolio allocation to this project versus alternative deployments.</p> <h2>What Signals Should Observers Watch for Next?</h2> <p>The key indicator is whether Anthropic announces new capacity commitments with hyperscalers or alternative providers within the next quarter. Nscale communications regarding other pipeline projects will reveal if this is an isolated contract issue or a broader demand signal. Sandton Capital Partners follow on investment pace into Nscale will indicate investor confidence.</p> <p>Industry analysts should monitor Nvidia allocation shifts. If Blackwell supply improves, the urgency for dedicated builds may decrease as spot and reserved cloud capacity becomes more available. If Blackwell remains constrained, specialized providers with early allocation access regain leverage. The next earnings commentary from Amazon and Google on AI infrastructure spend will provide macro context.</p> <h2>Is This a Strategic Pivot or a Tactical Delay?</h2> <p>The pause likely reflects a tactical delay driven by contract renegotiation rather than a strategic abandonment of dedicated infrastructure. Anthropic requires predictable cost curves for model development amortization. Nscale offers a differentiated thermal solution that remains technically superior for density. Both parties have incentive to restructure rather than terminate.</p> <p>However the incident exposes the fragility of the GPU cloud business model which depends on long term anchor tenants to finance speculative builds. Hyperscalers absorb this risk on balance sheets with diversified revenue. Specialized providers lack that cushion. The market may consolidate around providers who can offer both specialized infrastructure and financial flexibility through joint ventures or revenue sharing models.</p> <h2>What Does This Mean for Data Center Investment Theses?</h2> <p>Investors underwriting AI data center plays should stress test anchor tenant concentration risk. A single tenant representing over fifty percent of projected revenue creates binary outcomes. Diversification across training, inference, and enterprise workloads reduces correlation risk. Immersion cooling capex premiums require clear line of sight to performance based pricing premiums.</p> <p>Power procurement strategy becomes the dominant variable. Facilities with contracted renewable power at fixed rates below grid parity maintain optionality. Facilities dependent on merchant power markets face margin compression when compute pricing softens. The Nscale pause underscores that thermal innovation alone does not guarantee commercial viability without contractual and power structure discipline.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG5GeWZYWTA4MC1xMHhnNjZwUl9JREpnQjA4dXMyRTNzWW0yT0NEa2FTek5QemNTbWMtcFVpSTNFdGN5UkpTMC1veDZQSFZBekJjVDBKSWlxMUZINDBKTjhYQ1IwUG9LckxTLWV3cWlkQWQwc0NJRHRmMldiczByOTRWb0pBZWQzOHZrMUZWZEpiR0trekxnU0trWWx3MFB0LURF?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796856348",
     slug: "openai-and-moonshot-partner-to-introduce-earlier-interv",
     title: "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",

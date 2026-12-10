@@ -1,8 +1,20 @@
 {
-  "last_run_utc": "2026-12-09T22:49:27.566737+00:00",
+  "last_run_utc": "2026-12-10T02:54:36.655157+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
-  "guardrail_failures": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'Building self-improving tax agents with Codex' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI, Grupo Folha and Grupo UOL announce strategic content partnership' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI named a Leader in enterprise coding agents by Gartner' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'AdventHealth advances whole-person care with OpenAI' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'An OpenAI model has disproved a central conjecture in discrete geometry' after multiple attempts.",
+    "The Verge AI Wire: Failed to generate story content for 'Analysis: OpenAI says ChatGPT has new interventions for conversations involving a 'risk of violence' to others' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg.com' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Here's What 5,000 Invested in Anthropic Could Be Worth by the End of 2027 - The Motley Fool' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Nscale to temporarily pause construction of Anthropic data centre - Investing.com' after multiple attempts."
+  ],
+  "guardrail_failures": [
+    "Word count guardrail failed (427 < 550) on 'UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower - CoinDesk'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
