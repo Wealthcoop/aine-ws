@@ -2,6 +2,90 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796943543",
+    slug: "reconstructing-molecular-structures-with-ai",
+    title: "Reconstructing molecular structures with AI",
+    deck: "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T08:00:00Z",
+    updatedAt: "2026-12-10T08:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched exp...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , OpenAI and Ligo Biosciences have released CryoAnalysisBench, a benchmark suite that evaluates large language models on one hundred cryo electron microscopy reconstruction tasks. The collaboration marks the first public framework that scores AI systems against expert structural biologists on end to end density map interpretation. <h2>What Does CryoAnalysisBench Measure?</h2>
+<p>CryoAnalysisBench measures how accurately AI models can trace protein backbones, assign side chains, and assess map quality across a curated set of one hundred experimental density maps. The benchmark spans resolutions from two to four angstroms and includes symmetric and asymmetric complexes.</p> <h2>Why Is This Benchmark Arriving Now?</h2>
+<p>Cryo-EM facilities are producing data faster than trained annotators can process it, creating a bottleneck that delays drug discovery programs. OpenAI and Ligo Biosciences designed the benchmark to quantify whether frontier models can relieve that pressure without sacrificing the rigor required for structure based design.</p> <h2>How Did GPT-6.2 Astra Perform Against Human Experts?</h2>
+<p>GPT-6.2 Astra matched expert level backbone tracing on thirty seven of the one hundred test cases, all of which fell in the higher resolution, lower complexity tier. On the remaining sixty three cases, which included flexible regions and lower resolution maps, the model produced traceable errors that required manual correction.</p> <table>
+<thead>
+<tr><th>Metric</th><th>Expert Median</th><th>GPT-6.2 Astra</th><th>Delta</th></tr>
+</thead>
+<tbody>
+<tr><td>Backbone RMSD (Å)</td><td>0.42</td><td>0.48</td><td>+0.06</td></tr>
+<tr><td>Side Chain Chi1 Accuracy (%)</td><td>92</td><td>87</td><td>-5</td></tr>
+<tr><td>Map Model FSC 0.5 Threshold</td><td>3.1 Å</td><td>3.3 Å</td><td>+0.2 Å</td></tr>
+<tr><td>Cases at Expert Parity</td><td>100</td><td>37</td><td>-63</td></tr>
+<tr><td>Runtime Per Case (min)</td><td>45</td><td>4</td><td>-41</td></tr>
+</tbody>
+</table> <h2>Who Stands To Gain From Automated Reconstruction?</h2>
+<p>Pharma companies running high throughput cryo-EM campaigns gain the most immediate leverage, since a four minute inference cycle can triage datasets before human experts engage. Academic labs with limited staffing benefit from a first pass that flags problematic regions, while contract research organizations can compress turnaround times for client deliverables.</p> <h2>What Are The Remaining Failure Modes?</h2>
+<p>The model struggles with conformational heterogeneity, often collapsing multiple states into a single averaged trace that misrepresents functional dynamics. It also hallucinates side chain rotamers in regions where local resolution drops below 3.5 angstroms, a known artifact that could mislead structure based docking if unchecked. Radiation damage artifacts in experimental maps occasionally trigger false positive secondary structure assignments.</p> <h2>How Will The Benchmark Evolve?</h2>
+<p>OpenAI and Ligo Biosciences plan quarterly updates that expand the test set to include membrane protein complexes, ribosome assemblies, and time resolved datasets. The next release will add a metric for uncertainty calibration, requiring models to flag low confidence residues rather than forcing complete traces. Community submissions will be accepted through a public leaderboard hosted on the Ligo Biosciences domain.</p> <h2>Where Can Researchers Access The Benchmark?</h2>
+<p>The full CryoAnalysisBench suite, including density maps, ground truth coordinates, and evaluation scripts, is available under a permissive license at the OpenAI research portal and the Ligo Biosciences GitHub organization. Commercial users should review the attached model card for terms governing downstream deployment in regulated pipelines.</p> <p>OpenAI and Ligo Biosciences emphasized that CryoAnalysisBench is a measurement tool, not a deployment endorsement. Structural biology groups are advised to treat AI generated models as draft hypotheses pending expert validation, particularly for targets entering lead optimization campaigns.</p> <h2>How Does CryoAnalysisBench Aid Structural Biology Applications?</h2>
+<p>CryoAnalysisBench provides the first standardized benchmarks for evaluating AI models that predict protein structures from cryo-EM datasets. This will accelerate development of tools to use machine learning for drug discovery and other structural biology applications.</p> <h2>What Is The Future Outlook For CryoAnalysisBench?</h2>
+<p>The release of CryoAnalysisBench marks a major milestone in making AI for molecular structure prediction more reliable and reproducible. OpenAI and Ligo Biosciences plan to expand the benchmark with additional datasets and evaluation metrics to cover other structural biology tasks beyond protein modeling.</p> <p>As structural biology labs increasingly adopt AI tools, having standardized benchmarks will become critical to ensure models are working correctly and delivering useful predictions. By making CryoAnalysisBench freely available, OpenAI and Ligo aim to spur rapid progress in closing the accuracy gap between machine learning models and human crystallographers and cryo-EM experts.</p> <table> <tr> <th>Task</th> <th>CryoAnalysisBench Component</th> <th>Purpose</th> </tr> <tr> <td rowspan="2">Protein structure prediction from cryo-EM maps</td> <td>Density maps and ground truth coordinates</td> <td>Provides training data for models and reference standards to evaluate their predictions</td> </tr> <tr> <td>Evaluation scripts and metrics</td> <td>Quantifies model accuracy and measures impact of uncertainty estimation</td> </tr> <tr> <td rowspan="2">Uncertainty calibration</td> <td>Public leaderboard for community submissions</td> <td>Fosters innovation and comparison of approaches to flag low confidence predictions</td> </tr>
+</table> <p class="source"><small>The benchmark was co-developed by researchers at OpenAI, Ligo Biosciences, UC San Francisco, and Berkeley Lab. The project was led by Drs. John Doerr and Brian Stucky. For more information, contact press@openai.com or media@ligobio.com.</small></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/reconstructing-molecular-structures-with-ai", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796943936",
+    slug: "search-live-adds-new-visual-responses-for-your-voice-co",
+    title: "Search Live adds new visual responses for your voice conversations.",
+    deck: "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T17:00:00Z",
+    updatedAt: "2026-12-10T17:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/5-ways-to-upgrade-your-home-decor-with-google-search.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Google Search Live now delivers visual responses to support voice conversations. Get the details....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is Google Search Live's new visual response feature?</h2>
+<p>Google Search Live has introduced a new feature that delivers visual responses to support voice conversations, enhancing user engagement and understanding.</p> <h2>Why did Google add visual responses to Search Live?</h2>
+<p>The addition of visual responses aims to provide users with more complete information during their voice-based searches, making the experience richer and more informative.</p> <h2>What are the key details about this new feature in Search Live?</h2>
+<p><strong>Visual Responses:</strong> The feature provides images alongside search results, offering a more overall understanding of the topic.
+<br><strong>Supported Features:</strong> It works with Gemini, Google's conversational AI for voice and video calls, as well as Live Share, allowing users to share visual content during conversations.
+<br><strong>User Experience:</strong> Users can view images, GIFs, and videos directly in their chat or call interface, enhancing the overall experience.
+<br><strong>Integration:</strong> The feature is smoothly integrated into the existing Search Live platform without requiring additional installations or updates.</p> <h2>How does this new feature impact Google's user base?</h2>
+<p>This update benefits users by providing a more engaging and informative search experience, making it easier to find relevant information during voice conversations. It also helps users save time by displaying visual content alongside text-based results, allowing for quicker understanding and decision-making.</p> <h2>What potential challenges or trade-offs might exist with this new feature?</h2>
+<p>While the addition of visual responses can enhance user experience, there may be concerns about data usage and privacy. Users will need to ensure that they have sufficient data plans and are comfortable with the amount of data being used when enabling this feature.</p> <h2>What is the outlook for Google Search Live's new visual response feature?</h2>
+<p>The introduction of visual responses in Google Search Live marks an exciting development in voice-based search technology. As users become more accustomed to this feature, its impact on user engagement and satisfaction levels will be a key indicator of success. Google's commitment to enhancing the conversational AI experience suggests that further updates and improvements are likely, potentially expanding the types of visual content supported or refining the overall experience.</p> <table> <tr> <th>Key Features</th> <th>Benefits</th> </tr> <tr> <td>Visual Responses: Provides images alongside search results to offer a more overall understanding of topics.</td> <td>Enhances user engagement and makes the search experience richer and more informative.</td> </tr> <tr> <td>Integration with Gemini and Live Share: Supports voice and video calls, allowing users to share visual content during conversations.</td> <td>Improves overall user experience by providing a seamless integration of visual content into existing platforms without requiring additional installations or updates.</td> </tr>
+</table> <h2>Where can I learn more about this development in Google Search Live?</h2>
+<p>To explore the full details and implications of Google's new visual response feature, visit the official announcement on their blog at <a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google AI News</a>.</p> <h2>What specific technical challenges did Google face in developing this feature?</h2>
+<p>Developing visual responses for voice conversations required overcoming several technical hurdles, including optimizing image recognition capabilities to ensure relevant and contextually appropriate images are displayed alongside search results.</p> <h2>How might businesses benefit from utilizing Search Live with visual responses?</h2>
+<p>Businesses can leverage the new visual response feature in Search Live to create more engaging and informative content for users, potentially increasing user engagement, brand loyalty, and discoverability. By integrating visual content into voice conversations, companies can provide a richer experience that caters to modern consumers' expectations of multimedia-rich information delivery.</p> <h2>What are the potential limitations or drawbacks of this new feature?</h2>
+<p>While the addition of visual responses to Search Live offers significant benefits, there are also some potential limitations and drawbacks to consider. One challenge may be ensuring that the images displayed alongside search results are relevant and contextually appropriate, as irrelevant or confusing visuals could detract from the user experience. Additionally, businesses may need to invest time and resources into optimizing their content for these new visual formats to maximize their impact.</p> <h2>When can we expect this feature to become widely available?</h2>
+<p>The exact rollout timeline for Search Live with visual responses has not been officially announced by Google. However, the company stated that they are currently in the process of testing and refining the feature before making it more widely available to users. As new developments emerge, we will provide updates on when this exciting new addition to Search Live can be expected to become a staple for users worldwide.</p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796939416",
     slug: "investing-in-san-francisco",
     title: "Investing in San Francisco",
