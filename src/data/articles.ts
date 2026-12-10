@@ -2,6 +2,96 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796924710",
+    slug: "honoring-human-rights-defenders",
+    title: "Honoring human rights defenders",
+    deck: "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T14:00:00Z",
+    updatedAt: "2026-12-10T14:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/our-newest-ai-quest-mapping-the-human-brain.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your a...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Resources Did OpenAI Publish for Human Rights Defenders?</h2>
+<p>OpenAI released a dedicated guide on Human Rights Day that outlines practical steps for securing accounts, controlling data retention, and flagging safety concerns. The material is designed for activists, journalists, and legal advocates who rely on ChatGPT and the API for sensitive work.</p> <p>The publication arrives as digital surveillance pressures intensify across authoritarian and democratic states alike. OpenAI frames the guide as a living document that will be updated based on feedback from civil society partners and frontline users.</p> <h2>How Does the Guide Address Account Security?</h2>
+<p>The guide recommends enabling two factor authentication, using hardware security keys, and reviewing active sessions regularly. It also warns against sharing API keys in public repositories or collaborative notebooks.</p> <p>Security researchers have long noted that compromised credentials remain the primary vector for unauthorized access to AI workflows. The guide includes screenshots showing where to locate session management controls in both the consumer and enterprise consoles.</p> <h2>What Data Management Controls Are Highlighted?</h2>
+<p>Users can disable chat history to prevent conversations from being used for model training and can submit data deletion requests through the privacy portal. Enterprise and Team plans offer additional retention settings that administrators can configure per workspace.</p> <p>OpenAI emphasizes that disabling history does not affect real time safety systems that screen for child sexual abuse material or imminent violence. The distinction matters for defenders who handle testimony or evidence that must never persist on external servers.</p> <h2>How Can Defenders Report Safety Concerns?</h2>
+<p>OpenAI directs users to its trust portal for reporting model outputs that may facilitate harassment, surveillance, or disinformation campaigns. The company says it prioritizes reports tied to imminent physical harm or coordinated abuse.</p> <p>The portal accepts submissions in multiple languages and allows anonymous filing, though OpenAI notes that follow up may be limited without contact information. A dedicated email alias for human rights organizations is listed for escalation paths.</p> <h2>Which Partners Contributed to the Guidance?</h2>
+<p>OpenAI consulted with Access Now, the Committee to Protect Journalists, and the Engine Room during drafting. Those organizations have published their own digital security toolkits that complement the new resource.</p> <p>The collaboration signals a shift from reactive incident response to proactive capacity building. Previous industry efforts often centered on post breach notifications rather than preventive configuration guidance.</p> <h2>What Gaps Remain for High Risk Users?</h2>
+<p>The guide does not address metadata leakage from API request logs, nor does it cover on premises deployment options that some defenders require. OpenAI has not announced a timeline for local inference or air gapped solutions.</p> <p>Procurement costs for Enterprise tiers remain negotiated behind closed doors, creating budget uncertainty for grant dependent NGOs. Several organizations told AI News they rely on donated credits that expire without renewal guarantees.</p> <table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Location</th>
+<th>Audience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Human Rights Defender Guide</td>
+<td>openai.com/human-rights</td>
+<td>Activists, journalists, lawyers</td>
+</tr>
+<tr>
+<td>Trust Portal</td>
+<td>trust.openai.com</td>
+<td>All users reporting safety issues</td>
+</tr>
+<tr>
+<td>Privacy Portal</td>
+<td>privacy.openai.com</td>
+<td>Data deletion and export requests</td>
+</tr>
+<tr>
+<td>Enterprise Security Docs</td>
+<td>platform.openai.com/docs/enterprise-security</td>
+<td>Workspace administrators</td>
+</tr>
+</tbody>
+</table> <h2>How Does This Compare to Peer Offerings?</h2>
+<p>Anthropic and Google have published similar safety pages but lack dedicated human rights landing pages with partner endorsements. Microsoft's Azure OpenAI Service inherits compliance certifications that may suit institutional buyers better than direct API access.</p> <p>Analysts note that platform level controls only protect data while it resides on the provider's infrastructure. Network level monitoring, device compromise, and legal compulsion orders remain outside any vendor's technical remit.</p> <h2>What Comes Next for Platform Accountability?</h2>
+<p>OpenAI committed to quarterly updates and a public feedback loop managed through its community forum. The company also pledged to fund independent audits of its safety tooling for high risk populations.</p> <p>Civil society groups are pressing for transparency reports that disaggregate government data requests by country and legal basis. Such reporting would align with the Santa Clara Principles that major platforms have adopted in varying degrees.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/honoring-human-rights-defenders", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796924860",
+    slug: "new-updates-to-synthid-detector",
+    title: "New updates to SynthID Detector",
+    deck: "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T17:00:00Z",
+    updatedAt: "2026-12-10T17:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-we-will-do-better-for-australia.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's n...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Google Expands SynthID Detector to Support C2PA and Launches Verify AI API</h1> <p>Google is shifting its AI provenance strategy by integrating C2PA standards into SynthID Detector. The company also released the Verify AI API to allow third party developers to programmatically detect synthetic media.</p> <p>The move signals a transition from proprietary watermarking toward an open ecosystem of content authentication. By supporting the Coalition for Content Provenance and Authenticity (C2PA) standards, Google is aligning its tools with a broader industry effort to track the origin and edit history of digital assets.</p> <h2>What are the new capabilities of SynthID Detector?</h2>
+<p>SynthID Detector now identifies C2PA Content Credentials in addition to Google's own invisible watermarks. This allows the tool to recognize metadata manifests that track the provenance of an image from creation through various edits.</p> <p>Previously, SynthID relied primarily on embedding a digital watermark directly into the pixels of an image. While effective for Google's own models, it was limited in scope. The addition of C2PA support means the detector can now read standardized tags added by various camera manufacturers and software providers. This creates a dual layer of verification: one based on deep learning patterns and another based on a cryptographic ledger of the file's history.</p> <p>This hybrid approach addresses a critical gap in AI safety. Watermarks can sometimes be stripped by aggressive compression or cropping. C2PA credentials provide a secondary audit trail that remains attached to the file metadata, provided the platform hosting the image supports the standard.</p> <h3>How does the Verify AI API function?</h3>
+<p>The Verify AI API enables developers to integrate Google's synthetic media detection directly into their own applications. It provides a standardized interface for checking if an uploaded file contains AI generated markers or C2PA manifests.</p> <p>For platform moderators and social media companies, this API removes the need for manual checks using a web interface. Instead, they can automate the flagging of synthetic content at scale. The API returns a confidence score and identifies the type of provenance found, whether it is a SynthID watermark or a C2PA credential.</p> <p>Integrating this into a content pipeline allows for "labels by default." For example, a news aggregator could use the API to automatically apply a "Generated with AI" tag to images without requiring a human reviewer to inspect every single upload. This reduces the friction associated with policing synthetic media on high volume platforms.</p> <h2>What are the technical specifications of the update?</h2> <p>The following table outlines the core differences between the previous SynthID iteration and the new expanded toolkit.</p> <table> <thead> <tr> <th>Feature</th> <th>Previous SynthID</th> <th>Updated SynthID + Verify API</th> </tr> </thead> <tbody> <tr> <td>Detection Method</td> <td>Proprietary Watermarking</td> <td>Watermarking + C2PA Metadata</td> </tr> <tr> <td>Access Method</td> <td>Manual Web Tool</td> <td>Web Tool + Programmatic API</td> </tr> <tr> <td>Standardization</td> <td>Internal Google Standard</td> <td>Industry Wide (C2PA)</td> </tr> <tr> <td>Workflow</td> <td>Ad hoc verification</td> <td>Automated pipeline integration</td> </tr> </tbody>
+</table> <h3>Who can access these tools and at what cost?</h3>
+<p>The Verify AI API is available to selected enterprise partners and developers through Google Cloud. Commercial terms remain under wraps while the tool rolls out to a broader set of users.</p> <p>Google has not yet detailed public pricing for the API in official release notes. Most industry observers expect a tiered pricing model based on the volume of images processed per month. Early access is currently managed through a waitlist process to ensure the API can handle the load of large scale enterprise deployments.</p> <p>The shift toward C2PA suggests Google is conceding that no single company can solve the provenance problem alone. By opening the API and supporting open standards, Google is attempting to build a shared infrastructure for trust. This is particularly critical as deepfakes become more sophisticated and the ability to distinguish between a captured photograph and a generated image becomes nearly impossible for the human eye.</p> <p>The timing of this release is strategic. With global elections and high stakes digital communication, the pressure on AI providers to provide "proof of origin" has reached a breaking point. Google's transition from a closed watermarking system to an open, API driven framework puts it in a leadership position for the next phase of internet content verification.</p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796910388",
     slug: "building-self-improving-tax-agents-with-codex",
     title: "Building self-improving tax agents with Codex",
