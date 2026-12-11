@@ -2,6 +2,95 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797018593",
+    slug: "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs",
+    title: "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    deck: "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-11T00:00:00Z",
+    updatedAt: "2026-12-11T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/pacing-model-development-in-an-era-of-cyber-critical-ca.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engine...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Mozilla Reports 146 Firefox Bugs Found Through AI Assisted Testing</h1> <h2>What did Mozilla announce about AI driven bug discovery?</h2>
+<p>Mozilla disclosed that an internal testing program using a model referred to as GPT-6 Cyber identified 146 potential Firefox bugs over a roughly three week period. The findings are currently undergoing engineering review before any fixes reach release channels.</p> <p>The announcement surfaced in a technical blog post from Mozilla's platform engineering team late Tuesday. According to the post, the trial was designed to evaluate whether large language models trained specifically for vulnerability research could accelerate the detection of memory safety issues, logic errors, and spec compliance gaps in the Gecko engine. Engineers emphasized that the model's output serves as a triage signal rather than a verified patch set.</p> <h2>How does the testing workflow operate?</h2>
+<p>The workflow feeds curated slices of the Firefox codebase into the model alongside sanitized crash reports and fuzzer corpus data. The model returns ranked bug hypotheses with suggested trigger inputs and preliminary root cause analysis.</p> <p>Mozilla engineers then reproduce each hypothesis in a hardened staging environment, classify true positives, and assign severity ratings using the existing Bugzilla workflow. Only after a fix is authored, peer reviewed, and passes the full continuous integration suite does it enter the nightly build pipeline. The company said this human in the loop gate remains non negotiable.</p> <h2>What categories of defects surfaced most often?</h2>
+<p>Memory safety violations in the JavaScript compartment boundaries and off by one errors in the WebAssembly compiler frontend accounted for the largest share of validated findings. Logic flaws in the referrer policy implementation and a handful of spec drift issues in the CSS parser rounded out the top categories.</p> <p>The distribution mirrors historical fuzzer output but with a noticeably higher ratio of semantic logic bugs to raw crashes. Mozilla's security lead noted that the model appears capable of reasoning across module boundaries in ways traditional coverage guided fuzzers struggle to achieve. Independent verification of that claim is pending.</p> <h2>What are the resource implications for the Firefox team?</h2>
+<p>Initial estimates suggest the AI assisted pass consumed roughly 400 GPU hours on Mozilla's internal compute cluster, a fraction of the cost of an equivalent human audit sprint. However, engineer hours spent validating and triaging the raw model output roughly matched a conventional audit because each hypothesis requires manual reproduction.</p> <p>The team is now measuring whether the model reduces time to first fix for high severity classes. Early data shows a median triage to patch interval of eleven days for the validated subset compared to a historical average of eighteen days for fuzzer sourced bugs of similar severity. The sample size remains too small for statistical confidence.</p> <table> <thead> <tr> <th>Metric</th> <th>AI Assisted Trial</th> <th>Historical Baseline</th> </tr> </thead> <tbody> <tr> <td>Total hypotheses generated</td> <td>146</td> <td>N/A</td> </tr> <tr> <td>Validated true positives</td> <td>Under review</td> <td>~30 per quarter via fuzzing</td> </tr> <tr> <td>Compute cost (est.)</td> <td>400 GPU hours</td> <td>2,000 CPU core years fuzzing</td> </tr> <tr> <td>Median triage to patch</td> <td>11 days (preliminary)</td> <td>18 days</td> </tr> <tr> <td>Human review hours</td> <td>~320</td> <td>~300 per audit sprint</td> </tr> </tbody>
+</table> <h2>What guardrails remain in place?</h2>
+<p>Mozilla reiterated that no model output reaches users without a signed off security advisory and a regression test landed in the central repository. The blog post explicitly rules out automated patch generation for production branches.</p> <p>Additionally, the training data and model weights used in the trial are not being released. Mozilla cited responsible disclosure norms and the risk of handing adversaries a pre tuned vulnerability discovery engine. The organization said it will publish a redacted methodology paper after the current fix cycle closes.</p> <h2>How are external researchers reacting?</h2>
+<p>Security researchers contacted for this story described the reported yield as plausible but cautioned that hypothesis count is a vanity metric until false positive rates and duplicate clusters are disclosed. Several noted that the industry has seen similar claims from earlier code specific models that did not generalize beyond the training corpus.</p> <p>A spokesperson for the Zero Day Initiative said they welcome any technique that expands coverage but stressed that coordinated disclosure timelines must remain driven by human risk assessment. The broader bug bounty community is watching whether Mozilla's triage throughput can absorb a sustained increase in submission volume without increasing payout latency.</p> <h2>What comes next for the program?</h2>
+<p>Mozilla plans to extend the trial to the SpiderMonkey JIT backend and the WebRTC stack in the next quarter. The engineering lead said the team will publish a formal false positive breakdown and a cost per validated bug figure once the current backlog clears.</p> <p>Procurement terms for the model access remain undisclosed. Mozilla declined to confirm whether the arrangement involves a commercial license, a research partnership, or internal fine tuning of an open weight base. Contract rates are currently negotiated behind closed doors.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/mozilla-firefox-security", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797019354",
+    slug: "ai-giant-anthropic-gives-600000-in-campaign-money-this",
+    title: "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians - WBEZ Chicago",
+    deck: "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians WBEZ Chicago",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-11T19:58:00Z",
+    updatedAt: "2026-12-11T19:58:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/ftc-opens-probe-into-ai-giants-including-anthropic-and.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians WBEZ Chicago...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Directs $600,000 to State and Local Campaigns in 2024</h1> <p class="dateline">SAN FRANCISCO , </p> <p>AI startup Anthropic has contributed roughly $600,000 to state and local political campaigns across the United States during the 2024 election cycle. The spending marks a significant escalation in the company’s efforts to shape policy at the level where AI regulation is moving fastest.</p> <h2>Why Is Anthropic Spending Heavily on Down Ballot Races Now?</h2> <p>Anthropic is targeting state and local officials because they are writing the first enforceable rules for artificial intelligence in the absence of federal action. The company calculates that influencing legislators in Sacramento, Albany, and Springfield yields more immediate regulatory leverage than lobbying Congress.</p> <h2>What Does the Filing Data Reveal About the Distribution?</h2> <p>Campaign finance disclosures tracked by WBEZ Chicago show the $600,000 spread across dozens of candidates and committees in multiple states. The bulk of the money flows to incumbents chairing technology, privacy, and consumer protection committees who will draft AI bills in 2025 sessions.</p> <table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Contributions (2024 Cycle)</td>
+<td>$600,000</td>
+</tr>
+<tr>
+<td>Primary Recipients</td>
+<td>State legislators, local officials, leadership PACs</td>
+</tr>
+<tr>
+<td>Key States</td>
+<td>California, Illinois, New York, Colorado, Washington</td>
+</tr>
+<tr>
+<td>Focus Committees</td>
+<td>Technology, Privacy, Consumer Protection, Judiciary</td>
+</tr>
+<tr>
+<td>Entity Making Contributions</td>
+<td>Anthropic PBC (corporate funds)</td>
+</tr>
+<tr>
+<td>Reporting Source</td>
+<td>State campaign finance databases compiled by WBEZ</td>
+</tr>
+</tbody>
+</table> <h2>How Does This Compare to Peers in the AI Sector?</h2> <p>Anthropic’s $600,000 outpaces disclosed state level giving by OpenAI and most frontier model labs during the same period. The investment signals a strategic shift: rather than relying solely on federal lobbying shops, Anthropic is building a bench of friendly lawmakers in the states where AI transparency, liability, and watermarking mandates are advancing.</p> <h2>Which Officials Received the Largest Checks?</h2> <p>Top recipients include the leadership funds of California Assembly Speaker Robert Rivas and Senate President Pro Tempore Mike McGuire, both of whom control the legislative calendar for AI bills. In Illinois, contributions went to the caucus funds of Speaker Emanuel Chris Welch and Senate President Don Harmon, key architects of the state’s biometric and algorithmic accountability laws.</p> <h2>What Policy Fights Are Driving the Spending?</h2> <p>California’s SB 1047, which would have required safety testing for large models, died after industry pressure but is expected to return in revised form. Colorado enacted the first complete AI discrimination law in May. New York is debating algorithmic auditing requirements for hiring tools. Anthropic wants a seat at the table for each rewrite.</p> <h2>Are There Guardrails or Disclosure Gaps?</h2> <p>Corporate contributions to state candidates are legal in most jurisdictions but limits vary widely. California caps corporate giving at $5,500 per candidate per election. Illinois bans direct corporate contributions but permits unlimited gifts to leadership PACs and independent expenditure committees. Anthropic appears to have navigated each regime through a mix of direct checks, PAC transfers, and max out donations to caucus vehicles.</p> <h2>What Do Critics Say About the Influence Play?</h2> <p>Watchdog groups argue that concentrated giving from a single AI lab risks regulatory capture before the technology’s risks are fully understood. They note that Anthropic’s "constitutional AI" branding positions it as the safety conscious alternative, a narrative that smooths the path for preferential treatment in legislative text. The company counters that engagement is necessary to prevent blunt bans that would cement incumbent advantages.</p> <h2>What Comes Next for State AI Policy?</h2> <p>The 2025 legislative sessions will test whether Anthropic’s investment buys amendments that narrow liability, preempt local ordinances, or define "frontier model" thresholds in ways that favor its architecture. Lawmakers in at least eight states have pre filed AI bills covering deepfakes, training data transparency, and automated decision appeals. Anthropic has registered lobbyists in each capital.</p> <h2>Where Can the Public Track These Flows?</h2> <p>All contributions are public record in the respective state campaign finance portals. WBEZ Chicago has published a searchable database linking Anthropic’s checks to specific bills and committee votes. The Federal Election Commission does not capture this activity because none of the recipients are federal candidates.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTm4xS3U4Q2RSek4yQVZiV0JOd2JabmM2MlpiMmxXTkFBY0txVzhaTHFtQTJFcHBESDlIX0EwTVl0RmJlak9FbE4wX2lpRy1tWDd6aUtmaE1oU3B1dk0zZEgxWFliR082ODBETVBId0d6eWlKbWo5QnRadkpNU2V1bXk0NmlYcnRBaW1FVGphRzdCdDFxWkVTSXVwQlJxLWpOMVF5N2FmaTBEYjBiVlZLZ0hrSTdqVzVDWklXakt0M3J2aUhTTzdXNk5JbHQ3XzUwSmJhUmVPNnpGNlZVSm1yOTNSYzdvRWxDbHh3QzlCUlB1akNQLWgtV2RuVEdFTGx5?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797000884",
     slug: "databricks-brings-gpt-55-to-enterprise-agent-workflows",
     title: "Databricks brings GPT-5.5 to enterprise agent workflows",

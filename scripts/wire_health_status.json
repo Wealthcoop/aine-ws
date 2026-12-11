@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-11T15:11:48.998673+00:00",
+  "last_run_utc": "2026-12-11T20:02:34.876593+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'OpenAI says GPT-6.3 Astra now natively understands video and audio' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
