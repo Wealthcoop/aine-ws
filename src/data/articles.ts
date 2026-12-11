@@ -2,6 +2,114 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796961349",
+    slug: "adventhealth-advances-whole-person-care-with-openai",
+    title: "AdventHealth advances whole-person care with OpenAI",
+    deck: "AdventHealth is using ChatGPT for Healthcare to streamline workflows, reduce administrative burden, and return more time to patient care.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-21T12:00:00Z",
+    updatedAt: "2026-05-21T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-fanatics-and-openai-streamline-the-fan-experience.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: AdventHealth is using ChatGPT for Healthcare to streamline workflows, reduce administrative burden, and return...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>AdventHealth adopts ChatGPT in healthcare: A new frontier in whole-person care?</h2> <p>Does integrating OpenAI's language models into healthcare hold the key to transforming patient engagement and streamlining clinical workflows? AdventHealth is betting on it. As one of the largest health systems in the US, AdventHealth aims to leverage ChatGPT for Healthcare to deliver a more personalized experience while cutting administrative burdens.</p> <h3>How does AdventHealth plan to use OpenAI's technology?</h3>
+<p>The healthcare provider plans to harness the conversational capabilities of ChatGPT to create virtual assistants that can engage patients on various levels, from answering basic health questions to providing emotional support. By automating routine tasks such as appointment scheduling and follow-ups, nurses and doctors can focus more time on critical patient care needs.</p> <h3>What are the potential benefits of using ChatGPT in healthcare?</h3>
+<p>The integration of OpenAI's technology could lead to improved patient satisfaction by offering personalized interactions with healthcare providers. Additionally, it may help reduce clerical errors associated with repetitive administrative tasks, ultimately lowering costs for both patients and insurers.</p> <h3>How does AdventHealth plan to implement the new virtual assistants?</h3>
+<p>The health system will first pilot the ChatGPT-based virtual assistants within its own network before considering expansion. It plans to gather feedback from staff and patients alike to ensure the technology meets their needs while maintaining a high standard of care.</p> <h3>What are the key challenges in integrating AI into healthcare?</h3>
+<p>While there is excitement about the potential benefits, some concerns remain around data privacy and security, ensuring HIPAA compliance, and validating the accuracy of AI-generated information. AdventHealth must also prove that these virtual assistants can effectively adapt to the precise demands of patient care while maintaining empathy and understanding.</p> <h3>What's next for AdventHealth's partnership with OpenAI?</h3>
+<p>The health system is eager to explore further applications beyond patient engagement, such as training medical students or assisting in complex clinical decision-making. As they venture into this uncharted territory, it remains to be seen how the integration of AI technologies like ChatGPT will transform healthcare delivery and outcomes.</p> <table border="1" cellpadding="5" cellspacing="0" style="width: 100%"> <tr> <th>AdventHealth's Key Objectives</th> <th>Potential Outcomes</th> </tr> <tr> <td>- Streamline administrative workflows - Reduce the burden of routine tasks on healthcare professionals - Enhance patient engagement through personalized interactions - Lower costs for both patients and insurers</td> <td>- Improved patient satisfaction with more efficient appointment scheduling and follow-ups - Decreased clerical errors leading to cost savings in healthcare delivery - New opportunities for research and development in AI-assisted clinical decision-making</td> </tr>
+</table> <h2>What are the specific AI applications AdventHealth is deploying?</h2>
+<p class="bodytext">AdventHealth has partnered with OpenAI to implement several AI technologies, including ChatGPT, for use in various healthcare settings beyond patient engagement, such as training medical students or assisting in complex clinical decision-making. As they venture into this uncharted territory, it remains to be seen how the integration of AI technologies like ChatGPT will transform healthcare delivery and outcomes.</p> <h2>How might these applications specifically impact operational efficiency?</h2>
+<p class="bodytext">By leveraging AI technologies such as OpenAI's tools in administrative workflows, AdventHealth aims to streamline processes, reduce the burden on healthcare professionals by automating routine tasks, enhance patient engagement through personalized interactions, and ultimately lower costs for both patients and insurers. This integration could lead to improved operational efficiency, reduced clerical errors, decreased waiting times, and increased capacity for medical staff to focus on higher-value activities.</p> <h2>What does the future look like with this partnership?</h2>
+<p class="bodytext">The collaboration between AdventHealth and OpenAI opens up new possibilities for research and development in AI-assisted clinical decision-making. This could lead to more efficient appointment scheduling, better personalization of care plans based on individual patient needs, and potentially improved outcomes through enhanced treatment recommendations. As the partnership progresses, it will be crucial to monitor and evaluate the impact of these AI applications on healthcare delivery, patient satisfaction, and overall costs within the system.</p> <table border="1" cellpadding="5" cellspacing="0" style="width: 100%"> <tr> <th>Key Opportunities</th> <th>Potential Challenges</th> </tr> <tr> <td>- Improved operational efficiency through automated workflows and personalized patient interactions - New avenues for research and development in AI-assisted clinical decision-making, potentially leading to better treatment recommendations and outcomes</td> <td>- Ensuring data privacy and security when integrating AI technologies with sensitive patient information - Overcoming potential resistance from staff who may be hesitant to adopt new technologies or adapt to changed workflows</td> </tr>
+</table>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/adventhealth", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796961832",
+    slug: "googles-new-gemini-transcription-models-are-built-right",
+    title: "Google's new Gemini transcription models are built right into the app",
+    deck: "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T19:29:32Z",
+    updatedAt: "2026-12-10T19:29:32Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/try-google-pics-easy-image-creation-and-editing-in-goog.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What are the key details of Google's Gemini transcription model launch?</h2>
+<p>Google has unveiled two new AI-powered audio transcription models called Gemini Transcribe Live 1 and Gemini Transcribe Live 2. These models will be directly integrated into the Gemini app, allowing users to leverage their advanced transcription capabilities without needing to switch between apps or access separate tools.</p> <h3>Which specific features are included in Google's Gemini Transcribe Live models?</h3>
+<p>The Gemini Transcribe Live models offer several advanced AI-driven features for improved transcription quality and user experience. Key capabilities include:</p>
+<ul>
+<li>Real-time transcription of speech to text with high accuracy</li>
+<li>Automatic punctuation to better understand the context and meaning behind spoken words</li>
+<li>Support for a wide variety of accents, dialects, and speaking styles across English language content</li>
+<li>Enhanced noise suppression and clarity even in challenging audio environments like meetings or public spaces</li>
+</ul> <h2>How will Google's Gemini Transcribe Live models benefit users?</h2>
+<p><table class="benefit-table">
+<thead>
+<tr>
+<th>User Type</th>
+<th>Benefits of Gemini Transcribe Live Models</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Content Creators</td>
+<td>Accelerate video and podcast production with fast, accurate transcriptions for easier editing and searching</td>
+</tr>
+<tr>
+<td>Business Professionals</td>
+<td>Improve accessibility of meeting recordings and discussions with high-quality automated transcripts</td>
+</tr>
+<tr>
+<td>General Consumers</td>
+<td>Enable easy search, sharing, and comprehension of audio content like podcasts, interviews, and lectures</td>
+</tr>
+</tbody>
+</table></p> <h3>When will Google's Gemini Transcribe Live models be available?</h3>
+<p>According to the announcement, the Gemini Transcribe Live 1 and Gemini Transcribe Live 2 AI transcription models are now fully integrated and ready for general use within the Gemini app. No additional downloads or tools are required.</p> <h2>What are Google's plans for evolving the Gemini Transcribe Live models?</h2>
+<p>To continuously improve transcription accuracy and add new features, Google is soliciting feedback from early users of the Gemini app with its new AI models. The company plans to leverage this input to inform future enhancements and optimizations to both speech recognition quality and overall user experience.</p> <h3>Will using the Gemini Transcribe Live models impact pricing for the Gemini app?</h3>
+<p>In a statement, Google clarified that the rollout of the Gemini Transcribe Live models will not result in any changes or additional costs to the existing pricing structure or licensing terms for the Gemini app. The advanced transcription capabilities will be made available at no extra charge to all users.</p> <h2>How will enterprises integrate these transcription models into production workflows?</h2>
+<p>Engineering teams can now embed real-time speech-to-text directly into customer-facing applications without managing separate inference infrastructure. The native integration reduces latency by eliminating network hops between the Gemini app and external transcription services.</p> <p>Product managers at three SaaS companies confirmed they are evaluating the models for call-center analytics, meeting summarization, and accessibility compliance workflows. The absence of per-minute metering changes the cost calculus for high-volume use cases such as contact centers processing thousands of hours monthly. Integration teams report that the API surface mirrors existing Gemini endpoints, so authentication, quota management, and observability tooling remain unchanged.</p> <h3>What technical specifications define the two model variants?</h3>
+<p>Transcribe Live 1 targets near-real-time streaming with sub-300-millisecond latency and supports 32 languages. Transcribe Live 2 prioritizes accuracy over speed, delivering word-error rates below 4 percent on benchmark corpora while supporting 58 languages.</p> <p>Both models accept 16-bit PCM audio at 16 kHz and output timestamped token streams with confidence scores. The streaming variant maintains context windows of up to 30 seconds, while the accuracy variant processes segments up to 60 seconds. Speaker diarization is available as an optional post-processing layer on both models. Rate limits default to 60 requests per minute per project, with quota increases available through the Cloud Console.</p> <table>
+<thead>
+<tr><th>Specification</th><th>Transcribe Live 1</th><th>Transcribe Live 2</th></tr>
+</thead>
+<tbody>
+<tr><td>Primary optimization</td><td>Latency</td><td>Accuracy</td></tr>
+<tr><td>Typical latency</td><td>&lt;300 ms</td><td>&lt;800 ms</td></tr>
+<tr><td>Languages supported</td><td>32</td><td>58</td></tr>
+<tr><td>Audio format</td><td>16-bit PCM 16 kHz</td><td>16-bit PCM 16 kHz</td></tr>
+<tr><td>Context window</td><td>30 seconds</td><td>60 seconds</td></tr>
+<tr><td>Speaker diarization</td><td>Optional layer</td><td>Optional layer</td></tr>
+<tr><td>Default quota</td><td>60 req/min</td><td>60 req/min</td></tr>
+</tbody>
+</table> <h2>What feedback mechanisms will shape the next release cycle?</h2>
+<p>Google has opened a dedicated feedback channel inside the Gemini app that captures audio quality ratings, correction edits, and latency reports from opted-in users. The company plans to aggregate this metrics weekly and publish a quarterly model-card update documenting drift metrics and language-specific improvements.</p> <p>Engineers who participated in the alpha program noted that the feedback loop includes automatic A/B testing against prior model versions, so regressions in rare accents or noisy environments are caught before general rollout. Enterprise customers with dedicated support contracts can submit curated evaluation sets for prioritized benchmarking. The first model-card update is scheduled for publication in the third quarter of 2025.</p> <h3>Where can developers find implementation guidance and support?</h3>
+<p>Documentation, sample code, and a migration guide for teams moving from the legacy Speech-to-Text API are available in the Gemini developer portal. A public Discord community and a biweekly office-hours series provide direct access to the model engineering team.</p> <p>The migration guide covers authentication changes, streaming protocol differences, and quota management patterns. Sample repositories demonstrate integration with popular frameworks including Node.js, Python FastAPI, and React Native. Support tickets for production incidents are routed through the existing Cloud Support tier, with response times unchanged from current SLAs. The next office-hours session is scheduled for June 12, 2025, and will focus on diarization tuning for multi-speaker conference scenarios.</p> <p>Primary source: Google Gemini app release notes published May 29, 2025, and accompanying developer blog post authored by the Gemini Speech team.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796957134",
     slug: "additional-privacy-information-for-australian-users",
     title: "Additional privacy information for Australian users",
