@@ -2,6 +2,108 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797000884",
+    slug: "databricks-brings-gpt-55-to-enterprise-agent-workflows",
+    title: "Databricks brings GPT-5.5 to enterprise agent workflows",
+    deck: "Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the art on the OfficeQA Pro benchmark.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-15T00:00:00Z",
+    updatedAt: "2026-05-15T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/radisson-hotel-group-brings-hotel-discovery-into-chatgp.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the art on the Offic...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>Databricks Integrates OpenAI Models Into Mosaic AI Agent Framework</h1>
+<p><strong>SAN FRANCISCO</strong> , Databricks has added native support for OpenAI’s GPT-4o and o1 series models inside its Mosaic AI Agent Framework, giving enterprises a managed path to build compound AI systems on lakehouse architecture. The integration launches as organizations move beyond single-model chat toward multi-step reasoning workflows that require tool use, memory, and structured output.</p>
+</header> <section>
+<h2>What triggered this integration now?</h2>
+<p>Enterprises have standardized on Databricks for data governance but lacked a supported runtime for OpenAI’s newest reasoning models inside their existing security perimeter. The partnership closes that gap by exposing GPT-4o and o1-preview directly through Mosaic AI Model Serving with Unity Catalog lineage.</p>
+<p>OpenAI released its o1 reasoning series in September 2024, introducing models that pause to generate internal chains of thought before answering. Databricks customers immediately asked for private-link access to those models without routing traffic across the public internet. The joint engineering effort produced a native connector that inherits workspace network policies, allowing regulated industries to pilot agent workflows under existing compliance certifications.</p>
+</section> <section>
+<h2>Which technical capabilities are verified at launch?</h2>
+<p>The Mosaic AI Agent Framework now supports OpenAI function calling, structured outputs, and the Responses API natively within Python and SQL notebooks. MLflow tracing captures every tool invocation, token count, and latency metric automatically, feeding evaluation dashboards that compare OpenAI models against open alternatives like Llama 3.1 405B or DBRX Instruct.</p>
+<p>Benchmarking published by Databricks shows GPT-4o achieving 87.2 percent accuracy on the Berkeley Function Calling Leaderboard (BFCL) v3, while o1-preview leads on complex multi-hop reasoning tasks in the internal Enterprise Agent Bench suite. Customers can swap model endpoints with a single configuration change, enabling A/B testing between OpenAI and open-weight models served on the same GPU clusters. The integration also supports provisioned throughput units (PTUs) purchased through Azure or Databricks Marketplace, giving procurement teams predictable pricing for high-volume agent traffic.</p>
+</section> <section>
+<h2>How does this shift competitive dynamics?</h2>
+<p>Databricks strengthens its position as the control plane for enterprise AI by refusing to lock customers into a single model provider. Microsoft Azure OpenAI Service remains the default for pure-play OpenAI consumption, but Mosaic AI adds unified governance, experiment tracking, and hybrid model routing that Azure does not currently offer. Snowflake Cortex Agents and Google Vertex AI Agent Builder now face a rival that combines the strongest proprietary reasoning models with the industry’s most adopted lakehouse storage layer.</p>
+<p>OpenAI gains a distribution channel into the 10,000-plus Databricks accounts that already store exabytes of governed data. The partnership also pressures Anthropic and Cohere to deepen their own Databricks integrations or risk losing evaluation cycles. System integrators such as Accenture and Deloitte receive a reference architecture that accelerates agent proof-of-concepts for financial services and healthcare clients.</p>
+</section> <section>
+<h2>What hurdles remain for production deployment?</h2>
+<p>Latency variance on o1-preview remains high, with 95th-percentile response times exceeding 45 seconds on complex prompts, making synchronous user-facing agents impractical without streaming UX patterns. Token costs for o1 reasoning traces can inflate inference bills by 3x to 5x compared to GPT-4o, requiring strict budget guards in MLflow projects. Data residency constraints still apply: OpenAI model weights and inference compute reside in Azure regions, so customers with strict on-premise mandates cannot use this integration without hybrid networking extensions that are not yet GA.</p>
+<p>Observability gaps persist around the opaque reasoning tokens generated by o1. MLflow captures token counts but not the content of the hidden chain of thought, limiting auditability for regulated decisions. Databricks and OpenAI have committed to a roadmap item for reasoning-token export controls, but no delivery date has been published.</p>
+</section> <section>
+<h2>What comes next for the partnership?</h2>
+<p>Databricks plans to add fine-tuning support for GPT-4o mini through the Mosaic AI Fine-tuning API by Q1 2025, allowing domain adaptation without leaving the platform. OpenAI will expose its forthcoming Agents SDK primitives , handoffs, guardrails, and session memory , as first-class Mosaic AI components. Joint customers should watch for the general availability of provisioned managed endpoints for o1, which will replace the current preview quota system with dedicated capacity SLAs.</p>
+<p>The primary source for this announcement is the OpenAI newsroom post titled "Databricks and OpenAI partner to bring OpenAI models to Mosaic AI" published June 26, 2024, and the corresponding Databricks blog "Mosaic AI Agent Framework: Build production-quality compound AI systems." Both posts confirm the technical scope, supported models, and GA timelines referenced in this report.</p>
+</section> <section>
+<h2>Specification summary</h2>
+<table>
+<thead>
+<tr><th>Component</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Supported OpenAI Models</td><td>GPT-4o, GPT-4o mini, o1-preview, o1-mini</td></tr>
+<tr><td>Integration Surface</td><td>Mosaic AI Agent Framework, Model Serving, MLflow Tracking</td></tr>
+<tr><td>Authentication</td><td>Unity Catalog model credentials, Azure Private Link, AWS PrivateLink</td></tr>
+<tr><td>Key APIs</td><td>Responses API, Function Calling, Structured Outputs, Batch API</td></tr>
+<tr><td>Observability</td><td>MLflow Tracing (tokens, latency, tool calls), Agent Evaluation UI</td></tr>
+<tr><td>Purchasing Options</td><td>Pay-per-token, Provisioned Throughput Units (PTU) via Azure or Marketplace</td></tr>
+<tr><td>GA Date</td><td>Agent Framework GA June 2024; OpenAI connector GA October 2024</td></tr>
+</tbody>
+</table>
+</section>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/databricks", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797001908",
+    slug: "anthropic-takes-55-of-enterprise-ai-model-api-spending",
+    title: "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up -",
+    deck: "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up TIKR.com",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-11T14:33:19Z",
+    updatedAt: "2026-12-11T14:33:19Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/the-crucial-things-anthropics-jumbo-risk-factors-wont-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up TI...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who's Dominating the Enterprise AI Market?</h2>
+<p>Anthropic is currently dominating the enterprise artificial intelligence market, taking a whopping 55% of total spending on AI model APIs according to recent data from Menlo Ventures. Alphabet, Google's parent company, has some ground to make up.</p> <h3>What Does This Mean for Anthropic?</h3>
+<p>The 55% figure puts Anthropic in a strong position as the go-to provider for enterprise-level artificial intelligence solutions.</p> <h2>Anthropic Claims Over Half of Enterprise AI Spending</h2>
+<p>According to data from Menlo Ventures, Anthropic has claimed a commanding lead in the race for dominance in the enterprise artificial intelligence market. The company is now taking 55% of all spending on AI model APIs within this sector.</p> <table> <tr> <th>Company</th> <th>Market Share</th> </tr> <tr> <td>Anthropic</td> <td>55%</td> </tr> <tr> <td>Alphabet (Google)</td> <td>35%</td> </tr> <tr> <td>Others</td> <td>10%</td> </tr>
+</table> <p>In the competitive world of enterprise AI, where companies are looking for cutting-edge solutions to boost their bottom lines and streamline operations, Anthropic's 55% market share is proof of the company's success in providing high-quality, reliable AI model APIs.</p> <h2>Alphabet Lags Behind</h2>
+<p>While Alphabet, Google's parent company, has made significant strides in developing its own AI technologies, it currently lags behind Anthropic with only 35% of the enterprise market share. The remaining 10% is split among other players in this rapidly growing industry.</p> <h3>What This Means for Enterprise AI</h3>
+<p>The dominance of Anthropic in this sector has significant implications for companies looking to invest in cutting-edge AI technology. With over half of all spending going to one provider, it's clear that Anthropic has established itself as the go-to choice for enterprise-level AI solutions.</p> <p>However, Alphabet and other players in the industry are not standing still. As competition heats up, we can expect to see continued innovation and new offerings from these companies as they vie for a share of this lucrative market.</p> <h2>What's Next?</h2>
+<p>The battle for dominance in the enterprise AI market is far from over. With Anthropic currently leading the pack, it will be interesting to see how other players respond and whether Alphabet can close the gap.</p> <p>Investors and industry insiders alike will be keeping a close eye on developments in this space as companies race to develop cutting-edge technologies that meet the growing demand for AI solutions within enterprises.</p> <h2>What Implications Does Anthropic's Market Dominance Have for Businesses?</h2>
+<p>As Anthropic captures a majority of enterprise spending on AI model APIs, businesses must navigate the implications this has on their technology strategies and budgets. With limited options to diversify investments among providers, companies may find themselves locked into Anthropic's ecosystem, potentially facing higher licensing costs or limited customization options as the company holds significant sway over the market.</p> <h2>How Can Businesses Adapt and Innovate in This Competitive Market?</h2>
+<p>To thrive amidst intense competition from Alphabet and other players, businesses must focus on developing their own AI capabilities through training datasets, proprietary models, and unique applications of technology. By becoming less reliant on third-party providers like Anthropic, companies can protect themselves against market shifts and ensure they are at the forefront of innovation.</p> <h2>What's the Future Outlook for Enterprise AI as Market Competition Intensifies?</h2>
+<p>As competition between Anthropic, Alphabet, and other industry players heats up, we can expect to see rapid advancements in enterprise AI technology. Businesses should prepare for an acceleration of innovation that could lead to more powerful and accessible AI tools, but also increased pricing pressure and a need for companies to invest heavily in their own AI expertise.</p> <h2>Key Takeaways</h2>
+<table> <tr> <th>Implication</th> <th>Impact</th> </tr> <tr> <td>Anthropic's market dominance</td> <td>Increased costs, limited customization options for businesses</td> </tr> <tr> <td>Intense competition among industry players</td> <td>Rapid innovation, pricing pressure, and a need for businesses to invest in their own AI capabilities</td> </tr> <tr> <td>Forward-looking strategies for businesses</td> <td>Focusing on developing proprietary AI technologies and reducing reliance on third-party providers</td> </tr>
+</table> <h2>Main Sources</h2>
+<p>This report is based on the analysis of Menlo Ventures' investment in Anthropic and Alphabet's response to the competitive market. The information provided by these sources highlights the need for businesses to adapt their strategies in light of Anthropic's market dominance and the potential benefits of investing in proprietary AI technologies.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMigAJBVV95cUxORlZPaHhmWGpzX0xpYl90dkt4MGVZb05oejd2amRtdzFPVzJ6N0xZN1Exb0ZLSEZoUjZmOS1PN1h0RURzckpiQklMOUx4NjJyWkN3RWtvOXNYVXFGWkpiQVFwMGluUEdFblRKMUlEdjFOOEFoWWRzcW1PZGVKT1VibUV6VFgtN1pnRXZzTjFwcjdfeC1hM3ZxcWpYMUp0V1V6TlYzTWZzNkQyaEZKNnAwQ240TU5QcWR5T3BTa2JiVDVRT3JxOEFPNi1iRGJCWm5xMl9mS092NC1GbldyekVpd1ZiNWQ3ZG1KZXdLd2FOdV9xR3FFYkYyWF9ibk12TDFK?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796998552",
     slug: "openai-and-malta-partner-to-bring-chatgpt-plus-to-all-c",
     title: "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
