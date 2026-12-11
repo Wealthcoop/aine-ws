@@ -1,9 +1,10 @@
 {
-  "last_run_utc": "2026-12-11T06:01:38.672429+00:00",
+  "last_run_utc": "2026-12-11T09:01:38.655092+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'I wore Google's trendy new AI glasses for a week' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'I wore Google's trendy new AI glasses for a week' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. - Business Insider' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
