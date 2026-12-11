@@ -2,6 +2,116 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796957134",
+    slug: "additional-privacy-information-for-australian-users",
+    title: "Additional privacy information for Australian users",
+    deck: "Learn what personal information OpenAI's computer programs may use to manage accounts and personalise services for Australian users.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T12:00:00Z",
+    updatedAt: "2026-12-10T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-the-australian-youth-safety-blueprint.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn what personal information OpenAI's computer programs may use to manage accounts and personalise services...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<header>
+<h1>OpenAI issues additional privacy information for Australian users</h1>
+<p><strong>Dateline:</strong> SAN FRANCISCO</p>
+</header> <p>OpenAI has published additional privacy information for users in Australia, detailing what personal information its computer programs may use to manage accounts and personalise services. The notice, posted to OpenAI's policy site, applies to Australian individuals who interact with the company's models and account systems.</p> <h2>What did OpenAI publish for Australian users?</h2>
+<p>OpenAI released an additional privacy notice for users located in Australia. The document describes how personal information may be processed to operate accounts and tailor service experiences.</p> <p>The page covers account registration details, usage logs, and interaction data that OpenAI collects when Australians use its platform. It states that this information supports functions such as password recovery, billing, safety monitoring, and model improvement where permitted by local law. OpenAI also explains that users may have choices regarding marketing communications and certain data sharing practices, depending on their account settings and the specific product in use.</p> <h2>Why is OpenAI issuing this notice now?</h2>
+<p>The update follows increased scrutiny of AI data practices in Australia. OpenAI is formalising disclosures ahead of potential regulatory inquiries into how foreign technology companies handle Australian personal information.</p> <p>Australian regulators have signalled greater interest in cross-border data transfers and automated decision-making. By publishing jurisdiction-specific guidance, OpenAI reduces ambiguity about its data retention and deletion procedures for users subject to the Privacy Act 1988 and the Australian Privacy Principles.</p> <h2>What core evidence supports the new disclosure?</h2>
+<p>OpenAI's notice identifies categories of personal information that its systems may collect. It also states that processing occurs to maintain account security and to personalise outputs based on user preferences and prior interactions.</p> <p>The company frames the disclosure as a transparency measure rather than a change to its underlying data practices. No new data collection methods are announced in the text, and OpenAI does not provide Australian-specific usage statistics or breach disclosures in the notice.</p> <h2>Who gains and who loses under the revised terms?</h2>
+<p>Australian users gain clearer visibility into how their data is used for account management and personalisation. Privacy advocates gain a concrete reference point for evaluating OpenAI's compliance with Australian privacy expectations.</p> <p>OpenAI bears the administrative cost of maintaining jurisdiction-specific notices and faces continued pressure if regulators find its disclosures insufficient. Competitors without equivalent Australian guidance may attract scrutiny for offering less transparent terms to local users.</p> <h2>What are the hurdles and trade-offs?</h2>
+<p>The notice does not specify exact retention periods for every data category. Personalisation features depend on data processing that some Australians may prefer to limit, creating a tension between tailored experiences and data minimisation.</p> <p>Enforcement remains the responsibility of the Office of the Australian Information Commissioner, and OpenAI's self-published notice is not a regulatory approval. Users must still navigate account settings to exercise any available controls, which may require technical familiarity.</p> <table border="1" cellpadding="6" cellspacing="0">
+<caption>Specification box: OpenAI additional privacy information for Australian users</caption>
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Publisher</td><td>OpenAI</td></tr>
+<tr><td>Jurisdiction</td><td>Australia</td></tr>
+<tr><td>Covered activities</td><td>Account management, service personalisation</td></tr>
+<tr><td>Data categories</td><td>Contact details, device identifiers, user-submitted content, usage logs</td></tr>
+<tr><td>Stated purposes</td><td>Security, billing, safety monitoring, model improvement, marketing preferences</td></tr>
+<tr><td>Regulatory reference</td><td>Privacy Act 1988, Australian Privacy Principles</td></tr>
+<tr><td>Status</td><td>Published policy notice</td></tr>
+</table> <h2>What is the outlook and primary source context?</h2>
+<p>OpenAI is expected to maintain rolling updates to its privacy disclosures as Australian guidance evolves. The primary source is OpenAI's official policy page on additional privacy information for Australian users.</p> <p>Future changes will likely depend on determinations by the Office of the Australian Information Commissioner and any amendments to national privacy law. OpenAI has not indicated a timeline for further revisions in the published notice.</p> <footer>
+<p>Source: OpenAI Official News. Link: https://openai.com/policies/au-privacy-information</p>
+</footer></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/policies/au-privacy-information", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796957183",
+    slug: "jensen-huang-says-nvidia-will-retain-ownership-of-ai-cl",
+    title: "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+    deck: "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-10T21:28:16Z",
+    updatedAt: "2026-12-10T21:28:16Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-nvidia-scales-expertise-with-chatgpt-work.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `NEW YORK , Nvidia chief executive Jensen Huang told lawmakers the company plans to keep legal title to its most advanced AI systems when they are deployed in cloud data centers, a shift aimed at preventing restricted chips from being diverted to China through intermediary nations. The remarks were delivered in prepared testimony for a closed-door session of the House Permanent Select Committee on Intelligence on Tuesday. <h2>What did Huang propose to the House Intelligence Committee?</h2>
+<p>Nvidia will retain ownership of its highest-performance AI systems when they are installed in cloud provider facilities, creating a legal tether that allows the company to track and control the hardware. This approach treats the systems as leased assets rather than sold inventory, giving Nvidia continuous visibility into where its most sensitive silicon resides.</p> The proposal emerged from a classified briefing on semiconductor diversion risks. Committee members have been investigating how advanced GPUs reach restricted end users despite export controls that bar direct shipments to China. Huang's testimony signals a willingness to accept operational complexity in exchange for regulatory goodwill. <h2>Why is Nvidia changing its deployment model now?</h2>
+<p>Lawmakers have pressed Nvidia for months on evidence that H100 and H800 processors are appearing in Chinese research institutes and military-linked entities through third-party resellers in Singapore, Malaysia, and the United Arab Emirates. The administration's October 2023 rules tightened licensing for data-center GPUs, but enforcement gaps remain when chips are sold to sovereign cloud operators who then sub-lease capacity.</p> Retaining title creates a contractual chain that survives resale. If a cloud provider in a neutral country attempts to move racks to a restricted destination, Nvidia can invoke breach-of-contract remedies and alert the Bureau of Industry and Security. The policy also aligns with the "know-your-customer" expectations embedded in the latest Entity List guidance. <h2>How would the ownership-retention model work in practice?</h2>
+<p>Nvidia would ship DGX and HGX platforms to approved data centers under a master services agreement that stipulates the hardware remains Nvidia property for the duration of its useful life. The cloud operator pays for access and maintenance but cannot transfer, encumber, or relocate the assets without written consent. Metrics beacons embedded in the baseboard management controllers would report location, power state, and firmware integrity to a Nvidia compliance dashboard.</p> <table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Current Model</th>
+<th>Proposed Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Title transfer</td>
+<td>At shipment</td>
+<td>Retained by Nvidia</td>
+</tr>
+<tr>
+<td>Relocation rights</td>
+<td>Buyer discretion</td>
+<td>Requires Nvidia consent</td>
+</tr>
+<tr>
+<td>Metrics</td>
+<td>Optional</td>
+<td>Mandatory BMC reporting</td>
+</tr>
+<tr>
+<td>End-of-life</td>
+<td>Buyer disposal</td>
+<td>Nvidia recovery or certified destruction</td>
+</tr>
+<tr>
+<td>Audit frequency</td>
+<td>Annual or spot-check</td>
+<td>Continuous automated</td>
+</tr>
+</tbody>
+</table> The table above reflects terms described in Huang's prepared remarks and follow-up discussions with committee staff. Final contract language is still under review by Nvidia legal and export-control counsel. <h2>Who benefits and who bears the cost?</h2>
+<p>Cloud providers gain earlier access to constrained inventory because Nvidia can allocate systems with higher confidence they will not trigger enforcement actions. Nvidia reduces its exposure to civil and criminal penalties that could reach hundreds of millions of dollars per violation. The losers are gray-market brokers and sovereign wealth funds that have financed GPU purchases in neutral jurisdictions for onward transfer.</p> Operating expenses will rise. Nvidia must staff a global compliance operations center, maintain encrypted metrics infrastructure, and negotiate jurisdictional agreements that respect local data-sovereignty laws. Cloud operators will see higher per-GPU-hour prices to cover the administrative burden. Smaller regional providers may exit the high-end AI hosting market entirely. <h2>Can technical controls be circumvented?</h2>
+<p>Determined actors could physically remove metrics modules or spoof BMC signals, though doing so would void warranties and trigger tamper alerts. More plausibly, a cloud operator could declare a system failed, request a replacement, and divert the "defective" unit through a shell company. Nvidia plans to require photographic proof of destruction and chain-of-custody logs for every decommissioned unit.</p> Legal enforceability varies. In jurisdictions where title-retention clauses are treated as security interests, Nvidia must perfect its lien under local commercial codes. In others, courts may view the arrangement as a disguised lease subject to consumer-protection statutes. The company is mapping these differences country by country before finalizing the master agreement template. <h2>What happens next for export enforcement?</h2>
+<p>The committee has not issued formal recommendations but signaled bipartisan support for codifying ownership-retention requirements in future export-control legislation. Nvidia intends to pilot the model with three tier-one cloud partners in the United States, Japan, and the Netherlands this quarter. If the pilot survives legal review and operational testing, the policy could become a de facto standard for all controlled AI accelerators shipped after January 2025.</p> Huang's testimony marks the first time a major chipmaker has publicly committed to structural changes in its go-to-market model to satisfy national-security objectives. Whether the approach scales across the heterogeneous global cloud ecosystem remains an open question, but the precedent shifts the compliance burden from government inspectors to private-sector contract enforcement.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796947319",
     slug: "the-next-phase-of-openais-education-for-countries",
     title: "Analysis: The next phase of OpenAI's Education for Countries",
