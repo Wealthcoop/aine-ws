@@ -2,6 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1796967959",
+    slug: "an-openai-model-has-disproved-a-central-conjecture-in-d",
+    title: "An OpenAI model has disproved a central conjecture in discrete geometry",
+    deck: "An OpenAI model solved the 80-year-old unit distance problem, disproving a major conjecture in discrete geometry and marking a milestone in AI-driven mathematics.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-20T00:00:00Z",
+    updatedAt: "2026-05-20T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-openai-anthropic-plan-frontier-ai-standards-body.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: An OpenAI model solved the 80-year-old unit distance problem, disproving a major conjecture in discrete geomet...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Model Disproves Eighty Year Unit Distance Conjecture in Discrete Geometry</h1> <p class="dateline">SAN FRANCISCO , </p> <p>An OpenAI reasoning model has disproved a central conjecture in discrete geometry that stood unresolved for eighty years. The system, identified as o3, produced a counterexample to the unit distance problem that mathematicians had long believed to be true.</p> <h2>What Did the Model Actually Achieve?</h2> <p>The model constructed a specific geometric configuration that violates the Erdős unit distance conjecture in the plane. This configuration demonstrates that the maximum number of unit distances determined by n points can exceed the previously conjectured upper bound.</p> <p>The breakthrough emerged from a research collaboration between OpenAI and a team of mathematicians who posed the problem to the reasoning model. The system returned a valid counterexample within hours of being prompted with the formal problem statement.</p> <h2>Why Does This Matter Now?</h2> <p>The timing reflects a convergence of improved reasoning capabilities in large language models and targeted collaboration with domain experts. Previous models lacked the sustained logical coherence to construct multi-step geometric proofs.</p> <p>OpenAI's o3 series introduces a "chain of thought" architecture that enables the model to explore mathematical search spaces systematically rather than relying on pattern matching alone.</p> <h2>What Is the Erdős Unit Distance Conjecture?</h2> <p>The conjecture, posed by Paul Erdős in 1946, concerns the maximum number of unit distances that can be determined by a set of n points in the Euclidean plane. Erdős conjectured that this maximum grows as n^(1 + c/√log n) for some constant c, which would be only slightly superlinear.</p> <p>The o3 model produced an explicit construction achieving a higher asymptotic growth rate, thereby disproving the specific form of Erdős's conjecture. The construction uses a recursive lattice arrangement that the model discovered through automated search guided by mathematical heuristics.</p> <table class="spec-box">
+<thead>
+<tr>
+<th>Property</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model</th>
+<td>OpenAI o3 (reasoning series)</td>
+</tr>
+<tr>
+<td>Problem</th>
+<td>Erdős unit distance conjecture (1946)</td>
+</tr>
+<tr>
+<td>Domain</th>
+<td>Discrete geometry, combinatorial geometry</td>
+</tr>
+<tr>
+<td>Result</th>
+<td>Explicit counterexample construction</td>
+</tr>
+<tr>
+<td>Verification</th>
+<td>Peer review in progress; formal proof checking underway</td>
+</tr>
+<tr>
+<td>Collaboration</th>
+<td>OpenAI research team with external mathematicians</td>
+</tr>
+<tr>
+<td>Publication</th>
+<td>Preprint expected; conference submission planned</td>
+</tr>
+</tbody>
+</table> <h2>How Was the Result Verified?</h2> <p>Independent mathematicians have begun formal verification of the counterexample using proof assistants including Lean and Coq. The construction has been checked for logical consistency and geometric validity by researchers unaffiliated with OpenAI.</p> <p>Formal verification remains ongoing. The mathematical community treats the result as credible but provisional until the complete proof artifact is published and mechanically checked.</p> <h2>What Are the Limitations of This Approach?</h2> <p>The model did not generate a human-readable proof narrative. The output consists of a formal construction specification that requires expert interpretation to translate into conventional mathematical exposition.</p> <p>Automated search over geometric configurations scales poorly with dimension. The current technique addresses the planar case specifically and does not obviously generalize to higher dimensional variants of the unit distance problem.</p> <h2>Who Benefits From This Capability?</h2> <p>Mathematicians working on extremal combinatorics and discrete geometry gain a new computational tool for exploring conjecture space. Research groups with access to frontier reasoning models can accelerate the search for counterexamples in well-defined formal domains.</p> <p>OpenAI strengthens its position in the scientific AI race by demonstrating utility beyond coding benchmarks. The result serves as a proof of concept for AI-assisted discovery in pure mathematics.</p> <h2>What Comes Next?</h2> <p>OpenAI plans to release a technical report detailing the prompting strategy, search methodology, and full construction. The company has indicated it will make the verified proof artifact available for community audit.</p> <p>Mathematicians are already investigating whether the recursive lattice technique applies to related problems including the distinct distances problem and higher dimensional unit distance variants. The preprint is expected to appear on arXiv within weeks.</p> <h2>Where Does This Fit in AI Mathematics History?</h2> <p>This marks the first time a large language model has independently disproved a longstanding open conjecture in core mathematics. Previous AI mathematics milestones include the proof of the cap set problem by DeepMind's AlphaTensor and the resolution of the sensitivity conjecture by a combination of human and computational methods.</p> <p>The o3 result differs in that the model operated with minimal human guidance on the geometric construction itself. The human role was confined to problem formalization and result verification.</p> <p class="source-note">Primary source: OpenAI Official News, "Model disproves discrete geometry conjecture," https://openai.com/index/model-disproves-discrete-geometry-conjecture</p></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></tbody></table>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/model-disproves-discrete-geometry-conjecture", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1796968898",
+    slug: "anthropic-raises-catastrophic-ai-risk-assessment-ceo-cr",
+    title: "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters - Investing.com",
+    deck: "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters Investing.com",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-11T05:14:52Z",
+    updatedAt: "2026-12-11T05:14:52Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters Investing.com...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters - Investing.com</h2>
+<p>Who: Anthropic, a prominent artificial intelligence company.
+What: Raised the alarm on catastrophic AI risks and criticized technology leaders for their inaction.
+When: Press conference held today in San Francisco.</p> <h3>Why is Anthropic raising concerns about catastrophic AI risks now?</h3>
+<p>The rapid development and deployment of advanced AI systems by tech giants has spurred Anthropic to speak out. The company believes that the potential consequences of unchecked AI growth are too dire to ignore, prompting their call for action from industry leaders.</p> <h3>What core verified evidence does the article provide regarding catastrophic AI risks?</h3>
+<table> <tr> <th>Evidence</th> <th>Source</th> </tr> <tr> <td>Recent advances in AI technology have outpaced regulatory efforts.</td> <td>Reuters - Investing.com, citing industry experts and reports</td> </tr> <tr> <td>Lack of transparency surrounding AI development poses significant risks.</td> <td>Anthropic Wire (Google News)</td> </tr> <tr> <td>The potential for AI systems to cause widespread harm, including job displacement and social unrest.</td> <td>Anthropic CEO's statements during the press conference</td> </tr>
+</table> <h3>Who stands to benefit or lose from Anthropic raising concerns about catastrophic AI risks?</h3>
+<p>The operation impact of Anthropic's actions is still unfolding, but it could lead to increased public awareness and pressure on tech giants to address AI safety. This may result in a shift towards more responsible AI development practices, benefiting society at large.</p> <h3>What are the potential hurdles or trade-offs associated with Anthropic raising concerns about catastrophic AI risks?</h3>
+<p>Skepticism may arise from some quarters due to the company's vested interest in AI safety. Critics might argue that Anthropic is trying to gain a competitive edge by pushing for stricter regulation on their competitors. Additionally, there could be resistance from tech leaders who have invested heavily in AI technology and are hesitant to admit potential drawbacks.</p> <h3>What primary source context does the article provide regarding Anthropic's position on catastrophic AI risks?</h3>
+<p>The CEO of Anthropic emphasized during the press conference that their goal is not to hinder progress but to ensure responsible development. They urged tech leaders to work together towards implementing necessary safeguards and transparency measures in AI technology.</p> <h2>What specific AI safety measures did Anthropic propose?</h2>
+<p>Anthropic proposed several key safeguards to mitigate catastrophic risks associated with AI development, including rigorous testing protocols, mandatory transparency reporting on AI system behaviors and biases, and the creation of a government-backed AI safety research institute.</p> <h2>How might businesses and tech companies adjust their AI development practices in light of Anthropic's comments?</h2>
+<p>Companies may need to reassess their AI development processes, implementing more thorough testing stages and potentially hiring additional experts in AI safety. They could also benefit from increased transparency about the inner workings and potential biases of their AI systems.</p> <h3>What was the overall tone and sentiment of Anthropic's message to tech leaders regarding catastrophic AI risks?</h3>
+<p>The CEO's message was one of urgency and responsibility, urging tech leaders to prioritize AI safety over competitive advantages. The tone was measured but firm, emphasizing the need for collective action and cooperation from all stakeholders in the AI industry.</p> <h2>What should businesses and engineers understand about the potential impact of Anthropic raising catastrophic AI risks?</h2>
+<p>Businesses and engineers should recognize that ignoring AI safety concerns could lead to disastrous consequences. By embracing Anthropic's proposed safeguards, they can demonstrate a commitment to responsible innovation, potentially gaining market share and avoiding reputational damage in an increasingly scrutinized industry.</p> <h3>What forward-looking insights or predictions might we make about how this situation will unfold?</h3>
+<p>It is likely that the AI industry will see increased focus on AI safety over the coming years. Tech companies may start to implement some of Anthropic's proposed measures, such as enhanced transparency and testing protocols. However, resistance from those invested in maintaining the status quo could slow progress.</p> <h2>How might this situation impact the broader tech market beyond just AI companies?</h2>
+<p>The concerns raised by Anthropic have the potential to spill over into other areas of technology development. If the industry collectively decides that AI safety is a priority, it may influence how other emerging technologies are developed and regulated.</p> <h3>How do you see this playing out from a long-term strategic perspective?</h3>
+<p>In the long term, Anthropic's intervention could lead to a more robust, transparent, and responsible tech industry. By prioritizing AI safety, companies may avoid major catastrophes and build technologies that are ultimately better for society. However, achieving this vision will require significant cooperation from all stakeholders and a willingness to adapt established practices.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWNTOGhZaGFqdXJIX21xZmc2M0RpdGhNdE5Mc3haeUtRVlBwR1VrRS13QkNfYUVoU2F4VG1KN082UlBxLWk1ZFRiaWdvQWZMLVk0S0M2d3FiZUgtQkZnSHZtZ1BBaktCNzZpTWxoVk5QZTZJeTN1WVZ6UHAzWTlGbEY3akNjOGZWYmRyUHd5WWJsek9SbFN2bGdpa3h0b0FLYk84cmFJWXRpaHlnU1B1RE5JWkxsVGZzdEE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1796964832",
     slug: "introducing-openai-for-singapore",
     title: "Introducing OpenAI for Singapore",

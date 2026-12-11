@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-11T04:57:38.691464+00:00",
+  "last_run_utc": "2026-12-11T06:01:38.672429+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'An OpenAI model has disproved a central conjecture in discrete geometry' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'I wore Google's trendy new AI glasses for a week' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
