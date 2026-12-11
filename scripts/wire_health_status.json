@@ -1,9 +1,10 @@
 {
-  "last_run_utc": "2026-12-10T23:05:36.929388+00:00",
+  "last_run_utc": "2026-12-11T00:11:54.078312+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Additional privacy information for Australian users' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Additional privacy information for Australian users' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'AdventHealth advances whole-person care with OpenAI' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
