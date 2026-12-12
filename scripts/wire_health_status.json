@@ -1,11 +1,9 @@
 {
-  "last_run_utc": "2026-12-12T02:19:26.164211+00:00",
+  "last_run_utc": "2026-12-12T04:58:01.255040+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Sea's View on the Future of Agentic Software Development with Codex' after multiple attempts.",
-    "The Verge AI Wire: Failed to generate story content for 'Google's SynthID Detector is checking for C2PA metadata now' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
