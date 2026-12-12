@@ -1,10 +1,14 @@
 {
-  "last_run_utc": "2026-12-11T20:02:34.876593+00:00",
+  "last_run_utc": "2026-12-12T01:36:05.383026+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'OpenAI says GPT-6.3 Astra now natively understands video and audio' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'OpenAI says GPT-6.3 Astra now natively understands video and audio' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic, OpenAI invest $200M in Bay Area housing - RealEstateNews.com' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (155 < 550) on 'Anthropic Blocks Models From Helping Cryptanalysis - Briefs Finance'",
+    "Word count guardrail failed (597 < 1000) on 'Analysis: Nasdaq Says Anthropic, GM, Hilton, Kimberly-Clark, Medline Added To Nasdaq-100 Index - TradingView'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
