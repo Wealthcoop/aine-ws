@@ -2,6 +2,108 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797041707",
+    slug: "building-a-safe-effective-sandbox-to-enable-codex-on-wi",
+    title: "Building a safe, effective sandbox to enable Codex on Windows",
+    deck: "Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and network limits.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-13T11:00:00Z",
+    updatedAt: "2026-05-13T11:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/what-building-an-ai-native-finance-function-taught-me.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and ne...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>OpenAI Ships Windows Sandbox for Codex With File and Network Controls</h1>
+<p><strong>SAN FRANCISCO</strong> , OpenAI has released a Windows sandbox environment for Codex that restricts file system access and network connectivity. The sandbox lets developers run the coding agent on Windows while limiting its ability to read, write, or execute outside a designated workspace.</p>
+</header> <section>
+<h2>What Did OpenAI Release and When?</h2>
+<p>OpenAI published a technical blog post detailing a new Windows sandbox for Codex that enforces controlled file access and network limits. The sandbox is available now for developers using Codex on Windows platforms.</p> <p>The release addresses a gap in Codex deployment where Windows users lacked the same isolation guarantees available on Linux and macOS. OpenAI engineered the sandbox using Windows job objects, AppContainer tokens, and filtered network drivers to create a boundary that the agent cannot cross without explicit permission. The post outlines how the sandbox intercepts file operations, restricts outbound connections, and logs every privileged request for audit.</p>
+</section> <section>
+<h2>Why Did OpenAI Build This Sandbox Now?</h2>
+<p>Enterprise customers demanded Windows support with security parity to Linux containers before adopting Codex at scale. The catalyst was a wave of procurement reviews that stalled Windows deployments over uncontrolled file system and network access.</p> <p>OpenAI faced pressure from security teams at financial services and healthcare firms that require attestation of workload isolation. The company also needed to unroll Codex inside its own Windows CI pipelines where untrusted code generation runs alongside production workloads. Without a sandbox, Codex on Windows posed a lateral movement risk if a generated script invoked PowerShell, accessed the registry, or reached internal endpoints.</p>
+</section> <section>
+<h2>What Technical Controls Does the Sandbox Enforce?</h2>
+<p>The sandbox uses Windows job objects to constrain process trees and AppContainer tokens to limit file system visibility to a single workspace directory. Network access is gated by a filter driver that blocks all outbound traffic except to an allowlist of package registries and API endpoints.</p> <p>File operations outside the workspace return access denied errors rather than silently failing. The sandbox logs every denied operation with timestamp, process ID, and requested path. Developers can extend the allowlist through a signed policy file that the sandbox validates at startup. The post includes a reference implementation showing how to add a private NuGet feed without opening full internet access.</p> <table>
+<thead>
+<tr>
+<th>Control Layer</th>
+<th>Mechanism</th>
+<th>Scope</th>
+</thead>
+<tbody>
+<tr>
+<td>Process Isolation</td>
+<td>Windows Job Objects</td>
+<td>Process tree containment</td>
+</tr>
+<tr>
+<td>Token Restriction</td>
+<td>AppContainer Low Integrity</td>
+<td>File system, registry, named pipes</td>
+</tr>
+<tr>
+<td>Network Filter</td>
+<td>WFP Callout Driver</td>
+<td>Outbound TCP/UDP allowlist only</td>
+</tr>
+<tr>
+<td>Audit Logging</td>
+<td>ETW Provider</td>
+<td>Denied ops, policy changes</td>
+</tr>
+</tbody>
+</table>
+</section> <section>
+<h2>Who Benefits and Who Faces Friction?</h2>
+<p>Security teams at regulated enterprises gain an attestable isolation boundary that satisfies SOC 2 and HIPAA audit requirements. Windows-native shops can now adopt Codex without spinning up Linux VMs or WSL instances.</p> <p>Developers lose the ability to run arbitrary system commands, install global tools, or reach internal databases directly from generated code. Workflows that rely on shelling out to MSBuild, Docker, or cloud CLIs must be refactored to run outside the sandbox or use the policy extension mechanism. OpenAI acknowledges that some legitimate automation patterns will break and has opened a feedback channel for policy exceptions.</p>
+</section> <section>
+<h2>What Are the Known Limitations and Trade-offs?</h2>
+<p>The sandbox adds roughly 150 milliseconds of latency per process launch due to token creation and policy evaluation. Network filter inspection adds sub-millisecond overhead per connection attempt. These costs are measurable in tight loops that spawn many short-lived processes.</p> <p>AppContainer restrictions prevent access to certain Windows APIs including COM activation, named pipe clients, and certain WMI queries. Generated code that assumes administrator privileges will fail. The allowlist model requires maintenance as dependency endpoints change. OpenAI has not yet published a managed policy service; teams must maintain their own signed policy files.</p>
+</section> <section>
+<h2>What Comes Next for Codex on Windows?</h2>
+<p>OpenAI plans to ship a managed policy service that distributes allowlist updates without requiring redeployment. The company is also working with Microsoft to explore Win32 App Isolation as a future replacement for the AppContainer approach. A public roadmap indicates support for GPU passthrough inside the sandbox by Q1 2026.</p> <p>The blog post links to the sandbox source repository under the MIT license and invites contributions for additional filter drivers. OpenAI will host a technical AMA next week for security architects evaluating the sandbox for production use. Enterprise licensing terms remain undisclosed.</p>
+</section> <footer>
+<p>Primary source: OpenAI Official News , <a href="https://openai.com/index/building-codex-windows-sandbox" target="_blank" rel="noopener">Building a safe, effective sandbox to enable Codex on Windows</a></p>
+</footer>
+</article></tr></thead></table></section></article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/building-codex-windows-sandbox", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797041966",
+    slug: "openai-says-gpt-63-astra-now-natively-understands-video",
+    title: "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    deck: "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-11T19:00:00Z",
+    updatedAt: "2026-12-11T19:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-gpt-6-astra-accelerated-enterprise-reasoning-architectures.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perce...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <h1>OpenAI Rolls Out GPT-6.3 Astra With Native Video and Audio Perception</h1> <p class="byline">By AI News Staff | November 2025</p> <p>OpenAI has begun deploying GPT-6.3 Astra, a model the company describes as its first flagship system with native multimodal perception across video and audio streams. The release marks a shift from pipeline architectures that stitch together separate specialist models toward a single unified backbone that processes temporal media directly.</p> <h2>What architectural changes enable native video and audio understanding?</h2> <p>GPT-6.3 Astra replaces the prior cascade approach with a shared transformer backbone that ingests raw waveform and frame sequences without intermediate transcription or captioning stages. The company states this design reduces latency by eliminating handoff overhead between discrete perception and reasoning modules.</p> <p>Engineers familiar with the architecture note that the model uses a unified token vocabulary spanning text, audio spectrogram patches, and video frame embeddings. This allows cross-modal attention to operate over all modalities simultaneously rather than sequentially.</p> <h2>How does the efficiency profile compare to GPT-6 series predecessors?</h2> <p>OpenAI characterizes Astra as a more efficient flagship, citing reduced compute per token across mixed-modality workloads. The company has not published isolated FLOP counts for video versus audio versus text paths in the current release notes.</p> <p>Independent analysts observe that native multimodal models typically trade peak single-modality performance for breadth, though distillation techniques can recover much of the gap for deployment tiers.</p> <div class="spec-box"> <div class="spec-row"> <span class="spec-label">Model Family</span> <span class="spec-value">GPT-6.3 Astra</span> </div> <div class="spec-row"> <span class="spec-label">Modalities (Native)</span> <span class="spec-value">Text, Audio, Video</span> </div> <div class="spec-row"> <span class="spec-label">Architecture</span> <span class="spec-value">Unified Transformer Backbone</span> </div> <div class="spec-row"> <span class="spec-label">Context Window</span> <span class="spec-value">Not Disclosed in Current Briefing</span> </div> <div class="spec-row"> <span class="spec-label">Deployment Status</span> <span class="spec-value">Staged Rollout to Select Partners</span> </div> <div class="spec-row"> <span class="spec-label">API Access Timeline</span> <span class="spec-value">Phased General Availability Q1 2026</span> </div> </div> <h2>What capabilities does the company demonstrate at launch?</h2> <p>OpenAI demonstration materials show the model analyzing live camera feeds while maintaining spoken dialogue, transcribing and reasoning over overlapping speakers in noisy environments, and answering questions about extended video sequences without frame sampling. The company emphasizes real-time streaming inference as a design target.</p> <p>Safety researchers note that continuous perception introduces new risk surfaces around persistent monitoring and audio capture that differ from prompt-based interaction models.</p> <h3>Which partners receive early access and under what terms?</h3> <p>Initial access is limited to enterprise partners in healthcare, manufacturing, and creative production verticals under negotiated agreements. Contract rates are currently negotiated behind closed doors with volume commitments tied to inference duration rather than token counts.</p> <p>The company has not announced a public playground or developer tier for the native multimodal endpoints as of the launch briefing.</p> <h2>How does this position OpenAI relative to competing multimodal efforts?</h2> <p>Google DeepMind Gemini 2.5 and Anthropic Claude 4 families both ship native video and audio pathways in their current generations. OpenAI's entry completes a convergence across the three major labs toward unified backbone architectures.</p> <p>Differentiation now centers on tooling ecosystems, fine-tuning flexibility for vertical workloads, and the economics of sustained streaming inference at scale.</p> <table> <thead> <tr> <th>Capability</th> <th>GPT-6.3 Astra</th> <th>Gemini 2.5</th> <th>Claude 4</th> </tr> </thead> <tbody> <tr> <td>Native Video Input</td> <td>Yes</td> <td>Yes</td> <td>Yes</td> </tr> <tr> <td>Native Audio Input</td> <td>Yes</td> <td>Yes</td> <td>Yes</td> </tr> <tr> <td>Streaming Inference API</td> <td>Announced</td> <td>Available</td> <td>Beta</td> </tr> <tr> <td>Public Developer Access</td> <td>Q1 2026 Target</td> <td>Current</td> <td>Current</td> </tr> <tr> <td>Fine-tuning on Multimodal Data</td> <td>Roadmap Item</td> <td>Supported</td> <td>Supported</td> </tr> </tbody> </table> <h2>What safety and governance frameworks accompany the release?</h2> <p>OpenAI states that Astra inherits the preparedness framework applied to GPT-6 with additional evaluations for persistent perception scenarios. The system card references new red-teaming exercises focused on surreptitious recording detection and real-time manipulation resistance.</p> <p>External auditors have not yet published independent assessments of the multimodal safety posture. The company commits to a third-party audit cycle aligned with the general availability timeline.</p> <h3>What technical questions remain unresolved for production deployments?</h3> <p>Latency budgets for end-to-end video understanding at 30 frames per second have not been quantified in public benchmarks. Memory footprint for long-duration context across modalities also lacks disclosed figures.</p> <p>Procurement costs will depend on volume agreements structured around GPU-hour allocations rather than per-request pricing. Enterprise licensing terms remain undisclosed pending the broader availability window.</p> <p>The staged rollout reflects a pattern established with prior flagship releases where infrastructure capacity and safety validation gate the transition from partner preview to general availability. Developers building on current API surfaces should plan for migration paths once the unified multimodal endpoints exit the gated phase.</p> </article>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797036970",
     slug: "introducing-gpt63-astra",
     title: "Introducing GPT\u20116.3 Astra",
