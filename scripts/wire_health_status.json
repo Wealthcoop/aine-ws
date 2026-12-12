@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-12T06:06:14.485148+00:00",
+  "last_run_utc": "2026-12-12T10:54:48.705476+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }

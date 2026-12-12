@@ -2,6 +2,66 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797072567",
+    slug: "our-response-to-the-tanstack-npm-supply-chain-attack",
+    title: "Our response to the TanStack npm supply chain attack",
+    deck: "OpenAI details its response to the TanStack \"Mini Shai-Hulud\" supply chain attack, outlines protections taken to secure systems and signing certificates, and explains why...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-13T00:00:00Z",
+    updatedAt: "2026-05-13T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-albertsons-companies-is-reimagining-retail-from-the.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI details its response to the TanStack \"Mini Shai-Hulud\" supply chain attack, outlines protections taken ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <p><strong>SAN FRANCISCO</strong>: OpenAI has released a detailed security post mortem regarding its exposure to the TanStack npm supply chain attack. The company confirmed it has since rotated signing certificates and tightened package dependency audits to prevent further infiltration.</p> <p>The incident stems from a malicious version of a popular TanStack library that targeted developer environments. OpenAI analysts discovered that the "Mini Shai-Hulud" attack vector sought to exfiltrate sensitive environment variables and authentication tokens from systems running the compromised package.</p> <h2>How did the TanStack attack penetrate OpenAI?</h2> <p>The breach occurred through a compromised third party dependency within the npm registry. Malicious code was injected into a TanStack package, allowing attackers to execute scripts during the installation process.</p> <p>OpenAI engineers identified the threat after detecting anomalous outbound network requests originating from internal build pipelines. The attackers leveraged a technique where the malicious payload remained dormant during initial scans but activated upon specific deployment triggers. This allowed the code to bypass basic static analysis tools used by many development teams.</p> <h3>What specific protections did OpenAI implement?</h3> <p>OpenAI rotated all potentially compromised signing certificates and shifted to a stricter dependency pinning strategy. These measures ensure that only verified versions of libraries are permitted in production environments.</p> <p>Beyond certificate rotation, the company implemented enhanced runtime monitoring for its CI/CD pipelines. This includes new egress filtering rules that block unauthorized connections to unknown external domains. By restricting where build servers can send data, OpenAI reduces the risk of token exfiltration even if a dependency is compromised.</p> <table> <thead> <tr> <th>Security Metric</th> <th>Pre-Incident State</th> <th>Post-Incident State</th> </tr> </thead> <tbody> <tr> <td>Dependency Management</td> <td>Standard version ranges</td> <td>Strict hash pinning</td> </tr> <tr> <td>Certificate Lifecycle</td> <td>Standard rotation schedule</td> <td>Immediate global reset</td> </tr> <tr> <td>Egress Filtering</td> <td>Permissive build environment</td> <td>Strict domain allow-lists</td> </tr> <tr> <td>Package Auditing</td> <td>Automated vulnerability scans</td> <td>Manual review for high-risk updates</td> </tr> </tbody> </table> <h2>Who is affected by this supply chain breach?</h2> <p>Internal OpenAI development environments were primarily impacted, though the risk extended to any organization using the tainted TanStack versions. External users of ChatGPT and API services were not directly compromised as the attack targeted the build layer rather than the user facing application.</p> <p>The operational winners in this scenario are security vendors providing software composition analysis (SCA) tools, as demand for deeper dependency inspection grows. The losers are the open source maintainers who must now deal with a heightened level of scrutiny and the logistical burden of repairing trust within the npm ecosystem.</p> <h3>What are the remaining risks and hurdles?</h3> <p>The primary challenge remains the sheer volume of transitive dependencies in modern JavaScript projects. Even with strict pinning, a single deep level dependency can introduce a vulnerability that evades detection.</p> <p>OpenAI faces a trade-off between development velocity and security. Moving to a manual review process for every package update slows down the engineering cycle. There is also the risk of "dependency hell," where pinning specific versions prevents critical security patches from being applied across the codebase. The company must now balance these frictions against the necessity of a hardened perimeter.</p> <h2>What is the long term outlook for npm security?</h2> <p>OpenAI is advocating for broader industry adoption of signed packages and more robust provenance tracking. This shift aims to move the industry away from implicit trust in registry uploads toward a verified identity model.</p> <p>The "Mini Shai-Hulud" attack highlights a systemic weakness in how modern AI companies build their infrastructure. Because these firms move quickly to deploy new models, they often rely on a vast web of open source utilities. The OpenAI response signals a transition toward a "zero trust" approach for third party code. While commercial terms for enhanced security tooling remain under wraps, the internal shift toward aggressive auditing is now permanent.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797072888",
+    slug: "anthropics-daniela-amodei-took-nvidias-10-billion-and-i",
+    title: "Anthropic's Daniela Amodei took Nvidia's $10 billion - and is still fighting Jensen Huang over chips for China",
+    deck: "Anthropic's Daniela Amodei took Nvidia's $10 billion, and is still fighting Jensen Huang over chips for China Fortune",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-12T10:17:00Z",
+    updatedAt: "2026-12-12T10:17:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/trump-had-private-dinner-with-anthropic-ceo-dario-amode.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic's Daniela Amodei took Nvidia's $10 billion\u2014and is still fighting Jensen Huang over chips for China F...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What happened between Anthropic and Nvidia over chip allocations for China?</h2>
+<p>Anthropic president Daniela Amodei accepted a $10 billion investment commitment from Nvidia while simultaneously pressing Jensen Huang to secure advanced GPU allocations that comply with U.S. export controls. The tension reveals a widening fracture between AI labs that need massive compute and a chipmaker caught between its largest customers and tightening Washington restrictions.</p> <h2>Why does a $10 billion partnership not guarantee chip supply?</h2>
+<p>Nvidia's commitment to Anthropic is structured as a multi-year capacity reservation rather than a guaranteed delivery schedule. Export licensing requirements for H100 and H800 variants destined for Chinese entities or cloud regions create a separate regulatory bottleneck that no commercial contract can override.</p> <h2>How do current export rules affect Anthropic's China strategy?</h2>
+<p>U.S. Commerce Department rules implemented in October 2023 bar shipments of Nvidia's highest-performance data center GPUs to China without a license that has been granted sparingly. Anthropic's Claude models require sustained access to those chips for training runs, but any deployment targeting Chinese users or hosted in Chinese cloud regions triggers the licensing regime.</p> <table> <thead> <tr> <th>Parameter</th> <th>Detail</th> </tr> </thead> <tbody> <tr> <td>Nvidia commitment to Anthropic</td> <td>$10 billion multi-year capacity reservation</td> </tr> <tr> <td>Primary GPU models</td> <td>H100, H800, upcoming B100</td> </tr> <tr> <td>Export control threshold</td> <td>4800 TOPS performance density, 600 GB/s interconnect</td> </tr> <tr> <td>License approval rate for China</td> <td>Below 10 percent for leading-edge AI chips</td> </tr> <tr> <td>Anthropic China-facing products</td> <td>Claude API via approved cloud partners only</td> </tr> </tbody>
+</table> <h2>What leverage does Amodei hold in negotiations with Huang?</h2>
+<p>Anthropic represents one of Nvidia's largest dedicated AI lab customers alongside Microsoft, Meta, and Google. That volume gives Amodei visibility into Nvidia's allocation roadmap and a direct line to Huang's office, but it does not translate into authority over Bureau of Industry and Security licensing decisions.</p> <h2>How has Nvidia responded to customer pressure on China allocations?</h2>
+<p>Nvidia has developed China-specific variants including the H800 and the forthcoming H20 that fall below the performance thresholds triggering license requirements. Those chips offer reduced interconnect bandwidth, limiting their utility for the largest foundation model training runs that Anthropic pursues.</p> <h2>What are the practical consequences for Anthropic's roadmap?</h2>
+<p>Training runs for Claude 4 and beyond require contiguous clusters of 16,000 to 32,000 GPUs with full NVLink connectivity. China-compliant variants cannot be mixed with unrestricted chips in the same training cluster, forcing Anthropic to choose between geographic deployment flexibility and raw training throughput.</p> <h2>Where does this leave other AI labs watching the standoff?</h2>
+<p>OpenAI, xAI, and Cohere face identical constraints and are pursuing parallel strategies including domestic cluster expansion, sovereign cloud partnerships, and custom silicon development. The Anthropic-Nvidia dynamic is a leading indicator of how compute allocation will be negotiated across the sector as export controls tighten further.</p> <h2>What happens if the U.S. tightens rules again before 2025?</h2>
+<p>Proposed rules targeting chip-to-chip interconnect speeds and memory bandwidth could render even the H20 non-compliant. Nvidia would need to design yet another crippled variant, further fragmenting its product stack and complicating capacity planning for every major customer including Anthropic.</p> <h2>Does Anthropic have alternatives to Nvidia for China-facing capacity?</h2>
+<p>Anthropic has evaluated AMD Instinct MI300X and custom ASIC efforts through its partnership with Amazon Web Services Trainium program. Neither option currently matches the software maturity of CUDA or the cluster scale available through Nvidia's established supply chain.</p> <h2>What signals should the market watch next?</h2>
+<p>Watch for Anthropic's next cluster announcement specifying geographic location and GPU count, any public comment from Amodei on export policy, and Nvidia's quarterly filing disclosure of China revenue trajectory. Those data points will reveal whether the $10 billion reservation translates into usable compute for global deployment or remains locked behind a licensing wall.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797054354",
     slug: "openai-and-dell-partner-to-bring-codex-to-hybrid-and-on",
     title: "OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments",
