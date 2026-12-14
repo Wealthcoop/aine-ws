@@ -3,6 +3,8 @@ import { ARTICLES } from '@/data/articles'
 import { SITE_CONFIG } from '@/config/site'
 import { isArticleIndexable } from '@/lib/articleFilters'
 
+export const dynamic = 'force-static'
+
 function escapeXml(unsafe: string): string {
   if (!unsafe) return ''
   return unsafe.replace(/[<>&'"]/g, (c) => {

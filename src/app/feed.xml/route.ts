@@ -4,6 +4,8 @@ import { AUTHORS } from '@/config/authors'
 import { SITE_CONFIG } from '@/config/site'
 import { isArticleIndexable } from '@/lib/articleFilters'
 
+export const dynamic = 'force-static'
+
 function escapeXml(unsafe: string): string {
   return unsafe.replace(/[<>&'"]/g, (c) => {
     switch (c) {

@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "python3 scripts/audit_indexing_health.py",
+    "prebuild": "node scripts/prebuild.mjs",
     "build": "next build",
+    "postbuild": "node scripts/generate-cf-assets.mjs",
     "audit:seo": "python3 scripts/audit_indexing_health.py",
     "start": "next start",
     "lint": "next lint"

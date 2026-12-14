@@ -4,6 +4,8 @@ import { AUTHORS } from '@/config/authors'
 import { SITE_CONFIG } from '@/config/site'
 import { isArticleIndexable } from '@/lib/articleFilters'
 
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.url
 

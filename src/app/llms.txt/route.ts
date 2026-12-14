@@ -4,6 +4,8 @@ import { AUTHORS } from '@/config/authors'
 import { SITE_CONFIG } from '@/config/site'
 import { isArticleIndexable } from '@/lib/articleFilters'
 
+export const dynamic = 'force-static'
+
 export async function GET() {
   const content = `# Aine (AINE.ws) : The Applied AI & Algorithmic Commerce Wire
 > Independent reporting, empirical benchmarks, and technical analysis on artificial intelligence, algorithmic search, and business automation.
