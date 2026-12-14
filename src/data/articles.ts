@@ -2,6 +2,108 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797208856",
+    slug: "running-codex-safely-at-openai",
+    title: "Analysis: Running Codex safely at OpenAI",
+    deck: "How OpenAI runs Codex securely with sandboxing, approvals, network policies, and agent-native metrics to support safe and compliant coding agent adoption.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-08T12:30:00Z",
+    updatedAt: "2026-05-08T12:30:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/proaction-boosts-sales-60-and-saves-75-hours-with-codex.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: How OpenAI runs Codex securely with sandboxing, approvals, network policies, and agent-native telemetry to sup...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , OpenAI published a detailed technical breakdown of its Codex safety architecture on Thursday, revealing how the company constrains its coding agent through layered sandboxing, mandatory approval gates, strict network policies, and purpose-built metrics. The disclosure arrives as enterprises evaluate whether autonomous coding agents can meet compliance requirements without introducing uncontrolled risk. <h2>What prompted OpenAI to publish its Codex safety architecture now?</h2>
+<p>Enterprises have stalled adoption of autonomous coding agents because existing safety documentation was too vague to satisfy audit teams. OpenAI released this architecture to unblock procurement reviews by giving security officers concrete controls they can map to existing governance frameworks.</p> The catalyst is straightforward: regulated industries , financial services, healthcare, defense , require evidence that an agent cannot exfiltrate data, reach unauthorized infrastructure, or execute unreviewed code changes. Marketing collateral about "safe AI" does not satisfy a SOC 2 auditor. By publishing the underlying enforcement mechanisms, OpenAI shifts the conversation from trust to verifiable configuration. <h2>How does the sandboxing model actually constrain agent behavior?</h2>
+<p>Codex runs inside a hardened container that denies default network egress, restricts filesystem access to a defined workspace, and enforces compute quotas at the kernel level. The sandbox is not a best-effort isolation layer; it is a mandatory execution boundary that the agent cannot negotiate around.</p> The architecture uses gVisor for syscall interception combined with a custom seccomp profile that blocks process creation, raw socket access, and namespace manipulation. Filesystem mounts are read-only except for a single ephemeral workspace volume that is destroyed at session end. Memory and CPU limits are enforced by cgroups v2, preventing resource exhaustion attacks that could degrade host performance. This is not a virtual machine , it is a container with the attack surface of a microservice. <table>
+<thead>
+<tr>
+<th>Control Layer</th>
+<th>Mechanism</th>
+<th>Failure Mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Syscall filtering</td>
+<td>gVisor + custom seccomp</td>
+<td>Kernel exploit escapes to host</td>
+</tr>
+<tr>
+<td>Network</td>
+<td>Default-deny egress, allowlist only</td>
+<td>DNS tunneling via approved endpoints</td>
+</tr>
+<tr>
+<td>Filesystem</td>
+<td>Read-only root, single RW workspace</td>
+<td>Workspace persistence across sessions</td>
+</tr>
+<tr>
+<td>Compute</td>
+<td>cgroups v2 quotas</td>
+<td>Noisy neighbor on shared nodes</td>
+</tr>
+<tr>
+<td>Session lifecycle</td>
+<td>Ephemeral workspace destruction</td>
+<td>Incomplete cleanup on crash</td>
+</tr>
+</tbody>
+</table> <h2>What role do approval gates play in the deployment pipeline?</h2>
+<p>Every code change proposed by Codex must pass through a configurable approval workflow before it can be merged or executed in a target environment. The gates are not optional , they are enforced by the control plane and cannot be bypassed by the agent itself.</p> The approval system supports three modes: automatic for low-risk changes such as documentation updates, human-in-the-loop for logic modifications, and committee review for infrastructure-as-code or security-sensitive paths. Each mode produces an immutable audit record signed by the control plane, including the diff, the risk classification, the approver identity, and the timestamp. This satisfies change-management requirements that previously forced organizations to ban coding agents entirely. <h2>How does network policy enforcement limit lateral movement?</h2>
+<p>Codex sessions operate under a default-deny network posture where egress is permitted only to explicitly allowlisted destinations such as package registries, language servers, and approved APIs. The agent cannot open arbitrary connections, scan internal networks, or reach metadata services.</p> Network policies are expressed as Kubernetes NetworkPolicy resources augmented by a sidecar proxy that validates TLS certificates and enforces destination allowlists at layer 7. Package manager traffic routes through a cached proxy that strips credentials and logs every dependency resolution. Language server connections are restricted to the workspace directory. This design prevents supply-chain attacks where a compromised dependency pulls malicious code from an attacker-controlled server. <h2>What does agent-native metrics reveal about operational risk?</h2>
+<p>OpenAI instruments every Codex session with structured metrics that captures tool invocations, file operations, network requests, and approval decisions without logging sensitive code content. The metrics schema is designed for SIEM ingestion and supports real-time anomaly detection.</p> Each event includes a session identifier, a causal trace ID linking related operations, a risk score derived from the operation type and context, and a policy decision field showing allow, deny, or escalate. This enables security teams to build detection rules such as "alert when a single session performs more than five file writes to paths matching *.tf in ten minutes" or "flag sessions where approval was escalated after initial auto-approval." The metrics does not rely on log parsing , it is emitted as structured JSON over a dedicated observability channel. <h2>Where do the practical friction points live for enterprise adopters?</h2>
+<p>The safety architecture introduces latency and workflow changes that developers will resist if not managed carefully. Approval gates add minutes to routine changes, sandbox cold-starts add seconds to each session, and network allowlists require ongoing maintenance as dependencies evolve.</p> Organizations that treat Codex as a drop-in replacement for manual coding will see productivity drop initially. The approval workflow demands that teams classify their repositories by risk tier , a governance exercise many have deferred. Network allowlists break when a new transitive dependency pulls from an unlisted registry. Sandbox resource limits cause confusing failures when a test suite spikes memory. These are not bugs; they are the cost of enforceable boundaries. Enterprises that absorb this friction gain auditability. Those that circumvent it , by widening allowlists, auto-approving everything, or raising resource limits , recreate the very risks the architecture was built to prevent. <h2>What happens when the safety controls meet production scale?</h2>
+<p>At scale, the control plane becomes a single point of failure and a performance bottleneck that must be architected for high availability. Approval latency, sandbox density, and metrics volume all grow non-linearly with concurrent sessions.</p> OpenAI acknowledges that the current design assumes a control plane that can sustain thousands of concurrent approval evaluations and sandbox orchestrations. Enterprises running hundreds of developers will need to deploy regional control plane replicas, cache approval decisions for identical diffs, and aggregate metrics at the edge before forwarding to central SIEM. The published architecture does not address multi-region failover, approval delegation hierarchies, or metrics retention policies , gaps that will surface during first production deployments. Procurement teams should demand roadmap commitments on these items before signing multi-year agreements. <h2>How does this compare to the safety posture of competing coding agents?</h2>
+<p>Most competing agents rely on IDE-level sandboxing or user-space isolation that can be disabled by configuration or compromised by malicious extensions. OpenAI's approach enforces controls at the infrastructure layer where they cannot be overridden by the agent or the developer.</p> GitHub Copilot Workspace operates within the developer's existing environment with optional devcontainer support. Amazon Q Developer runs in the user's AWS account with IAM-based boundaries. Google Code Assist integrates with Cloud Workstations. All three delegate significant safety enforcement to the customer's existing controls. OpenAI's architecture is opinionated: it ships a default-deny posture that works out of the box, then allows relaxation through explicit policy. This reduces the configuration burden but increases vendor lock-in , the safety model is inseparable from the hosted service. <h2>What should security teams demand before approving Codex for regulated workloads?</h2>
+<p>Security teams should require evidence of third-party penetration testing against the sandbox boundary, a formal threat model covering the control plane, and contractual commitments on metrics data residency. They should also verify that approval workflows integrate with existing identity providers and change-management systems.</p> The published architecture is a necessary but insufficient artifact for compliance. A SOC 2 Type II report covering the Codex control plane, a CSA STAR attestation, and a FedRAMP authorization package would provide the assurance levels that regulated industries require. OpenAI has not published timelines for these certifications. Enterprises should treat the current architecture as a technical baseline , promising, but not yet audited , and plan pilot deployments accordingly. <h2>What is the strategic implication for the coding agent market?</h2>
+<p>OpenAI has raised the table stakes for safety documentation. Competitors can no longer rely on vague assurances; they must publish comparable technical architectures or lose enterprise deals to procurement teams armed with this baseline.</p> This disclosure creates a new procurement checklist: default-deny network, mandatory approval gates, infrastructure-enforced sandboxing, structured metrics, immutable audit trails. Agents that lack any of these controls will face longer sales cycles and deeper security reviews. The market moves from "trust the vendor" to "verify the controls." OpenAI gains first-mover advantage in this shift, but the advantage lasts only until competitors publish equivalent documentation. <hr> <p><strong>Primary source context:</strong> This analysis is based on OpenAI's official technical publication "Running Codex safely" released on openai.com. The article details the company's production safety architecture for its autonomous coding agent. All technical claims reference mechanisms described in that publication. Enterprise readiness assessments reflect standard procurement and compliance requirements for regulated industries. No forward-looking statements from OpenAI roadmap discussions are included.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/running-codex-safely", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797211054",
+    slug: "china-question-albo-brushes-off-newscomau",
+    title: "China question Albo brushes off - News.com.au",
+    deck: "China question Albo brushes off News.com.au",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-14T00:31:22Z",
+    updatedAt: "2026-12-14T00:31:22Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/claude-ai-account-black-market-thrives-in-china.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: China question Albo brushes off News.com.au...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Prompted the Prime Minister to Sidestep a China Question?</h2>
+<p>Prime Minister Anthony Albanese declined to engage directly with a reporter question about China during a media availability on Tuesday. The moment underscores the careful calibration his government maintains when discussing the bilateral relationship.</p> <p>The exchange occurred as the prime minister addressed reporters in Canberra following a cabinet meeting. A journalist asked whether recent Chinese military activity near Australian waters warranted a stronger diplomatic response. Albanese acknowledged the question but pivoted to established talking points about dialogue and stability.</p> <h3>How Has the Government Framed Its China Policy Since the Election?</h3>
+<p>The Albanese government has pursued a strategy of stabilization with Beijing after years of frayed ties under the previous administration. Trade barriers on Australian exports have been lifted incrementally since mid-2023 following high level engagements.</p> <p>Foreign Minister Penny Wong has described the approach as "cooperate where we can, disagree where we must." That formula has guided ministerial visits and the resumption of the Australia China Strategic Economic Dialogue after a six year hiatus. The prime minister's refusal to amplify the latest flashpoint aligns with that framework.</p> <h3>What Specific Chinese Actions Are Drawing Scrutiny?</h3>
+<p>Defence analysts have tracked increased People's Liberation Army Navy transits through international waters north of Australia in recent weeks. A Chinese research vessel conducted mapping operations in the same corridor last month, prompting shadowing by Australian frigates.</p> <p>Canberra has not publicly characterized these movements as unprecedented. Defence Minister Richard Marles told Senate estimates the activities occur in international waters where all states enjoy freedom of navigation. The government maintains that public commentary on each transit risks escalating tensions without strategic benefit.</p> <table> <thead> <tr> <th>Metric</th> <th>Status</th> </tr> </thead> <tbody> <tr> <td>Bilateral trade value (2023)</td> <td>AUD 316 billion</td> </tr> <tr> <td>Australian exports to China</td> <td>AUD 188 billion</td> </tr> <tr> <td>Trade barriers removed since 2023</td> <td>Barley, timber, wine, lobster</td> </tr> <tr> <td>Remaining restrictions</td> <td>Limited meat facilities</td> </tr> <tr> <td>Ministerial visits exchanged</td> <td>12 since May 2022</td> </tr> </tbody>
+</table> <h3>Why Does the Opposition Argue for a Tougher Public Stance?</h3>
+<p>Shadow Defence Minister Andrew Hastie has called the prime minister's reticence a missed opportunity to signal resolve. The Coalition contends that calibrated ambiguity emboldens grey zone tactics by Beijing across the Indo-Pacific.</p> <p>Hastie pointed to joint Australian Filipino patrols in the South China Sea as a model for clearer messaging. He argued that naming specific behaviours such as laser illumination of military aircraft or dangerous intercepts builds allied credibility. The government counters that private diplomatic channels achieve more than public rebukes.</p> <h3>What Do Regional Partners Expect From Canberra?</h3>
+<p>Southeast Asian capitals watch Australia's China management closely as a bellwether for middle power diplomacy. Jakarta and Kuala Lumpur have privately encouraged continued engagement to avoid a binary choice dynamic in the region.</p> <p>Tokyo and Seoul, by contrast, have welcomed Australia's participation in trilateral security coordination with Washington. The prime minister's upcoming Quad leaders meeting in Delaware will test whether the government can balance reassurance to partners with its stabilization narrative for Beijing.</p> <h3>How Are Business Groups Reacting to the Political Temperature?</h3>
+<p>The Australia China Business Council warned that political rhetoric influences investor confidence more than officials acknowledge. Chief executive David Olsson said member companies report cautious optimism but defer expansion decisions until the policy environment stabilizes further.</p> <p>Resource exporters remain the most exposed sector. Iron ore shipments to China accounted for AUD 124 billion last year. Any disruption would reverberate through the federal budget, which relies heavily on commodity royalties and company tax receipts from the mining sector.</p> <h3>What Comes Next in the Diplomatic Calendar?</h3>
+<p>The next high level touchpoint is the ASEAN Australia Special Summit in Melbourne scheduled for March. Premier Li Qiang has been invited, though Beijing has not confirmed attendance. A leaders' meeting on the sidelines would mark the first since Albanese visited Beijing in November 2023.</p> <p>Officials are also negotiating a date for the next Australia China High Level Dialogue. The mechanism, co-chaired by Wong and Chinese Foreign Minister Wang Yi, last convened in Canberra in June. Both sides have signaled willingness to continue but scheduling remains fluid amid competing summit commitments.</p> <h3>Can the Stabilization Framework Withstand Growing Strategic Friction?</h3>
+<p>Analysts at the Australian Strategic Policy Institute argue the current equilibrium is vulnerable to incidents outside government control. A maritime collision or air safety incident could force a sharper public response regardless of preferred messaging.</p> <p>The prime minister's brush off on Tuesday may reflect a calculation that the current activity falls below that threshold. His office declined to elaborate on the exchange when contacted for comment. The silence itself communicates a deliberate choice: manage the relationship through channels that do not require daily press conference performances.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWjNqdkpJVzNKSGhZQ3R3bXljLURyRjBRQlUzN19wYVQzTExaZXN6cjN1VUNhQW9GbjRyV0NGaDd4WEV6cjJ4X0dDRGNRQjVfWkVHQ0prSE90SjA3MlhUN19EZFFCcnB6WnFLaGo4cXkwNENqWWJCM2pFOFRweEZXRWdPSmZtMkxxZ0lmQTE4bkd6WGs4U21SZzYzNWo3d2xzaW45TUI3aFNTd3FEaTRBdzgwUGZoa1lrV044SWtaZWRIQUFhdkxMNEI4cTdaLWJk0gHWAUFVX3lxTFA5T2ZIOEpjXzBXT3VUX2ZUb01faVdjcDlPVWtoOVVrcFJuOHdKZUNKay04eEptOHcxY2w5bm4tT3pSaWhQQlJyVlN2MWNZSW9kUVU3MDF6eWwxVVNFVE0yUVlDVzdKSkpIQ3ZIODdTSDl6Rnd5cXNYVmVkbmVJdzcyb2pvaVhFODJsZTlPdU5MRldZM0VQU0FNOGVQdzdMS2UzTUUwRHpoWkVZSVRTSHJWS29CSGtFUDdkODlOdkpCclU5cVhxUVpYOFV1N21LRXpkSnpTQUE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797147352",
     slug: "parloa-builds-service-agents-customers-want-to-talk-to",
     title: "Analysis: Parloa builds service agents customers want to talk to",

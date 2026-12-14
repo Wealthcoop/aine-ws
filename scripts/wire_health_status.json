@@ -1,16 +1,19 @@
 {
-  "last_run_utc": "2026-12-13T07:44:19.068618+00:00",
+  "last_run_utc": "2026-12-14T01:17:35.316243+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'How NVIDIA engineers and researchers build with Codex' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'OpenAI Campus Network: Student club interest form' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Scaling Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'What to Expect in the Week Ahead (Anthropic Lockup Expiry, PPI, Micron & Oracle Earnings) - Moomoo' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for '60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic CEO claims AI is autonomously self-replicating - Crypto Briefing' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% - CBS News' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Best-Model Odds Flip: Anthropic 74% to 8.5%, Google at 86% - FourWeekMBA' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Time Names Anthropic CEO Dario Amodei Person of the Year - Demokratis.co.id' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for '9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic CEO Warns Tech Leaders About AI Safety Risks - Peradaban.id' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic finds a wealth divide in AI's wish list: safety or access - Digg' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (165 < 550) on 'Running Codex safely at OpenAI'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
