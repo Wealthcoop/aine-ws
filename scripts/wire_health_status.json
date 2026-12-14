@@ -1,19 +1,14 @@
 {
-  "last_run_utc": "2026-12-14T01:17:35.316243+00:00",
+  "last_run_utc": "2026-12-14T18:45:11.781189+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'How NVIDIA engineers and researchers build with Codex' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI Campus Network: Student club interest form' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for '60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic CEO claims AI is autonomously self-replicating - Crypto Briefing' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% - CBS News' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Best-Model Odds Flip: Anthropic 74% to 8.5%, Google at 86% - FourWeekMBA' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Time Names Anthropic CEO Dario Amodei Person of the Year - Demokratis.co.id' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for '9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic CEO Warns Tech Leaders About AI Safety Risks - Peradaban.id' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic finds a wealth divide in AI's wish list: safety or access - Digg' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'Gemini AI is getting a Muse-like agentic makeover' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic CEO Says None of Its AI Too Risky to Release' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: We don't know how they work.' Anthropic CEO addresses safety concerns - USA Today' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (410 < 550) on 'What We Learned About Anthropic From Its 40 Buy Ratings - Barron's'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }

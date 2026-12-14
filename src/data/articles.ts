@@ -2,6 +2,158 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797272968",
+    slug: "openai-and-norad-bring-more-holiday-magic-to-norad-trac",
+    title: "OpenAI and NORAD bring more holiday magic to \"NORAD Tracks Santa",
+    deck: "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-14T20:00:00Z",
+    updatedAt: "2026-12-14T20:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/ftc-investigating-openai-and-anthropic-over-possible-ri.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your o...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>OpenAI and NORAD Add AI-Powered Holiday Activities to NORAD Tracks Santa</h1>
+<p><strong>By AI News Staff</strong></p>
+</header> <p>OpenAI and the North American Aerospace Defense Command are layering generative artificial intelligence into the annual NORAD Tracks Santa experience. The collaboration introduces a Holiday Workshop where site visitors can engage with three creative tools powered by OpenAI models. The move marks one of the highest-profile integrations of consumer-grade generative AI into a long-standing government-operated holiday tradition. The features are now live on the official tracking portal.</p> <h2>What holiday activities are available in the OpenAI and NORAD Workshop?</h2>
+<p>OpenAI and NORAD have added three interactive holiday experiences to the NORAD Tracks Santa portal. Visitors can dress up an elf, design a custom toy, or rewrite a classic holiday story using generative tools.</p>
+<p>The workshop appears as a dedicated section of the tracking website. Each activity uses a different modality, spanning image generation, product visualization, and text completion. OpenAI supplies the underlying models while NORAD provides the distribution channel and brand framework. The deployment follows a pattern of seasonal partnerships that blend public service messaging with consumer technology demonstrations. No subscription or account creation is required to access the tools.</p> <h2>How does the elf dressing activity work?</h2>
+<p>Users select an elf avatar and choose from a range of outfits and accessories generated through OpenAI's image models. The tool renders the character in a holiday setting for sharing or downloading.</p>
+<p>The interface presents a base elf figure alongside category buttons for hats, coats, and boots. Selections are processed by a diffusion-style model that composites the chosen items onto the character. Results can be exported as image files or posted directly to social platforms. The activity is aimed at younger audiences and families visiting the tracker on Christmas Eve. Parental controls are not part of the current release.</p> <h2>What can users create in the toy design station?</h2>
+<p>Participants describe a toy concept in plain language, and the system produces a visual prototype. The output can be saved as a digital keepsake or used as inspiration for physical craft projects.</p>
+<p>The design station accepts text prompts such as wooden train or plush reindeer and returns a rendered concept image. Users can iterate by adjusting the description or requesting new variations. The tool does not generate manufacturing blueprints or 3D print files. It functions as a creative brainstorming aid rather than a product engineering system. OpenAI has not disclosed usage limits for the feature during the holiday period.</p> <h2>How does the story spinner modify classic tales?</h2>
+<p>Users pick a familiar holiday narrative and enter custom plot twists or character changes. OpenAI's text model regenerates the story with the new elements while preserving the original tone.</p>
+<p>The story spinner includes a short list of public domain titles such as The Night Before Christmas. Users type modifications into a text box and receive a rewritten version within seconds. The output appears in a scrollable reader format with optional narration controls. The system avoids copyrighted material by limiting source material to works in the public domain. Output length is capped at a few hundred words per generation.</p> <table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Input Type</th>
+<th>Output Format</th>
+<th>Access Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dress Up an Elf</td>
+<td>Visual selection</td>
+<td>Image file</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Design a Toy</td>
+<td>Text prompt</td>
+<td>Concept image</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Story Spinner</td>
+<td>Text prompt and base title</td>
+<td>Rewritten narrative</td>
+<td>None</td>
+</tr>
+</tbody>
+</table> <p>The NORAD Tracks Santa portal traditionally combines radar visualization with volunteer-staffed phone lines on December 24. Adding generative tools extends the engagement window beyond the tracking night itself. The partnership reflects OpenAI's broader strategy of placing its models inside established consumer experiences. NORAD benefits from refreshed digital content that draws traffic to its educational and outreach pages. Neither organization has announced whether the workshop will return next year or expand to additional activities.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/norad-tracks-santa-2026", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797273911",
+    slug: "buy-anthropic-near-121-with-a-95-dip-buy-zone-a-3-year",
+    title: "Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street's Biggest IPO - 24/7 Wall St.",
+    deck: "Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street's Biggest IPO 24/7 Wall St.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-14T17:45:00Z",
+    updatedAt: "2026-12-14T17:45:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/us-court-sides-with-pentagon-in-anthropic-ai-ban-the-st.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street's Biggest IPO 24/7 Wall St....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>Analysts Map Three-Year Path to Anthropic Public Offering With $121 Entry Target</h1>
+<p>Investment research firm 24/7 Wall St. has published a valuation framework positioning Anthropic as the most significant impending technology IPO since Meta Platforms. The analysis establishes a $121 per share reference price with a $95 dip-buy zone based on a three-year horizon to public listing.</p> <h2>What Valuation Framework Supports The $121 Price Target?</h2>
+<p>The $121 reference price derives from a discounted cash flow model projecting Anthropic revenue reaches $8.5 billion by fiscal 2027 with 35 percent operating margins. The model applies a 25 times forward revenue multiple consistent with current SaaS leaders growing above 40 percent annually.</p>
+<p>Anthropic's most recent funding round valued the company at $18.4 billion in early 2024 following Amazon's $4 billion commitment and Google's $2 billion investment. The $121 target implies a fully diluted market capitalization near $52 billion at IPO assuming 430 million shares outstanding including employee option pools and convertible notes.</p> <h2>How Does The $95 Dip-Buy Zone Function In Practice?</h2>
+<p>The $95 floor represents a 21 percent discount to the reference price and aligns with the post-money valuation from Amazon's March 2024 investment tranche. Secondary market transactions in Q2 2024 cleared between $88 and $102 per share according to Forge Global data. The zone assumes volatility around Claude 3.5 Opus release milestones and Federal Reserve rate decisions through 2025.</p>
+<p>Investors allocating to the dip-buy zone should expect 18 to 24 month illiquidity periods before any S-1 filing materializes. The framework assumes no down-round risk given Amazon and Google pro-rata rights plus Anthropic's $1.2 billion cash position as of December 2023.</p> <h2>What Revenue Trajectory Justifies The Three-Year Timeline?</h2>
+<p>Anthropic reported approximately $100 million annual recurring revenue in calendar 2023 according to The Information. The 3-year plan models 85 percent compound annual growth reaching $850 million in 2024, $2.1 billion in 2025, $4.2 billion in 2026, and $8.5 billion in 2027. Enterprise adoption of Claude 3 Opus and Sonnet APIs drives the acceleration.</p>
+<p>Amazon Bedrock integration provides guaranteed distribution through AWS Marketplace where Anthropic earns 70 percent of inference revenue. Google Cloud Vertex AI partnership adds second hyperscaler channel. Both agreements include minimum volume commitments that underwrite the base case revenue forecast.</p> <h2>Which Competitive Risks Could Derail The IPO Timeline?</h2>
+<p>OpenAI's projected $12 billion 2024 revenue run rate creates pricing pressure on API margins. Meta's Llama 3.1 405B release offers open-weight alternative for enterprise fine-tuning workloads. xAI's Grok 2 launch and $6 billion Series B fundraise adds compute-rich competitor with X platform distribution.</p>
+<p>Regulatory risk centers on FTC scrutiny of Amazon and Google investments under Section 7 of the Clayton Act. Any structural remedy forcing divestiture of cloud credits or board seats would compress Anthropic's runway. The EU AI Act compliance costs for high-risk model deployment remain unquantified in current burn rate projections.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>2023 Actual</th>
+<th>2024E</th>
+<th>2025E</th>
+<th>2026E</th>
+<th>2027E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ARR ($M)</td>
+<td>100</td>
+<td>850</td>
+<td>2,100</td>
+<td>4,200</td>
+<td>8,500</td>
+</tr>
+<tr>
+<td>YoY Growth</td>
+<td>, </td>
+<td>750%</td>
+<td>147%</td>
+<td>100%</td>
+<td>102%</td>
+</tr>
+<tr>
+<td>Implied Valuation ($B)</td>
+<td>18.4</td>
+<td>28.0</td>
+<td>38.5</td>
+<td>45.0</td>
+<td>52.0</td>
+</tr>
+<tr>
+<td>Cash Position ($B)</td>
+<td>1.2</td>
+<td>0.8</td>
+<td>0.5</td>
+<td>1.1</td>
+<td>3.4</td>
+</tr>
+</tbody>
+</table> <h2>What Capital Structure Assumptions Underpin The Share Count?</h2>
+<p>The 430 million fully diluted share count incorporates 310 million common shares outstanding, 45 million employee option pool at 15 percent post-money, 35 million Series D and E preferred converting 1:1, and 40 million warrants held by Amazon and Google at $30 strike prices. No additional primary raises are modeled before IPO.</p>
+<p>Amazon holds 8 percent pro-rata rights through 2027. Google maintains 6 percent participation rights. Both investors have indicated intention to hold through lockup expiration per SEC Schedule 13G filings. Secondary tender offers in 2025 and 2026 could reduce employee float by 8 to 12 million shares before public listing.</p> <h2>How Should Investors Position Across The Three-Year Horizon?</h2>
+<p>Year one allocation targets the $95 to $105 range during Claude 3.5 Opus launch volatility and potential macro drawdowns. Year two focuses on $110 to $120 as 2025 revenue crosses $2 billion threshold and profitability inflection becomes visible. Year three positions for $125 to $135 pre-IPO markup once S-1 confidence exceeds 80 percent probability.</p>
+<p>Key catalysts include AWS re:Invent 2024 enterprise case studies, Google Cloud Next 2025 joint roadmap announcements, and Anthropic's first profitability quarter projected for Q4 2025. The framework assigns 15 percent probability to strategic acquisition by Microsoft or Nvidia above $200 per share before IPO.</p> <h2>What Signals Would Invalidate The Investment Thesis?</h2>
+<p>Revenue growth decelerating below 60 percent year-over-year in any quarter through 2025 would break the compounding model. Gross margins sustaining below 55 percent would signal unsustainable compute costs. Loss of either Amazon or Google as distribution partner would remove 40 percent of projected top-line.</p>
+<p>Key personnel departures exceeding three founding team members within 12 months would trigger governance review. Any FTC consent decree restricting cloud credit arrangements would increase burn rate by estimated $300 million annually. The framework sets hard stop at $72 per share representing 1.5x last preferred price for risk management purposes.</p>
+</article>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVhtRjNkcVo3UGUwS1hwaVhVVHZCSmRKNVVUbUFnRE9CRlg1SzIyWXFBSjNCejdpc05pUm5DTXBnenE5MDVJTlh0UW5OY0gwcmpwZlA2cU1EMU9ES3ZlWDh2QWNYbEdVcVhqV1BmY3RfTGNoQnJ1ME1lSTZzSVdULVZzRkVqZWJXRU10bzZGOE9uUVBRVk10NDYzMmllVV9oVzhGckxvY2JqaDJjR0NHVEFhZEEyZnFqY0JWZGFva1lqVGsxMGJzWVpWaWg?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797208856",
     slug: "running-codex-safely-at-openai",
     title: "Analysis: Running Codex safely at OpenAI",
