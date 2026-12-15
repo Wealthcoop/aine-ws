@@ -1,13 +1,8 @@
 {
-  "last_run_utc": "2026-12-15T06:21:52.583626+00:00",
+  "last_run_utc": "2026-12-15T11:00:03.578768+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Which ETFs Own or Will Add Anthropic? - ETF.com' after multiple attempts."
-  ],
-  "guardrail_failures": [
-    "Word count guardrail failed (40 < 550) on 'OpenAI Campus Network: Student club interest form'",
-    "Word count guardrail failed (691 < 1000) on 'Analysis: Nasdaq adds Anthropic, GM, Hilton to Nasdaq-100 index Dec. 21 - qz.com'"
-  ],
+  "errors": [],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
