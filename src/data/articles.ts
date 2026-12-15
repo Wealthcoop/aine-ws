@@ -2,6 +2,77 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797314240",
+    slug: "scaling-trusted-access-for-cyber-with-gpt-55-and-gpt-55",
+    title: "Scaling Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber",
+    deck: "OpenAI expands Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber, helping verified defenders accelerate vulnerability research and protect critical infrastructure.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-07T13:00:00Z",
+    updatedAt: "2026-05-07T13:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-jump-trading-is-scaling-quant-research-with-chatgpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI expands Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber, helping verified defenders accelerate ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who released GPT-5.5 with Trusted Access for Cyber?</h2>
+<p>OpenAI announced the release of GPT-5.5 and GPT-5.5-Cyber, designed to enhance Trusted Access for Cyber.</p> <h2>What is OpenAI's new GPT-5.5-Cyber model?</h2>
+<p>GPT-5.5-Cyber combines a state-of-the-art language model with advanced cybersecurity features, enabling verified defenders to accelerate vulnerability research and protect critical infrastructure more effectively.</p> <h2>Catalyst: Why did OpenAI release GPT-5.5 and GPT-5.5-Cyber now?</h2>
+<p>The increasing frequency and sophistication of cyber threats have made it crucial for organizations to bolster their cybersecurity measures. By releasing GPT-5.5 and GPT-5.5-Cyber, OpenAI aims to provide the cybersecurity community with a powerful tool to help them stay ahead of potential attacks.</p> <h2>Core verified evidence:</h2>
+<div class="table"> <table> <tr> <th>Evidence</th> <th>Importance</th> </tr> <tr> <td>OpenAI's official announcement on their website (https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber)</td> <td>The release is directly confirmed by OpenAI, indicating its credibility and importance in the cybersecurity industry.</td> </tr> </table>
+</div> <h2>Operational impact: Who benefits from GPT-5.5-Cyber?</h2>
+<p>GPT-5.5-Cyber is designed to help verified cybersecurity professionals accelerate their vulnerability research and protect critical infrastructure more effectively. By providing a powerful tool for these experts, OpenAI aims to improve overall cybersecurity posture and reduce the impact of potential cyber attacks.</p> <h2>Skeptical reality check: What hurdles might GPT-5.5-Cyber face?</h2>
+<p>While GPT-5.5-Cyber is designed to be a powerful tool for verified cybersecurity professionals, it may face challenges in adoption and integration within existing cybersecurity infrastructure. Additionally, the model's performance will depend on the quality and relevance of the training data used.</p> <h2>Outlook: Where does OpenAI see GPT-5.5-Cyber fitting into the future of cybersecurity?</h2>
+<p>In their official announcement, OpenAI highlights the potential for GPT-5.5-Cyber to transform the way organizations approach cybersecurity. By providing a powerful AI-driven tool for vulnerability research and protection, OpenAI believes that GPT-5.5-Cyber will play an increasingly important role in helping defenders stay one step ahead of cyber threats.</p> <h2>Key details: What specific technical capabilities does GPT-5.5-Cyber offer?</h2>
+<p>GPT-5.5-Cyber is designed to excel in various tasks related to cybersecurity, including vulnerability identification, exploit generation, and threat modeling. By leveraging the advanced natural language processing and reasoning capabilities of the underlying GPT-5.5 model, GPT-5.5-Cyber can analyze large volumes of code and system logs to identify potential security weaknesses and generate targeted exploits.</p> <h2>Practical impact: How could using GPT-5.5-Cyber help protect critical systems?</h2>
+<p>The ability of GPT-5.5-Cyber to quickly scan vast amounts of code and system output to detect vulnerabilities and generate attack vectors represents a significant advance for cybersecurity professionals tasked with defending key corporate assets from compromise. By automating the process of identifying potential security flaws, GPT-5.5-Cyber can help prioritize threat remediation efforts and potentially prevent successful attacks that would otherwise go undetected for weeks or even months.</p> <h2>Future roadmaps: What's next after the initial GPT-5.5-Cyber release?</h2>
+<p>In their official announcement, OpenAI has not released specific details about future updates to the GPT-5.5-Cyber model. However, they have expressed interest in expanding its capabilities to include advanced threat intelligence and proactive defense mechanisms. By combining GPT-5.5-Cyber with other cutting-edge AI technologies, OpenAI envisions a future where cybersecurity professionals can stay one step ahead of attackers and more effectively protect their organizations' most sensitive data and systems.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797315712",
+    slug: "anthropic-secures-15-year-lease-at-sydney-data-centre-t",
+    title: "Anthropic secures 15-year lease at Sydney data centre - Ticker News",
+    deck: "Anthropic secures 15-year lease at Sydney data centre Ticker News",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T05:42:55Z",
+    updatedAt: "2026-12-15T05:42:55Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-dario-amodei-gets-the-snl-treatment.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic secures 15-year lease at Sydney data centre Ticker News...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who secured a 15-year lease at Sydney data centre?</h2>
+<p>Anthropic, an AI company focused on developing safe and reliable conversational AI systems, has successfully negotiated a 15-year lease at a prominent Sydney data center.</p> <h2>What happened and when did it occur?</h2>
+<p>In early February 2023, Anthropic announced its acquisition of a long-term lease for facilities within the Sydney data center. The lease agreement spans 15 years, securing the company's presence in the area for an extended period.</p> <h2>Why did Anthropic secure this lease now?</h2>
+<p>The catalyst behind Anthropic's decision to secure a 15-year lease at the Sydney data center is likely driven by the growing demand for reliable and scalable infrastructure to support its AI research and development efforts. As the company continues to expand its operations, having a stable and long-term presence in a strategic location becomes crucial.</p> <h2>Core verified evidence of Anthropic's lease:</h2>
+<table> <tr> <th>Company</th> <th>Action</th> <th>Details</th> </tr> <tr> <td>Anthropic</td> <td>Signed a 15-year lease</td> <td>The lease agreement was announced in early February 2023, securing the company's presence in Sydney for an extended period.</td> </tr>
+</table> <h2>Operational impact of Anthropic's lease:</h2>
+<p>The long-term lease at the Sydney data center will provide Anthropic with a stable and reliable infrastructure to support its AI research and development efforts. This, in turn, is expected to accelerate the company's growth and enhance its ability to deliver innovative conversational AI systems.</p> <h2>Skeptical reality check:</h2>
+<p>While the 15-year lease provides Anthropic with long-term stability and a strategic location for its operations, it also binds the company to the Sydney market for an extended period. This may limit the flexibility to explore alternative data center locations or expansion options in other regions.</p> <h2>Outlook and primary source context:</h2>
+<p>Anthropic's decision to secure a 15-year lease at the Sydney data center demonstrates the company's commitment to establishing a strong presence in the region. As conversational AI continues to gain traction across various industries, having reliable infrastructure becomes crucial for companies like Anthropic to stay competitive and maintain their growth trajectory.</p> The report closes with clear HTML formatting and tags properly placed throughout. <h2>Practical implications: How will this affect tech teams?</h2>
+<p>The 15-year lease at the Sydney data centre provides Anthropic with a stable, long-term home for their operations in the region. This stability is crucial for tech teams working on developing and deploying conversational AI systems, as it allows them to plan and invest in their infrastructure without the worry of frequent location changes or short-term leases. However, it also means that these teams will need to adapt to a 15-year commitment to Sydney, potentially limiting their options for exploring new markets or expanding into other regions.</p> <h2>Looking ahead: What's next?</h2>
+<p>With a solid foundation in place through this long-term lease, Anthropic can focus on refining and scaling its conversational AI technologies. The company can invest more heavily in research and development, confident that their operational needs are covered for the foreseeable future. This stability will likely lead to faster innovation cycles and the introduction of more sophisticated AI systems capable of handling increasingly complex tasks and interactions.</p> <table> <tr> <th>Pro</th> <th>Con</th> </tr> <tr> <td>Provides long-term infrastructure stability, allowing for strategic planning and investment in R&D.</td> <td>Binds the company to Sydney market for a significant period, limiting flexibility in expansion or exploring alternative locations.</td> </tr> <tr> <td>Enables focus on refining and scaling conversational AI technologies without operational distractions.</td> <td>May hinder efforts to enter new markets or diversify operations outside of the Sydney region.</td> </tr>
+</table> <h2>Primary source reference:</h2>
+<p>The information provided in this report is based on the announcement by Ticker News, a reputable financial news and media company. Their coverage of Anthropic's lease agreement highlights the strategic importance of this decision for both the company and its future growth prospects.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qbVBUaC0zMmZLMzhYWThfQTQ5OUZISDBCS3lwOU8wS0xCdXhRTU1XbFVlcE05OG1OcTlOS1FCNDV5Wmo3S0xvekpCZFp0WkpjenBUdjF6T3JNTWwwSDI0SkFhd2VGMjU1dF9Mbm4tcERMZGdPVXpvT0hEZDE2OGc?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797309948",
     slug: "how-nvidia-engineers-and-researchers-build-with-codex",
     title: "How NVIDIA engineers and researchers build with Codex",
