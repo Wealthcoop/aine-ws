@@ -2,6 +2,85 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797353449",
+    slug: "ai-use-is-accelerating-so-is-the-gap-between-companies",
+    title: "AI use is accelerating. So is the gap between companies.",
+    deck: "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T06:00:00Z",
+    updatedAt: "2026-12-15T06:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-cooley-is-accelerating-ipo-work-with-chatgpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What drove the doubling of enterprise AI use in 2026?</h2>
+<p>Enterprise AI deployment accelerated through integration with existing workflow automation tools and the availability of scalable cloud-based models. Organizations prioritized productivity gains amid competitive pressure to remain operationally relevant.</p> <article>
+<p>The reported doubling of enterprise AI use in 2026 reflects a structural shift in how organizations allocate technology budgets. According to documented industry trends, the fastest-growing sectors included financial services, healthcare administration, and manufacturing, where AI models were embedded into document processing, predictive maintenance, and customer interaction layers. The spread of autonomous agents across these functions amplified total AI call volume, as each agent handled repetitive decision points previously requiring human oversight.</p> <p>Frontier firms distinguished their approach by coupling model access with proprietary data pipelines. This allowed customized inference patterns without relying on generic APIs. Meanwhile, mid-market adopters leaned on off-the-shelf platforms, resulting in a bifurcated market where integration depth correlated directly with company size and existing IT maturity.</p> <h3>How are AI agents spreading across industries?</h3>
+<p>AI agents have been deployed in customer service, supply chain coordination, and internal documentation tasks. Their distribution reflects a shift toward task-specific automation rather than broad replacement.</p> <p>In customer-facing roles, agents handle appointment scheduling, order status queries, and basic troubleshooting, freeing human agents for escalation scenarios. Supply chain applications use agents to monitor inventory levels, calculate reorder points, and communicate with partner systems using standardized protocols. Internal documentation agents retrieve policy clauses, summarize meeting notes, and flag compliance gaps. Across each vertical, the common thread is a focus on narrowing the scope of automation to measurable outcomes, which has contributed to the overall rise in AI usage metrics.</p> <h3>What distinguishes frontier firms in their AI practices?</h3>
+<p>Frontier firms pair model access with proprietary data workflows and dedicated risk monitoring. This combination allows faster iteration while maintaining compliance boundaries.</p> <p>These organizations invest in internal ML engineering teams that validate model outputs against sector-specific benchmarks. They also establish audit trails for high-stakes decisions, such as credit underwriting or treatment recommendation suggestions. By treating AI as an integrated component rather than a standalone experiment, frontier firms report shorter time-to-value cycles and more predictable cost structures. The gap between these entities and early adopters persists largely due to differences in data governance maturity and willingness to fund sustained model monitoring.</p> <h3>How should organizations prepare for agentic enterprises in 2027?</h3>
+<p>Preparation requires governance frameworks, upskilling technical staff, and incremental agent deployment. Leadership must balance innovation velocity with measurable risk controls.</p> <p>Recommended steps include cataloging existing AI integrations, establishing clear ownership for agent lifecycle management, and designing fallback procedures for agent failures. Upskilling should target both technical personnel, focused on model fine-tuning and pipeline reliability, and non-technical teams learning to interpret agent outputs critically. Incremental deployment, beginning with low-risk use cases and expanding as performance data accumulates, reduces exposure while building organizational trust. The transition to an agentic operating model will depend on how effectively firms align technology investment with process redesign.</p> <table>
+<thead>
+<tr>
+<th>Adoption Tier</th>
+<th>Typical AI Use Cases</th>
+<th>Reported Integration Depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frontier Firms</td>
+<td>Custom agents, predictive analytics, real-time decision engines</td>
+<td>Deep integration with proprietary data pipelines</td>
+</tr>
+<tr>
+<td>Mid-Market</td>
+<td>Off-the-shelf chatbots, workflow automations, CRM enhancements</td>
+<td>Moderate integration via API connectors</td>
+</tr>
+<tr>
+<td>Early Adopters</td>
+<td>Proof-of-concept pilots, limited departmental deployments</td>
+<td>Superficial integration, often siloed</td>
+</tr>
+</tbody>
+</table> <p>Breaking news: The trajectory of enterprise AI adoption in 2026 and the early signals for 2027 underscore a widening performance divide. Organizations that treat AI as an embedded operational layer, supported by governance, skilled talent, and staged agent rollouts, are better positioned to navigate the emerging agentic enterprise market. Those relying on isolated experiments or generic tools without internal data alignment face growing marginalization as industry peers compound their advantage. Continued reporting will track how policy developments and model commoditization reshape these dynamics in the coming quarters.</p> </article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/enterprise-ai-in-2027", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797353987",
+    slug: "former-microsoft-exec-joe-belfiore-is-back-with-a-new-a",
+    title: "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    deck: "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T16:30:00Z",
+    updatedAt: "2026-12-15T16:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sources-meta-and-microsoft-are-working-to-cut-their-emp.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gem...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<div class="article"> <p><strong>NEW YORK</strong>: Joe Belfiore, the former Microsoft executive who led the company's Windows and Surface efforts, has launched an experimental AI application called Galileo. The tool functions as a specialized chat interface designed to assist users in refining their prompt engineering and interacting more effectively with large language models.</p> <p>Belfiore is not attempting to build a foundational model to rival the giants of the industry. Instead, Galileo acts as a layer on top of existing AI systems, focusing on the human side of the interaction. The app aims to solve the common frustration where users struggle to get the exact output they want from models like GPT 4 or Claude 3. By acting as a prompt optimizer, Galileo attempts to bridge the gap between vague human intent and the precise syntax required for high quality AI generation.</p> <h2>What is the primary goal of Galileo?</h2> <p>Galileo is a prompt refinement tool designed to help users write better instructions for other AI models. It functions as a specialized wrapper that optimizes user inputs to increase the accuracy of the final output.</p> <p>The application recognizes that most users are not experts in prompt engineering. Instead of forcing the user to learn complex formatting or specific keywords, Galileo analyzes the intent of the request and suggests improvements. This allows the user to iterate on their query before sending it to a primary LLM, reducing the number of failed attempts and wasted tokens.</p> <h3>How does the app operate technically?</h3> <p>The app integrates with existing AI APIs to process and polish user prompts. It operates as an intermediary interface that cleans and structures data before it reaches the destination model.</p> <p>Belfiore has framed the project as an experiment in user experience. While ChatGPT and Gemini focus on the intelligence of the model, Galileo focuses on the intelligence of the interface. The goal is to make the interaction feel less like coding and more like a natural conversation that still yields professional results.</p> <table> <caption>Galileo Application Specifications</caption> <thead> <tr> <th>Feature</th> <th>Detail</th> </tr> </thead> <tbody> <tr> <td>Developer</td> <td>Joe Belfiore</td> </tr> <tr> <td>Category</td> <td>AI Prompt Optimizer / Wrapper</td> </tr> <tr> <td>Target User</td> <td>General AI users and prompt engineers</td> </tr> <tr> <td>Core Function</td> <td>Input refinement and prompt structuring</td> </tr> <tr> <td>Platform Status</td> <td>Experimental / Beta</td> </tr> </tbody> </table> <h2>Who wins if this approach succeeds?</h2> <p>Casual AI users stand to gain the most by achieving professional results without technical training. The app also benefits foundational model providers by ensuring their systems receive high quality, clear instructions.</p> <p>The "wrapper" economy has faced criticism for adding little value, but Belfiore is betting on the UX gap. If Galileo can prove that a dedicated prompt interface increases productivity, it could create a new category of AI utility software. The winners here are the users who feel intimidated by the blank prompt box. The losers may be the simplistic interfaces of first generation AI apps that assume users already know how to communicate with a machine.</p> <h3>What are the main hurdles for Galileo?</h3> <p>The primary risk is that foundational models are becoming better at understanding natural, messy human language. As LLMs evolve, the need for a separate prompt optimizer may disappear entirely.</p> <p>There is also the question of friction. Asking a user to go through an extra step or a separate app to write a prompt adds a layer of complexity to the workflow. For many, the convenience of a single chat window outweighs the benefit of a perfectly optimized prompt. Furthermore, commercial terms remain under wraps, and it is unclear if the app will move toward a subscription model or remain a free experiment.</p> <h2>What is the long term outlook for the project?</h2> <p>Galileo serves as a test case for whether a high profile executive can carve out a niche in the application layer of AI. Its success depends on whether prompt engineering remains a distinct skill or becomes an automated background process.</p> <p>Belfiore brings deep experience from his time at Microsoft, where he managed the intersection of hardware and software. This background suggests Galileo is less about the AI itself and more about the ergonomics of the tool. If the experiment scales, it could signal a shift toward specialized AI controllers that manage multiple models on behalf of the user. For now, the app remains a lean, experimental venture into the psychology of human to AI communication.</p>
+</div>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797347583",
     slug: "uber-uses-openai-to-help-people-earn-smarter-and-book-f",
     title: "Uber uses OpenAI to help people earn smarter and book faster",
