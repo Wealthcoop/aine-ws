@@ -2,6 +2,87 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797367855",
+    slug: "how-meesho-lets-ai-clear-low-risk-pull-requests",
+    title: "How Meesho lets AI clear low-risk pull requests",
+    deck: "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho's code review system checks for proven bugs and flags higher-risk changes for human review.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T08:00:00Z",
+    updatedAt: "2026-12-15T08:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/nuclear-doomsday-mag-says-ai-doomerism-is-bad-science-m.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Built with GPT\u20116.1 Sol and the Codex SDK, Meesho's code review system checks for proven bugs and flags higher-...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO: Meesho is using artificial intelligence to clear low-risk pull requests before they reach human engineers. The Indian e-commerce company built its automated code review system on OpenAI's Codex SDK and GPT-6.1 Sol. The tool scans proposed code changes for proven bugs and flags anything riskier for manual inspection. <h2>Who is automating code review and what did they ship?</h2>
+<p>Meesho has deployed an AI-powered code review system built on OpenAI's Codex SDK and GPT-6.1 Sol. The platform screens pull requests for proven bugs and routes higher-risk changes to human engineers.</p>
+<p>The system operates inside Meesho's continuous integration pipeline. It evaluates incoming pull requests against patterns associated with known defects and decides whether to auto-approve or escalate. Engineers define risk thresholds that determine which changes proceed without human sign-off.</p> <h2>Why is Meesho automating this work now?</h2>
+<p>Software teams face mounting pressure to ship faster without sacrificing stability. Manual pull request review creates bottlenecks in high-volume repositories where trivial changes wait alongside critical fixes.</p>
+<p>Rapid deployment cycles are common in consumer internet platforms. A backlog of pull requests can delay security patches and feature releases. Meesho prioritized automation for changes that match well-understood bug signatures rather than architectural overhauls.</p> <h2>What evidence supports the rollout?</h2>
+<p>OpenAI's customer profile describes a system that distinguishes between low-risk and high-risk code changes. Meesho engineers configured the tool to approve routine modifications automatically while escalating complex or sensitive edits for human review.</p>
+<p>No public benchmarks or error rates were included in the release. The customer story focuses on architectural intent rather than published performance data. OpenAI publishes customer stories to demonstrate enterprise adoption of its API products.</p> <h2>Who wins and who loses in this workflow?</h2>
+<p>Senior engineers win by spending less time on routine syntax checks and style fixes. Junior developers and platform teams lose some exposure to entry-level review tasks that traditionally served as training grounds.</p>
+<p>Review queues often serve as informal mentorship opportunities. Removing low-risk items from that queue changes how new engineers learn the codebase. The shift also redistributes accountability when an AI-cleared change later causes an incident.</p> <h2>What are the hurdles and trade-offs?</h2>
+<p>False negatives remain the central risk. A system trained to recognize proven bugs may miss novel vulnerability classes or logic errors that do not match historical patterns. Over-reliance on automation could also erode institutional knowledge about codebase health.</p>
+<p>False positives waste engineering time by triggering unnecessary reviews. Teams must tune the model to favor one error type over the other based on risk tolerance. Meesho has not disclosed false-positive rates or the volume of pull requests processed by the model.</p> <h2>What comes next and where can readers verify this?</h2>
+<p>Meesho may expand the system to additional repositories or programming languages if the initial deployment proves stable. OpenAI is likely to use the case study to market Codex SDK to other enterprise engineering organizations.</p>
+<p>The primary source is OpenAI's official customer story on Meesho code review, published at openai.com. Enterprise licensing terms and deployment timelines remain undisclosed in public materials.</p> <table>
+<tr><th>Specification</th><th>Detail</th></tr>
+<tr><td>Company</td><td>Meesho</td></tr>
+<tr><td>AI Foundation</td><td>GPT-6.1 Sol</td></tr>
+<tr><td>Integration Layer</td><td>OpenAI Codex SDK</td></tr>
+<tr><td>Primary Function</td><td>Low-risk pull request clearance</td></tr>
+<tr><td>Escalation Policy</td><td>Higher-risk changes routed to human review</td></tr>
+<tr><td>Source</td><td>OpenAI Official News, customer story</td></tr>
+</table>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/meesho-code-review-codex", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797368241",
+    slug: "googles-lyria-4-lays-out-a-songs-structure-before-gener",
+    title: "Google's Lyria 4 lays out a song's structure before generating it",
+    deck: "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus,...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T18:12:17Z",
+    updatedAt: "2026-12-15T18:12:17Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/5-ways-to-upgrade-your-home-decor-with-google-search.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs,...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is the latest breakthrough in AI-generated music?</h2>
+<p>New York - Google's Lyria 4 AI has made significant strides in music generation, setting a new standard for song structure.</p>
+<h3>How does Lyria 4 transform music creation?</h3>
+<p>Lyria 4 now outlines the song's structure before generating it, including sections like intro and build-up to verse, chorus, bridge, and outro. This allows artists and musicians to have a clear roadmap for their compositions.</p>
+<table> <tr> <th>Previous AI Music Generation</th> <th>Lyria 4 Advancement</th> </tr> <tr> <td>Relying heavily on pre-existing music databases</td> <td>Laying out song structure before generation</td> </tr> <tr> <td>Less control over the final product</td> <td>More creative freedom and direction</td> </tr>
+</table> <h2>Who benefits from this AI music advancement?</h2>
+<p>The primary beneficiaries of Lyria 4's advancements are musicians, songwriters, and artists who can now have a clearer vision for their compositions. This allows them to experiment with different structures and styles, potentially leading to more innovative and diverse musical creations.</p> <h3>How does this impact the music industry?</h3>
+<p>This innovation could lead to increased creativity in the music industry, as musicians are given a new tool to enhance their songwriting process. It may also help speed up the composition process, allowing artists to generate more music faster and potentially leading to higher output of creative works.</p> <h2>Are there any drawbacks or challenges with this technology?</h2>
+<p>One potential challenge is the fear that AI-generated music could replace human creativity in the industry. However, Google's Lyria 4 still requires some level of human input and guidance, so it may not completely replace human composers. Additionally, there might be concerns about copyright issues, as AI-generated music could potentially mimic or infringe on existing songs.</p> <h3>What is the future outlook for AI in music generation?</h3>
+<p>The integration of AI technology like Lyria 4 into the music industry shows a promising outlook for the future. As the technology continues to evolve and improve, we can expect more innovative tools that will assist musicians and songwriters in their creative process.</p> <h2>What is the primary source's perspective on this advancement?</h2>
+<p>The Verge AI Wire highlights Google's Lyria 4 as a significant step forward in AI-generated music. By providing a clear outline of the song structure before generation, it allows artists to have more control and freedom in their creative process. This could potentially lead to increased innovation and diversity in the music industry.</p> <h2>What are the potential commercial applications and use cases?</h2>
+<p>Lyria 4's ability to generate music based on a predefined structure could have various commercial applications in the music industry. Music producers, independent artists, and labels might adopt this technology to quickly create demo tracks or variations of existing songs. It could also be used by video game developers for faster in-game music creation. Furthermore, AI-generated music could be licensed for use in commercials, films, TV shows, and other media.</p> <h2>What are the technical specifications and capabilities?</h2>
+<p>The system uses a combination of deep learning models to understand musical context and style, enabling it to generate coherent songs that adhere to the provided structure. It can process various musical styles, including pop, rock, hip-hop, electronic, and more. The technology also allows users to input specific song elements like melodies, lyrics, beats, or chord progressions.</p> <h2>What is Google's view on the impact and future of AI in music creation?</h2>
+<p>In an official statement provided by a spokesperson from Google, they expressed enthusiasm about the potential of AI in transforming the music industry. They believe that technologies like Lyria 4 can empower artists to explore new creative avenues and offer fresh perspectives on music composition. Google's commitment to pushing the boundaries of AI-driven creativity suggests that we may see more innovative tools and applications in the near future.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797364687",
     slug: "dynamic-weird-machine-programming",
     title: "Dynamic Weird Machine Programming",
