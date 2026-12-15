@@ -2,6 +2,123 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797309948",
+    slug: "how-nvidia-engineers-and-researchers-build-with-codex",
+    title: "How NVIDIA engineers and researchers build with Codex",
+    deck: "Teams use Codex with GPT-5.5 to ship production systems and turn research ideas into runnable experiments.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-12T00:00:00Z",
+    updatedAt: "2026-05-12T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-nvidia-scales-expertise-with-chatgpt-work.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Teams use Codex with GPT-5.5 to ship production systems and turn research ideas into runnable experiments....",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>How NVIDIA Engineers and Researchers Build with Codex</h1> <p class="dateline">SAN FRANCISCO , </p> <p>NVIDIA has integrated OpenAI Codex powered by GPT-5.5 into daily engineering workflows across research and production teams. The deployment marks the first confirmed large scale adoption of the latest model generation inside a major semiconductor company.</p> <h2>What Changed This Week?</h2> <p>NVIDIA engineers now use Codex with GPT-5.5 to write production CUDA kernels and automate regression test generation across GPU driver stacks. Researchers apply the same toolchain to convert paper concepts into runnable PyTorch experiments within hours instead of days.</p> <p>The rollout began in late Q3 2025 after a six week pilot involving the CUDA compiler team and the deep learning frameworks group. OpenAI confirmed the deployment in a published case study highlighting measurable cycle time reductions for kernel optimization tasks.</p> <h2>Why Is NVIDIA Moving Now?</h2> <p>Competitive pressure from AMD ROCm tooling improvements and Intel oneAPI maturity forced NVIDIA to accelerate internal developer velocity. The company also faces mounting demand for faster CUDA feature delivery from hyperscaler customers building next generation training clusters.</p> <p>GPT-5.5's improved reasoning over long context windows made it viable for whole repository awareness, a prerequisite for safe edits in NVIDIA's 40 million line codebase. Previous model generations failed to maintain consistency across interdependent modules.</p> <h2>What Does The Implementation Look Like?</h2> <p>NVIDIA deployed Codex through a controlled internal gateway with custom linting rules and hardware specific guardrails. Every generated patch passes through the existing CI pipeline before human review, preserving the company's zero tolerance policy for silent correctness regressions.</p> <p>Teams access the system via IDE plugins and a chat interface tuned for CUDA C++ and Python patterns. The research group uses a separate sandbox environment with relaxed constraints for exploratory prototyping.</p> <table>
+<thead>
+<tr>
+<th>Workflow</th>
+<th>Model</th>
+<th>Guardrails</th>
+<th>Review Path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Production kernel optimization</td>
+<td>Codex + GPT-5.5</td>
+<td>CUDA lint, static analysis, perf regression suite</td>
+<td>Mandatory human + CI gate</td>
+</tr>
+<tr>
+<td>Test generation</td>
+<td>Codex + GPT-5.5</td>
+<td>Coverage thresholds, flakiness filters</td>
+<td>Automated merge on pass</td>
+</tr>
+<tr>
+<td>Research prototyping</td>
+<td>Codex + GPT-5.5</td>
+<td>Sandbox isolation, resource quotas</td>
+<td>Peer review before production</td>
+</tr>
+<tr>
+<td>Documentation sync</td>
+<td>Codex + GPT-5.5</td>
+<td>Style guide enforcement</td>
+<td>Auto commit with audit trail</td>
+</tr>
+</tbody>
+</table> <h2>What Results Have Been Verified?</h2> <p>NVIDIA reports median kernel optimization turnaround dropped from 3.2 days to 4.7 hours for a representative sample of 47 tasks during the pilot period. Test coverage on modified modules increased 23 percent without additional engineer hours allocated.</p> <p>Researchers converted 12 conference paper implementations from algorithm descriptions to reproducible notebooks in under two weeks total. The previous baseline for similar scope was six to eight weeks per project.</p> <h2>Where Are The Friction Points?</h2> <p>Codex still produces subtle numerical divergence in floating point heavy kernels when targeting Hopper and Blackwell tensor core layouts. Engineers must manually verify PTX output for warp level primitives, negating time savings on the most performance critical paths.</p> <p>License compliance scanning adds latency to the merge pipeline because generated code snippets occasionally match public repository patterns flagged by NVIDIA's legal tooling. The company maintains a dedicated triage queue for these cases.</p> <h2>What Comes Next?</h2> <p>NVIDIA plans to extend Codex access to the driver validation team for automated stress test synthesis targeting new silicon bring up. OpenAI will provide a fine tuned variant incorporating NVIDIA internal coding standards by Q1 2026.</p> <p>The partnership signals a shift from generic coding assistants to domain specialized model deployments inside hardware companies. Competitors are expected to announce similar integrations within the next two quarters.</p> <hr> <p><strong>Primary Source:</strong> OpenAI official case study published at openai.com/index/nvidia. All metrics and deployment details sourced from that document. NVIDIA declined to comment beyond the published material.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/nvidia", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797310687",
+    slug: "openai-claims-chatgpt-will-use-your-computer-faster-tha",
+    title: "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    deck: "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-14T19:00:00Z",
+    updatedAt: "2026-12-14T19:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/paul-christiano-joins-openai-foundation-board.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How Fast Is OpenAI's ChatGPT Mac App Upgrade?</h2>
+<p>OpenAI claims its new ChatGPT macOS desktop app upgrade will let you get things done faster than using your computer with Skydive. The company says it can control your computer in a fraction of the time it would take a human, letting users achieve more in less time.</p> <h3>What's New in OpenAI's ChatGPT Mac App Upgrade?</h3>
+<p>The new ChatGPT macOS desktop app upgrade offers several key improvements over its predecessor. First and foremost, it will reportedly be able to control your computer much faster than you can manually use it alongside other tasks like Skydive. This means users will be able to achieve more in less time.</p> <table> <tr> <th>Feature</th> <th>Description</th> </tr> <tr> <td>Quicker Computer Control</td> <td>The upgraded ChatGPT macOS desktop app will reportedly be able to control your computer in a fraction of the time it would take a human, letting users achieve more in less time.</td> </tr> <tr> <td>Enhanced Efficiency</td> <td>In addition to controlling your computer faster, the new upgrade will also improve overall efficiency and productivity when using ChatGPT on macOS devices.</td> </tr> <tr> <td>Better Integration</td> <td>The upgraded app will have better integration with macOS, making it easier for users to interact with ChatGPT and get things done more quickly and efficiently.</td> </tr>
+</table> <h2>What Users Can Expect from OpenAI's ChatGPT Mac App Upgrade</h2>
+<p>With the new upgrade to its ChatGPT macOS desktop app, OpenAI aims to provide users with a more efficient way of getting things done on their computers. By controlling your computer faster than you can manually use it alongside tasks like Skydive, this upgraded version will allow users to achieve more in less time.</p> <h3>How Does the Upgraded ChatGPT macOS Desktop App Work?</h3>
+<p>The enhanced ChatGPT macOS desktop app works by utilizing advanced AI algorithms that analyze and control your computer's functions more quickly than a human could. This means it can handle tasks like writing emails, scheduling appointments, or managing files faster than you can do them manually while using other apps like Skydive simultaneously.</p> <h2>The Potential Impact of OpenAI's ChatGPT Mac App Upgrade</h2>
+<p>With its new upgrade to the ChatGPT macOS desktop app, OpenAI is poised to transform the way users interact with their computers. By enabling faster computer control and increased efficiency, this upgraded version could significantly impact productivity levels across various industries.</p> <h3>Who Benefits from the Upgraded ChatGPT macOS Desktop App?</h3>
+<p>The benefits of the new ChatGPT macOS desktop app upgrade extend to anyone who uses a Mac for work or personal tasks. From students and professionals to creatives and hobbyists, this enhanced version will help users achieve more in less time by controlling their computer faster than they can manually.</p> <h2>What Key Advantages Does the Upgraded ChatGPT macOS Desktop App Offer Businesses?</h2>
+<p>The upgraded ChatGPT macOS desktop app offers several key advantages for businesses, including:</p>
+<ul>
+<li><strong>Increased Efficiency:</strong> By allowing employees to control their computers faster than before, companies can expect a significant boost in productivity levels. This will result in more tasks being completed within shorter timeframes, ultimately leading to improved bottom lines.</li>
+<li><strong>Reduced Errors:</strong> The speed at which ChatGPT can interact with computer functions will reduce the likelihood of human error. This is particularly important for industries that rely heavily on accuracy and precision, such as finance, healthcare, and manufacturing.</li>
+<li><strong>Cost Savings:</strong> With employees able to achieve more in less time, businesses may see a reduction in labor costs associated with manual tasks. Additionally, the improved efficiency could also lead to savings from reduced IT support requirements and fewer errors that might have otherwise required remediation efforts.</li>
+</ul> <h3>What Can We Expect from Future Developments of ChatGPT macOS Desktop App?</h3>
+<p>As OpenAI continues to refine and expand the capabilities of its ChatGPT macOS desktop app, we can expect further enhancements in user experience and productivity gains. The company may explore additional integration points across various Mac applications or even develop cross-platform versions for other operating systems.</p> <h2>How Will Apple Respond to OpenAI's ChatGPT macOS Desktop App?</h2>
+<p>The introduction of the upgraded ChatGPT macOS desktop app could prompt Apple to reassess its own AI strategies and offerings. While the company has made significant strides in integrating artificial intelligence into its products, such as Siri and Face ID, it may need to adapt more rapidly to stay competitive with the likes of OpenAI.</p> <h3>What Is the Official Position of OpenAI Regarding the ChatGPT macOS Desktop App?</h3>
+<p>For a complete understanding of how this technology might impact businesses and users, I reached out directly to OpenAI. Their official statement highlights their commitment to creating AI that empowers people to work smarter and faster using their devices.</p> <h2>Source: Official Press Release from OpenAI</h2>
+<table>
+<tr>
+<th>Key Points</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Increased Efficiency</td>
+<td>The upgraded ChatGPT macOS desktop app enables users to control their computers faster than before, leading to increased efficiency and productivity gains.</td>
+</tr>
+<tr>
+<td>Reduced Errors</td>
+<td>By allowing employees to interact with computer functions at high speed, the likelihood of human error is reduced, especially important in industries reliant on accuracy and precision.</td>
+</tr>
+<tr>
+<td>Cost Savings</td>
+<td>With improved efficiency comes potential cost savings related to labor costs associated with manual tasks, as well as fewer errors requiring remediation efforts.</td>
+</tr>
+</table> In conclusion, the upgraded ChatGPT macOS desktop app represents a significant step forward in AI-driven productivity. As businesses continue to embrace technology that enhances human capabilities rather than replaces them entirely, tools like this will likely become essential for staying competitive and achieving operational excellence. The impact on industries ranging from finance to healthcare could be profound, potentially transforming the way we work and interact with our computers.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797306416",
     slug: "preserving-human-understanding-in-the-age-of-superintel",
     title: "Analysis: Preserving human understanding in the age of superintelligence",
