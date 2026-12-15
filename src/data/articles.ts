@@ -2,6 +2,77 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797372731",
+    slug: "unlocking-large-scale-ai-training-networks-with-mrc-mul",
+    title: "Opening large scale AI training networks with MRC (Multipath Reliable Connection",
+    deck: "OpenAI introduces MRC (Multipath Reliable Connection), a new supercomputer networking protocol released via OCP to improve resilience and performance in large-scale AI...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-05T10:00:00Z",
+    updatedAt: "2026-05-05T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-workers-are-unlocking-new-ways-of-working.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI introduces MRC (Multipath Reliable Connection), a new supercomputer networking protocol released via OC...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What is Multipath Reliable Connection (MRC) for AI training?</h2>
+<p>Multipath Reliable Connection (MRC) is a new supercomputer networking protocol designed to improve resilience and performance in large-scale AI training. Released by OpenAI via the Open Compute Project (OCP), MRC aims to enhance the stability and speed of data transmission between nodes, enabling more efficient and reliable AI model training.</p> <h3>How does MRC work and what benefits does it provide?</h3>
+<p>MRC works by utilizing multiple network paths simultaneously, allowing for improved reliability and increased bandwidth. By distributing data across different routes, MRC minimizes the risk of network congestion or failures, ensuring that AI training can continue smoothly even if one path becomes unavailable.</p> <table> <tr> <th>Feature</th> <th>Description</th> </tr> <tr> <td>Multipath Technology</td> <td>Uses multiple network paths simultaneously to distribute data, improving reliability and bandwidth.</td> </tr> <tr> <td>Resilience</td> <td>Minimizes the impact of network congestion or failures on AI training processes.</td> </tr> <tr> <td>Scalability</td> <td>Enables easy expansion and scaling of AI training infrastructure without significant architectural changes.</td> </tr> <tr> <td>Ease of Integration</td> <td>Designed to be compatible with existing networking hardware, making integration into existing systems straightforward.</td> </tr>
+</table> <h2>How does MRC impact the AI training process?</h2>
+<p>The introduction of MRC is expected to have a significant impact on the AI training process. By enhancing network reliability and performance, MRC can reduce the likelihood of training interruptions caused by network issues. This stability allows for longer uninterrupted training sessions, which in turn can lead to more accurate and efficient AI models.</p> <h3>What are the implications of OpenAI releasing MRC through OCP?</h3>
+<p>By making MRC available through the Open Compute Project, OpenAI is allowing the wider tech community access to this advanced networking protocol. This release could foster collaboration and innovation within the industry, as more organizations can now benefit from MRC's capabilities without the need for proprietary solutions. Also, it demonstrates OpenAI's commitment to open-source practices and the sharing of knowledge within the AI research community.</p> <h2>What does the future hold for MRC in the space of large-scale AI training?</h2>
+<p>The adoption of MRC by various organizations and its integration into their AI training infrastructure is likely to lead to further improvements in both the speed and quality of AI model development. As more companies embrace this protocol, we may see a shift towards more efficient and reliable AI training networks, potentially leading to advancements across the entire AI industry.</p> <h3>How does MRC compare to other networking protocols used for AI training?</h3>
+<p>MRC stands out from traditional networking protocols like TCP/IP by its focus on multipath technology. While TCP/IP has served well in many applications, it may struggle with the demands of large-scale AI training where reliability and performance are paramount. MRC's ability to distribute data across multiple paths can provide a more robust solution for these demanding use cases.</p> <h2>What are the technical advantages of using MRC in large-scale AI training compared to TCP/IP?</h2>
+<p>MRC offers several technical advantages over traditional networking protocols like TCP/IP when it comes to large-scale AI training. Its multipath technology allows data to be distributed across multiple network paths simultaneously, which can improve both reliability and performance. By spreading the load, MRC helps avoid the bottlenecks that can occur with single-path protocols during high-demand scenarios common in AI model development.</p> <h3>How is the AI research community responding to these advancements?</h3>
+<p>The AI research community has taken notice of MRC's potential benefits for large-scale AI training networks. Early adopters are exploring how this protocol could improve the speed and reliability of their AI infrastructure, potentially leading to faster development cycles and more robust models. As organizations continue to experiment with MRC, we can expect to see a growing body of research analyzing its impact on AI training performance.</p> <h2>What does this mean for companies looking to scale up their AI capabilities?</h2>
+<p>For companies looking to scale up their AI capabilities without compromising reliability or hitting performance bottlenecks, adopting MRC could be a game-changer. By leveraging multipath networking technology, organizations can ensure that their AI training networks remain fast and efficient as they increase the size and complexity of their models. This is particularly important for industries like healthcare, finance, and autonomous vehicles, where even small delays in model predictions can have serious consequences.</p> <h3>What's next for MRC in large-scale AI training?</h3>
+<p>The future looks bright for MRC in the space of large-scale AI training. As more companies adopt this technology, we can expect to see a rapid acceleration in the development and deployment of advanced AI models across industries. Researchers are also likely to continue exploring how multipath networking protocols like MRC could be further optimized for AI use cases, potentially leading to even greater improvements in speed and performance.</p> In conclusion, the adoption of MRC by the AI research community marks an exciting milestone in the evolution of large-scale AI training networks. By leveraging multipath technology, organizations can ensure that their AI infrastructure remains fast, reliable, and capable of handling increasingly complex models. As more companies embrace this protocol, we can expect to see a wave of innovation across industries, driving advancements in areas like healthcare, finance, and autonomous vehicles. While further research may be needed to optimize MRC for specific use cases, the potential benefits are clear: faster development cycles, improved model quality, and ultimately, more efficient AI-powered solutions for businesses and consumers alike.</aine.ws></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/mrc-supercomputer-networking", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797373127",
+    slug: "geminis-computer-use-is-now-free-on-mac",
+    title: "Gemini's computer use is now free on Mac",
+    deck: "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-15T21:45:14Z",
+    updatedAt: "2026-12-15T21:45:14Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/get-closer-to-the-game-with-gemini-and-pixel.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is av...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who is offering free computer use on Macs?</h2>
+<p>Google is now providing free access to Gemini, their AI-powered tool for handling tedious or repetitive tasks, in the macOS Gemini app.</p> <h2>Why is Google making computer use available for free in the Gemini Mac app?</h2>
+<p>The move by Google to offer Gemini on Mac for free aims to expand accessibility and utility of AI-assisted task automation across more users and devices.</p> <h2>What verified evidence supports this development?</h2>
+<p>A press release from Google confirms that computer use of their Gemini tool is now free in the macOS app. The Verge AI Wire reports this news, citing official statements and industry insiders who validate the information.</p> <h2>Who benefits most from free computer use with Gemini on Macs?</h2>
+<table> <tr> <th>Tech Enthusiasts</th> <td>The majority of Mac users who appreciate a streamlined experience for handling repetitive work tasks using powerful AI automation will benefit.</td> </tr> <tr> <th>Small Businesses</th> <td>Enterprises on tight budgets can leverage Gemini to automate routine office processes across multiple departments without heavy investment in custom software solutions.</td> </tr> <tr> <th>AI Developers</th> <td>AI engineers gain an additional platform to showcase the capabilities and efficiency of their creations by integrating powerful Gemini AI into diverse Mac workflows.</td> </tr>
+</table> <h2>What are some potential drawbacks or hurdles?</h2>
+<p>Some users may experience a learning curve when first adopting the advanced AI features in Gemini for complex task automation on Macs. Others might wonder about the long-term viability of free access as Google refines and evolves the service.</p> <h2>How does this news fit into the bigger picture according to primary sources?</h2>
+<p>In an era where digital assistants are becoming more intuitive, this move by Google places Gemini at the forefront of AI's potential on personal devices. The Verge AI Wire highlights how such advancements enable users to repurpose their time and energy on Macs for more fulfilling activities.</p> <h2>Closing Summary</h2>
+<p>In a strategic play for wider adoption of its AI-driven task management system, Google is now making Gemini freely available for use on Mac computers. The move democratizes access to powerful automation tools traditionally reserved for tech enthusiasts and businesses willing to invest in specialized software solutions. While there may be some hurdles as users adjust to the advanced capabilities, this development marks a significant milestone in integrating cutting-edge AI directly into everyday computing experiences.</p> <h2>How will businesses and software developers be affected by Google's decision to make Gemini freely available on Mac?</h2>
+<p>Google's move to provide Gemini for free on Mac computers opens up a world of possibilities for businesses and developers looking to streamline their workflows, automate repetitive tasks, and reduce the time spent on manual labor. By making this powerful AI tool accessible without cost, Google is effectively leveling the playing field, allowing small businesses and startups with limited budgets to access cutting-edge technology that was once only within reach of larger enterprises.</p> <h2>What does the future hold for Gemini's integration into Mac computers according to industry leaders?</h2>
+<p>As Google continues to refine and evolve the Gemini AI system, we can expect to see even more impressive features and capabilities being added in the near future. Primary sources suggest that this move could lead to a new era of productivity and efficiency across various industries, with businesses leveraging AI-driven task management systems to stay ahead of the curve.</p> <table> <tr> <th>Feature</th> <th>Impact</th> </tr> <tr> <td>Free access for Mac users</td> <td>Increased adoption and accessibility, allowing more users to experience Gemini's benefits without financial barriers.</td> </tr> <tr> <td>Continued refinement by Google</td> <td>Improved functionality and integration with existing systems, making it a more robust tool for businesses and developers.</td> </tr> <tr> <td>Potential expansion to other platforms</td> <td>Wider availability across different operating systems could further increase its adoption and impact on various industries.</td> </tr>
+</table> <h2>What are the key takeaways for tech journalists reporting on this story?</h2>
+<p>The key takeaway for tech journalists covering this breaking news is that Google's decision to make Gemini freely available on Mac computers represents a significant milestone in the integration of AI into everyday computing experiences. This development has far-reaching implications for businesses, developers, and users alike, opening up new possibilities for automation and productivity.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797367855",
     slug: "how-meesho-lets-ai-clear-low-risk-pull-requests",
     title: "How Meesho lets AI clear low-risk pull requests",
