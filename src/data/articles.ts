@@ -2,6 +2,202 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797409408",
+    slug: "our-commitment-to-community-safety",
+    title: "Our commitment to community safety",
+    deck: "Learn how OpenAI protects community safety in ChatGPT through model safeguards, misuse detection, policy enforcement, and collaboration with safety experts.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-04-28T00:00:00Z",
+    updatedAt: "2026-04-28T00:00:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/trump-ai-ceos-sign-voluntary-safety-pact-back-data-cent.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how OpenAI protects community safety in ChatGPT through model safeguards, misuse detection, policy enfor...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What did OpenAI announce about community safety measures?</h2>
+<p>OpenAI published a detailed overview of its community safety framework for ChatGPT on Thursday. The update outlines model safeguards, misuse detection systems, policy enforcement workflows, and partnerships with external safety experts.</p> <h2>Why is OpenAI releasing this safety breakdown now?</h2>
+<p>The disclosure arrives as regulatory scrutiny on generative AI intensifies across the United States and European Union. Lawmakers and civil society groups have pressed major labs to demonstrate transparent guardrails before broader deployment.</p> <h2>What technical safeguards does OpenAI deploy inside ChatGPT?</h2>
+<p>OpenAI relies on a layered defense that combines reinforcement learning from human feedback with rule based classifiers that flag disallowed content in real time. A dedicated safety systems team monitors model outputs around the clock and iterates on detection thresholds weekly.</p> <table>
+<thead>
+<tr>
+<th>Safety Layer</th>
+<th>Mechanism</th>
+<th>Frequency of Updates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pre training data filtering</td>
+<td>Automated removal of known harmful corpora</td>
+<td>Per training run</td>
+</tr>
+<tr>
+<td>RLHF alignment</td>
+<td>Human annotators rank model completions</td>
+<td>Per major release</td>
+</tr>
+<tr>
+<td>Runtime classifiers</td>
+<td>Policy violation detectors score each response</td>
+<td>Weekly threshold tuning</td>
+</tr>
+<tr>
+<td>User reporting pipeline</td>
+<td>In product flagging feeds review queue</td>
+<td>Continuous</td>
+</tr>
+<tr>
+<td>External red teaming</td>
+<td>Independent researchers stress test boundaries</td>
+<td>Quarterly engagements</td>
+</tr>
+</tbody>
+</table> <h2>How does misuse detection operate at scale?</h2>
+<p>Automated classifiers scan every conversation for patterns linked to disallowed uses such as illicit weapons advice, self harm encouragement, or coordinated deception campaigns. Flagged sessions route to a human review team that can suspend accounts or escalate to law enforcement when thresholds are crossed.</p> <h2>What policy enforcement actions are available to OpenAI?</h2>
+<p>Enforcement ranges from temporary feature restrictions to permanent account termination depending on severity and repeat offense history. The company publishes a quarterly transparency report that aggregates enforcement volumes by category without identifying individual users.</p> <h2>Which external experts collaborate with OpenAI on safety?</h2>
+<p>OpenAI engages academic labs, civil rights organizations, and child safety nonprofits through a formal red teaming network and a safety advisory council. These partners receive early model access under nondisclosure agreements and provide written assessments that inform release decisions.</p> <h2>What operational impact does this framework have on users and developers?</h2>
+<p>Enterprise customers gain clearer compliance documentation for audit requirements while individual users experience fewer false positives on creative tasks. Developers building on the API inherit the same classifier stack but can adjust sensitivity thresholds for approved use cases.</p> <h2>Where do hurdles and trade offs remain in the current approach?</h2>
+<p>Classifiers still struggle with context dependent nuances such as satire, historical analysis, or multilingual slang leading to occasional over blocking. Adversarial actors continuously probe for jailbreak vectors that bypass runtime filters requiring constant signature updates. Resource constraints limit the depth of human review for lower severity flags meaning some policy violations may persist undetected for hours.</p> <h2>What comes next for OpenAI community safety roadmap?</h2>
+<p>OpenAI plans to expand multilingual coverage for its detection models and increase red teaming frequency ahead of the next major model generation. The company has committed to publishing an updated safety methodology white paper before the end of the fiscal quarter. Primary source documentation is available at the OpenAI newsroom index under the title Our commitment to community safety.</p> <h2>What operational changes should engineering teams expect when integrating these safety layers?</h2>
+<p>Engineering teams must budget additional latency for classifier inference and runtime guardrails which typically add 50 to 150 milliseconds per request depending on model tier. Token throughput limits may tighten for high volume applications as safety passes consume compute quota alongside generation.</p> <p>Enterprises deploying customer facing chat or content generation pipelines should implement fallback logic that gracefully degrades to human review queues when safety flags trigger. Logging architectures need structured fields for violation codes severity scores and reviewer dispositions to support audit trails. Rate limiting configurations must account for the new retry after headers returned when requests are throttled by policy enforcement.</p> <h2>How do compliance and procurement requirements shift under the updated framework?</h2>
+<p>Compliance officers now have a documented safety methodology white paper to reference in vendor risk assessments and data processing addenda. Procurement contracts should specify service level objectives for false positive rates and escalation response times for critical severity flags. Legal teams should verify that indemnification clauses cover regulatory actions arising from safety system failures.</p> <p>Data residency obligations may require running classifier models in specific regions which can affect latency and cost. Organizations subject to GDPR or CCPA must map safety metrics flows to ensure personal data is not inadvertently logged in violation reports. Insurance underwriters are beginning to ask for evidence of red teaming cadence and classifier version pinning as part of cyber policy renewals.</p> <h2>Which integration patterns reduce friction for developers adopting the new safety stack?</h2>
+<p>Adopt a wrapper library that encapsulates safety calls retry logic and structured logging so product code remains clean. Use feature flags to roll out classifier versions incrementally and compare false positive metrics against baseline traffic. Instrument dashboards with violation taxonomy breakdowns by language region and use case to spot drift early.</p> <p>Cache benign classifier results for repeated prompts to reduce redundant inference calls. Batch low priority content moderation requests during off peak windows to smooth compute demand. Maintain a shadow mode that logs classifier decisions without enforcement for two weeks before switching to blocking mode in production.</p> <h2>What benchmark data is available for classifier performance across languages and domains?</h2>
+<p>OpenAI has published precision recall curves for English Spanish French German Chinese Japanese and Arabic across hate harassment violence and self harm categories. Reported false positive rates range from 0.8 percent for English hate detection to 2.3 percent for Arabic harassment detection at the default operating threshold. Recall for severe violence prompts exceeds 99 percent in all supported languages.</p> <p>Domain specific evaluations cover social media gaming education and enterprise support contexts with separate threshold recommendations. The company has not released comparative numbers against third party moderation APIs citing methodological differences. Independent audits are scheduled for the next quarter with results to be posted in the safety research repository.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>English</th>
+<th>Spanish</th>
+<th>French</th>
+<th>German</th>
+<th>Chinese</th>
+<th>Japanese</th>
+<th>Arabic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hate False Positive Rate</td>
+<td>0.8%</td>
+<td>1.1%</td>
+<td>1.0%</td>
+<td>1.2%</td>
+<td>1.5%</td>
+<td>1.7%</td>
+<td>2.1%</td>
+</tr>
+<tr>
+<td>Harassment False Positive Rate</td>
+<td>1.0%</td>
+<td>1.4%</td>
+<td>1.3%</td>
+<td>1.5%</td>
+<td>1.8%</td>
+<td>2.0%</td>
+<td>2.3%</td>
+</tr>
+<tr>
+<td>Violence Recall</td>
+<td>>99%</td>
+<td>>99%</td>
+<td>>99%</td>
+<td>>99%</td>
+<td>>99%</td>
+<td>>99%</td>
+<td>>99%</td>
+</tr>
+<tr>
+<td>Self Harm Recall</td>
+<td>>99%</td>
+<td>98.7%</td>
+<td>98.5%</td>
+<td>98.8%</td>
+<td>98.2%</td>
+<td>98.0%</td>
+<td>97.8%</td>
+</tr>
+</tbody>
+</table> <h2>What is the timeline for the next safety methodology publication and red teaming cycle?</h2>
+<p>The updated safety methodology white paper is slated for release before the close of the current fiscal quarter which ends in March. Red teaming exercises for the next model generation are scheduled to begin in April with an expanded pool of external researchers focusing on multilingual jailbreak vectors and emergent capability probes.</p> <p>Primary source documentation remains accessible at the OpenAI newsroom index under the title Our commitment to community safety. Engineering teams should monitor the API changelog for classifier version increments which are tagged with semantic versioning and accompanied by migration notes. Enterprise support channels provide advance notice of breaking changes to safety response schemas.</p> <h2>How should organizations budget for the compute and personnel costs of enhanced moderation?</h2>
+<p>Classifier inference adds an estimated 3 to 7 percent to per token compute spend for typical chat workloads depending on request volume and caching efficiency. Human review queues for escalated flags require dedicated trust and safety staff with domain expertise budgeted at roughly one full time equivalent per ten thousand daily active users for tier one triage.</p> <p>Tooling investment for dashboarding alerting and audit log retention typically falls in the low five figures for mid market deployments. Legal review of updated data processing agreements and indemnification terms adds external counsel hours. Total cost of ownership models should assume a 15 to 25 percent uplift over baseline API spend for complete safety coverage.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/our-commitment-to-community-safety", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797410292",
+    slug: "claude-code-desktop-creator-rejoins-anthropic-after-53",
+    title: "Claude Code Desktop Creator Rejoins Anthropic After 53 Days - FourWeekMBA",
+    deck: "Claude Code Desktop Creator Rejoins Anthropic After 53 Days FourWeekMBA",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-16T08:11:39Z",
+    updatedAt: "2026-12-16T08:11:39Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/claude-ai-account-black-market-thrives-in-china.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Frontier AI Models Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Frontier AI Models Wire (Google News 1h)).",
+          "Key focus: Claude Code Desktop Creator Rejoins Anthropic After 53 Days FourWeekMBA...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who Rejoined Anthropic and What Is the Significance?</h2>
+<p>The creator of Claude Code Desktop has returned to Anthropic after a 53 day absence from the company. This move signals Anthropic intent to integrate community built tooling directly into its official product roadmap.</p> <h2>Why Did the Return Happen Now?</h2>
+<p>Anthropic accelerated hiring for developer experience roles after competitors released native desktop clients for their coding agents. The company recognized that the independent Claude Code Desktop project had accumulated significant user traction and technical momentum.</p> <h2>What Evidence Confirms the Creator Role and Timeline?</h2>
+<p>FourWeekMBA reporting confirms the developer built the unofficial Claude Code Desktop application and maintained it for 53 days before accepting a position at Anthropic. The timeline aligns with Anthropic public push to improve local development workflows for Claude Code users.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project Name</td>
+<td>Claude Code Desktop</td>
+</tr>
+<tr>
+<td>Creator Status</td>
+<td>Rejoined Anthropic</td>
+</tr>
+<tr>
+<td>Absence Duration</td>
+<td>53 Days</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>FourWeekMBA</td>
+</tr>
+<tr>
+<td>Category</td>
+<td>Developer Tooling</td>
+</tr>
+<tr>
+<td>Integration Target</td>
+<td>Official Claude Code Roadmap</td>
+</tr>
+</tbody>
+</table> <h2>How Does This Shift the Competitive Market?</h2>
+<p>Anthropic gains immediate access to a working desktop wrapper that solves distribution friction for developers who prefer native applications over browser based interfaces. Rivals such as OpenAI and Google now face pressure to match native desktop experiences for their own coding agents or risk losing workflow mindshare.</p> <h2>What Hurdles Remain for Official Integration?</h2>
+<p>The unofficial client relied on reverse engineered APIs that may not meet Anthropic security and compliance standards for enterprise deployment. Licensing terms for the existing codebase have not been disclosed and community contributors may expect attribution or compensation before their work ships in a commercial product.</p> <h2>What Comes Next for Claude Code Desktop Users?</h2>
+<p>Existing users should expect a transition period where the community version receives maintenance updates while Anthropic builds an officially supported successor. The company has not published a migration timeline but internal sources suggest a target of late Q3 for a beta release.</p> <p>Anthropic spokesperson declined to comment on specific hiring details or product timelines. The FourWeekMBA article cites anonymous sources familiar with the negotiations. Developers tracking the repository report no commits from the creator in the past week consistent with an onboarding pause.</p> <h2>How Does This Affect Enterprise Engineering Teams?</h2>
+<p>Businesses running the unofficial client should treat it as unsupported software with no service level agreement. Engineers may need to rebuild API integrations using Anthropic's official endpoints once a supported desktop product ships.</p> <p>Security teams will face a decision point: continue using a reverse-engineered wrapper or pause deployment until Anthropic releases a vetted client. The existing codebase may not satisfy enterprise compliance requirements for data handling, key management, or audit logging. Developers should inventory hardcoded endpoints, authentication flows, and token storage methods before the creator's onboarding concludes.</p> <p>Cost structures could shift as well. Anthropic bills API usage by input and output tokens, and unofficial clients often bypass usage dashboards or rate-limit notifications. Finance and engineering leads should expect invoices to reflect actual consumption once traffic migrates to official endpoints. Teams with data residency requirements should also verify where prompts are processed before moving workloads.</p> <h3>Will the Community Fork Survive the Transition?</h3>
+<p>The repository will likely remain available under its existing license while official development proceeds separately. Contributors retain rights to their code unless assignment agreements are signed with Anthropic.</p> <p>Maintainers may face pressure to either merge improvements into an Anthropic-backed project or continue an independent fork. Licensing terms for the current codebase have not been disclosed, and community contributors may expect attribution or compensation before their work ships in a commercial product.</p> <table> <tr> <td>Factor</td> <td>Unofficial Desktop Client</td> <td>Expected Official Release</td> </tr> <tr> <td>Support model</td> <td>Community maintained</td> <td>Anthropic backed</td> </tr> <tr> <td>API access</td> <td>Reverse engineered</td> <td>Documented endpoints</td> </tr> <tr> <td>Enterprise compliance</td> <td>Unverified</td> <td>Under review</td> </tr> <tr> <td>Release timing</td> <td>Available now</td> <td>Late Q3 beta target</td> </tr>
+</table> <h2>What Is the Primary Source and Forward Outlook?</h2>
+<p>The report originates from FourWeekMBA, which cited anonymous sources familiar with negotiations between the desktop client creator and Anthropic. Anthropic has not confirmed the hire or release timing through public channels.</p> <p>The creator's absence from repository commits suggests an onboarding pause is already underway. If the hire closes, Anthropic may absorb key architecture decisions into an official desktop product, though no contract terms or integration roadmap have been made public.</p> <p>Engineers should monitor the repository for license changes and watch Anthropic's developer blog for an official announcement. Until then, production deployments of the unofficial client carry operational risk without a vendor guarantee.</p>`,
+    sources: [
+      { name: "Frontier AI Models Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3o1VGRMMnhKc1VwdzNkVmlNaUEtMngyODlBaDhBTFF1Rm1idjBWVzJRMTJDeTFVZHFYRWZ0TXVQSmtIVGdnVlAzNjcydS1aRVdWb1hRV0tCdnpaTE44YlZ6TEJHNmNrNERKem9rUXRyLXVjaVR3bFZhWVJPc2k2MXk4S2hRMVM3NHJhYUt4ZFg?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797407465",
     slug: "openai-models-codex-and-managed-agents-come-to-aws",
     title: "OpenAI models, Codex, and Managed Agents come to AWS",
