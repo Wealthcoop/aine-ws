@@ -1,10 +1,10 @@
 {
-  "last_run_utc": "2026-12-16T04:08:06.434561+00:00",
+  "last_run_utc": "2026-12-16T05:12:06.362843+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
-  "guardrail_failures": [
-    "Word count guardrail failed (457 < 1000) on 'Analysis: Can Anthropic's market absorb 1.7 billion shares after its first earnings report? - CEOWORLD magazine'"
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'Where the goblins came from' after multiple attempts."
   ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }

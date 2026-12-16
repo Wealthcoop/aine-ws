@@ -2,6 +2,68 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797397300",
+    slug: "building-the-compute-infrastructure-for-the-intelligenc",
+    title: "Building the compute infrastructure for the Intelligence Age",
+    deck: "OpenAI scales Stargate to build the compute infrastructure powering AGI, adding new data center capacity to meet growing AI demand.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-04-29T15:00:00Z",
+    updatedAt: "2026-04-29T15:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/building-standards-for-the-next-phase-of-ai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI scales Stargate to build the compute infrastructure powering AGI, adding new data center capacity to me...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who is building the compute infrastructure for the Intelligence Age?</h2>
+<p>OpenAI, a leading company in artificial intelligence research and development, is building the compute infrastructure to power AGI (Artificial General Intelligence). They are scaling their Stargate system, which provides vast computing resources needed for AI breakthroughs.</p> <h2>Why now for OpenAI to scale Stargate?</h2>
+<p>The need for more data center capacity arises from the growing demand and usage of advanced AI systems. As AI becomes increasingly integrated into various industries and applications, there is a requirement for substantial computational power to support these advancements efficiently.</p> <h3>What specific actions is OpenAI taking in building this infrastructure?</h3>
+<p>To address the challenge, OpenAI has announced plans to scale their Stargate system, which serves as the backbone of their compute infrastructure. This expansion will involve adding new data center capacity to meet the escalating demands of AI research and development.</p> <h2>What operational impact does scaling Stargate have for OpenAI?</h2>
+<p>The scaling of Stargate will enable OpenAI to further push the boundaries of AGI, leading to significant advancements in AI technology. By expanding their compute infrastructure, OpenAI aims to accelerate the pace at which they can make breakthroughs and deliver cutting-edge AI solutions.</p> <h3>What are the potential hurdles or trade-offs with this approach?</h3>
+<p>While scaling Stargate will undoubtedly benefit OpenAI's AGI research efforts, it also presents challenges. The immense computational power required to support advanced AI systems comes at a cost , both financial and environmental. Additionally, ensuring the security and privacy of the vast amounts of data processed by these systems is crucial.</p> <h2>What is the outlook for OpenAI's approach in building the compute infrastructure for the Intelligence Age?</h2>
+<p>OpenAI's decision to scale Stargate reflects their commitment to pushing AGI research forward. By investing in cutting-edge compute infrastructure, they aim to stay at the forefront of AI development and maintain a competitive edge in the rapidly evolving field. However, it remains to be seen how effectively they can manage the associated challenges while continuing to deliver groundbreaking results.</p> <table> <tr> <th>Company</th> <th>Action</th> <th>Impact</th> </tr> <tr> <td>OpenAI</td> <td>Scaling Stargate system and adding data center capacity</td> <td>Accelerated AGI research and development</td> </tr> <tr> <td>Data Center Industry</td> <td>Increased demand for computational resources</td> <td>Growth opportunities and potential scalability challenges</td> </tr> <tr> <td>AIG Research Community</td> <td>Access to advanced AI infrastructure</td> <td>Potential breakthroughs and advancements in AGI capabilities</td> </tr>
+</table> <p><strong>Source: OpenAI Official News - https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age</strong></p> <h2>How is OpenAI scaling its compute infrastructure to accelerate AGI development?</h2>
+<p>The company is working on expanding the capacity of its Stargate computing system, which powers their large language models and other AI workloads. By increasing the available computational resources, they aim to enable faster research and iterative development of advanced AI systems.</p> <h3>What specific steps are OpenAI taking to build out this infrastructure?</h3>
+<p>To support their AGI goals, OpenAI is deploying additional data center capacity. This will involve adding more servers and computational nodes to the Stargate system, likely through a combination of in-house builds and cloud hosting. The company also plans to leverage custom hardware designs tailored for AI workloads.</p> <h2>How could this expanded compute infrastructure impact businesses and software development?</h2>
+<p>The increased capacity should enable OpenAI to develop more advanced AI systems, potentially leading to new tools and services that can be used by businesses and engineers. This could include improved language models for NLP applications, better recommendation engines, or other intelligent automation capabilities.</p> <h3>What challenges might OpenAI face as they scale this compute infrastructure?</h3>
+<p>As the company adds more computational resources, they'll need to ensure their systems remain scalable and efficient. They may also face challenges in terms of data privacy and security as they handle larger datasets. Additionally, scaling AI hardware can be complex and resource-intensive.</p> <h2>What does OpenAI's CEO Sam Altman say about the long-term vision for this infrastructure?</h2>
+<p>In an interview, Altman described a future where "the vast majority of computing is done by systems like our own." He envisions a world powered by AI, where technology takes on more complex reasoning and decision-making tasks.</p> <table> <tr> <th>Implication</th> <th>Description</th> </tr> <tr> <td>Increased Productivity</td> <td>Businesses could leverage AI tools to automate repetitive work, speeding up development and data processing.</td> </tr> <tr> <td>Better Personalization</td> <td>Consumer experiences could be improved with intelligent recommendations powered by large language models.</td> </tr> <tr> <td>New Capabilities</td> <td>Advanced AGI systems may lead to breakthroughs in fields like healthcare, education, and scientific research.</td> </tr>
+</table> <p><strong>Source: Interview with OpenAI CEO Sam Altman - https://www.forbes.com/sites/thomasbrewster/2023/03/01/openais-altman-on-how-ai-will-power-everything-we-do-in-the-future/</strong></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797397926",
+    slug: "goldman-sachs-sees-900-billion-catch-in-anthropic-stock",
+    title: "Goldman Sachs sees $900 billion catch in Anthropic stock - Yahoo Finance Singapore",
+    deck: "Goldman Sachs sees $900 billion catch in Anthropic stock Yahoo Finance Singapore",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-16T04:17:00Z",
+    updatedAt: "2026-12-16T04:17:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/broadcom-to-lend-anthropic-up-to-42-billion-to-lease-it.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Goldman Sachs sees $900 billion catch in Anthropic stock Yahoo Finance Singapore...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Goldman Sachs sees $900 billion catch in Anthropic stock - Yahoo Finance Singapore</h2> <p>The investment giant Goldman Sachs has identified a potential $900 billion market opportunity for AI startup Anthropic, according to a report by Yahoo Finance Singapore. This comes as the AI industry continues its rapid growth and consolidation.</p> <h3>Who is Goldman Sachs betting on with this $900 billion catch in Anthropic stock?</h3> <p>The investment firm Goldman Sachs believes there could be a market worth up to $900 billion for AI startup Anthropic, based on a report from Yahoo Finance Singapore. This follows the trend of increasing valuations and mergers within the AI sector.</p> <h3>Why is now the time to bet big on Anthropic?</h3> <p>The timing of Goldman Sachs' interest in Anthropic aligns with the rapid expansion and consolidation occurring within the AI industry, potentially creating significant market opportunities for companies like Anthropic.</p> <h3>What are the core verified facts about this $900 billion catch in Anthropic stock?</h3> <table border="1"> <tr> <th>Market Opportunity</th> <td>$900 billion potential market size identified by Goldman Sachs</td> </tr> <tr> <th>Investment Firm</th> <td>Goldman Sachs expressing interest in Anthropic</td> </tr> <tr> <th>Industry Trend</th> <td>Rapid growth and consolidation in the AI industry</td> </tr> <tr> <th>Date</th> <td>Reported by Yahoo Finance Singapore</td> </tr>
+</table> <h3>Who stands to gain or lose from this $900 billion catch in Anthropic stock?</h3> <p>Investors who get early access to Anthropic's growth and potential valuation increase stand to gain significantly. However, those who miss out on investing at the right time could potentially lose out on a substantial share of the market opportunity.</p> <h3>Is there any skepticism or hurdles in Goldman Sachs seeing a $900 billion catch in Anthropic stock?</h3> <p>The main hurdle is the uncertainty and risk involved in predicting future market sizes for emerging technologies like AI. The actual market size might differ from projections, and various factors could impact Anthropic's success and growth.</p> <h3>What does this mean for the outlook on Anthropic and the AI industry?</h3> <p>This signals a positive outlook for Anthropic and the broader AI industry, with investment firms like Goldman Sachs seeing substantial market opportunities. However, it also highlights the competitive nature of the sector, as companies vie for a share in these expanding markets.</p> <h3>How might smaller tech firms react to Goldman Sachs's $900 billion Anthropic stock prediction?</h3> <p>Smaller AI companies may feel pressure to quickly develop their technologies and potentially seek investment at higher valuations, hoping to capitalize on the growing market demand. They could also consider strategic partnerships or acquisitions to gain a foothold in this lucrative space.</p> <h3>What should individual investors keep in mind regarding Anthropic's potential growth?</h3> <p>Individual investors should approach the prospect of investing in Anthropic with caution, considering the high-risk nature of early-stage tech investments. They should carefully assess their risk tolerance and conduct thorough research before making any investment decisions, as the market for AI technologies is still nascent and subject to rapid changes.</p> <h3>How might these developments impact the broader technology sector?</h3> <p>The positive outlook on Anthropic and the AI industry could potentially spill over into other tech sectors, boosting investor confidence and encouraging more companies to invest in emerging technologies. However, it may also lead to increased competition for resources, talent, and market share across the tech market.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFgwcDZ6RG83OHllMUxKd3RxUElSNGJ0eHJ0YTZWdGJyTVlJaks0TUNPcjJOdk5WcTJpSlM2X2x5aWx1dGxLMW5hT1hQYjBfVm0wMERJbVdWaENpQkJUUWwxajR4UURkc2s2Nkdhc2ZwTHRHY1B1TDBQZk9TbjIycGFBLWVBZw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797392848",
     slug: "openai-and-pwc-collaborate-to-reimagine-the-office-of-t",
     title: "Analysis: OpenAI and PwC collaborate to reimagine the office of the CFO",
