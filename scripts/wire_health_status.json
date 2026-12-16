@@ -1,13 +1,11 @@
 {
-  "last_run_utc": "2026-12-16T08:38:12.694809+00:00",
+  "last_run_utc": "2026-12-16T13:05:18.718114+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Frontier AI Models Wire (Google News 1h): Failed to generate story content for 'Anthropic Adds Broadcast Mode to Claude Desktop to Mask API Keys and Emails During Screen Sharing -' after multiple attempts.",
-    "Frontier AI Models Wire (Google News 1h): Failed to generate story content for 'Analysis: OpenAI's Skydive: A breakthrough or a faster version of what Claude already does? - BMI' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'How Deutsche Telekom turns conversation into connection' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI available at FedRAMP Moderate' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (422 < 550) on 'France Backs \u20ac229M Loan For Mistral AI Computing Facility - Arise News'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
