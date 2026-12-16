@@ -1,11 +1,8 @@
 {
-  "last_run_utc": "2026-12-16T13:05:18.718114+00:00",
+  "last_run_utc": "2026-12-16T18:05:22.402535+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'How Deutsche Telekom turns conversation into connection' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI available at FedRAMP Moderate' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
