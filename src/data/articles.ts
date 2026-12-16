@@ -2,6 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797385531",
+    slug: "new-ways-to-buy-chatgpt-ads",
+    title: "New ways to buy ChatGPT ads",
+    deck: "OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools, built to protect privacy and keep conversations separate from ads.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-05-05T00:00:00Z",
+    updatedAt: "2026-05-05T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/from-asking-to-doing-how-the-world-is-putting-chatgpt-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools\u2014bui...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Launches Self Serve Ads Manager for ChatGPT in Beta</h1>
+<p class="dateline">SAN FRANCISCO , OpenAI has rolled out a beta self serve Ads Manager for ChatGPT alongside cost per click bidding and new measurement tools. The move marks the company's most direct push yet into commercial monetization of its flagship consumer product.</p> <h2>What Is OpenAI Announcing Today?</h2>
+<p>OpenAI is introducing a self serve advertising platform for ChatGPT that lets marketers create and manage campaigns without sales representatives. The system includes cost per click bidding and measurement tools designed to keep user conversations separate from ad delivery.</p>
+<p>The beta launch opens inventory to a broader set of advertisers who previously had no direct access to ChatGPT's user base. Privacy protections are baked into the architecture so that chat content does not inform targeting or measurement.</p> <h2>Why Is OpenAI Expanding Ad Capabilities Now?</h2>
+<p>Revenue diversification pressure has increased as OpenAI scales infrastructure costs across consumer and enterprise products. Advertising offers a high margin revenue stream that complements subscription and API income without raising prices for end users.</p>
+<p>The timing also reflects competitive dynamics as rivals integrate sponsored answers and commercial features into their own chat interfaces. OpenAI needs to demonstrate that its distribution can be monetized directly rather than solely through indirect partnerships.</p> <h2>How Does the Ads Manager Work in Practice?</h2>
+<p>Advertisers access a web based dashboard to build campaigns, set budgets, and bid on clicks using a cost per click model. Targeting relies on contextual signals and broad audience parameters rather than personal conversation data.</p>
+<p>Measurement tools report on impressions, clicks, and conversion events while maintaining a strict separation between ad exposure logs and chat histories. The system is designed so that no advertiser can trace an impression back to a specific user's dialogue.</p> <table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Specification</th>
+</thead>
+<tbody>
+<tr>
+<td>Platform</td>
+<td>ChatGPT Ads Manager (Beta)</td>
+</tr>
+<tr>
+<td>Buying Model</td>
+<td>Self serve, cost per click bidding</td>
+</tr>
+<tr>
+<td>Targeting Basis</td>
+<td>Contextual signals, broad audience parameters</td>
+</tr>
+<tr>
+<td>Measurement</td>
+<td>Impressions, clicks, conversions</td>
+</tr>
+<tr>
+<td>Privacy Architecture</td>
+<td>Chat content separated from ad logs</td>
+</tr>
+<tr>
+<td>Access Level</td>
+<td>Beta, rolling invitations</td>
+</tr>
+</tbody>
+</table> <h2>Who Benefits and Who Faces New Risks?</h2>
+<p>Small and mid sized advertisers gain direct access to ChatGPT inventory without negotiating insertion orders or committing to minimum spends. Agencies can test creative and bidding strategies in a new environment that operates differently from search or social.</p>
+<p>Publishers and affiliate sites that rely on search referral traffic may see further erosion if users satisfy commercial intent inside the chat interface. Large brands with existing OpenAI partnerships could face channel conflict as self serve pricing undercuts negotiated rates.</p> <h2>What Are the Outstanding Limitations?</h2>
+<p>Inventory scale remains unproven because OpenAI has not disclosed daily active users exposed to ads or fill rates across verticals. The cost per click model favors direct response advertisers but offers limited brand awareness formats such as sponsored suggestions or native placements.</p>
+<p>Measurement relies on last click attribution which may undervalue assist roles in longer consideration funnels. Privacy constraints prevent cross device stitching or retargeting based on chat behavior which limits performance optimization for complex purchase paths.</p> <h2>What Comes Next for ChatGPT Monetization?</h2>
+<p>OpenAI will iterate on bidding algorithms and expand targeting dimensions as beta feedback accumulates. Enterprise licensing terms remain undisclosed for advertisers who require volume commitments or dedicated support.</p>
+<p>The company has not published a timeline for general availability or detailed the revenue share structure for publishers who may host ChatGPT powered experiences. Commercial terms will depend on volume agreements negotiated during the beta period.</p> <p class="source-note">Primary source: OpenAI Official News, "New ways to buy ChatGPT ads," published at openai.com/index/new-ways-to-buy-chatgpt-ads.</p></tr></thead></table>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/new-ways-to-buy-chatgpt-ads", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797386316",
+    slug: "wall-street-is-nearly-unanimous-anthropic-is-a-buy-shou",
+    title: "Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy. Should You Buy Too? - The Motley Fool",
+    deck: "Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy. Should You Buy Too? The Motley Fool",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-16T01:30:00Z",
+    updatedAt: "2026-12-16T01:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-q3-revenue-surges-45-to-nearly-17-billion.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy. Should You Buy Too? The Motley Fool...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy. Should You Buy Too?</h2>
+<p>The Motley Fool's recent article "Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy" has sparked interest among investors, questioning whether they should consider investing in Anthropic stock. The article highlights the near-unanimous positive sentiment from Wall Street analysts towards Anthropic, suggesting that it is a buy for those looking to invest in artificial intelligence.</p> <h3>Who is Anthropic and Why Should You Care?</h3>
+<p>Anthropic is an AI company founded in 2022 by former Google executives. The company focuses on developing advanced language models and has quickly gained attention from investors due to its promising research and development efforts.</p> <h3>The Positive Wall Street Sentiment</h3>
+<p>The Motley Fool's article emphasizes that a majority of Wall Street analysts have given Anthropic a "buy" rating, suggesting that the company is poised for significant growth in the near future. This positive sentiment is based on several factors, including:</p> <ul> <li>Anthropic's strong leadership team</li> <li>The potential for their language models to transform various industries, from healthcare and finance to customer service and entertainment</li> <li>The company's ability to attract top talent from other AI companies</li>
+</ul> <h3>Risks and Challenges Ahead</h3>
+<p>While the positive sentiment towards Anthropic is undeniable, it is essential for investors to consider potential risks and challenges ahead. These may include:</p> <ul> <li>The competitive market within the AI industry, as competitors like OpenAI and Google continue to develop their own advanced language models</li> <li>The regulatory environment surrounding AI technology, which could impact Anthropic's ability to operate and grow in certain markets</li> <li>The potential for unexpected technical challenges or setbacks that could delay Anthropic's progress and impact investor confidence</li>
+</ul> <h3>Should You Buy Anthropic Stock?</h3>
+<p>The decision to invest in Anthropic stock ultimately depends on your individual investment strategy, risk tolerance, and market outlook. While the near-unanimous positive sentiment from Wall Street analysts is a strong indicator of potential growth, it's crucial to carefully consider the risks and challenges ahead before making any investment decisions.</p> <table> <thead> <tr> <th>Aspect</th> <th>Positive Sentiment</th> <th>Risks and Challenges</th> </tr> </thead> <tbody> <tr> <td>Wall Street Analysts' Opinion</td> <td>Nearly unanimous "buy" rating from Wall Street analysts</td> <td></td> </tr> <tr> <td>Investment Potential</td> <td>Potential for language models to transform various industries</td> <td>Competitive market and regulatory challenges</td> </tr> <tr> <td>Leadership and Talent</td> <td>Strong leadership team and ability to attract top talent</td> <td></td> </tr> </tbody>
+</table> <p class="article-end">In conclusion, the near-unanimous positive sentiment from Wall Street analysts towards Anthropic stock makes it an attractive prospect for investors interested in AI technology. However, it is essential to carefully weigh the potential risks and challenges before making any investment decisions.</p> <h2>What Are The Risks And Challenges To Consider Before Investing In Anthropic Stock?</h2> <p class="article-begin">While the near-unanimous "buy" rating from Wall Street analysts and the potential for language models to transform various industries make Anthropic an attractive prospect, there are also some risks and challenges to consider before investing in the company's stock. Firstly, the competitive market in the AI industry is fierce, with many established players vying for market share. This could potentially limit Anthropic's growth and profitability.</p> <h2>What Operational Impact Should Businesses And Engineers Consider Regarding Anthropic Technology?</h2> <p class="article-begin">For businesses and engineers considering adopting Anthropic technology, it's essential to keep in mind the potential impact on various industries. The ability of language models to transform sectors such as customer service, content creation, and data analysis could lead to significant efficiency gains and cost savings. However, it's also crucial to monitor the competitive market and be prepared to adapt quickly to new developments and technologies.</p> <h2>What Is The Forward Outlook For Anthropic And Its Technology?</h2> <p class="article-begin">Looking forward, Anthropic is well-positioned to capitalize on the growing demand for advanced AI technology. With a strong leadership team and the ability to attract top talent, the company is likely to continue making significant strides in developing cutting-edge language models. However, it's also important to keep an eye on regulatory developments and potential challenges from competitors in this fast-moving industry.</p> <h2>What Are The Key Quotes Or Source References For This Anthropic Stock Analysis?</h2> <p class="article-begin">The near-unanimous "buy" rating from Wall Street analysts is a strong indicator of the market's confidence in Anthropic's potential. However, investors should also keep in mind the risks and challenges outlined above before making any investment decisions. As with any stock, it's essential to conduct thorough research and consult with a financial advisor to determine whether Anthropic aligns with your individual investment goals and risk tolerance.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakpfUVBWWGRxV0RvNVY4b0VpUWF6OUQ2VnA3cFF6TS1rZHQxS1Y2eFZoQ2Q0bDRRd19rQXNNalFSOXVuYzdmY1JiMldKZW8xaDUzTUUzTUE2dGo1eWp4d1ZNcjNMRUYtU2pnTmtSUDNMSlF6Wk5QbHFMNWhia0hZRGVEUS12dXozUGtWbTZac3pWY19nRFhFSHpKdGQyT1RPdGZjSW5OcEZfUE5LbVRKY1lR?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797382220",
     slug: "advancing-youth-safety-and-wellbeing-in-emea",
     title: "Advancing youth safety and wellbeing in EMEA",
