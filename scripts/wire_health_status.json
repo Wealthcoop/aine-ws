@@ -1,12 +1,13 @@
 {
-  "last_run_utc": "2026-12-17T01:08:56.338333+00:00",
+  "last_run_utc": "2026-12-17T01:57:52.016372+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'States sue AI giants to halt 'ultrahazardous' AI development' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.5: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Speeding up agentic workflows with WebSockets in the Responses API' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Privacy Filter' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing ChatGPT Images 2.0' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (100 < 1000) on 'Introducing GPT-5.5: Architecture and Benchmark Analysis'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
