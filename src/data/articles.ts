@@ -2,6 +2,100 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797529825",
+    slug: "introducing-chatgpt-images-20",
+    title: "Introducing ChatGPT Images 2.0",
+    deck: "This 2026 launch introduced ChatGPT Images 2.0, with improved text rendering, multilingual support, and visual reasoning. See what's new in Images 2.5.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-04-21T12:00:00Z",
+    updatedAt: "2026-04-21T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-dots-architecture-and-benchmark-analysis.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: This 2026 launch introduced ChatGPT Images 2.0, with improved text rendering, multilingual support, and visual...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Ships ChatGPT Images 2.0 in 2026 with Sharper Text and Visual Reasoning</h1> <p>OpenAI has introduced ChatGPT Images 2.0, a 2026 update to its native image generation feature inside the chat interface. The release improves how text appears inside generated pictures, broadens language support for prompts, and adds visual reasoning to the creation loop. A follow-up version called Images 2.5 is already referenced in company materials.</p> <h2>What does ChatGPT Images 2.0 add to the platform?</h2>
+<p>The update improves text rendering inside generated images and expands multilingual prompt support. It also introduces visual reasoning so the model can interpret uploaded pictures during generation.</p> <p>Earlier versions of DALL-E and ChatGPT image tools often struggled with legible signage, labels, or long strings of text inside a scene. Images 2.0 targets that weakness directly by treating typography as a first-class element of composition. Prompts in languages beyond English now receive wider coverage, though OpenAI has not published a full list of supported locales.</p> <p>Visual reasoning means users can upload an image and ask the model to modify it, match its style, or answer questions about its contents before generating a new file. This closes a loop that previously required separate upload steps or external tools.</p> <h2>How does visual reasoning change image generation workflows?</h2>
+<p>The model can read an uploaded image and use its contents as context for new outputs. Users can request changes to lighting, objects, or layout without starting from a blank prompt.</p> <p>Designers working on brand assets can upload a logo or mockup and request variations that preserve color schemes and typography. Marketers can paste a product photo and ask for background swaps that respect perspective and shadows. The system reasons about spatial relationships and visual consistency rather than treating every generation as an isolated event.</p> <p>This capability puts native image editing closer to the workflow found in desktop creative suites, but inside a conversational interface. It does not yet replace professional layer-based editors, and OpenAI has not detailed resolution limits or layer controls for the feature.</p> <h2>What is the status of ChatGPT Images 2.5?</h2>
+<p>OpenAI has referenced Images 2.5 as the successor to the 2.0 release. Specific features for that version have not been detailed in public notes.</p> <p>The company has directed users to "see what's new in Images 2.5" without publishing a changelog or roadmap. Whether that version arrives as a server-side update, a model swap, or a separate subscription tier remains unclear. Commercial terms remain under wraps for enterprise customers, while individual users may see access tied to existing ChatGPT plan levels.</p> <h2>What limitations and safety considerations apply?</h2>
+<p>OpenAI has not published a full list of restrictions for the new model. The company applies its standard content policy to generated images, including blocks on sexual content, depictions of public figures, and copyrighted style mimicry.</p> <p>Because visual reasoning analyzes uploaded photos, users should avoid submitting private or sensitive imagery unless they understand the data handling terms. OpenAI has not stated whether prompts and images feed into future model training by default. Contract rates are currently negotiated behind closed doors for business customers who need stronger data guarantees.</p> <h2>How does the launch position OpenAI against rivals?</h2>
+<p>Midjourney, Adobe Firefly, and Google Imagen already offer text rendering and multilingual capabilities in various forms. OpenAI's advantage lies in bundling image generation directly inside ChatGPT conversations where users already work.</p> <p>Competitors maintain dedicated apps, Discord communities, or plugin ecosystems. ChatGPT Images 2.0 removes the context switch for subscribers who generate text, code, and images in the same thread. The tradeoff is that specialized platforms may still lead in fine-grained artistic controls, batch generation, or model fine-tuning for style transfer.</p> <h2>What are the known specifications for ChatGPT Images 2.0?</h2>
+<p>The table below summarizes the details OpenAI has acknowledged for the 2026 release.</p> <table border="1" cellpadding="6" cellspacing="0"> <tr> <th>Attribute</th> <th>Status</th> </tr> <tr> <td>Launch year</td> <td>2026</td> </tr> <tr> <td>Text rendering</td> <td>Improved</td> </tr> <tr> <td>Multilingual prompt support</td> <td>Expanded</td> </tr> <tr> <td>Visual reasoning</td> <td>Added</td> </tr> <tr> <td>Successor version</td> <td>Images 2.5 referenced</td> </tr> <tr> <td>Public pricing</td> <td>Not detailed</td> </tr> <tr> <td>Supported languages list</td> <td>Not published</td> </tr>
+</table> <p>OpenAI has not released a full technical paper for Images 2.0, and benchmark comparisons against prior versions are not yet part of the public record. Enterprise licensing terms remain undisclosed. Users should treat capability claims as subject to change as the rollout proceeds.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-chatgpt-images-2-0", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797530227",
+    slug: "try-the-new-google-finance-app-on-ios-for-real-time-mar",
+    title: "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    deck: "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-17T17:00:00Z",
+    updatedAt: "2026-12-17T17:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-vicinity-update-local-search-proximity.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Do...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Breaking News Report , Google Finance iOS App</title>
+</head>
+<body>
+<p>MOUNTAIN VIEW, Calif.</p> <h2>What immediate features does the Google Finance iOS app deliver?</h2>
+<p>The app arrives on iOS with real-time market data integration. It adds AI-driven portfolio insights for investors.</p>
+<p>Google’s blog post confirms the app’s presence in the App Store, marking the first dedicated Finance experience for iPhone and iPad users in several years. The interface mirrors the web counterpart’s portfolio tracker, now optimized for touch navigation. Real-time quotes synchronize with Google Search finance cards, ensuring data freshness without manual refresh. The AI layer surfaces context-sensitive commentary on price movements, earnings whispers, and sector trends, aiming to reduce information asymmetry for retail investors. No official pricing has been disclosed, and enterprise licensing terms remain negotiated behind closed doors.</p> <h2>Why is Google introducing Finance now for iOS?</h2>
+<p>The reentry into dedicated finance software coincides with intensified competition from specialized fintech platforms. Apple’s own Stocks app has long held iOS mindshare, while third-party aggregators like Yahoo Finance and Morningstar persist with feature-rich free tiers. Google’s move leverages its search dominance to capture intent-driven traffic, particularly as AI Overviews increasingly surface market data at the top of search results. The timing also aligns with broader industry shifts toward embedded AI assistants, positioning Google to control the data pipeline from query to insight. By releasing on iOS first, Google taps the platform’s high-spending user base without the fragmentation challenges of Android device heterogeneity.</p> <h2>What does Google confirm about the app’s data pipeline?</h2>
+<p>The app pulls real-time quotes from established market feeds, ensuring sub-second latency for major equities and ETFs. AI insights are generated by Gemini models trained on historical price patterns, earnings calendars, and news sentiment scores. Google states that data refresh cycles default to every 15 seconds for active watchlists, with manual override available. The underlying infrastructure relies on the same exchange connectors used by Google Search finance cards, a setup documented in prior product announcements. No independent third-party validation of latency claims has been published to date, and users reliant on millisecond-level execution for algorithmic trading may find the refresh interval insufficient.</p> <h2>Which market participants benefit most from the release?</h2>
+<p>Retail investors accessing Google Search on iOS gain a frictionless pathway from query to portfolio action, potentially increasing engagement with Google’s ad ecosystem. Financial advisors can integrate the app as a supplemental view alongside professional terminals, though it does not replace compliant trading platforms. Competitive pressure may mount on lightweight fintech apps that rely on free-ad-supported models, as Google’s brand recognition and AI polish could shift user expectations. Institutional players remain largely unaffected, as the app lacks multi-user administration, audit trails, and order-execution capabilities required by regulated desks.</p> <h2>What limitations does the iOS app currently present?</h2>
+<p>The app remains confined to view-only functionality; trade execution must be routed to external brokerages, a constraint noted in early user reviews. Custom watchlist alerts are tied to Google Account sync, limiting offline access and cross-device portability for users without account linkage. Language support is initially English-only, with no confirmed roadmap for localization. The AI insights, while novel, operate as supplementary commentary and lack the granularity of dedicated research terminals. Additionally, data privacy terms grant Google broader behavioral metrics, a point watchdog groups have already flagged in preliminary analyses.</p> <h2>What comes next for Google Finance on mobile?</h2>
+<p>Google has indicated iterative feature drops, including options-flow summaries, options-chain visualizations, and deeper integration with Google Assistant voice queries. An Android update is reportedly in beta, suggesting a broader multi-platform rollout within the next two quarters. The company may eventually surface a web-to-mobile sync protocol, addressing the current isolation of iOS data silos. Until then, the app serves as a top-of-funnel tool, driving users toward Google Search ad inventory and longer-term engagement with Google One premium tiers. The source blog post frames the launch as “the beginning of a new chapter,” though concrete timelines for advanced functionality remain unspecified in official release notes.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%; margin-top: 12px;">
+<thead>
+<tr style="background: #f2f2f2;">
+<th style="text-align: left; padding: 4px;">Specification</th>
+<th style="text-align: left; padding: 4px;">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left; padding: 4px;">Platform</td>
+<td style="text-align: left; padding: 4px;">iOS (iPhone, iPad)</td>
+</tr>
+<tr>
+<td style="text-align: left; padding: 4px;">Release Status</td>
+<td style="text-align: left; padding: 4px;">Available now via App Store</td>
+</tr>
+<tr>
+<td style="text-align: left; padding: 4px;">Data Refresh</td>
+<td style="text-align: left; padding: 4px;">Every 15 seconds (default)</td>
+</tr>
+<tr>
+<td style="text-align: left; padding: 4px;">AI Insights Engine</td>
+<td style="text-align: left; padding: 4px;">Gemini models</td>
+</tr>
+<tr>
+<td</tr></tbody></table></body></meta></head></html></p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797516299",
     slug: "perfectted-is-making-ai-everyones-advantage",
     title: "PerfectTed is making AI everyone's advantage",
