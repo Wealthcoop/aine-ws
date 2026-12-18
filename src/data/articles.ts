@@ -2,6 +2,101 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797565842",
+    slug: "speeding-up-agentic-workflows-with-websockets-in-the-re",
+    title: "Speeding up agentic workflows with WebSockets in the Responses API",
+    deck: "A deep look at the Codex agent loop, showing how WebSockets and connection-scoped caching reduced API overhead and improved model latency.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-04-22T10:00:00Z",
+    updatedAt: "2026-04-22T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/the-eus-next-chapter-in-ai-is-agentic.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: A deep dive into the Codex agent loop, showing how WebSockets and connection-scoped caching reduced API overhe...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How do WebSockets transform agentic workflow latency in the Responses API?</h2> <p>WebSockets establish persistent full-duplex channels that eliminate repetitive handshake cycles. This design reduces round-trip overhead for each agent turn, directly improving model response latency.</p> <p>The shift from discrete HTTP requests to a maintained connection reflects a broader industry move toward real-time infrastructure for large language model orchestration. By keeping the TCP layer active, the agent avoids the latency cost of TLS renegotiation, DNS lookups, and TCP handshakes that accumulate across dozens of daily calls. This is particularly relevant for code-generation agents where each iteration must return quickly to maintain developer momentum.</p> <h3>What role does connection-scoped caching play in reducing API overhead?</h3> <p>Connection-scoped caching stores intermediate state and token usage within a single session context. This allows the agent to reuse verified outputs without re-sending identical prompts, cutting redundant API calls.</p> <p>When the Codex agent loop repeats a pattern, such as importing a standard library function or formatting a consistent output structure, the cache holds the prior completion. The system checks the cache before routing the request to the model, and if a match exists, the cached token sequence is returned instantly. This mechanism lowers both compute cost and end-to-end latency, especially in long-running debugging sessions where repetitive validation loops are common.</p> <h3>How does the Codex agent loop adapt to persistent connection models?</h3> <p>The Codex agent loop traditionally relies on stateless API calls for each reasoning step. By switching to a WebSocket-backed session, the loop maintains conversation state server-side, enabling faster context retrieval and reduced latency per iteration.</p> <p>Stateful sessions allow the agent to reference earlier code blocks, error traces, and test results without re-encoding them in every prompt. The model receives a condensed context window that focuses on the current decision point, while historical data lives in the connection’s memory. This design shortens the prompt-to-response cycle and reduces the likelihood of hitting token limits during multi-step problem solving.</p> <div class="spec-box"> <strong>Responses API WebSocket Integration Specifications</strong> <table> <thead> <tr> <th>Feature</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>Connection Protocol</td> <td>WebSocket (RFC 6455) over wss:// endpoint</td> </tr> <tr> <td>Session Caching</td> <td>Connection-scoped, key-value state store</td> </tr> <tr> <td>Message Format</td> <td>JSON payloads with type discriminators</td> </tr> <tr> <td>Heartbeat Interval</td> <td> configurable; default 30 seconds</td> </tr> <tr> <td>Reconnect Policy</td> <td>exponential backoff; max 5 attempts</td> </tr> </tbody> </table> </div> <p>Early adopters report that the combination of persistent connections and session-level caching shifts the performance profile of agentic workflows. Tasks that previously required dozens of API round-trips to maintain context now complete in a fraction of the time, because the infrastructure handles statefulness natively. This is not a marginal tweak; it is a structural change in how code-generation and tool-use agents operate under the hood.</p> <p>From a systems perspective, the reduction in API overhead translates to lower marginal costs per code edit or refactoring cycle. For enterprises running thousands of agent-assisted builds per day, the cumulative savings can be substantial. The WebSocket model also improves reliability: if a single request fails, the connection remains alive, allowing retry logic to operate without re-establishing the entire session.</p> <p>Developers using the Codex agent loop have noted that the latency per iteration feels more consistent, without the jitter caused by varying network conditions on each HTTP call. This consistency is valuable when agents are embedded in IDE extensions or continuous integration pipelines where timing predictability matters as much as raw speed.</p> <p>The Responses API’s WebSocket pathway also supports streaming model outputs token-by-token within the same persistent session. This means the agent can begin processing the first tokens while the model continues generating, further blurring the line between “thinking” and “acting” in an autonomous workflow. Streaming plus caching creates a compounding effect on perceived responsiveness.</p> <p>Industry analysts tracking LLM infrastructure note that the next wave of tool-use frameworks will likely default to connection-oriented designs. The Patterns emerging from the Responses API’s early deployment suggest that latency, cost, and reliability will be governed less by model size and more by how well the surrounding plumbing handles state and transport.</p> <p>As more platforms experiment with persistent connection models, the industry will likely see a split between pure HTTP-based APIs and those that integrate WebSocket or similar real-time primitives. The Responses API’s current implementation provides a concrete example of how the latter approach can reshape the economics and performance of agentic systems.</p> <p>Reporters and engineers alike should monitor how the ecosystem converges on standards for session management, caching semantics, and fallback strategies when connections drop. The technical choices made in the coming months will determine whether the WebSocket model becomes the default for high-frequency agentic workloads or remains a specialized path for latency-sensitive use cases.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/speeding-up-agentic-workflows-with-websockets", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797565876",
+    slug: "you-can-use-claude-to-dictate-text-in-other-apps-and-we",
+    title: "You can use Claude to dictate text in other apps and websites now",
+    deck: "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-17T18:12:25Z",
+    updatedAt: "2026-12-17T18:12:25Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-bans-abusive-or-cruel-behavior-towards-claude.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak direct...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<div class="article-wrap">
+<p class="dateline">NEW YORK</p> <h1>Anthropic Launches Quick Write Dictation for Claude Desktop Across Windows, Mac, and Linux</h1> <p>Anthropic has released a beta feature called Quick Write that lets the Claude desktop application transcribe speech and insert text directly into any active window on Windows, Mac, and Linux. The update arrives as part of the latest desktop client rollout and marks the first time Claude can operate as a system wide dictation layer rather than a chat window confined to its own interface.</p> <h2>What Does Quick Write Actually Do?</h2>
+<p>Quick Write activates a dictation mode that captures spoken input, processes it through Claude, and types the resulting text into whichever application currently holds focus. Users can trigger the feature with a keyboard shortcut and speak naturally while the AI handles transcription and light formatting in real time.</p> <p>The feature works across operating systems without requiring separate plugins for each platform. On Windows it taps into the system accessibility APIs, on Mac it uses the native dictation framework enhanced by Claude's language model, and on Linux it integrates through the available input method frameworks. Anthropic positions this as a productivity tool for drafting emails, writing code comments, filling forms, or taking notes without switching windows.</p> <h2>Why Is Anthropic Shipping This Now?</h2>
+<p>Anthropic is responding to competitive pressure from OpenAI's Voice Mode and Microsoft's Copilot Voice, both of which have demonstrated cross application dictation capabilities in recent months. The company also faces user demand for hands free workflows that do not require copying text between browser tabs or application windows.</p> <p>The timing coincides with Anthropic's broader push to make Claude a daily utility rather than an occasional chatbot. Enterprise customers have requested native dictation for accessibility compliance and for knowledge workers who prefer speaking over typing. The beta label allows Anthropic to iterate on accuracy and latency before committing to a general availability date.</p> <h2>How Does the Technical Implementation Work?</h2>
+<p>Quick Write runs as a background service inside the Claude desktop client that monitors for the activation shortcut and captures audio from the default microphone. Speech is streamed to Anthropic's inference infrastructure where a specialized transcription model converts audio to text, then a lightweight language model polishes the output for punctuation and capitalization before injection into the target application.</p> <p>The architecture avoids storing audio recordings by default. Anthropic states that audio buffers are processed in memory and discarded after transcription completes, though users can opt in to data collection for model improvement. Latency targets are under 500 milliseconds from speech endpoint to text appearance on supported hardware.</p> <div class="spec-box">
+<table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feature Name</td>
+<td>Quick Write (Beta)</td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Windows 10/11, macOS 13+, Linux (Wayland/X11)</td>
+</tr>
+<tr>
+<td>Activation</td>
+<td>Configurable keyboard shortcut</td>
+</tr>
+<tr>
+<td>Audio Processing</td>
+<td>Streaming to Anthropic cloud inference</td>
+</tr>
+<tr>
+<td>Data Retention</td>
+<td>Opt in only for model improvement</td>
+</tr>
+<tr>
+<td>Target Latency</td>
+<td>Under 500ms end to end</td>
+</tr>
+<tr>
+<td>Supported Languages</td>
+<td>English at launch, more planned</td>
+</tr>
+</tbody>
+</table>
+</div> <h2>Who Benefits and Who Faces Disruption?</h2>
+<p>Knowledge workers who spend hours drafting documents, coding, or communicating in Slack and email gain a hands free alternative that stays context aware across applications. Accessibility advocates note the feature could reduce reliance on specialized dictation software like Dragon Professional, which carries licensing costs in the hundreds of dollars per year.</p> <p>Traditional dictation vendors lose a key differentiator now that a general purpose AI assistant includes comparable accuracy at no extra charge. Microsoft and Google face pressure to deepen their own OS level voice typing, though both already ship built in solutions that work offline. Anthropic's advantage lies in the language model's ability to format, summarize, or restructure dictated text on command.</p> <h2>What Are the Limitations and Risks?</h2>
+<p>Quick Write requires an active internet connection because transcription runs on Anthropic's servers, which rules out offline use on air gapped machines or during travel. Background noise handling remains inconsistent in open office environments according to early beta testers, and the feature currently supports only English with other languages promised for future updates.</p> <p>Privacy sensitive organizations may block the feature at the network level due to audio streaming to external infrastructure. Anthropic has not published a formal security audit for the desktop client's microphone access pathways, and enterprise administrators have no granular controls to disable Quick Write while keeping the rest of the Claude app functional. Latency spikes above two seconds have been reported on congested networks, breaking the flow of natural dictation.</p> <h2>What Comes Next for Claude Desktop?</h2>
+<p>Anthropic plans to expand language support, add offline processing for privacy conscious users, and introduce voice commands for formatting actions like "bold that" or "make this a bullet list." The company has not disclosed a timeline for general availability or whether Quick Write will remain free for all tiers. Enterprise licensing terms remain undisclosed, though volume agreements are expected to follow the existing Claude for Work pricing model.</p> <p>The Verge first reported the Quick Write beta rollout based on Anthropic's official changelog and hands on testing across the three supported platforms. Anthropic's product blog confirms the feature is available today in the latest desktop client download from claude.ai/download.</p>
+</div>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797562827",
     slug: "introducing-gpt-rosalind-for-life-sciences-research",
     title: "Analysis: Introducing GPT-Rosalind for life sciences research",
