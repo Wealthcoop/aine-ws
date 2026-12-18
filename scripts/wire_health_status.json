@@ -1,15 +1,12 @@
 {
-  "last_run_utc": "2026-12-18T20:26:01.065937+00:00",
+  "last_run_utc": "2026-12-18T20:58:59.352513+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'How we built Intelligent UI in ChatGPT' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (393 < 550) on 'Gradient Labs gives every bank customer an AI account manager'",
-    "Word count guardrail failed (577 < 1000) on 'Analysis: Accelerating the next phase of AI'",
-    "Word count guardrail failed (85 < 550) on 'Google's 2026 year in review: Research breakthroughs for the agentic era'"
+    "Word count guardrail failed (162 < 1000) on 'Analysis: How we built Intelligent UI in ChatGPT'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
