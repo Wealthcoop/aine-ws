@@ -1,14 +1,11 @@
 {
-  "last_run_utc": "2026-12-18T17:59:38.159439+00:00",
+  "last_run_utc": "2026-12-18T19:22:09.856138+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-Live-1.2 with full-duplex video' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'ICF Named Select Partner in Anthropic Claude Network - ExecutiveBiz' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'How we built Intelligent UI in ChatGPT' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy? - The Motley Fool' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (406 < 1000) on 'Analysis: Gradient Labs gives every bank customer an AI account manager'",
-    "Word count guardrail failed (316 < 550) on 'Nasdaq Inclusion Won't Spark an Anthropic Rally. Here's Why. - Barron's'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
