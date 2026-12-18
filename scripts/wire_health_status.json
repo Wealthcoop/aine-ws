@@ -1,11 +1,8 @@
 {
-  "last_run_utc": "2026-12-18T10:21:38.777226+00:00",
+  "last_run_utc": "2026-12-18T11:05:45.058068+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Trusted access for the next era of cyber defense' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic offers up to $100M to test Claude's biology ideas - Mashable' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
