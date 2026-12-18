@@ -1,11 +1,15 @@
 {
-  "last_run_utc": "2026-12-18T19:22:09.856138+00:00",
+  "last_run_utc": "2026-12-18T20:26:01.065937+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'How we built Intelligent UI in ChatGPT' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy? - The Motley Fool' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (393 < 550) on 'Gradient Labs gives every bank customer an AI account manager'",
+    "Word count guardrail failed (577 < 1000) on 'Analysis: Accelerating the next phase of AI'",
+    "Word count guardrail failed (85 < 550) on 'Google's 2026 year in review: Research breakthroughs for the agentic era'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }

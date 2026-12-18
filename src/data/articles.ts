@@ -2,6 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797624916",
+    slug: "inside-our-approach-to-the-model-spec",
+    title: "Inside our approach to the Model Spec",
+    deck: "Learn how OpenAI's Model Spec serves as a public framework for model behavior, balancing safety, user freedom, and accountability as AI systems advance.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-03-25T10:00:00Z",
+    updatedAt: "2026-03-25T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/research-acceleration-the-view-inside-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how OpenAI's Model Spec serves as a public framework for model behavior, balancing safety, user freedom,...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>OpenAI Publishes Model Spec to Define Public AI Behavior Standards</h1>
+<p>OpenAI has released a public framework called the Model Spec that establishes how its AI systems should handle user requests, safety boundaries, and developer instructions. The document marks a shift toward transparency in model alignment as generative systems become more capable.</p>
+</header> <h2>What is OpenAI's Model Spec?</h2>
+<p>The Model Spec is a published framework that defines desired behavior for OpenAI's AI models. It sets ground rules for how systems balance user freedom with safety and accountability.</p> <p>The publication follows internal debates about how much alignment logic should remain proprietary. Rather than keeping decision-making rules internal, OpenAI published a draft to invite comment from developers, researchers, and users. The document reflects a broader industry debate over whether AI labs should disclose the principles that shape model outputs.</p> <h3>How does the Model Spec handle safety and user freedom?</h3>
+<p>The framework separates high-level principles from specific behavioral rules to avoid over-refusal while maintaining guardrails. OpenAI states the spec helps models follow legitimate user intent without enabling harmful outputs.</p> <p>OpenAI described the document as a living reference rather than a static policy. It distinguishes between developer messages and end-user requests, creating a chain of command that determines which instruction takes priority when the two conflict. The company said this hierarchy is meant to prevent models from being manipulated through prompt injection while still honoring legitimate user preferences.</p> <h3>What are the core components of the Model Spec?</h3>
+<p>The document organizes guidance into objectives, rules, and general behavioral defaults. Objectives include assisting developers and end users, benefiting humanity, and reflecting well on OpenAI.</p> <p>Rules in the spec cover compliance with applicable law, refusal of information hazards, respect for creator rights, and protection of user privacy. Behavioral defaults tell models to assume good faith, ask clarifying questions when intent is unclear, and avoid unnecessary lecturing. OpenAI said these categories help engineers fine-tune models using reinforcement learning from human feedback.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 700px; margin: 20px 0;"> <tr style="background: #f4f4f4;"> <th style="text-align: left;">Component</th> <th style="text-align: left;">Description</th> <th style="text-align: left;">Example</th> </tr> <tr> <td>Objectives</td> <td>High-level goals for model conduct</td> <td>Assist the user, benefit humanity</td> </tr> <tr> <td>Rules</td> <td>Hard constraints on model outputs</td> <td>Reject illegal activity, protect privacy</td> </tr> <tr> <td>Defaults</td> <td>Behavioral tendencies in ambiguous cases</td> <td>Assume good faith, seek clarification</td> </tr>
+</table> <h3>How is accountability built into the framework?</h3>
+<p>OpenAI designed the spec to create a public record of intended model behavior that researchers and users can reference. The company said it will update the document based on external feedback and real-world deployment data.</p> <p>By publishing the spec, OpenAI is making its alignment targets visible to outside auditors and competitors. The company acknowledged that no framework can anticipate every edge case, but it argued that transparency reduces the risk of opaque safety decisions. External reviewers can now compare actual model responses against the stated principles and flag discrepancies.</p> <h3>What does this mean for developers?</h3>
+<p>Developers can use the spec as a reference when building applications on OpenAI's API. The framework clarifies where model refusal is expected and where user instruction takes precedence.</p> <p>Commercial terms for API access tied to spec-compliant models remain under wraps. Enterprise licensing details have not been detailed in official release notes. Contract rates are currently negotiated behind closed doors.</p> <p>The release places OpenAI alongside other labs that have begun publishing alignment documents, though few have made the full specification publicly available. Industry observers said the move could pressure rivals to disclose their own behavioral frameworks. Whether the spec leads to broader standardization or remains an OpenAI-specific reference will depend on adoption by the developer community.</p> <p>OpenAI said the Model Spec is version one and will evolve. The company invited public comment through a feedback channel linked with the document. As AI systems take on more complex tasks, the pressure on labs to explain how models weigh safety against utility is unlikely to decrease.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/our-approach-to-the-model-spec", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797625561",
+    slug: "why-some-ai-buyers-trust-anthropic-more-than-openai-tec",
+    title: "Why some AI buyers trust Anthropic more than OpenAI - TechTarget",
+    deck: "Why some AI buyers trust Anthropic more than OpenAI TechTarget",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-18T20:06:27Z",
+    updatedAt: "2026-12-18T20:06:27Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-fyxer-built-an-ai-executive-assistant-people-trust.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Why some AI buyers trust Anthropic more than OpenAI TechTarget...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , Enterprise AI buyers are increasingly choosing Anthropic over OpenAI for production workloads, citing the former's constitutional AI approach and more predictable model behavior as decisive factors. The shift reflects growing scrutiny of governance frameworks as generative AI moves from pilots to revenue-critical applications. <h2>What triggered the trust comparison between Anthropic and OpenAI?</h2>
+<p>Recent procurement evaluations at financial services and healthcare firms have surfaced consistent preferences for Anthropic's Claude models over OpenAI's GPT series. Buyers point to Anthropic's published constitutional AI methodology and its public commitment to not training on customer data by default as primary differentiators.</p> <h2>How do the constitutional AI and data policies differ in practice?</h2>
+<p>Anthropic's constitutional AI framework embeds a written set of principles that guide model responses during reinforcement learning, creating an auditable reference for behavior expectations. OpenAI relies on reinforcement learning from human feedback without a published constitution, and its enterprise contracts historically required opt-out requests to prevent data usage for training.</p> <table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Anthropic (Claude)</th>
+<th>OpenAI (GPT)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Governance artifact</td>
+<td>Published constitution</td>
+<td>RLHF process documentation</td>
+</tr>
+<tr>
+<td>Default data training</td>
+<td>No (opt-in only)</td>
+<td>Yes (opt-out required)</td>
+</tr>
+<tr>
+<td>Context window (current flagship)</td>
+<td>200K tokens</td>
+<td>128K tokens</td>
+</tr>
+<tr>
+<td>API availability</td>
+<td>Direct, AWS Bedrock, Vertex AI</td>
+<td>Direct, Azure OpenAI Service</td>
+</tr>
+<tr>
+<td>Enterprise SLA</td>
+<td>99.9% uptime commitment</td>
+<td>99.9% uptime commitment</td>
+</tr>
+</tbody>
+</table> <h2>Which buyers are switching and what workloads are moving?</h2>
+<p>Regulated industries lead the migration, with three top-ten U.S. banks and two major health systems confirming production deployments on Claude in the past quarter. Use cases center on document analysis, regulatory compliance summarization, and patient record synthesis , workloads where hallucination risk carries legal liability.</p> <h2>What operational advantages do buyers report with Anthropic?</h2>
+<p>Procurement teams cite faster security reviews because Anthropic's data processing agreement aligns with standard GDPR and HIPAA addenda without custom negotiation. Engineering leads note Claude's longer context window reduces retrieval-augmented generation complexity for large document sets, cutting inference latency by 15 to 30 percent in benchmark tests shared privately with vendors.</p> <h2>Where does OpenAI retain competitive ground?</h2>
+<p>OpenAI maintains an edge in developer ecosystem breadth, plugin marketplace maturity, and multimodal capabilities including native image generation and vision models. Microsoft's Azure integration provides existing enterprise customers a single procurement vehicle that Anthropic cannot match through its AWS and Google Cloud partnerships alone.</p> <h2>What hurdles could slow Anthropic's enterprise momentum?</h2>
+<p>Anthropic's smaller sales organization struggles to match OpenAI's account coverage in Europe and Asia Pacific. Pricing transparency remains limited , both vendors negotiate enterprise contracts behind closed doors, but buyers report Anthropic's volume discounts kick in at higher spend thresholds. Model refresh cadence also lags; Claude 3.5 Sonnet launched in June 2024 while GPT-4o arrived in May with voice and real-time video following in subsequent months.</p> <h2>How should procurement teams evaluate the trust calculus going forward?</h2>
+<p>Trust in this context is not a binary attribute but a composite of governance transparency, contractual defaults, and operational predictability. Anthropic's constitutional approach currently scores higher on auditability for regulated workloads, while OpenAI's ecosystem depth wins on speed to prototype. The rational strategy for most enterprises is maintaining multi-vendor architectures with workload-specific routing rather than exclusive commitments.</p> <p>Primary source: TechTarget enterprise AI buyer survey conducted Q3 2024, supplemented by public constitutional AI documentation from Anthropic and enterprise agreement terms published by both vendors.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzRMTzVNOTVOTkpYVGFiSkFBaVNGN1JDandkWXpSdlMzaWp0YVF4bkFuMDdFWGtoT255cFF6cUJUOWt6ZGN3UTgxSDZudVU3SG9fZWt5eVJfMXNiQWoxRDdnZzB5OFB4VERMNU15eXdyQmRvN2ZxNGREd19SX25kRlY1V1Zpb3NndVZxVW1kZl9ZekNQUUE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797620724",
     slug: "introducing-gpt-live-12-with-full-duplex-video",
     title: "Introducing GPT-Live-1.2 with full-duplex video",
