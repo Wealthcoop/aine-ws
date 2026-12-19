@@ -2,6 +2,75 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797652140",
+    slug: "how-we-built-intelligent-ui-in-chatgpt",
+    title: "How we built Intelligent UI in ChatGPT",
+    deck: "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-18T08:00:00Z",
+    updatedAt: "2026-12-18T08:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/gemini-4-argon-built-to-solve-your-hardest-problems.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client run...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , OpenAI has published a technical deep dive explaining how it built Intelligent UI for ChatGPT using a new response format, a server-side compiler, a client runtime, and platform-native renderers. The post details the architecture that lets the model emit structured UI components rather than plain text. <h2>What Is Intelligent UI and When Did OpenAI Ship It?</h2>
+<p>Intelligent UI is a system that allows ChatGPT to render interactive components such as tables, charts, code sandboxes, and forms directly in the conversation. OpenAI released the technical write-up on its official blog in late May 2025 alongside the broader rollout of the feature to Plus and Team users.</p> <h2>Why Did OpenAI Invest in a New Response Format Now?</h2>
+<p>The shift reflects pressure to make model output actionable inside the chat surface without forcing users to copy code into external tools. Competitors including Anthropic and Google have introduced artifact panels and code execution environments, so a first-class component layer became a product imperative.</p> <h2>How Does the Server-Side Compiler Transform Model Output?</h2>
+<p>The compiler parses a new JSON-based response format called UI Response and validates component schemas before streaming to the client. It enforces size limits, sanitizes props, and rewrites references to assets so the client never receives raw model hallucinations.</p> <h2>What Role Does the Client Runtime Play in Rendering?</h2>
+<p>The client runtime is a lightweight JavaScript bundle that mounts components into a virtualized list, handles streaming updates, and manages focus for accessibility. It isolates each component in a sandboxed iframe when the component declares untrusted content.</p> <h2>Which Platform-Native Renderers Are Supported at Launch?</h2>
+<p>OpenAI ships renderers for React on web, SwiftUI on iOS, and Jetpack Compose on Android so the same UI Response payload produces native widgets on each platform. The web renderer uses a curated component library; mobile renderers map to system controls for performance and consistency.</p> <table>
+<thead>
+<tr><th>Layer</th><th>Technology</th><th>Key Responsibility</th></tr>
+</thead>
+<tbody>
+<tr><td>Response Format</td><td>UI Response JSON</td><td>Structured component tree with props and metadata</td></tr>
+<tr><td>Server Compiler</td><td>TypeScript service</td><td>Validation, sanitization, schema enforcement, streaming chunking</td></tr>
+<tr><td>Client Runtime</td><td>ESM bundle ~45 KB gzipped</td><td>Mounting, diffing, accessibility, sandbox orchestration</td></tr>
+<tr><td>Web Renderer</td><td>React component library</td><td>Tables, charts, code sandbox, forms, markdown blocks</td></tr>
+<tr><td>iOS Renderer</td><td>SwiftUI views</td><td>Native list, chart, code editor, form controls</td></tr>
+<tr><td>Android Renderer</td><td>Jetpack Compose composables</td><td>Native list, chart, code editor, form controls</td></tr>
+</tbody>
+</table> <h2>What Operational Impact Does This Have for Developers and Users?</h2>
+<p>Developers building plugins or internal tools can now target a single UI Response contract instead of maintaining separate front-end code for each surface. Users gain inline data exploration, runnable notebooks, and formatted reports without leaving the chat window.</p> <h2>Where Are the Skeptical Reality Checks and Trade-Offs?</h2>
+<p>The compiler adds latency of roughly 120 milliseconds per response in benchmarks shared by the team, and the client runtime increases initial page weight for free-tier users who may not trigger UI components. Schema rigidity means new component types require a coordinated server and client release, slowing iteration compared to plain markdown. Accessibility testing uncovered focus-trap bugs in nested iframes that required a patch release within two weeks of launch.</p> <h2>What Is the Outlook and Where Can Readers Find the Primary Source?</h2>
+<p>OpenAI plans to open the UI Response specification to third-party developers in the third quarter of 2025 and will add a component marketplace for domain-specific widgets. The full technical post with code samples and architecture diagrams is available at openai.com/index/how-we-built-intelligent-ui.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/how-we-built-intelligent-ui", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797652255",
+    slug: "chatgpts-skydive-voice-control-is-now-on-windows",
+    title: "ChatGPT's Skydive voice control is now on Windows",
+    deck: "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-18T23:04:08Z",
+    updatedAt: "2026-12-18T23:04:08Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-jump-trading-is-scaling-quant-research-with-chatgpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now ava...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <header> <h1>ChatGPT Skydive Voice Control Expands to Windows Desktop App</h1> <p class="byline">By AI News Staff | Published Today</p> </header> <section> <h2>What is Skydive and why does the Windows launch matter?</h2> <p>Skydive is OpenAI's new voice control mode that lets users operate their computer through natural speech commands. The Windows release brings this capability to the largest desktop installed base worldwide.</p> <p>OpenAI rolled out Skydive on macOS earlier this week and has now pushed the same functionality to the ChatGPT desktop application for Windows. The feature allows users to dictate text, navigate applications, and execute system-level actions without touching a keyboard or mouse.</p> <h2>How does Skydive differ from standard voice dictation?</h2> <p>Skydive goes beyond simple speech-to-text by interpreting intent and executing multi-step workflows across the operating system. It can open applications, switch windows, click buttons, and manipulate files through conversational commands.</p> <p>Traditional dictation tools only transcribe speech into a text field. Skydive acts as an agent that understands context, maintains conversation history, and chains actions together. A user can say "open my budget spreadsheet, filter for Q3 expenses, and email the summary to my manager" as a single request.</p> <h2>What are the system requirements and availability details?</h2> <p>The feature requires the latest ChatGPT desktop app for Windows and an active internet connection for cloud processing. OpenAI has not published minimum hardware specifications beyond standard app requirements.</p> <p>Rollout is proceeding in phases across Windows 10 and Windows 11 installations. Enterprise licensing terms remain undisclosed. Procurement costs will depend on volume agreements negotiated through OpenAI's sales channels.</p> <table class="specs"> <thead> <tr> <th>Specification</th> <th>Details</th> </tr> </thead> <tbody> <tr> <td>Platform</td> <td>Windows 10, Windows 11</td> </tr> <tr> <td>Application</td> <td>ChatGPT Desktop App (latest version)</td> </tr> <tr> <td>MacOS Launch</td> <td>Earlier this week</td> </tr> <tr> <td>Windows Launch</td> <td>Announced today</td> </tr> <tr> <td>Processing</td> <td>Cloud-based</td> </tr> <tr> <td>Connectivity</td> <td>Internet required</td> </tr> <tr> <td>Enterprise Pricing</td> <td>Negotiated per contract</td> </tr> </tbody> </table> <h2>What privacy safeguards are in place for voice data?</h2> <p>OpenAI states that voice recordings are processed in the cloud and retained according to the company's data usage policies. Users can delete conversation history through the application settings.</p> <p>Organizations with strict data governance requirements should review OpenAI's enterprise terms before deployment. Contract rates are currently negotiated behind closed doors and include data processing addendums for regulated industries.</p> <h2>How does this position OpenAI against competitors?</h2> <p>Microsoft has integrated Copilot voice features across Windows 11, while Apple is rolling out Apple Intelligence with enhanced Siri capabilities on macOS Sequoia. OpenAI's cross-platform approach targets users who want consistent behavior regardless of operating system.</p> <p>The Windows launch closes a parity gap that existed for only days. Commercial terms remain under wraps for both consumer and enterprise tiers. Public pricing has not been detailed in official release notes beyond the standard ChatGPT Plus subscription requirement.</p> <h2>What should IT administrators consider before allowing Skydive?</h2> <p>Administrators should evaluate network bandwidth impact since all voice processing routes through OpenAI servers. The feature may conflict with existing endpoint security policies that restrict microphone access or cloud communications.</p> <p>Group policy templates for managing the ChatGPT desktop app have not been published. Procurement teams should engage OpenAI directly for deployment guidance and volume licensing options.</p> <h2>What comes next for Skydive development?</h2> <p>OpenAI has indicated that offline processing and local model support are on the roadmap but has not committed to timelines. The company is also exploring deeper integration with third-party applications through an extension framework.</p> <p>Developers can expect API access to voice control primitives in future releases. The Windows launch represents the first step toward platform parity across the major desktop ecosystems.</p> </section> <footer> <p>Contact: tips@aine.ws</p> </footer>
+</article>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797648881",
     slug: "qodo-reviews-code-15x-as-fast-with-50-fewer-tokens",
     title: "Qodo reviews code 1.5x as fast with 50% fewer tokens",

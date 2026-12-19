@@ -1,12 +1,10 @@
 {
-  "last_run_utc": "2026-12-19T03:04:27.702265+00:00",
+  "last_run_utc": "2026-12-19T03:50:55.084377+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'How we built Intelligent UI in ChatGPT' after multiple attempts.",
-    "The Verge AI Wire: Failed to generate story content for 'ChatGPT's Skydive voice control is now on Windows' after multiple attempts."
+  "errors": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (244 < 550) on 'Staying in the loop: Measuring human oversight of agent-mediated AI research'"
   ],
-  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
