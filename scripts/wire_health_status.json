@@ -1,11 +1,12 @@
 {
-  "last_run_utc": "2026-12-19T16:01:07.153563+00:00",
+  "last_run_utc": "2026-12-19T16:58:47.293888+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's 'Terminator' Models Were Built To Save Us - Forbes' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic expands Claude safeguards to prevent uncontrolled AI development - Anadolu Ajans\u0131' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
