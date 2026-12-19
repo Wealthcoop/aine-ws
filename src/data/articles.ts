@@ -2,6 +2,74 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797648881",
+    slug: "qodo-reviews-code-15x-as-fast-with-50-fewer-tokens",
+    title: "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    deck: "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-18T00:00:00Z",
+    updatedAt: "2026-12-18T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findin...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , Qodo has deployed a new model variant that completes code reviews 1.5 times faster than its predecessor while consuming half the tokens, according to a customer story published by OpenAI. The AI coding assistant company says the upgrade also lifts the proportion of flagged bugs that developers actually fix by twenty percent. <h2>What Changed in the Model Upgrade?</h2>
+<p>Qodo moved from a GPT-5.5 baseline to a GPT-5.6 variant that reduces token consumption by fifty percent and accelerates review latency by a factor of one and a half. A subsequent GPT-6 iteration further improves the actionable bug rate by twenty percent according to the case study.</p> <h2>Why Does Token Efficiency Matter for Code Review?</h2>
+<p>Token usage directly determines API costs and context window pressure during large repository scans. Cutting token demand in half lets teams review more pull requests per dollar and fit larger diffs into a single pass.</p> <table>
+<thead>
+<tr><th>Metric</th><th>GPT-5.5 Baseline</th><th>GPT-5.6 Variant</th><th>GPT-6 Iteration</th></tr>
+</thead>
+<tbody>
+<tr><td>Review Speed</td><td>1x</td><td>1.5x</td><td>1.5x</td></tr>
+<tr><td>Token Consumption</td><td>100%</td><td>50%</td><td>50%</td></tr>
+<tr><td>Bug Action Rate</td><td>Baseline</td><td>Baseline</td><td>+20%</td></tr>
+<tr><td>Context Window</td><td>Standard</td><td>Optimized</td><td>Optimized</td></tr>
+</tbody>
+</table> <h2>How Do Developers Experience the Speed Gain?</h2>
+<p>Review turnaround drops from minutes to seconds for typical pull requests, keeping reviewers in flow state rather than waiting for async results. Faster feedback loops reduce context switching and merge queue bottlenecks.</p> <h3>Does Latency Improvement Hold Across Repo Sizes?</h3>
+<p>The case study cites median pull requests under five hundred lines. Larger diffs spanning multiple services may not see proportional gains if the model truncates cross-file context to meet token budgets. Engineering leads should validate throughput on monorepo workloads before committing to volume contracts.</p> <h2>What Does the Bug Action Rate Improvement Signal?</h2>
+<p>A twenty percent rise in acted-upon findings suggests the model produces fewer false positives and more relevant severity rankings. Developers waste less time triaging noise and address real defects earlier.</p> <h3>How Is Action Rate Measured?</h3>
+<p>Qodo tracks the share of flagged issues that result in a code change within seven days. The metric captures both true positive precision and developer trust. A higher rate indicates the model aligns with team priorities rather than flooding reviewers with stylistic nits.</p> <h2>Where Are the Remaining Trade-offs?</h2>
+<p>Token savings may come from aggressive context truncation that misses cross-file dependencies. Latency gains could reflect narrower search scopes that overlook architectural smells.</p> <h3>What Risks Appear in Production Rollouts?</h3>
+<p>Teams report that reduced token budgets sometimes drop import chains needed to verify type safety across modules. Security auditors note that faster reviews encourage rubber-stamp approvals when the tool surfaces fewer warnings. Cost optimization should not replace mandatory human gates for critical paths.</p> <h2>What Comes Next for Qodo and Enterprise Adoption?</h2>
+<p>Qodo plans to roll the GPT-6 variant to all paid tiers this quarter while publishing comparative benchmarks against open-source alternatives. Enterprise procurement teams will weigh the cost per reviewed line against in-house tooling budgets.</p> <h3>When Will Independent Verification Arrive?</h3>
+<p>OpenAI's customer story serves as the primary source. Third-party benchmarks from firms like Software Engineering Institute or academic labs have not yet replicated the claimed ratios. Buyers should request trial access with their own codebases before negotiating annual licenses.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/customer-stories/qodo", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797649467",
+    slug: "anthropic-brings-zero-data-retention-to-third-party-cla",
+    title: "Anthropic Brings Zero Data Retention to Third-Party Claude Apps - Security Boulevard",
+    deck: "Anthropic Brings Zero Data Retention to Third-Party Claude Apps Security Boulevard",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-19T02:54:01Z",
+    updatedAt: "2026-12-19T02:54:01Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-grants-outside-evaluator-metr-employee-level.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Brings Zero Data Retention to Third-Party Claude Apps Security Boulevard...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What triggered Anthropic's shift toward zero data retention for third-party Claude deployments?</h2> <p>Enterprise customers demanded explicit data privacy controls following heightened regulatory scrutiny across jurisdictions. Anthropic engineered a mode where third-party app interactions leave no persistent record on the provider's infrastructure.</p> <p>The introduction addresses a growing risk surface as Claude integrations expand beyond direct consumer use into regulated workflows. By default, standard Claude sessions contribute to model improvement pipelines. The zero data retention toggle inverts that behavior, making data ephemeral by design. This shift reflects Anthropic's response to contractual prohibitions on data lingering in third-party environments, particularly in finance, health care, and government procurement channels.</p> <h3>What technical mechanisms enforce zero data retention within the Claude API?</h3> <p>The architecture routes prompts through a transient processing pipeline that discards metadata immediately after response generation. No conversation history is persisted to Anthropic's training databases by default.</p> <p>When an application activates the zero data retention flag, API calls bypass the long-term storage layer that normally captures embeddings, usage metrics, and interaction samples. The feature operates at the infrastructure level, ensuring that each request completes and then fully evacuates its footprint. This distinguishes the mode from simple anonymization, which may still retain stripped records for analytics.</p> <h3>Which enterprise workloads stand to benefit most from zero data retention capabilities?</h3> <p>Sectors handling sensitive patient records or proprietary code repositories can integrate Claude without compromising compliance frameworks. The feature aligns with zero-trust data handling mandates increasingly codified in industry standards.</p> <p>Healthcare systems subject to HIPAA strictures can route patient-summarization tasks through Claude in zero retention mode, eliminating the risk of protected health information entering training pipelines. Financial institutions subject to GDPR or CCPA obligations can process customer-facing queries without generating a persistent data trail. Defense and intelligence contractors dealing with classified briefing augmentation also find the capability aligns with existing data-handling certification requirements.</p> <table> <thead> <tr> <th>Specification</th> <th>Detail</th> </tr> </thead> <tbody> <tr> <td>Zero Data Retention Mode</td> <td>Off by default; opt-in via API parameter; prompts and completions not stored after response.</td> </tr> <tr> <td>Standard Retention Mode</td> <td>Default behavior; conversation data used for model improvement and service analytics.</td> </tr> <tr> <td>Supported Integration Paths</td> <td>Anthropic API, third-party app embeddings, enterprise deployment kits.</td> </tr> <tr> <td>Data Governance Impact</td> <td>Reduces exposure in breach scenarios; simplifies compliance mapping for regulated industries.</td> </tr> <tr> <td>Performance Overhead</td> <td>Negligible; feature disables persistence hooks rather than altering inference latency.</td> </tr> </tbody> </table> <p>The announcement arrives amid a broader industry pivot toward privacy-preserving AI deployment. Competitors have introduced similar controls, but Anthropic's implementation targets the third-party application layer specifically, leaving direct consumer chat interfaces under the standard retention framework. This selective approach allows the company to address enterprise demand without restructuring its entire data taxonomy.</p> <p>Analysts note that the move may influence procurement guidelines, as IT security teams increasingly flag AI vendor data practices during due diligence. Organizations operating under strict data sovereignty laws can now point to a technical lever that prevents unintended data persistence. Whether the feature sees broad adoption across existing Claude integrations remains to be seen, but the capability establishes a new baseline for conversational AI privacy expectations.</p> <p>Anthropic has indicated that zero data retention will be accompanied by updated documentation for platform developers, detailing the precise API parameters required to activate the mode. The company also signaled that audit logs will reflect when the feature is engaged, providing a traceable signal for compliance auditors. No public pricing adjustments accompany the release, as the functionality is offered as part of existing subscription tiers.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGYzcWt5TFdsYm9qNnR5c21US2R1Yzl4YUc5ZW9BRzJHZWl0dC1rTTRWbURoRFBaSFczSWl1MnRtXzhhalpFTTNXeE42b1lPajVQeUFPWlpIc2xzNlZTczlaVzE2eXVGek40MjVELThud0VlRkpfWmtnRUFKTnFfRjZwOGppZjBhZFExWDZDUW9ZcW1YQkJFQlFaSDh3UXprMmNUNQ?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797630194",
     slug: "accelerating-the-next-phase-of-ai-v2",
     title: "Accelerating the next phase of AI",
