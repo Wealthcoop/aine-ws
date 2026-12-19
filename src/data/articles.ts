@@ -2,6 +2,134 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797716269",
+    slug: "how-balyasny-asset-management-built-an-ai-research-engi",
+    title: "How Balyasny Asset Management built an AI research engine",
+    deck: "By combining rigorous model evaluation, full-platform use of OpenAI, and agent workflows, Balyasny is reinventing investment research.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-03-06T00:00:00Z",
+    updatedAt: "2026-03-06T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/bringing-gpt-rosalind-to-academic-research-labs.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: By combining rigorous model evaluation, full-platform use of OpenAI, and agent workflows, Balyasny is reinvent...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>Balyasny Asset Management Builds AI Research Engine on OpenAI Platform</h1>
+<p>Balyasny Asset Management has assembled an internal artificial intelligence research engine to support investment decisions across its multi-strategy platform. The system combines OpenAI models, autonomous agent workflows, and a formal model evaluation process to standardize how research is produced and reviewed.</p>
+</header> <h2>How does Balyasny deploy OpenAI across its investment platform?</h2>
+<p>Balyasny has rolled out OpenAI models as a shared resource available to analysts and portfolio managers firm-wide. The deployment removes the need for individual teams to provision their own language model infrastructure.</p>
+<p>Researchers can query market transcripts, earnings releases, and regulatory filings through a common interface. The platform logs usage and routes outputs to human reviewers before any trading decision incorporates AI-generated text. The firm treats model access as a utility similar to email or market data feeds, with usage monitored to manage costs and maintain audit trails.</p> <h3>What role do agent workflows play in the research engine?</h3>
+<p>Agent workflows handle sequences of tasks such as data collection, document summarization, and initial hypothesis generation without constant human oversight. These automated agents operate within guardrails set by the firm’s technology and compliance teams.</p>
+<p>An analyst can assign an agent to monitor a sector, pull relevant filings, and draft a briefing note. Agents can be triggered on schedules or by events such as new SEC filings. They summarize long documents into structured formats that fit Balyasny’s internal templates, and the output returns to the analyst for verification, reducing time spent on routine information gathering.</p> <h3>How does Balyasny evaluate AI models before they reach production?</h3>
+<p>The firm applies a formal model evaluation framework that tests language models for accuracy, consistency, and fitness for financial research. Only models that pass this review are permitted in live research pipelines.</p>
+<p>Evaluation includes checks against known market events and controlled prompts designed to surface hallucinations. The framework also reviews data privacy terms to ensure firm information does not leak into public model training sets. The process is repeated whenever OpenAI releases a new model version or when the firm adjusts its internal risk parameters.</p> <h2>What are the core components of the research engine?</h2>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 800px;">
+<thead>
+<tr style="background:#f4f4f4;">
+<th style="text-align:left;">Component</th>
+<th style="text-align:left;">Function</th>
+<th style="text-align:left;">Governance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model access layer</td>
+<td>Firm-wide OpenAI API integration</td>
+<td>Central IT</td>
+</tr>
+<tr>
+<td>Agent orchestration</td>
+<td>Multi-step research task automation</td>
+<td>Compliance review</td>
+</tr>
+<tr>
+<td>Evaluation framework</td>
+<td>Pre-deployment model testing</td>
+<td>Risk and research leads</td>
+</tr>
+<tr>
+<td>Human review gate</td>
+<td>Final validation of AI outputs</td>
+<td>Portfolio managers</td>
+</tr>
+</tbody>
+</table>
+<p>The table reflects the logical layers Balyasny uses to separate model infrastructure from investment judgment. Technology owns the plumbing, while research leaders own the outputs. Contract rates and licensing terms for platform-wide access are negotiated behind closed doors.</p> <h2>How does the engine affect daily investment research?</h2>
+<p>Balyasny researchers now start many projects with AI-generated drafts rather than blank documents. The shift allows senior analysts to focus on judgment and risk assessment instead of initial data synthesis.</p>
+<p>Portfolio managers receive research notes that cite source material and flag sections produced by AI. This transparency is intended to preserve accountability while expanding the volume of coverage the firm can monitor. Junior analysts spend less time on first-pass reading, while experienced staff spend more time challenging assumptions.</p> <footer>
+<p>Balyasny’s approach treats AI as infrastructure rather than a standalone product. By embedding OpenAI into existing workflows and enforcing model evaluation, the firm is building a repeatable system for AI-assisted research.</p>
+</footer>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/balyasny-asset-management", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797716819",
+    slug: "you-can-now-use-claude-to-make-custom-iphone-widgets-ma",
+    title: "You can now use Claude to make custom iPhone widgets - Mashable",
+    deck: "You can now use Claude to make custom iPhone widgets Mashable",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-19T21:15:21Z",
+    updatedAt: "2026-12-19T21:15:21Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/claude-frontier-academy-100m-to-train-10000-engineers-a.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: You can now use Claude to make custom iPhone widgets Mashable...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Enables Custom iPhone Widget Creation</title>
+</head>
+<body> <header>
+<h1>Anthropic's Claude Can Now Generate Code for Custom iPhone Widgets</h1>
+<p class="byline">By AI News Staff | Breaking News</p>
+</header> <p>Anthropic's Claude AI assistant can now write the code needed to build custom iPhone widgets, according to reporting by Mashable. The capability lets users describe a widget in plain language and receive SwiftUI or WidgetKit snippets they can paste into Xcode or a compatible iOS development environment. The report signals a shift in how casual users approach home-screen personalization, moving away from manual coding toward AI-assisted generation.</p> <h2>What does Claude integration mean for iPhone widget creation?</h2>
+<p>Claude can generate widget code using natural language prompts. Users can then deploy the output through standard iOS development tools to place custom widgets on their home screens.</p>
+<p>Previously, building an iPhone widget required fluency in Swift, SwiftUI, and Apple's WidgetKit framework. A developer had to configure a widget extension, define a timeline provider, and manage layout constraints within Xcode. With Claude, a non-developer can request a weather tile, a habit tracker, a stock ticker, or a calendar shortcut and receive structured code in seconds. The shift lowers the technical barrier for personalizing the iPhone home screen without publishing an app to the App Store. It also compresses the iteration cycle, since users can ask Claude to revise colors, data sources, or refresh intervals through follow-up prompts.</p> <h2>How do users build widgets through Claude?</h2>
+<p>A user types a description of the desired widget into Claude's chat interface. Claude returns code blocks, often in SwiftUI, that implement the widget's layout and data behavior.</p>
+<p>The workflow typically involves copying Claude's output into Xcode, assigning the correct widget extension target, and running the build on a simulator or physical device. Users must still handle provisioning profiles, code signing, and App Store review if they intend to distribute the widget beyond personal use. For private widgets, sideloading or personal development builds remain the practical path. Claude cannot generate a signed .ipa file, nor can it create an App Store Connect listing, so human oversight remains mandatory at every deployment stage.</p> <h2>What are the limitations and availability details?</h2>
+<p>Access depends on the user's Claude subscription tier and Anthropic's current usage limits. Apple does not officially endorse third-party AI code generation for widget development.</p>
+<p>Generated code may require debugging because Claude cannot run the resulting iOS project or verify App Store compliance. Users remain responsible for testing on supported iOS versions and addressing privacy permissions such as location, health data, or calendar access. Anthropic and Apple have not announced a formal partnership or native integration between Claude and iOS. Commercial terms remain under wraps.</p> <table>
+<caption>Reported capability overview</caption>
+<thead>
+<tr><th>Element</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>AI assistant</td><td>Claude by Anthropic</td></tr>
+<tr><td>Target platform</td><td>iPhone home screen widgets via iOS</td></tr>
+<tr><td>Code languages</td><td>SwiftUI, WidgetKit, Swift</td></tr>
+<tr><td>Development environment</td><td>Xcode or compatible iOS toolchain</td></tr>
+<tr><td>Distribution path</td><td>Personal builds, sideloading, or App Store submission</td></tr>
+<tr><td>Official Apple integration</td><td>None announced</td></tr>
+</tbody>
+</table> <h3>Does this replace Apple's native widget tools?</h3>
+<p>No, Claude does not replace Apple's native development tools. It generates SwiftUI and WidgetKit code that still requires compilation through Xcode and adherence to App Store guidelines.</p> <h3>What operational changes should engineering teams expect?</h3>
+<p>Engineering teams can prototype widget interfaces faster using natural language prompts. Claude reduces the boilerplate required for timeline entries and configuration intents.</p>
+<p>Small teams without dedicated iOS specialists can ship personal or internal widgets without maintaining deep Swift expertise. Businesses should still allocate resources for App Store review cycles, code signing, and ongoing iOS compatibility updates. Security and privacy permissions for location, health, or calendar data remain the responsibility of the publisher.</p> <h3>What is the forward outlook for AI-assisted widget development?</h3>
+<p>Anthropic has not committed to a native Apple partnership, so Claude will likely remain a code-generation aid rather than a system-level iOS feature. Developers should treat the output as a starting point that requires manual testing on supported iOS versions.</p>
+<p>Primary source: Mashable reporting on Claude's ability to generate SwiftUI and WidgetKit code for iPhone home screen widgets.</p></body></meta></head></html></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GQkZCT0RHb240OE95SFpOQ1FHSlVxWjZNVG5VTDBEMk1PeS1IaTlVNy1BR0lIX0FQQy1RaVBoN244amkwR1VJcXBpam8xN1VVYTg3cnkzTDRYejIyRS0wcThQZ24?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797699423",
     slug: "how-we-monitor-internal-coding-agents-for-misalignment",
     title: "How we monitor internal coding agents for misalignment",
