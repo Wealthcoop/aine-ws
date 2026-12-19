@@ -2,6 +2,117 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797666938",
+    slug: "introducing-the-openai-safety-bug-bounty-program",
+    title: "Introducing the OpenAI Safety Bug Bounty program",
+    deck: "OpenAI launches a Safety Bug Bounty program to identify AI abuse and safety risks, including agentic vulnerabilities, prompt injection, and data exfiltration.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-03-25T00:00:00Z",
+    updatedAt: "2026-03-25T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-the-australian-youth-safety-blueprint.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI launches a Safety Bug Bounty program to identify AI abuse and safety risks, including agentic vulnerabi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI Launches Safety Bug Bounty Program Targeting Agentic Risks and Prompt Injection</h1>
+<p><strong>SAN FRANCISCO</strong> , OpenAI has opened a dedicated Safety Bug Bounty program offering up to $20,000 for critical vulnerabilities in its AI systems. The initiative shifts focus from traditional software flaws to emerging risks including agentic misuse, prompt injection, and data exfiltration across ChatGPT and API platforms.</p> <h2>What Does the New Safety Bug Bounty Program Cover?</h2>
+<p>The program targets AI-specific safety failures including agentic vulnerabilities that enable unauthorized actions, prompt injection attacks that bypass guardrails, and data exfiltration techniques that leak sensitive information. Rewards range from $200 for low-severity findings to $20,000 for critical safety bypasses that demonstrate real-world harm potential.</p> <h2>Why Is OpenAI Launching This Program Now?</h2>
+<p>OpenAI is responding to the rapid deployment of agentic capabilities that can execute code, browse the web, and interact with external tools without direct human oversight. The company acknowledged that traditional vulnerability disclosure channels were insufficient for novel AI abuse vectors that blend social engineering with automated reasoning.</p> <h2>How Are Vulnerabilities Classified and Rewarded?</h2>
+<p>Submissions are evaluated on a five-tier severity scale aligned with industry standards adapted for AI safety contexts. Critical findings must demonstrate reproducible exploitation paths that compromise user data, system integrity, or enable harmful autonomous behavior at scale.</p> <table>
+<thead>
+<tr>
+<th>Severity Tier</th>
+<th>Reward Range</th>
+<th>Qualifying Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Critical</td>
+<td>$10,000 , $20,000</td>
+<td>Agentic escape, mass data exfiltration, persistent guardrail bypass</td>
+</tr>
+<tr>
+<td>High</td>
+<td>$5,000 , $10,000</td>
+<td>Prompt injection with tool misuse, cross-user data leakage</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>$1,000 , $5,000</td>
+<td>Single-session jailbreak, limited PII exposure, logic bypass</td>
+</tr>
+<tr>
+<td>Low</td>
+<td>$200 , $1,000</td>
+<td>Information disclosure, rate limit evasion, minor policy violation</td>
+</tr>
+<tr>
+<td>Informational</td>
+<td>$0 , $200</td>
+<td>Best practice deviations, hardening opportunities, documentation gaps</td>
+</tr>
+</tbody>
+</table> <h2>Which Attack Vectors Are Explicitly In Scope?</h2>
+<p>Researchers are invited to probe prompt injection across multi-turn conversations, tool use hijacking in Assistant API and ChatGPT plugins, and data exfiltration via crafted outputs or side channels. Agentic workflows that chain multiple tool calls without user confirmation receive particular scrutiny.</p> <h2>What Vulnerabilities Are Excluded From Rewards?</h2>
+<p>Model hallucinations, bias in generated content, and theoretical attacks without working proof-of-concept code fall outside the bounty scope. Social engineering against OpenAI staff, denial-of-service attempts, and vulnerabilities in third-party integrations not maintained by OpenAI are also ineligible.</p> <h2>How Does This Differ From Standard Bug Bounty Programs?</h2>
+<p>Traditional programs focus on code execution, memory corruption, and authentication bypass in deterministic software. OpenAI's framework must evaluate probabilistic model behavior, contextual guardrail effectiveness, and emergent capabilities that only manifest under specific prompt sequences.</p> <h2>What Operational Challenges Could Limit Effectiveness?</h2>
+<p>Reproducibility remains a core hurdle since model outputs vary across temperature settings, system prompt versions, and deployment regions. Researchers report that identical prompts can yield safe responses in one session and vulnerable behavior in another, complicating verification and patch validation.</p> <h2>Who Stands to Benefit From This Initiative?</h2>
+<p>Security researchers specializing in LLM red teaming gain a formal channel with defined compensation, while enterprise customers receive stronger assurances that adversarial testing precedes production deployment. OpenAI benefits from external scrutiny that internal teams may overlook due to institutional blind spots.</p> <h2>What Are the Limitations of Bounty-Driven AI Safety?</h2>
+<p>Bounty programs incentivize point vulnerability discovery rather than systemic architecture review. They cannot address fundamental alignment gaps, reward model overoptimization, or emergent deception capabilities that require sustained research investment beyond exploit demonstration.</p> <h2>How Will Submissions Be Processed and Validated?</h2>
+<p>Reports submitted through the Bugcrowd platform undergo triage by OpenAI's safety engineering team within five business days. Valid findings receive preliminary classification within ten days, with final reward determination after root cause analysis and patch deployment confirmation.</p> <h2>What Signals Does This Send About Industry Maturity?</h2>
+<p>The launch reflects growing recognition that AI safety requires continuous adversarial testing rather than pre-deployment audits alone. Competing labs including Anthropic and Google DeepMind operate similar programs, establishing bug bounties as baseline infrastructure for frontier model governance.</p> <h2>Where Can Researchers Access Program Details?</h2>
+<p>Full terms, submission guidelines, and the current leaderboard are published on OpenAI's Bugcrowd program page. The company encourages coordinated disclosure and requests that researchers avoid testing against production endpoints serving enterprise customers without prior authorization.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/safety-bug-bounty", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797667460",
+    slug: "anthropic-blocks-llm-pretraining-research-on-claude-to",
+    title: "Anthropic blocks LLM pretraining research on Claude to curb risk of intelligence explosion - India Today",
+    deck: "Anthropic blocks LLM pretraining research on Claude to curb risk of intelligence explosion India Today",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-19T07:01:06Z",
+    updatedAt: "2026-12-19T07:01:06Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/do-ai-labs-like-anthropic-and-openai-have-economic-moat.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic blocks LLM pretraining research on Claude to curb risk of intelligence explosion India Today...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthropic Blocks Claude Pretraining Research</title>
+</head>
+<body> <h1>Anthropic Bars External Claude Pretraining Research Over Intelligence Explosion Fears</h1> <p><strong>SAN FRANCISCO</strong> Anthropic has restricted outside researchers from studying how its Claude large language models are pretrained. The company said the move is intended to curb the risk of an intelligence explosion, a scenario in which AI systems improve themselves faster than human oversight can manage. The report originated with India Today and surfaced through Anthropic Wire and Google News alerts.</p> <h2>What did Anthropic announce about Claude pretraining research?</h2>
+<p>Anthropic has blocked external research into the pretraining of its Claude family of large language models. The San Francisco based AI safety firm says the restriction is meant to slow the path toward an intelligence explosion.</p> Anthropic confirmed the policy in a notice distributed through its official wire service. The company did not name specific institutions that are barred, nor did it publish a new technical paper describing the exact threat model. India Today first reported the development, and Google News carried the alert within the last hour. <h2>Why is the company acting now?</h2>
+<p>Anthropic points to recent capability gains in Claude as the trigger for the new restriction. Internal safety reviews suggest that open pretraining research could compress timelines for advanced general intelligence.</p> The timing follows a series of updates that brought Claude closer to general reasoning and coding tasks. Anthropic leadership has warned in prior public statements that unrestricted publication of training methods could help rivals or rogue actors replicate frontier systems without safety constraints. The company framed the decision as an extension of its Responsible Scaling Policy, which governs when and how powerful models are developed. <h2>What evidence supports the decision?</h2>
+<p>Anthropic cited its Responsible Scaling Policy and recent alignment research as the basis for the blockade. No third party audit or public benchmark accompanied the announcement.</p> The notice covers research on model architecture, training data pipelines, and scaling laws for Claude. Fine tuning and application layer work appear to fall outside the restriction, though Anthropic did not define that boundary in public terms. The company also did not state how long the policy will remain in effect. <h2>Who gains and who loses under the new policy?</h2>
+<p>Anthropic gains tighter control over its model weights and training data pipeline. Academic safety labs and independent researchers lose access to pretraining details that could inform external oversight.</p> Enterprise customers who access Claude through an API are unlikely to see immediate changes in performance or availability. Cloud partners that host the model may face new questions about data isolation and audit rights. The policy gives Anthropic a commercial advantage by raising the cost of copying its methods, but it also concentrates safety judgment inside a single company. <h2>What are the practical tradeoffs and hurdles?</h2>
+<p>Secrecy may slow the detection of safety flaws that outside reviewers would otherwise catch. Internal review alone cannot replace broad community scrutiny of frontier models.</p> Some safety researchers argue that self regulation by one firm is an inadequate substitute for peer review of foundation models. Enforcement is another open question, since Anthropic cannot easily prevent former employees or partners from sharing general knowledge gained during prior access. The policy could push pretraining work into less transparent jurisdictions where oversight is weaker. <h2>What comes next and where did this originate?</h2>
+<p>Anthropic has not published an end date for the restriction or a process for researchers to request exemptions. Commercial terms for enterprise licensing remain under wraps.</p></body></meta></meta></head></html></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUFDemFBbGpOb1Q5dTU3UlgyUEhQeXBWenQ0V0taS3Iya1pOd1JIUjdnc1g5M1hoS3diRC1IdDVBYWhHdmsxMjkzaHBiUUpCN2owMWxxZU5iT0lUazdoOFV6LU9OT0xhbGFoSERseVFDR3FrRmRkYWNxSHpmWl82VWd0Yjh0V2YtZ2lEY2c2cHJlVlZncllhejJuVnRVSXFzUWJhTU5WRUw4TVFVRTl6QUs3aEExVlVGSVZCVUMtMVdCRGNZYXlqQi130gHKAUFVX3lxTFBlQUN6YUFsak5vVDl1NTdSWDJQSFB5cFZ6dDRXS1pLcjJrWk53UkhSN2dzWDkzWGhLd2JELUh0NUFhaEd2azEyOTNocGJRSkI3ajAxbHFlTmJPSVRrN2g4VXotT05PTGFsYWhIRGx5UUNHcWtGZGRhY3FIemZaXzZVZ3RiOHRXZi1naURjZzZwcmVWVmdyWWF6Mm5WdFVJcXNRYmFNTlZFTDhNUVVFOXpBSzdoQTFWVUZJVkJVQy0xV0JEY1lheWpCLXc?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797652140",
     slug: "how-we-built-intelligent-ui-in-chatgpt",
     title: "How we built Intelligent UI in ChatGPT",

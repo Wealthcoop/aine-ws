@@ -1,10 +1,15 @@
 {
-  "last_run_utc": "2026-12-19T03:50:55.084377+00:00",
+  "last_run_utc": "2026-12-19T08:04:20.694482+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'From better models to faster inference with Etched' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic's market value tops $2 trillion, closing in on SpaceX - Anadolu Ajans\u0131' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Is Building a World Where AI Must Prove Its Code Works - Vocal' after multiple attempts."
+  ],
   "guardrail_failures": [
-    "Word count guardrail failed (244 < 550) on 'Staying in the loop: Measuring human oversight of agent-mediated AI research'"
+    "Word count guardrail failed (726 < 1000) on 'Analysis: OpenAI Has 65 US Patents, Anthropic Has 8 and xAI Has None - FourWeekMBA'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
