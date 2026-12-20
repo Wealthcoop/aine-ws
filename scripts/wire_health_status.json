@@ -1,19 +1,22 @@
 {
-  "last_run_utc": "2026-12-20T10:39:33.515294+00:00",
+  "last_run_utc": "2026-12-20T12:26:36.918896+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Helping developers build safer AI experiences for teens' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Analysis: Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Astral: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
     "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Some Legitimate Research Will Be Blocked': Anthropic Adds Unpopular New 'Safegaurd' - Gizmodo' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic study finds simple AI agents beat complex tools at spotting logic bugs - Crypto Briefing' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Biggest Change Since The Mouse\": Dell CEO On OpenAI, Anthropic's New AI Tools - NDTV' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why is Anthropic facing backlash? | 'This isn't safety, it's control' | Inshorts - Inshorts' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic (ANT) Stock Surges 13% Ahead of Nasdaq-100 Debut. Why Is It Limiting Claude's AI Research? - TipRanks' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Joins the Nasdaq-100 Monday After \"So Much Front-Running.\" Tesla's 2020 Index Debut Is the Warning -' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Biggest Change Since The Mouse\": Dell CEO On OpenAI, Anthropic's New AI Tools - NDTV' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Four States Want to Put America's AI Industry Under Court Supervision. China Is Part of the Strategy. - Vocal' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Who Lets You Train on Their AI? 6 of 7 Labs, Not Anthropic - FourWeekMBA' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (233 < 550) on 'AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice'",
+    "Word count guardrail failed (375 < 550) on 'Biggest Gaming Creators 2026: IShowSpeed, Kai Cenat and DMS - Techloy'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
