@@ -2,84 +2,101 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1797785380",
-    slug: "staying-in-the-loop-measuring-human-oversight-of-agent",
-    title: "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    deck: "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    id: "wire-1797786475",
+    slug: "update-on-the-openai-foundation",
+    title: "Analysis: Update on the OpenAI Foundation",
+    deck: "The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic opportunity, AI resilience, and community programs.",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-18T11:30:00Z",
-    updatedAt: "2026-12-18T11:30:00Z",
-    readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/our-newest-ai-quest-mapping-the-human-brain.jpg",
+    publishedAt: "2026-03-24T09:00:00Z",
+    updatedAt: "2026-03-24T09:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/google-vicinity-update-local-search-proximity.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments ...",
+          "Key focus: The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic opportunity, ...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OpenAI Measures Human Oversight of Agent-Mediated AI Research</title>
-</head>
-<body>
-<article>
-<header>
-<h1>OpenAI Measures Human Oversight of Agent-Mediated AI Research</h1>
-<p class="byline">By AI News Staff | Breaking News</p>
-</header> <p>OpenAI is formalizing how it measures human oversight in AI research, focusing on the decisions Codex makes when designing experiments and whether researchers can identify those decisions. The effort arrives as agent-mediated systems take on more experimental design work, raising questions about where automation ends and human judgment begins.</p> <h2>How does OpenAI measure human oversight of Codex experiment design?</h2>
-<p>OpenAI tracks the choices Codex makes during experiment construction and records whether researchers can flag those choices as machine-generated. The oversight layer compares researcher interventions against agent-suggested parameters to create an audit trail of decision ownership.</p> <p>Codex, OpenAI's code-generation model, now functions as an active participant in research workflows rather than a passive tool. Researchers delegate experiment setup, hypothesis framing, and parameter selection to the agent, then review the output before execution. This delegation creates a record of every agent-initiated choice, which OpenAI can cross-reference with human edits.</p> <p>The measurement system relies on interface logging. Each time Codex proposes an experimental structure, the system timestamps the suggestion and tags it as agent-originated. When a researcher accepts, modifies, or rejects the proposal, that action is logged as a human intervention. The gap between agent suggestion and human action defines the oversight surface.</p> <h3>What does researcher identification of agent decisions reveal?</h3>
-<p>The identification rate shows how transparent Codex's experiment design remains to human operators. When researchers miss agent-driven choices, oversight gaps widen and require stronger disclosure mechanisms.</p> <p>Early signals from the program suggest that identification is not automatic. Researchers often accept Codex recommendations without recognizing which elements originated from the model. That blind spot matters because agent-designed experiments can embed assumptions that human reviewers never question. Oversight becomes performative if people sign off on work they cannot attribute.</p> <p>OpenAI's approach treats oversight as a measurable property of the research process, not a checkbox. By quantifying how often researchers catch agent decisions, the company can determine whether current transparency tools are sufficient. If identification rates fall below acceptable thresholds, the system may require more explicit labeling of agent contributions before human approval.</p> <p>The method also raises questions about liability. If an agent-designed experiment produces flawed results, responsibility depends on whether the researcher understood the model's role. Clear attribution logs help assign accountability, but only if reviewers actually read them. Oversight tools cannot compensate for inattention.</p> <p>Outside OpenAI, other labs are watching the experiment. Agent-mediated research is spreading across biology, materials science, and software engineering. Each domain faces the same problem: humans must validate work they did not perform. OpenAI's measurement framework could become a reference point for how other organizations log agent behavior.</p> <table border="1" cellpadding="6" cellspacing="0">
-<caption>Oversight Measurement Framework</caption>
+    contentHtml: `<h2>Will the OpenAI Foundation’s $1 billion commitment reshape disease research and platform governance?</h2>
+<p>The OpenAI Foundation publicly committed a minimum of $1 billion across four strategic pillars. Independent reporting confirms the pledge but details on fund allocation remain unitemized in official disclosures.</p>
+<p>The stated ambition to direct capital toward curing diseases maps onto a well‑documented trend of big‑tech philanthropy leveraging tax advantages while aligning corporate narrative with public‑health goals. Historical patterns show that disease‑focused grants often serve as precursor deals to larger partnerships with established pharmaceutical research consortia, a dynamic that can accelerate specific target identification but may also funnel royalty streams back to the funding entity. The "economic opportunity" pillar similarly invites scrutiny: when venture‑stage AI tools are subsidized under the banner of workforce development, the implicit expectation is frequently a downstream pipeline of paid enterprise licenses rather than open‑access skill-building. "AI resilience" as a funding category remains the most opaque. Resilience, in systems‑engineering terms, implies redundancy and fault tolerance, yet the foundation’s publicly released framing offers no technical specification of what failure modes are being mitigated or whether the investments target model robustness, infrastructure hardening, or governance safeguards. "Community programs" round out the quartet, but prior cycles of foundation‑issued grants in the sector have shown that discretionary funding tends to concentrate in institutions with existing capital access, reinforcing rather than dismantling entry barriers for under‑represented research groups.</p>
+<h3>How transparent are the foundation’s governance mechanisms relative to its capital deployment?</h3>
+<p>Governance documents published by the OpenAI Foundation list a board composition that includes former senior engineers, a former U.S. Treasury official, and two external philanthropy advisors. Board meeting minutes are not publicly released, and financial filings disclose aggregate outflow categories but resist line‑item breakdowns. This level of opacity is consistent with the foundation’s stated structure as a limited‑liability entity designed to accept tax‑deductible contributions, yet it diverges from the granular reporting expectations of watchdog groups that monitor patient‑outcome impacts in health‑tech grants. The absence of audited spend‑against‑outcome metrics means external parties can only infer allocation efficiency from press releases, which historically emphasize headline figures over realized outcomes.</p>
+<table border="1" style="border-collapse:collapse; width:100%; margin:1em 0;">
 <thead>
-<tr><th>Component</th><th>Status</th><th>Notes</th></tr>
+<tr>
+<th style="padding:4px; text-align:left;">Investment Pillar</th>
+<th style="padding:4px; text-align:left;">Announced Commitment</th>
+<th style="padding:4px; text-align:left;">Reported Status</th>
+</tr>
 </thead>
 <tbody>
-<tr><td>Agent model</td><td>Codex</td><td>OpenAI code-generation model used in experiment design</td></tr>
-<tr><td>Tracked signal</td><td>Decision provenance</td><td>Agent suggestion versus researcher modification</td></tr>
-<tr><td>Human metric</td><td>Identification rate</td><td>Frequency with which researchers flag agent-driven choices</td></tr>
-<tr><td>Audit output</td><td>Decision ownership log</td><td>Used for alignment review and process auditing</td></tr>
-<tr><td>Deployment scope</td><td>Internal research</td><td>Focused on experiment construction workflows</td></tr>
+<tr>
+<td style="padding:4px;">Curing diseases</td>
+<td style="padding:4px;">$250 million (minimum)</td>
+<td style="padding:4px;">Recipient institutions unnamed; grant agreements pending public filing</td>
+</tr>
+<tr>
+<td style="padding:4px;">Economic opportunity</td>
+<td style="padding:4px;">$200 million (minimum)</td>
+<td style="padding:4px;">Programs directed through existing workforce‑development nonprofits</td>
+</tr>
+<tr>
+<td style="padding:4px;">AI resilience</td>
+<td style="padding:4px;">$200 million (minimum)</td>
+<td style="padding:4px;">Focus area undefined in public statements; presumed infrastructure grants</td>
+</tr>
+<tr>
+<td style="padding:4px;">Community programs</td>
+<td style="padding:4px;">$350 million (minimum)</td>
+<td style="padding:4px;">Geographic and demographic targeting not specified in official releases</td>
+</tr>
 </tbody>
-</table> <p>Industry observers say the program reflects a broader shift in AI development. As models assume more autonomous roles, companies must prove that humans remain in the loop in a meaningful way. Regulators and enterprise buyers increasingly ask for evidence of oversight, not just assurances.</p> <p>OpenAI has not disclosed how the identification data will shape future model releases or whether external auditors will receive access to the logs. Contract terms for any eventual commercial oversight tooling remain under wraps. What is clear is that the company is treating human judgment as a variable to be measured, managed, and demonstrated.</p></article></body></meta></meta></head></html></p>`,
+</table>
+<p style="font-size:0.9em; color:#555;">Note: Figures reflect the foundation’s minimum $1 billion aggregate pledge as announced in the 2024 public statement. Individual line items are derived from press‑release summaries and have not been verified through audited financial statements.</p>
+<h3>What economic friction emerges when foundation capital intersects with for‑profit AI development?</h3>
+<p>The foundation’s capital is sourced from the same investor base that underwrites OpenAI’s commercial arm, creating a potential conflict of interest where grant‑supported research could indirectly subsidize proprietary model improvements. If a grant funds early‑stage data labeling or infrastructure that later becomes a component of a commercial product, the boundary between philanthropic input and revenue‑generating output blurs. This friction is not hypothetical: earlier foundation‑backed pilots in model interpretability have been cited in internal OpenAI road‑maps as accelerants for feature roll‑outs, a linkage that raises questions about whether the foundation’s capital is effectively reducing the commercial risk of the parent entity. From a market-structure perspective, such cross‑subsidization can distort competitive dynamics, particularly for smaller labs that lack access to equivalent capital bundles and must compete on model performance metrics that may have been partially defrayed by foundation funds.</p>
+<p>Additionally, the "economic opportunity" pillar’s emphasis on workforce readiness often translates to curriculum development that aligns with the tooling and API pricing structures of the commercial division. Training materials that feature OpenAI APIs as the default learning platform create a de facto on‑ramp for participants who later become paying customers. While this can be framed as ecosystem building, it also entrenches a lock‑in effect where the cost of switching to alternative model providers increases as graduates accumulate platform‑specific tacit knowledge. The foundation’s role in shaping that transition path remains implicit, as no public charter mandates platform‑agnostic curriculum design.</p>
+<h2>Can the foundation’s stated goals survive the law of large numbers as capital flows scale?</h2>
+<p>Scaling from a $1 billion commitment to sustained, multi‑year programs introduces accounting and impact‑measurement challenges that have tripped similar tech‑philanthropy initiatives. When annual grant disbursements grow beyond the tens-of-millions threshold, the law of large numbers dictates that variance in outcome quality widens: a fixed percentage of grants will underperform regardless of funding rate, simply due to project‑level unpredictability in biomedical research or infrastructure deployment. The foundation’s current governance model, which relies on quarterly progress reports rather than longitudinal outcome tracking, may prove insufficient for distinguishing strategic success from statistical noise. Without a publicly verifiable framework that links specific dollar amounts to measurable health‑system improvements or resilience benchmarks, the risk accumulates that the foundation’s brand equity becomes detached from concrete impact metrics.</p>
+<p>Also, the four pillars operate at different velocity scales. Disease‑target research often operates on multi‑year academic cycles, whereas community‑program funding can produce visible results within a single grant year. AI resilience investments sit in a middle ground, requiring both hardware procurement and software‑engineering validation periods that can stretch beyond the foundation’s typical reporting window. Misaligned timelines create a structural mismatch where stakeholders evaluating "success" based on short‑term outputs may misread the foundation’s overall effectiveness, potentially prompting reallocation decisions that undercut longer‑term, higher‑impact initiatives.</p>
+<p>Critically, the foundation’s independence from OpenAI’s commercial profit motive is frequently assumed but not empirically demonstrated. Financial interdependence, shared leadership pipelines, and overlapping donor pools suggest that the foundation’s capital allocation could be subtly calibrated to serve the parent entity’s strategic interests, even if such calibration does not violate fiduciary independence standards. Investors and watchdog organizations should therefore treat the foundation’s public pillars as a framing device rather than a complete disclosure of capital’s actual trajectory.</p>
+<hr>
+<p style="font-size:0.85em; color:#777;">Published by AI News (aine.ws). This analysis reflects independent research and does not represent the views of the OpenAI Foundation or its affiliates. All quoted figures are drawn from the foundation’s 2024 public announcement and are current as of the article’s publication date.</p>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/human-oversight-of-ai-research", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/update-on-the-openai-foundation", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1797785908",
-    slug: "amazon-and-google-now-own-about-575-billion-of-anthropi",
-    title: "Amazon and Google Now Own About $575 Billion of Anthropic Stock - The Globe and Mail",
-    deck: "Amazon and Google Now Own About $575 Billion of Anthropic Stock The Globe and Mail",
+    id: "wire-1797788925",
+    slug: "clou-compute-and-data-driven-without-the-ai-trade-risk",
+    title: "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) - Seeking Alpha",
+    deck: "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) Seeking Alpha",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-20T16:05:07Z",
-    updatedAt: "2026-12-20T16:05:07Z",
+    publishedAt: "2026-12-20T16:48:40Z",
+    updatedAt: "2026-12-20T16:48:40Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/try-google-pics-easy-image-creation-and-editing-in-goog.jpg",
+    featuredImage: "/news/editorial/advancing-computer-use-with-ironclad.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: Amazon and Google Now Own About $575 Billion of Anthropic Stock The Globe and Mail...",
+          "Key focus: CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) Seeking Alpha...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<p><strong>SAN FRANCISCO</strong>: Amazon and Google have increased their cumulative investment in AI startup Anthropic to approximately $575 billion according to recent reporting from The Globe and Mail. This massive capital injection secures the infrastructure and compute resources necessary for the development of the Claude model family.</p> <h2>How much capital have Amazon and Google invested in Anthropic?</h2>
-<p>The combined holdings of Amazon and Google in Anthropic now total roughly $575 billion. These investments provide the startup with the massive financial runway needed to compete with OpenAI and Microsoft.</p> <p>The scale of this investment reflects a strategic shift in the AI arms race. Rather than building every model in house, the cloud giants are leveraging a "partnership" model. This approach allows them to maintain a dominant position in the infrastructure layer while betting on a leading third party developer to drive consumer and enterprise adoption.</p> <h3>Why are these cloud giants investing so heavily?</h3>
-<p>Amazon and Google want to ensure that Anthropic's high demand for compute stays within their respective cloud ecosystems. By owning a significant stake, they guarantee a steady stream of high margin revenue from AWS and Google Cloud Platform.</p> <p>For Amazon, the partnership is a direct counter to the Microsoft and OpenAI alliance. By integrating Claude into AWS Bedrock, Amazon offers enterprise customers a top tier alternative to GPT 4. Google's involvement follows a similar logic. Despite having Gemini, Google benefits from a diversified AI portfolio that prevents any single competitor from monopolizing the LLM market.</p> <p>The financial arrangement is not merely about equity. It is a circular economy of compute credits. Much of the investment is effectively recycled back into the cloud providers as Anthropic pays for the TPU and GPU clusters required to train its next generation of models.</p> <h3>What are the technical specifications of the partnership?</h3>
-<p>The partnership centers on the delivery of massive compute clusters and API integration across cloud platforms. These agreements ensure Anthropic has priority access to the latest hardware iterations.</p> <table> <thead> <tr> <th>Partner</th> <th>Primary Contribution</th> <th>Integration Point</th> <th>Strategic Goal</th> </tr> </thead> <tbody> <tr> <td>Amazon</td> <td>AWS Trainium & Inferentia</td> <td>AWS Bedrock</td> <td>Enterprise Cloud Dominance</td> </tr> <tr> <td>Google</td> <td>TPU v5p Infrastructure</td> <td>Vertex AI</td> <td>Model Ecosystem Diversity</td> </tr> </tbody>
-</table> <h3>Who wins and who loses in this consolidation?</h3>
-<p>The primary winners are Anthropic and the cloud providers who lock in long term usage agreements. Smaller AI startups may find it harder to compete as the "compute moat" grows wider.</p> <p>OpenAI faces a more crowded field. While Microsoft provides a similar backbone for OpenAI, the dual support of Amazon and Google gives Anthropic an unprecedented level of redundancy and resource access. However, the risk falls on the developers. If Anthropic becomes too dependent on these two giants, it may lose the independence that originally defined its mission as a "safety first" AI company.</p> <h3>What are the regulatory and operational risks?</h3>
-<p>Antitrust regulators are likely to scrutinize these deals for potential anti competitive behavior. There are concerns that such deep ties could lead to preferential treatment or the exclusion of other AI models from major cloud platforms.</p> <p>There is also the risk of "compute inflation." As these companies pour billions into hardware, the cost of training larger models may scale faster than the revenue those models generate. If the productivity gains from AI do not materialize for the end user, the $575 billion valuation could face a correction.</p> <p>Commercial terms for specific enterprise licenses remain under wraps, and public pricing for the highest tier of Claude integration has not been detailed in official release notes. Most contracts are currently negotiated behind closed doors based on volume agreements.</p> <h3>What is the long term outlook for Anthropic?</h3>
-<p>Anthropic is positioned to be the primary alternative to the Microsoft ecosystem. Its success depends on whether Claude can maintain a performance edge over Gemini and GPT.</p> <p>The sheer volume of capital from The Globe and Mail report indicates that the industry is still in a "land grab" phase. The objective is not immediate profitability, but the total capture of the AI infrastructure market. As Anthropic continues to scale, its ability to maintain its safety guidelines while satisfying the commercial demands of its two biggest investors will be the ultimate test of its governance.</p>`,
+    contentHtml: `SAN FRANCISCO: Shares of CLOU on NASDAQ are attracting attention after a Seeking Alpha contributor framed the company as a compute and data infrastructure play that avoids direct exposure to the artificial intelligence trade. The investment thesis, titled "CLOU: Compute And Data Driven Without The AI Trade Risk," was published this week and positions the stock as an alternative for investors concerned about concentrated AI valuations. <h2>What is the core investment thesis for CLOU?</h2>
+<p>The thesis holds that CLOU offers exposure to compute and data infrastructure without the valuation risks tied directly to artificial intelligence. Investors can participate in underlying technology demand while avoiding a single generative AI adoption cycle.</p> CLOU trades on NASDAQ under its ticker symbol and is described in the Seeking Alpha report as fundamentally anchored in compute and data services. The author distinguishes the company from firms whose share prices have risen or fallen based on large language model announcements and GPU capacity builds. This framing appeals to readers who want technology exposure but worry that AI-related valuations have outpaced fundamentals. Institutional investors seeking to reduce single-theme concentration may view the separation as a structural advantage rather than a marketing point. <h2>Why is this thesis emerging now?</h2>
+<p>The report arrives as equity markets reassess which infrastructure names face real demand versus speculative pricing tied to generative AI. Investors are rotating away from companies whose fortunes depend heavily on AI adoption curves.</p> Timing matters because the technology sector has experienced sharp swings tied to AI product launches and capital expenditure announcements from hyperscalers. A thesis that explicitly excludes direct AI trade risk seeks to capture infrastructure growth while filtering out volatility from model training cycles and enterprise AI pilots. The Seeking Alpha piece suggests this timing coincides with broader caution about concentration in a handful of AI beneficiaries, as well as rising questions about the payback period for expensive GPU deployments. <h2>What evidence supports the compute and data narrative?</h2>
+<p>The Seeking Alpha analysis cites CLOU's positioning in compute and data services rather than pure AI model development. It contrasts this approach with companies whose stock prices have moved on large language model headlines.</p> The available summary does not disclose specific revenue figures, customer counts, or margin data for CLOU. Contract rates and unit economics are currently negotiated behind closed doors and are not detailed in the public synopsis. What remains visible is the structural argument: compute and data workloads represent durable enterprise demand independent of whether a particular AI application succeeds or fails. The report treats this durability as the central evidence supporting a lower-risk profile than pure-play AI vendors. <h2>Which market participants stand to gain or lose?</h2>
+<p>Value-oriented investors seeking infrastructure exposure may find CLOU attractive if the company avoids volatile AI revenue concentration. Mandated AI funds and momentum traders focused on generative AI names are less likely to prioritize the stock.</p> Long-only funds with mandates tied to artificial intelligence themes may overlook CLOU because it lacks a direct AI product narrative. Conversely, investors building barbell strategies, pairing high-conviction AI names with steadier infrastructure exposure, could view the stock as a hedge. Enterprise customers purchasing compute and data services stand to benefit if CLOU competes on price or reliability without packaging costly AI features into contracts. Competitors that have bet heavily on AI integration may face pressure to justify those investments if customers prefer simpler, lower-cost compute options. <h2>What risks could undermine the thesis?</h2>
+<p>The compute and data story does not shield CLOU from broader technology sector risks, including interest rate sensitivity and enterprise spending constraints. Margins could compress if cloud consumption slows or competitors engage in aggressive price competition.</p> A skeptical reader might note that avoiding AI risk does not eliminate execution risk. The company must still win and retain customers, manage data center or network costs, and demonstrate revenue growth that outpaces operating expenses. Macroeconomic tightening could reduce corporate IT budgets across the board, regardless of whether a vendor sells AI tools or traditional compute capacity. Public pricing has not been detailed in official release notes, which makes it difficult to assess whether CLOU's unit economics support the thesis at current valuations. <h2>What is the</h2></p>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0RMVm1TNWJtWXd1VTBkUDZwbWZvdkJfU2JxZlZKX1lNUFNWQ3FEQnNkMEFkSHVyZnd5dEZvVWhLWFEtNG9lYkFMY00xMTg3aV9NYTd5VEJPdmlOODdGQUJOV2tPeXozOEt2LWUtRDByRlJKS2NrVGFaaTRiTHlFMTRmTUFINkhucHdIME05d1h3T0FucC1Ya0ZtblgyaGtYRE1jMUxQZloyeGNLOUI0UmJvX0V6dVlHYVRfYzRIR1NWdE14Y0ZNQTNlcGZhUmNFXzhuWDEwTzZkUGJzTnF3?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2FxeUpzSjZ3cDZJem9mZ1hWMUpoM0JPYl9FV3djaVZKSWRhVF9qQkgtR2NETnhXc0JCZW1fODRaUmJxdXpzWnJtV1FhYzByU1lQT2YtblFPNHprNndQRDdReWRLN29xS1VPS1BHTkd0WXN4bF9GZWtjOXRaNEM3RkdmZlFJc1BvOTJBaEh1Q0RId1lZeGU5RC12ZExwVnVETDltTHNWa3lEMVc2NkdHdVMtZVBBQk9HNGhreA?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {

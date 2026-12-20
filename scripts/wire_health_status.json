@@ -1,10 +1,20 @@
 {
-  "last_run_utc": "2026-12-20T16:58:28.434108+00:00",
+  "last_run_utc": "2026-12-20T17:48:45.067733+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Timoth\u00e9e Chalamet goes off script and calls for pacing the AI frontier on 'SNL': 'I basically have no clue' -' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'a16z's Martin Casado has been so successful in AI, he's building his own Westworld' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Tech, Media & Telecom Roundup: Market Talk' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'OpenAI claims a major math proof - Buttondown' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Science names AI's impact on math its 2026 Breakthrough of the Year - Interesting Engineering' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (450 < 1000) on 'OpenAI faces tougher lending terms amid growing financial concerns: Report - Anadolu Ajans\u0131'",
+    "Word count guardrail failed (564 < 1000) on 'MIT + NO CLAUDE\" (MITNC) license backlash against Anthropic gains stars, poster reports - Digg'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
