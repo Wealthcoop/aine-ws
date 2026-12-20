@@ -2,6 +2,91 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797744060",
+    slug: "introducing-evmbench-architecture-and-benchmark-analysi",
+    title: "Introducing EVMbench: Architecture and Benchmark Analysis",
+    deck: "OpenAI and Model introduce EVMbench, a benchmark evaluating AI agents' ability to detect, patch, and exploit high-severity smart contract vulnerabilities.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-18T00:00:00Z",
+    updatedAt: "2026-02-18T00:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/introducing-astra-for-law.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Paradigm introduce EVMbench, a benchmark evaluating AI agents' ability to detect, patch, and exploi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EVMbench Architecture and Benchmark Analysis</title>
+<style>
+body {font-family: system-ui, sans-serif; line-height: 1.6; margin: 2rem;}
+table {border-collapse: collapse; width: 100%; margin: 1.5rem 0;}
+th, td {border: 1px solid #ccc; padding: 0.5rem 0.75rem; text-align: left;}
+th {background: #f5f5f5;}
+</style>
+</head>
+<body> <h2>What is EVMbench and what prompted its creation?</h2>
+<p>OpenAI and Model jointly announced EVMbench as a standardized evaluation framework for AI agents tasked with smart contract security operations. The benchmark targets high-severity vulnerability detection patching and exploitation scenarios within EVM-compatible environments.</p> <p>Since the deployment of smart contracts manages billions of dollars in on-chain assets, the reliability of code auditing tools directly impacts ecosystem safety. Traditional static analysis and fuzzing techniques have produced detectable coverage gaps, particularly for logic-level flaws that require multi-step reasoning. OpenAI and Model positioned EVMbench as a response to these persistent gaps by introducing a repeatable experimental platform that can benchmark agent behavior across a defined set of vulnerability classes. The initiative emerged from ongoing industry dialogue about automating portions of the security review pipeline while maintaining audit rigor. Early signals suggest the benchmark will be updated periodically to reflect newly identified attack patterns and emerging contract paradigms.</p> <h3>How does the EVMbench architecture structure agent tasks?</h3>
+<p>The EVMbench framework partitions agent workflows into three sequential stages: challenge ingestion, autonomous execution, and outcome validation. During challenge ingestion, a smart contract scenario encoded in the Ethereum Virtual Machine specification is presented to the agent, accompanied by a defined severity label and a set of permitted actions. In the autonomous execution stage, the agent interacts with a sandboxed EVM environment, deploying contracts, transacting, and applying code modifications under a time budget. Outcome validation compares the agent’s final state against ground-truth expectations, such as whether a vulnerability was successfully exploited, patched, or correctly flagged as in-scope. This structure allows researchers to isolate where agent performance diverges from expected security workflows, facilitating targeted improvements to prompting strategies, tooling, or environment configuration. The sandbox execution layer is designed to be provider-agnostic, supporting both local fork environments and remote RPC-backed isolates without altering the core evaluation logic.</p> <p>Within each stage, EVMbench records granular metadata including prompt versions, tool invocations, transaction hashes, and execution traces. This data layer is intentionally immutable, ensuring that replication attempts by third parties can verify the exact conditions under which an agent operated. The framework also incorporates a task difficulty classifier that assigns a numeric weight to each challenge based on estimated human effort, enabling cross-study comparisons regardless of the specific test set used. By anchoring performance metrics to these recorded artifacts, EVMbench aims to reduce the reproducibility crisis that has affected earlier AI security benchmark efforts.</p> <h3>What vulnerability categories does EVMbench evaluate?</h3>
+<p>EVMbench organizes its test suite into four primary vulnerability categories, each mapped to well-documented smart contract failure modes. The first category, access control failures, encompasses scenarios where agents must identify or enforce improper permission boundaries, such as missing owner checks or misconfigured role-based access lists. The second category, reentrancy vectors, tasks agents with detecting patterns where external calls precede state updates, a class of flaw that has historically driven major on-chain losses. The third category, arithmetic edge cases, requires agents to recognize overflow, underflow, or improper rounding conditions that can be exploited under specific token supply conditions. The fourth category, logic branching anomalies, presents scenarios where control flow depends on attacker-controlled inputs, forcing the agent to trace multi-step execution paths to determine exploit viability. Each category contains a balanced mix of detection-only tasks, patch-implementation prompts, and exploit-attempt challenges, ensuring complete coverage of the agent’s capability spectrum.</p> <p>The vulnerability taxonomy was developed through consultation with multiple audit firms and open-source security research groups, aiming to align the benchmark with the most frequently observed high-severity issues in recent bug bounty reports. By grounding the categories in documented industry data, EVMbench avoids the pitfall of generating synthetic flaws that do not reflect real-world contract behavior. The benchmark’s maintainers have indicated that future releases will incorporate categories related to cross-chain bridge logic and modular upgrade proxy patterns, reflecting the evolving complexity of deployed EVM systems.</p> <h3>How are AI agent performance metrics captured in EVMbench?</h3>
+<p>Performance metrics in EVMbench are derived from three orthogonal dimensions: task completion accuracy, execution efficiency, and decision fidelity. Task completion accuracy measures the proportion of challenges where the agent’s output matches the expected outcome, whether that outcome is a successful exploit, a correct patch, or a proper negative call (i.e. identifying that no vulnerability exists). Execution efficiency is quantified as the ratio of wall-clock time taken to complete a task against a preset time budget, allowing researchers to assess whether an agent achieves correct results within practical operating constraints. Decision fidelity tracks the agent’s ability to justify its actions through generated reasoning traces, which are later coded for logical consistency and alignment with the challenge intent.</p> <p>In addition to these core metrics, EVMbench logs secondary indicators such as the number of tool invocations (e.g. static analysis calls, runtime debug commands), the depth of contract state traversal, and the specificity of identified vulnerability descriptions. These secondary signals enable granular post-hoc analysis, such as determining whether an agent relies heavily on heuristic pattern matching or engages in genuine multi-step logical reasoning. The framework’s data export format follows a JSON schema that includes fields for prompt version, agent architecture description, and a categorical breakdown of each challenge’s result. This level of detail is intended to support both high-level comparative studies and fine-grained debugging of individual agent behaviors.</p> <h3>What are the reported limitations and open questions for EVMbench?</h3>
+<p>Early participants in EVMbench pilot programs have identified several constraints that the framework’s maintainers are actively addressing. A primary limitation involves the sandbox environment’s fidelity; while the isolated EVM replica accurately executes bytecode, it may not fully replicate the gas metering behavior of mainnet deployments, potentially leading agents to over- or under-estimate the feasibility of certain exploit paths. Additionally, the diversity of agent architectures, ranging from large language model-driven planners to specialized symbolic execution hybrids, means that direct cross-architecture comparisons require careful normalization of metrics, as an agent’s native strengths may bias results toward particular vulnerability categories. The EVMbench team has acknowledged that a standardized reporting template for agent configuration details is still under development, which could hinder reproducibility efforts across independent research groups.</p> <p>Open questions also revolve around the benchmark’s update cadence and the inclusion of newly discovered exploit patterns. The fast-evolving nature of smart contract deployment practices, particularly around layer-2</p></body></meta></head></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-evmbench", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797747914",
+    slug: "anthropic-challenges-scientists-with-270-ai-generated-h",
+    title: "Anthropic Challenges Scientists With 270 AI-Generated Hypotheses - \uc870\uc120\uc77c\ubcf4",
+    deck: "Anthropic Challenges Scientists With 270 AI-Generated Hypotheses \uc870\uc120\uc77c\ubcf4",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-20T05:43:12Z",
+    updatedAt: "2026-12-20T05:43:12Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/breakingviews-commentary-anthropics-2-trln-goal-is-ais.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Frontier AI Models Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Frontier AI Models Wire (Google News 1h)).",
+          "Key focus: Anthropic Challenges Scientists With 270 AI-Generated Hypotheses \uc870\uc120\uc77c\ubcf4...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<header>
+<h1>Anthropic Challenges Scientists With 270 AI-Generated Hypotheses</h1>
+<p class="byline">By AI News Staff | Breaking Report</p>
+</header> <main> <p>Anthropic PBC, the San Francisco artificial intelligence company behind the Claude model family, has put 270 machine-generated hypotheses before scientific reviewers, according to reporting by Korean daily 조선일보. The initiative tests whether large language models can produce novel, testable research proposals or simply reassemble published findings into plausible-sounding suggestions.</p> <h2>Can Anthropic's AI-generated hypotheses withstand scientific scrutiny?</h2>
+<p>Anthropic has submitted 270 machine-generated hypotheses for review by domain experts. Early reviewers are assessing whether the proposals meet the standards of falsifiability and empirical validation required in peer-reviewed research.</p> <p>The report from 조선일보 describes the batch as a deliberate challenge to the research community rather than a finished product. Anthropic has not released the full list of hypotheses to the public, and the company has not disclosed which scientific disciplines the proposals span. Observers say the move arrives as AI labs face growing pressure to demonstrate that foundation models contribute to discovery beyond coding assistance and document summarization.</p> <p>Automated hypothesis generation is not new, but previous efforts have produced mixed results. Some models generate ideas that sound coherent yet fail under experimental design review. Others reproduce well-known correlations without identifying causal mechanisms. A hypothesis must survive experimental testing, peer review, and replication to hold value, and automating the generation step does not automate validation.</p> <p>Anthropic's safety research team has emphasized interpretability and alignment in its public work, and this experiment adds a discovery-oriented dimension to that agenda. The company was founded by former OpenAI researchers and has marketed Claude as a model trained with constitutional AI methods intended to reduce harmful outputs. Its research publications have focused on mechanistic interpretability, red teaming, and scalable oversight.</p> <h3>How does this fit into Anthropic's broader research agenda?</h3>
+<p>The company has positioned itself as a safety-focused AI laboratory that studies model alignment and interpretability. Generating research candidates extends that work into the domain of scientific discovery.</p> <p>Anthropic has raised billions from investors including Amazon and Google, and its valuation has placed it among the best-funded AI startups. The hypothesis project represents an attempt to apply alignment-trained capabilities to open-ended scientific questions. Whether that translates into genuine research progress remains unproven.</p> <p>Reviewers at universities and government laboratories will ultimately determine whether Anthropic's output advances any field. The company has not published a formal paper describing the methodology behind the 270 proposals. Until peer-reviewed results emerge, the announcement functions as a provocation to the scientific establishment rather than a confirmed breakthrough.</p> <table border="1" cellpadding="8" cellspacing="0">
+<caption>Anthropic Hypothesis Initiative: Reported Overview</caption>
+<thead>
+<tr><th>Attribute</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Company</td><td>Anthropic PBC</td></tr>
+<tr><td>Headquarters</td><td>San Francisco, California</td></tr>
+<tr><td>Flagship models</td><td>Claude 3 family</td></tr>
+<tr><td>Reported initiative</td><td>270 AI-generated hypotheses</td></tr>
+<tr><td>Source of report</td><td>조선일보</td></tr>
+<tr><td>Current status</td><td>Under external scientific review</td></tr>
+<tr><td>Public release of full list</td><td>Not disclosed</td></tr>
+<tr><td>Formal methodology paper</td><td>Not published</td></tr>
+</tbody>
+</table> <p>Commercial terms for any future collaboration with research institutions remain under wraps. Enterprise licensing terms are currently negotiated behind closed doors. Procurement costs will depend on volume agreements. Public pricing has not been detailed in official release notes.</p> <p>The burden of proof now rests on Anthropic and the reviewers examining its machine-generated candidates. The outcome could shape how AI labs position foundation models in research workflows, or it could join a growing list of automation efforts that produced more noise than signal.</p> </main></p>`,
+    sources: [
+      { name: "Frontier AI Models Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHEyODMzY3JFQ3R4NjNNQTV0d2ZoUldVby04N2JhaWNIWWs5QWUtWWJpOEdPOUdYcU5jZUhhMHJrUGMzMXFRMFFBU1QtZXVGT3VjY25kNmhWeWt6UzJBdEFSQ0p1RGtaNnhCbUtPSHp4UDNPa29aT3hEdTFWRnhlVV9VWXhmaHVr?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797725921",
     slug: "from-model-to-agent-equipping-the-responses-api-with-a",
     title: "From model to agent: Equipping the Responses API with a computer environment",
