@@ -1,22 +1,23 @@
 {
-  "last_run_utc": "2026-12-19T21:46:59.143918+00:00",
+  "last_run_utc": "2026-12-20T00:45:18.290090+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Update on the OpenAI Foundation' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Astral: Architecture and Benchmark Analysis' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4 mini and nano' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'From model to agent: Equipping the Responses API with a computer environment' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: How Descript engineers multilingual video dubbing at scale' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic slows AI development to curb risks - The Express Tribune' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Why Codex Security Doesn't Include a SAST Report' after multiple attempts.",
+    "Techmeme AI Wire: Failed to generate story content for 'Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an' after multiple attempts.",
+    "Techmeme AI Wire: Failed to generate story content for 'Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and' after multiple attempts.",
+    "Techmeme AI Wire: Failed to generate story content for 'Analysis: Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such' after multiple attempts.",
+    "Hugging Face Research: Failed to generate story content for 'Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (478 < 1000) on 'OpenAI to acquire Astral: Architecture and Benchmark Analysis'",
-    "Word count guardrail failed (477 < 1000) on 'Why Codex Security Doesn't Include a SAST Report'"
+    "Word count guardrail failed (373 < 550) on 'Staying in the loop: Measuring human oversight of agent-mediated AI research'",
+    "Word count guardrail failed (388 < 550) on 'Introducing GPT-5.4 mini and nano'",
+    "Word count guardrail failed (673 < 1000) on 'Analysis: Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights;'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
