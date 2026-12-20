@@ -1,18 +1,18 @@
 {
-  "last_run_utc": "2026-12-20T09:49:59.469951+00:00",
+  "last_run_utc": "2026-12-20T10:39:33.515294+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Staying in the loop: Measuring human oversight of agent-mediated AI research' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Helping developers build safer AI experiences for teens' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Creating with Sora Safely' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Update on the OpenAI Foundation' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Astral: Architecture and Benchmark Analysis' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4 mini and nano' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'How Descript engineers multilingual video dubbing at scale' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Some Legitimate Research Will Be Blocked': Anthropic Adds Unpopular New 'Safegaurd' - Gizmodo' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic study finds simple AI agents beat complex tools at spotting logic bugs - Crypto Briefing' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Biggest Change Since The Mouse\": Dell CEO On OpenAI, Anthropic's New AI Tools - NDTV' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
