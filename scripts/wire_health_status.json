@@ -1,17 +1,10 @@
 {
-  "last_run_utc": "2026-12-20T15:42:31.282635+00:00",
+  "last_run_utc": "2026-12-20T16:58:28.434108+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI to acquire Promptfoo' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (753 < 1000) on 'Analysis: Staying in the loop: Measuring human oversight of agent-mediated AI research'",
-    "Word count guardrail failed (659 < 1000) on 'OpenAI to acquire Astral: Architecture and Benchmark Analysis'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }

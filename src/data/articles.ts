@@ -2,6 +2,87 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797785380",
+    slug: "staying-in-the-loop-measuring-human-oversight-of-agent",
+    title: "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    deck: "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-18T11:30:00Z",
+    updatedAt: "2026-12-18T11:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/our-newest-ai-quest-mapping-the-human-brain.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenAI Measures Human Oversight of Agent-Mediated AI Research</title>
+</head>
+<body>
+<article>
+<header>
+<h1>OpenAI Measures Human Oversight of Agent-Mediated AI Research</h1>
+<p class="byline">By AI News Staff | Breaking News</p>
+</header> <p>OpenAI is formalizing how it measures human oversight in AI research, focusing on the decisions Codex makes when designing experiments and whether researchers can identify those decisions. The effort arrives as agent-mediated systems take on more experimental design work, raising questions about where automation ends and human judgment begins.</p> <h2>How does OpenAI measure human oversight of Codex experiment design?</h2>
+<p>OpenAI tracks the choices Codex makes during experiment construction and records whether researchers can flag those choices as machine-generated. The oversight layer compares researcher interventions against agent-suggested parameters to create an audit trail of decision ownership.</p> <p>Codex, OpenAI's code-generation model, now functions as an active participant in research workflows rather than a passive tool. Researchers delegate experiment setup, hypothesis framing, and parameter selection to the agent, then review the output before execution. This delegation creates a record of every agent-initiated choice, which OpenAI can cross-reference with human edits.</p> <p>The measurement system relies on interface logging. Each time Codex proposes an experimental structure, the system timestamps the suggestion and tags it as agent-originated. When a researcher accepts, modifies, or rejects the proposal, that action is logged as a human intervention. The gap between agent suggestion and human action defines the oversight surface.</p> <h3>What does researcher identification of agent decisions reveal?</h3>
+<p>The identification rate shows how transparent Codex's experiment design remains to human operators. When researchers miss agent-driven choices, oversight gaps widen and require stronger disclosure mechanisms.</p> <p>Early signals from the program suggest that identification is not automatic. Researchers often accept Codex recommendations without recognizing which elements originated from the model. That blind spot matters because agent-designed experiments can embed assumptions that human reviewers never question. Oversight becomes performative if people sign off on work they cannot attribute.</p> <p>OpenAI's approach treats oversight as a measurable property of the research process, not a checkbox. By quantifying how often researchers catch agent decisions, the company can determine whether current transparency tools are sufficient. If identification rates fall below acceptable thresholds, the system may require more explicit labeling of agent contributions before human approval.</p> <p>The method also raises questions about liability. If an agent-designed experiment produces flawed results, responsibility depends on whether the researcher understood the model's role. Clear attribution logs help assign accountability, but only if reviewers actually read them. Oversight tools cannot compensate for inattention.</p> <p>Outside OpenAI, other labs are watching the experiment. Agent-mediated research is spreading across biology, materials science, and software engineering. Each domain faces the same problem: humans must validate work they did not perform. OpenAI's measurement framework could become a reference point for how other organizations log agent behavior.</p> <table border="1" cellpadding="6" cellspacing="0">
+<caption>Oversight Measurement Framework</caption>
+<thead>
+<tr><th>Component</th><th>Status</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>Agent model</td><td>Codex</td><td>OpenAI code-generation model used in experiment design</td></tr>
+<tr><td>Tracked signal</td><td>Decision provenance</td><td>Agent suggestion versus researcher modification</td></tr>
+<tr><td>Human metric</td><td>Identification rate</td><td>Frequency with which researchers flag agent-driven choices</td></tr>
+<tr><td>Audit output</td><td>Decision ownership log</td><td>Used for alignment review and process auditing</td></tr>
+<tr><td>Deployment scope</td><td>Internal research</td><td>Focused on experiment construction workflows</td></tr>
+</tbody>
+</table> <p>Industry observers say the program reflects a broader shift in AI development. As models assume more autonomous roles, companies must prove that humans remain in the loop in a meaningful way. Regulators and enterprise buyers increasingly ask for evidence of oversight, not just assurances.</p> <p>OpenAI has not disclosed how the identification data will shape future model releases or whether external auditors will receive access to the logs. Contract terms for any eventual commercial oversight tooling remain under wraps. What is clear is that the company is treating human judgment as a variable to be measured, managed, and demonstrated.</p></article></body></meta></meta></head></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/human-oversight-of-ai-research", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797785908",
+    slug: "amazon-and-google-now-own-about-575-billion-of-anthropi",
+    title: "Amazon and Google Now Own About $575 Billion of Anthropic Stock - The Globe and Mail",
+    deck: "Amazon and Google Now Own About $575 Billion of Anthropic Stock The Globe and Mail",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-20T16:05:07Z",
+    updatedAt: "2026-12-20T16:05:07Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/try-google-pics-easy-image-creation-and-editing-in-goog.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Amazon and Google Now Own About $575 Billion of Anthropic Stock The Globe and Mail...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p><strong>SAN FRANCISCO</strong>: Amazon and Google have increased their cumulative investment in AI startup Anthropic to approximately $575 billion according to recent reporting from The Globe and Mail. This massive capital injection secures the infrastructure and compute resources necessary for the development of the Claude model family.</p> <h2>How much capital have Amazon and Google invested in Anthropic?</h2>
+<p>The combined holdings of Amazon and Google in Anthropic now total roughly $575 billion. These investments provide the startup with the massive financial runway needed to compete with OpenAI and Microsoft.</p> <p>The scale of this investment reflects a strategic shift in the AI arms race. Rather than building every model in house, the cloud giants are leveraging a "partnership" model. This approach allows them to maintain a dominant position in the infrastructure layer while betting on a leading third party developer to drive consumer and enterprise adoption.</p> <h3>Why are these cloud giants investing so heavily?</h3>
+<p>Amazon and Google want to ensure that Anthropic's high demand for compute stays within their respective cloud ecosystems. By owning a significant stake, they guarantee a steady stream of high margin revenue from AWS and Google Cloud Platform.</p> <p>For Amazon, the partnership is a direct counter to the Microsoft and OpenAI alliance. By integrating Claude into AWS Bedrock, Amazon offers enterprise customers a top tier alternative to GPT 4. Google's involvement follows a similar logic. Despite having Gemini, Google benefits from a diversified AI portfolio that prevents any single competitor from monopolizing the LLM market.</p> <p>The financial arrangement is not merely about equity. It is a circular economy of compute credits. Much of the investment is effectively recycled back into the cloud providers as Anthropic pays for the TPU and GPU clusters required to train its next generation of models.</p> <h3>What are the technical specifications of the partnership?</h3>
+<p>The partnership centers on the delivery of massive compute clusters and API integration across cloud platforms. These agreements ensure Anthropic has priority access to the latest hardware iterations.</p> <table> <thead> <tr> <th>Partner</th> <th>Primary Contribution</th> <th>Integration Point</th> <th>Strategic Goal</th> </tr> </thead> <tbody> <tr> <td>Amazon</td> <td>AWS Trainium & Inferentia</td> <td>AWS Bedrock</td> <td>Enterprise Cloud Dominance</td> </tr> <tr> <td>Google</td> <td>TPU v5p Infrastructure</td> <td>Vertex AI</td> <td>Model Ecosystem Diversity</td> </tr> </tbody>
+</table> <h3>Who wins and who loses in this consolidation?</h3>
+<p>The primary winners are Anthropic and the cloud providers who lock in long term usage agreements. Smaller AI startups may find it harder to compete as the "compute moat" grows wider.</p> <p>OpenAI faces a more crowded field. While Microsoft provides a similar backbone for OpenAI, the dual support of Amazon and Google gives Anthropic an unprecedented level of redundancy and resource access. However, the risk falls on the developers. If Anthropic becomes too dependent on these two giants, it may lose the independence that originally defined its mission as a "safety first" AI company.</p> <h3>What are the regulatory and operational risks?</h3>
+<p>Antitrust regulators are likely to scrutinize these deals for potential anti competitive behavior. There are concerns that such deep ties could lead to preferential treatment or the exclusion of other AI models from major cloud platforms.</p> <p>There is also the risk of "compute inflation." As these companies pour billions into hardware, the cost of training larger models may scale faster than the revenue those models generate. If the productivity gains from AI do not materialize for the end user, the $575 billion valuation could face a correction.</p> <p>Commercial terms for specific enterprise licenses remain under wraps, and public pricing for the highest tier of Claude integration has not been detailed in official release notes. Most contracts are currently negotiated behind closed doors based on volume agreements.</p> <h3>What is the long term outlook for Anthropic?</h3>
+<p>Anthropic is positioned to be the primary alternative to the Microsoft ecosystem. Its success depends on whether Claude can maintain a performance edge over Gemini and GPT.</p> <p>The sheer volume of capital from The Globe and Mail report indicates that the industry is still in a "land grab" phase. The objective is not immediate profitability, but the total capture of the AI infrastructure market. As Anthropic continues to scale, its ability to maintain its safety guidelines while satisfying the commercial demands of its two biggest investors will be the ultimate test of its governance.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0RMVm1TNWJtWXd1VTBkUDZwbWZvdkJfU2JxZlZKX1lNUFNWQ3FEQnNkMEFkSHVyZnd5dEZvVWhLWFEtNG9lYkFMY00xMTg3aV9NYTd5VEJPdmlOODdGQUJOV2tPeXozOEt2LWUtRDByRlJKS2NrVGFaaTRiTHlFMTRmTUFINkhucHdIME05d1h3T0FucC1Ya0ZtblgyaGtYRE1jMUxQZloyeGNLOUI0UmJvX0V6dVlHYVRfYzRIR1NWdE14Y0ZNQTNlcGZhUmNFXzhuWDEwTzZkUGJzTnF3?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797781136",
     slug: "how-descript-engineers-multilingual-video-dubbing-at-sc",
     title: "Analysis: How Descript engineers multilingual video dubbing at scale",
