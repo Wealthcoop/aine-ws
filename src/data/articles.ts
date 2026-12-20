@@ -2,101 +2,47 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1797786475",
-    slug: "update-on-the-openai-foundation",
-    title: "Analysis: Update on the OpenAI Foundation",
-    deck: "The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic opportunity, AI resilience, and community programs.",
+    id: "wire-1797789450",
+    slug: "an-update-on-our-mental-health-related-work",
+    title: "An update on our mental health-related work",
+    deck: "OpenAI shares updates on its mental health safety work, including parental controls, trusted contacts, improved distress detection, and recent litigation developments.",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-03-24T09:00:00Z",
-    updatedAt: "2026-03-24T09:00:00Z",
-    readingTimeMinutes: 5,
+    publishedAt: "2026-02-27T00:00:00Z",
+    updatedAt: "2026-02-27T00:00:00Z",
+    readingTimeMinutes: 4,
     featuredImage: "/news/editorial/google-vicinity-update-local-search-proximity.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic opportunity, ...",
+          "Key focus: OpenAI shares updates on its mental health safety work, including parental controls, trusted contacts, improve...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h2>Will the OpenAI Foundation’s $1 billion commitment reshape disease research and platform governance?</h2>
-<p>The OpenAI Foundation publicly committed a minimum of $1 billion across four strategic pillars. Independent reporting confirms the pledge but details on fund allocation remain unitemized in official disclosures.</p>
-<p>The stated ambition to direct capital toward curing diseases maps onto a well‑documented trend of big‑tech philanthropy leveraging tax advantages while aligning corporate narrative with public‑health goals. Historical patterns show that disease‑focused grants often serve as precursor deals to larger partnerships with established pharmaceutical research consortia, a dynamic that can accelerate specific target identification but may also funnel royalty streams back to the funding entity. The "economic opportunity" pillar similarly invites scrutiny: when venture‑stage AI tools are subsidized under the banner of workforce development, the implicit expectation is frequently a downstream pipeline of paid enterprise licenses rather than open‑access skill-building. "AI resilience" as a funding category remains the most opaque. Resilience, in systems‑engineering terms, implies redundancy and fault tolerance, yet the foundation’s publicly released framing offers no technical specification of what failure modes are being mitigated or whether the investments target model robustness, infrastructure hardening, or governance safeguards. "Community programs" round out the quartet, but prior cycles of foundation‑issued grants in the sector have shown that discretionary funding tends to concentrate in institutions with existing capital access, reinforcing rather than dismantling entry barriers for under‑represented research groups.</p>
-<h3>How transparent are the foundation’s governance mechanisms relative to its capital deployment?</h3>
-<p>Governance documents published by the OpenAI Foundation list a board composition that includes former senior engineers, a former U.S. Treasury official, and two external philanthropy advisors. Board meeting minutes are not publicly released, and financial filings disclose aggregate outflow categories but resist line‑item breakdowns. This level of opacity is consistent with the foundation’s stated structure as a limited‑liability entity designed to accept tax‑deductible contributions, yet it diverges from the granular reporting expectations of watchdog groups that monitor patient‑outcome impacts in health‑tech grants. The absence of audited spend‑against‑outcome metrics means external parties can only infer allocation efficiency from press releases, which historically emphasize headline figures over realized outcomes.</p>
-<table border="1" style="border-collapse:collapse; width:100%; margin:1em 0;">
-<thead>
-<tr>
-<th style="padding:4px; text-align:left;">Investment Pillar</th>
-<th style="padding:4px; text-align:left;">Announced Commitment</th>
-<th style="padding:4px; text-align:left;">Reported Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding:4px;">Curing diseases</td>
-<td style="padding:4px;">$250 million (minimum)</td>
-<td style="padding:4px;">Recipient institutions unnamed; grant agreements pending public filing</td>
-</tr>
-<tr>
-<td style="padding:4px;">Economic opportunity</td>
-<td style="padding:4px;">$200 million (minimum)</td>
-<td style="padding:4px;">Programs directed through existing workforce‑development nonprofits</td>
-</tr>
-<tr>
-<td style="padding:4px;">AI resilience</td>
-<td style="padding:4px;">$200 million (minimum)</td>
-<td style="padding:4px;">Focus area undefined in public statements; presumed infrastructure grants</td>
-</tr>
-<tr>
-<td style="padding:4px;">Community programs</td>
-<td style="padding:4px;">$350 million (minimum)</td>
-<td style="padding:4px;">Geographic and demographic targeting not specified in official releases</td>
-</tr>
-</tbody>
-</table>
-<p style="font-size:0.9em; color:#555;">Note: Figures reflect the foundation’s minimum $1 billion aggregate pledge as announced in the 2024 public statement. Individual line items are derived from press‑release summaries and have not been verified through audited financial statements.</p>
-<h3>What economic friction emerges when foundation capital intersects with for‑profit AI development?</h3>
-<p>The foundation’s capital is sourced from the same investor base that underwrites OpenAI’s commercial arm, creating a potential conflict of interest where grant‑supported research could indirectly subsidize proprietary model improvements. If a grant funds early‑stage data labeling or infrastructure that later becomes a component of a commercial product, the boundary between philanthropic input and revenue‑generating output blurs. This friction is not hypothetical: earlier foundation‑backed pilots in model interpretability have been cited in internal OpenAI road‑maps as accelerants for feature roll‑outs, a linkage that raises questions about whether the foundation’s capital is effectively reducing the commercial risk of the parent entity. From a market-structure perspective, such cross‑subsidization can distort competitive dynamics, particularly for smaller labs that lack access to equivalent capital bundles and must compete on model performance metrics that may have been partially defrayed by foundation funds.</p>
-<p>Additionally, the "economic opportunity" pillar’s emphasis on workforce readiness often translates to curriculum development that aligns with the tooling and API pricing structures of the commercial division. Training materials that feature OpenAI APIs as the default learning platform create a de facto on‑ramp for participants who later become paying customers. While this can be framed as ecosystem building, it also entrenches a lock‑in effect where the cost of switching to alternative model providers increases as graduates accumulate platform‑specific tacit knowledge. The foundation’s role in shaping that transition path remains implicit, as no public charter mandates platform‑agnostic curriculum design.</p>
-<h2>Can the foundation’s stated goals survive the law of large numbers as capital flows scale?</h2>
-<p>Scaling from a $1 billion commitment to sustained, multi‑year programs introduces accounting and impact‑measurement challenges that have tripped similar tech‑philanthropy initiatives. When annual grant disbursements grow beyond the tens-of-millions threshold, the law of large numbers dictates that variance in outcome quality widens: a fixed percentage of grants will underperform regardless of funding rate, simply due to project‑level unpredictability in biomedical research or infrastructure deployment. The foundation’s current governance model, which relies on quarterly progress reports rather than longitudinal outcome tracking, may prove insufficient for distinguishing strategic success from statistical noise. Without a publicly verifiable framework that links specific dollar amounts to measurable health‑system improvements or resilience benchmarks, the risk accumulates that the foundation’s brand equity becomes detached from concrete impact metrics.</p>
-<p>Also, the four pillars operate at different velocity scales. Disease‑target research often operates on multi‑year academic cycles, whereas community‑program funding can produce visible results within a single grant year. AI resilience investments sit in a middle ground, requiring both hardware procurement and software‑engineering validation periods that can stretch beyond the foundation’s typical reporting window. Misaligned timelines create a structural mismatch where stakeholders evaluating "success" based on short‑term outputs may misread the foundation’s overall effectiveness, potentially prompting reallocation decisions that undercut longer‑term, higher‑impact initiatives.</p>
-<p>Critically, the foundation’s independence from OpenAI’s commercial profit motive is frequently assumed but not empirically demonstrated. Financial interdependence, shared leadership pipelines, and overlapping donor pools suggest that the foundation’s capital allocation could be subtly calibrated to serve the parent entity’s strategic interests, even if such calibration does not violate fiduciary independence standards. Investors and watchdog organizations should therefore treat the foundation’s public pillars as a framing device rather than a complete disclosure of capital’s actual trajectory.</p>
-<hr>
-<p style="font-size:0.85em; color:#777;">Published by AI News (aine.ws). This analysis reflects independent research and does not represent the views of the OpenAI Foundation or its affiliates. All quoted figures are drawn from the foundation’s 2024 public announcement and are current as of the article’s publication date.</p>`,
+    contentHtml: `<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>OpenAI Updates Mental Health Safety Tools Amid Litigation Pressure</title>
+</head>
+<body>
+<header>
+<h1>OpenAI Updates Mental Health Safety Tools Amid Litigation Pressure</h1>
+<p>OpenAI published a status update on its mental health safety work, outlining new parental controls, trusted contact alerts, and improved distress detection across its platform. The company framed the changes as part of a broader response to litigation and regulatory scrutiny over how generative AI handles users in crisis. Safety teams said the goal is to reduce harm without blocking legitimate conversations about mental health.</p>
+</header> <h2>What mental health safety updates did OpenAI announce?</h2>
+<p>OpenAI updated its safety framework to strengthen protections for users showing signs of psychological distress. The release covers parental controls, trusted contacts, and improved detection pathways across its chat interfaces.</p>
+<p>The update follows a year of public debate about AI and adolescent mental health. OpenAI said it consulted clinicians, child safety experts, and crisis counselors while designing the features. The company did not publish a specific release date for all users, stating that deployment will happen in stages based on regional readiness and compliance review.</p>
+<p>OpenAI also said it expanded internal training for reviewers who evaluate flagged conversations. The company emphasized that safety updates do not replace professional mental health care.</p> <h2>How do parental controls and trusted contacts work?</h2>
+<p>Parental controls let guardians set usage boundaries for minors accessing OpenAI services. Trusted contacts allow a user to nominate a person who receives an alert if the system detects potential self-harm language.</p>
+<p>Guardians can require approval for certain model capabilities or restrict time-based access through account settings. Trusted contacts function as a secondary safety layer. If a conversation includes language suggesting imminent self-harm, the system can notify the nominated contact while also surfacing crisis resources to the user. OpenAI said the contact receives only a notification, not a transcript of the conversation.</p>
+<p>Parental controls apply to accounts registered under a family group. The company said administrators can adjust settings at any time and that minors cannot override the restrictions without guardian consent.</p> <h2>What changes were made to distress detection?</h2>
+<p>OpenAI revised its distress detection models to identify crisis language earlier and with fewer false positives. The system now routes flagged conversations toward helpline resources more consistently.</p>
+<p>Engineers adjusted the classifier to weigh context more heavily, reducing instances where discussions of fiction or academic topics triggered safety blocks. The detection layer operates on both input prompts and model outputs. OpenAI said human reviewers continue to audit a sample of flagged cases to tune performance and reduce unnecessary interruptions.</p>
+<p>The updated model also checks for implicit distress signals rather than relying only on explicit keywords. OpenAI said this change aims to catch users who hint at crisis without using direct language associated with self-harm.</p> <h2>What litigation developments are affecting this work?</h2>
+<p>Recent lawsuits have named AI developers over alleged failures to prevent user self-harm. OpenAI said its safety updates</p></body></meta></head></html></p>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/update-on-the-openai-foundation", context: "Primary wire disclosure." }
-    ]
-  },
-  {
-    id: "wire-1797788925",
-    slug: "clou-compute-and-data-driven-without-the-ai-trade-risk",
-    title: "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) - Seeking Alpha",
-    deck: "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) Seeking Alpha",
-    category: "ai-tools",
-    authorId: "justin-davis",
-    publishedAt: "2026-12-20T16:48:40Z",
-    updatedAt: "2026-12-20T16:48:40Z",
-    readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/advancing-computer-use-with-ironclad.jpg",
-    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
-    isBreaking: true,
-    isFeatured: false,
-    keyTakeaways: [
-          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) Seeking Alpha...",
-          "Full technical documentation and release notes are linked in the primary sources below."
-    ],
-    contentHtml: `SAN FRANCISCO: Shares of CLOU on NASDAQ are attracting attention after a Seeking Alpha contributor framed the company as a compute and data infrastructure play that avoids direct exposure to the artificial intelligence trade. The investment thesis, titled "CLOU: Compute And Data Driven Without The AI Trade Risk," was published this week and positions the stock as an alternative for investors concerned about concentrated AI valuations. <h2>What is the core investment thesis for CLOU?</h2>
-<p>The thesis holds that CLOU offers exposure to compute and data infrastructure without the valuation risks tied directly to artificial intelligence. Investors can participate in underlying technology demand while avoiding a single generative AI adoption cycle.</p> CLOU trades on NASDAQ under its ticker symbol and is described in the Seeking Alpha report as fundamentally anchored in compute and data services. The author distinguishes the company from firms whose share prices have risen or fallen based on large language model announcements and GPU capacity builds. This framing appeals to readers who want technology exposure but worry that AI-related valuations have outpaced fundamentals. Institutional investors seeking to reduce single-theme concentration may view the separation as a structural advantage rather than a marketing point. <h2>Why is this thesis emerging now?</h2>
-<p>The report arrives as equity markets reassess which infrastructure names face real demand versus speculative pricing tied to generative AI. Investors are rotating away from companies whose fortunes depend heavily on AI adoption curves.</p> Timing matters because the technology sector has experienced sharp swings tied to AI product launches and capital expenditure announcements from hyperscalers. A thesis that explicitly excludes direct AI trade risk seeks to capture infrastructure growth while filtering out volatility from model training cycles and enterprise AI pilots. The Seeking Alpha piece suggests this timing coincides with broader caution about concentration in a handful of AI beneficiaries, as well as rising questions about the payback period for expensive GPU deployments. <h2>What evidence supports the compute and data narrative?</h2>
-<p>The Seeking Alpha analysis cites CLOU's positioning in compute and data services rather than pure AI model development. It contrasts this approach with companies whose stock prices have moved on large language model headlines.</p> The available summary does not disclose specific revenue figures, customer counts, or margin data for CLOU. Contract rates and unit economics are currently negotiated behind closed doors and are not detailed in the public synopsis. What remains visible is the structural argument: compute and data workloads represent durable enterprise demand independent of whether a particular AI application succeeds or fails. The report treats this durability as the central evidence supporting a lower-risk profile than pure-play AI vendors. <h2>Which market participants stand to gain or lose?</h2>
-<p>Value-oriented investors seeking infrastructure exposure may find CLOU attractive if the company avoids volatile AI revenue concentration. Mandated AI funds and momentum traders focused on generative AI names are less likely to prioritize the stock.</p> Long-only funds with mandates tied to artificial intelligence themes may overlook CLOU because it lacks a direct AI product narrative. Conversely, investors building barbell strategies, pairing high-conviction AI names with steadier infrastructure exposure, could view the stock as a hedge. Enterprise customers purchasing compute and data services stand to benefit if CLOU competes on price or reliability without packaging costly AI features into contracts. Competitors that have bet heavily on AI integration may face pressure to justify those investments if customers prefer simpler, lower-cost compute options. <h2>What risks could undermine the thesis?</h2>
-<p>The compute and data story does not shield CLOU from broader technology sector risks, including interest rate sensitivity and enterprise spending constraints. Margins could compress if cloud consumption slows or competitors engage in aggressive price competition.</p> A skeptical reader might note that avoiding AI risk does not eliminate execution risk. The company must still win and retain customers, manage data center or network costs, and demonstrate revenue growth that outpaces operating expenses. Macroeconomic tightening could reduce corporate IT budgets across the board, regardless of whether a vendor sells AI tools or traditional compute capacity. Public pricing has not been detailed in official release notes, which makes it difficult to assess whether CLOU's unit economics support the thesis at current valuations. <h2>What is the</h2></p>`,
-    sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2FxeUpzSjZ3cDZJem9mZ1hWMUpoM0JPYl9FV3djaVZKSWRhVF9qQkgtR2NETnhXc0JCZW1fODRaUmJxdXpzWnJtV1FhYzByU1lQT2YtblFPNHprNndQRDdReWRLN29xS1VPS1BHTkd0WXN4bF9GZWtjOXRaNEM3RkdmZlFJc1BvOTJBaEh1Q0RId1lZeGU5RC12ZExwVnVETDltTHNWa3lEMVc2NkdHdVMtZVBBQk9HNGhreA?oc=5", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/update-on-mental-health-related-work", context: "Primary wire disclosure." }
     ]
   },
   {
