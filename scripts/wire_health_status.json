@@ -1,22 +1,21 @@
 {
-  "last_run_utc": "2026-12-21T02:15:15.698341+00:00",
+  "last_run_utc": "2026-12-21T03:23:17.082297+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Helping developers build safer AI experiences for teens' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Creating with Sora Safely' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Reasoning models struggle to control their chains of thought, and that's good' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.4 Thinking System Card' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Ensuring AI use in education leads to opportunity' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic co-founder Jack Clark says the singularity \"basically\" began in summer 2026 - Crypto Briefing' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for '3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules - Yahoo Finance' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic co-founder Jack Clark says the singularity \"basically\" began in summer 2026 - Crypto Briefing' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Dolphin Daily | Anthropic Tops $2T, OpenAI's Loans Tighten: AI Duo Diverge? - Longbridge' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Nasdaq-100 Entry Could Trigger $18.7 Billion in Buying - but New Shares Are Coming - International' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target - investingLive' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Indian-origin engineers develop Rattle at Anthropic - New India Abroad' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Global Market Today: Asian stocks open higher following Wall Street gains - The Economic Times' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Morgan Stanley (MS) Deploys AI Agents Across Financial Operations - Simply Wall St' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'The Week Ahead: US Consumer Confidence and Singapore CPI Carry a Holiday-Thinned Calendar - Longbridge' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Joins Nasdaq-100 as U.S. Data Releases Fill Holiday Week - www.tokenpost.com' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (48 < 1000) on 'Analysis: OpenAI to acquire Astral: Architecture and Benchmark Analysis'",
-    "Word count guardrail failed (376 < 550) on '3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules - Yahoo Finance'"
+    "Word count guardrail failed (179 < 550) on 'Crypto Morning Brief: Justin Sun Refiles Lawsuit Against WLFI, Anthropic Faces Boycott Wave - \u6df1\u6f6eTechFlow'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
