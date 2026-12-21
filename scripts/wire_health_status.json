@@ -1,11 +1,18 @@
 {
-  "last_run_utc": "2026-12-21T14:23:58.192723+00:00",
+  "last_run_utc": "2026-12-21T16:10:29.349792+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4: Architecture and Benchmark Analysis' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'When we look at AI all we see is ourselves' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Replaces CoreWeave in Nasdaq 100's Ironic Twist on the AI Trade - Barron's' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic will block Claude from helping researchers train new AI models - Quartz' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Claude research ban 'hobbles tech development': Chinese expert - South China Morning Post' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Restricts Claude From Training Help - Briefs Finance' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Hits The Big Leagues - Seeking Alpha' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'The $2 Trillion Reason Anthropic Is Getting So Protective Of Claude - Forbes' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic is reportedly developing voice approval for Claude actions - Crypto Briefing' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic stock has surged into the Nasdaq 100: here's why it could sell off next - Invezz' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
