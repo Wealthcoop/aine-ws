@@ -1,14 +1,11 @@
 {
-  "last_run_utc": "2026-12-21T08:20:48.782203+00:00",
+  "last_run_utc": "2026-12-21T14:23:58.192723+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Terrible\" and \"Anti-Human\": New Group of Researchers Breaks Away From Anthropic - 36Kr' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'ANT: Anthropic Stock at Record High Ahead of Nasdaq 100 Debut, CoreWeave Departs - TradingView' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic warns AI can erode thinking in schools and work - Emergent' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Nscale's Data Center for Anthropic Damaged Before Pause, Report Says - Bloomberg.com' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4: Architecture and Benchmark Analysis' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
