@@ -1,20 +1,24 @@
 {
-  "last_run_utc": "2026-12-21T04:46:30.581762+00:00",
+  "last_run_utc": "2026-12-21T07:12:38.772487+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Discloses That AI Agents Create Their Own Administrative Bloat And Bureaucratic Red Tape - Forbes' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Ex-Anthropic researcher asks all labs to pause AI for a day on Christmas - India Today' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Market Cap Tops $2 Trillion for First Time; Hong Kong AI Stocks Rally, DeepZero Tech Surges 28%' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'PR to delete Anthropic's Rattle breaks GitHub record with 12,360 reacts - MLQ.ai' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Joins Nasdaq 100 Today: Can Index Boost Support $2 Trillion Valuation - TradingKey' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'AI Watch: US chip curbs, Anthropic restrictions, OpenAI probe and Hyundai's AI push - CNBC TV18' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Update on the OpenAI Foundation' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Astral: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Reasoning models struggle to control their chains of thought, and that's good' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.4 Thinking System Card' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Ensuring AI use in education leads to opportunity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing ChatGPT for Excel and new financial data integrations' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Extending single-minus amplitudes to gravitons' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Understanding AI and learning outcomes' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (122 < 1000) on 'OpenAI to acquire Astral: Architecture and Benchmark Analysis'",
-    "Word count guardrail failed (6 < 550) on 'OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry'",
-    "Word count guardrail failed (88 < 550) on 'Anthropic's market cap exceeds 2 trillion, triggering a resonance across the global AI sector, with DeepMotion'"
+    "Word count guardrail failed (872 < 1000) on 'Introducing GPT-5.4: Architecture and Benchmark Analysis'",
+    "Word count guardrail failed (427 < 550) on 'Our First Proof submissions'",
+    "Word count guardrail failed (76 < 550) on 'Bringing ChatGPT to GenAI.mil'",
+    "Word count guardrail failed (806 < 1000) on 'Analysis: Introducing OpenAI Frontier'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
