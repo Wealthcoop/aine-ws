@@ -1,19 +1,23 @@
 {
-  "last_run_utc": "2026-12-21T16:10:29.349792+00:00",
+  "last_run_utc": "2026-12-21T19:32:06.737385+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'When we look at AI all we see is ourselves' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Replaces CoreWeave in Nasdaq 100's Ironic Twist on the AI Trade - Barron's' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic will block Claude from helping researchers train new AI models - Quartz' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Claude research ban 'hobbles tech development': Chinese expert - South China Morning Post' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Restricts Claude From Training Help - Briefs Finance' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Hits The Big Leagues - Seeking Alpha' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'The $2 Trillion Reason Anthropic Is Getting So Protective Of Claude - Forbes' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic is reportedly developing voice approval for Claude actions - Crypto Briefing' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic stock has surged into the Nasdaq 100: here's why it could sell off next - Invezz' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Voyager' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-Ada helps physicists make progress on decades-old problems' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'The next generation of game development' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.4: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.4 Thinking System Card' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Ensuring AI use in education leads to opportunity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing ChatGPT for Excel and new financial data integrations' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Extending single-minus amplitudes to gravitons' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Understanding AI and learning outcomes' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (160 < 1000) on 'Analysis: Update on the OpenAI Foundation'",
+    "Word count guardrail failed (115 < 1000) on 'Analysis: GPT-5.3 Instant: Smoother, more useful everyday conversations'",
+    "Word count guardrail failed (207 < 1000) on 'Analysis: Our agreement with the Department of War'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
