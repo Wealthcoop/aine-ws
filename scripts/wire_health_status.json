@@ -1,22 +1,15 @@
 {
-  "last_run_utc": "2026-12-21T20:31:28.141966+00:00",
+  "last_run_utc": "2026-12-22T01:13:19.345675+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Voyager' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'GPT-Ada helps physicists make progress on decades-old problems' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'The next generation of game development' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'OpenAI to acquire Promptfoo' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Sharing our current approach to aligning Claude - Anthropic' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 - Barron's' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic revises Claude Constitution to curb AI agent misuse' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Is Up Nearly 70% Since Its IPO. Is It a Buy at $140 for 2027? - The Motley Fool' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why Anthropic Stock Is Down Today - Yahoo Finance' after multiple attempts."
+    "Google AI News: Failed to generate story content for '70 of our most helpful tips and prompts of 2026' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (412 < 1000) on 'Alphabet Vs Anthropic Stock: Why A Top Analyst Favours Google - TalkMarkets - Howl.link'",
-    "Word count guardrail failed (45 < 550) on 'Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today - Benzinga'"
+    "Word count guardrail failed (170 < 550) on 'Nvidia scandal propels Congress to crack down on chip exports'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
