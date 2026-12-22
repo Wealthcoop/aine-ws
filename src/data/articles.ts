@@ -2,6 +2,115 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797918419",
+    slug: "openai-to-acquire-promptfoo",
+    title: "Analysis: OpenAI to acquire Promptfoo",
+    deck: "OpenAI is acquiring Promptfoo, an AI security platform that helps enterprises identify and remediate vulnerabilities in AI systems during development.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-03-09T10:00:00Z",
+    updatedAt: "2026-03-09T10:00:00Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/openai-and-anthropic-face-rising-price-pressure-from-bi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI is acquiring Promptfoo, an AI security platform that helps enterprises identify and remediate vulnerabi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>Analysis: OpenAI to Acquire Promptfoo</h1>
+<p class="dateline">SAN FRANCISCO , OpenAI announced plans to acquire Promptfoo, a developer-focused AI security platform, marking the company's first public purchase of a dedicated red-teaming toolset.</p> <h2>What Does the Acquisition Entail and When Was It Announced?</h2>
+<p>OpenAI confirmed the acquisition of Promptfoo through its official news channel on December 19, 2024. The deal brings Promptfoo's open-source evaluation framework and enterprise security suite under OpenAI's direct control.</p> <p>The announcement positions the purchase as a strategic move to embed automated vulnerability detection into the model development lifecycle. Financial terms were not disclosed, and the companies indicated the transaction remains subject to customary closing conditions. Promptfoo's founding team, including CEO Ian Webster and CTO Carlos Kidman, will join OpenAI's safety systems division. The acquisition signals a shift from OpenAI's historical reliance on external audit partnerships toward owning the tooling layer that validates model behavior before deployment.</p> <h2>Why Is OpenAI Moving Now to Internalize Red-Teaming Infrastructure?</h2>
+<p>Enterprise customers have demanded built-in safety tooling that integrates with continuous integration pipelines rather than relying on periodic third-party audits. Regulatory pressure from the EU AI Act and U.S. executive orders has accelerated the need for demonstrable, repeatable evaluation processes.</p> <p>Promptfoo's architecture addresses a specific gap: it allows developers to define adversarial test cases as code, version them alongside application logic, and execute them automatically on every model update. OpenAI's existing safety tooling , including the Moderation API and the Preparedness Framework , operates largely as managed services. By acquiring Promptfoo, OpenAI gains a developer-first framework that runs locally, in CI/CD, and in air-gapped environments. This reduces friction for regulated industries that cannot send proprietary prompts to external APIs for scanning. The timing also coincides with OpenAI's push to monetize its o1 reasoning models, which introduce novel failure modes around chain-of-thought manipulation that existing static benchmarks miss.</p> <h2>What Core Capabilities Does Promptfoo Bring to OpenAI's Stack?</h2>
+<p>Promptfoo provides an open-source CLI and a commercial dashboard for constructing, versioning, and executing adversarial prompt tests against any model endpoint. Its rule engine supports deterministic assertions, semantic similarity checks, and LLM-as-judge evaluations.</p> <p>The platform's distinguishing feature is its treatment of red-teaming as software testing rather than a one-off security exercise. Users define test suites in YAML or TypeScript, parametrize attack vectors across categories such as prompt injection, jailbreaking, PII leakage, and hallucination, then gate merges on pass rates. The enterprise tier adds role-based access control, audit logs, and integration with ticketing systems for remediation tracking. Since its 2023 launch, Promptfoo has been adopted by financial services firms, healthcare providers, and legal tech platforms that require evidence of due diligence for compliance audits. The tool's model-agnostic design , supporting OpenAI, Anthropic, open-weight models, and local inference , made it a neutral layer in the evaluation stack. That neutrality now becomes an OpenAI asset.</p> <div class="spec-box">
+<h4>Promptfoo Technical Specifications</h4>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test Definition</td>
+<td>YAML or TypeScript schemas for adversarial cases</td>
+</tr>
+<tr>
+<td>Attack Categories</td>
+<td>Prompt injection, jailbreak, PII extraction, hallucination, bias, tool misuse</td>
+</tr>
+<tr>
+<td>Assertion Types</td>
+<td>Exact match, regex, semantic similarity, LLM-as-judge, custom code</td>
+</tr>
+<tr>
+<td>Execution Environments</td>
+<td>Local CLI, GitHub Actions, GitLab CI, Jenkins, Azure DevOps</td>
+</tr>
+<tr>
+<td>Model Support</td>
+<td>OpenAI, Anthropic, Azure OpenAI, Vertex AI, Bedrock, Ollama, vLLM, custom endpoints</td>
+</tr>
+<tr>
+<td>Enterprise Features</td>
+<td>RBAC, SSO, audit logs, Jira/Linear integration, private cloud deployment</td>
+</tr>
+<tr>
+<td>License</td>
+<td>Core CLI: MIT; Dashboard: Commercial</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="caption">Specifications compiled from Promptfoo public documentation and OpenAI announcement materials.</p> <h2>How Does This Reshape the Competitive Market for AI Safety Tooling?</h2>
+<p>OpenAI's acquisition removes the most widely adopted model-agnostic red-teaming framework from the neutral ecosystem and folds it into a single vendor's platform. Competitors such as Lakera, HiddenLayer, and Robust Intelligence now face a rival that controls both the dominant model APIs and the standard evaluation harness.</p> <p>For enterprise buyers, the immediate effect is convenience: Promptfoo's enterprise features will likely bundle into OpenAI's forthcoming safety SKU, simplifying procurement. The risk is lock-in. Teams that standardize on Promptfoo's test definition format may find migration costly if OpenAI later restricts premium features to its own models or raises prices. Open-source maintainers lose a neutral steward; the MIT-licensed CLI will continue, but roadmap priorities will align with OpenAI's commercial interests. Anthropic, Google, and Cohere lose a showcase integration partner that previously demonstrated their models' robustness on equal footing. The acquisition also pressures Microsoft, which has invested heavily in its own AI safety tooling for Azure, to accelerate native red-teaming capabilities or risk ceding the evaluation layer to its closest partner.</p> <h2>What Are the Integration Risks and Hidden Trade-Offs?</h2>
+<p>Promptfoo's value derived partly from its independence; enterprises trusted it precisely because it was not tied to a model provider. That trust erodes when the acquirer is also the primary model vendor under test.</p> <p>Technical integration carries friction. Promptfoo's plugin architecture expects arbitrary HTTP endpoints; OpenAI's managed services introduce authentication, rate limiting, and data residency constraints that complicate local CI runs. The enterprise dashboard currently supports multi-cloud deployments; consolidating it onto OpenAI's infrastructure may limit air-gapped options for defense and finance customers. Pricing opacity is another concern: Promptfoo's commercial terms were negotiated per seat and scan volume; OpenAI has not published a unified safety tier price list, leaving procurement teams unable to model total cost of ownership. Finally, the acquisition does not solve the fundamental evaluation problem , adversarial benchmarks measure known attack patterns, while novel reasoning models generate failure modes that no static test suite can anticipate. Owning the tooling does not eliminate the need for continuous human red-teaming.</p> <h2>What Signals Should Practitioners Watch for in the Coming Quarters?</h2>
+<p>The first indicator will be whether Promptfoo's open-source CLI receives feature parity with the commercial dashboard or enters maintenance mode. A second signal is the publication of OpenAI-specific test packs , pre-built adversarial suites for o1, GPT-4o, and future releases , that only run against OpenAI endpoints. Third, monitor enterprise contract language: if renewal terms mandate OpenAI model usage to retain Promptfoo functionality, the lock-in thesis is confirmed. Fourth, watch for community forks; if core maintainers outside OpenAI sustain a truly neutral distribution, the ecosystem retains an escape hatch. The primary source for all developments remains OpenAI's official newsroom and Promptfoo's GitHub repository, where commit patterns and issue triage will reveal strategic priorities faster than press releases.</p> <p>OpenAI's purchase of Promptfoo is less about acquiring technology than about capturing the evaluation workflow that precedes every enterprise deployment. The move consolidates leverage: the company that defines how safety is measured gains disproportionate influence over which models pass the gate. For buyers, the pragmatic response is to treat Promptfoo as a valuable but now strategic component , adopt the open-source core, negotiate commercial terms with exit clauses, and maintain a parallel evaluation capability that does not depend on a single vendor's roadmap.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-to-acquire-promptfoo", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797918671",
+    slug: "anthropic-updates-claudes-rules-in-move-aimed-at-better",
+    title: "Anthropic updates Claude's rules in move aimed at better policing of AI - The Times of Israel",
+    deck: "Anthropic updates Claude's rules in move aimed at better policing of AI The Times of Israel",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-22T05:41:43Z",
+    updatedAt: "2026-12-22T05:41:43Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-bans-ai-model-abuse-tightens-rules-on-decepti.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic updates Claude's rules in move aimed at better policing of AI The Times of Israel...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Updates Claude Safety Rules in Move Toward Tighter AI Policing</h1> <p>Anthropic has revised the governing principles for its Claude model family in what the company frames as a step toward stronger oversight of artificial intelligence outputs. The adjustment comes as AI labs face mounting scrutiny from governments and enterprise buyers over how generative systems handle harmful requests, misinformation, and autonomous behavior. Reporting from The Times of Israel highlights the update as part of a broader industry push to codify safety boundaries before regulatory mandates take full effect.</p> <h2>What rule changes is Anthropic making to Claude?</h2>
+<p>Anthropic is updating the constitutional guidelines that shape Claude’s responses to reduce the risk of unsafe outputs. The company is strengthening internal checks so the model can better identify and decline requests that violate its usage policy.</p> <p>Anthropic pioneered a method called Constitutional AI, in which a model follows a written set of principles rather than relying solely on human feedback for every correction. The framework allows Claude to review its own drafts against a list of rules before presenting an answer to a user. While the specific text of the revised constitution has not been published in full, the company has previously described the approach as a way to scale alignment without requiring constant human review of every interaction.</p> <p>The changes also reflect a shift in how Anthropic handles edge cases, such as requests for instructions on dangerous activities or attempts to bypass safety filters through prompt engineering. By embedding stricter self-evaluation steps into the inference process, the lab aims to reduce the frequency of successful jailbreaks without degrading performance on legitimate tasks.</p> <h2>How does this fit into wider AI governance trends?</h2>
+<p>AI developers are responding to regulatory pressure by publishing revised safety frameworks and submitting to external audits. Anthropic's update arrives alongside similar moves by other frontier labs as governments in the United States and Europe finalize rules for general-purpose models.</p> <p>The European Union’s AI Act and the United States executive order on artificial intelligence both require developers to document risk assessments and deploy mitigation strategies for high-capability systems. OpenAI, Google DeepMind, and Meta have all released updated policy documents in the past year, though enforcement mechanisms vary widely across companies. Anthropic has positioned itself as a research-led safety advocate, often publishing detailed papers on model evaluations and interpretability.</p> <p>Industry observers note that self-policing has limits. External auditors and civil society groups have repeatedly called for standardized benchmarks that would allow regulators to compare safety performance across different models. Until such standards exist, individual lab policies remain the primary mechanism for governing day-to-day model behavior.</p> <table border="1" cellpadding="6" cellspacing="0">
+<tr><th>Attribute</th><th>Detail</th></tr>
+<tr><td>Developer</td><td>Anthropic</td></tr>
+<tr><td>Model family</td><td>Claude</td></tr>
+<tr><td>Safety methodology</td><td>Constitutional AI with updated operating principles</td></tr>
+<tr><td>Primary goal</td><td>Stricter oversight of harmful outputs and jailbreak attempts</td></tr>
+<tr><td>Public rule text</td><td>Not fully released</td></tr>
+<tr><td>Enterprise availability</td><td>API and direct partnerships</td></tr>
+</table> <h2>What does the update mean for enterprise customers?</h2>
+<p>Businesses using Claude through API channels may encounter adjusted refusal behaviors and more sensitive content filters. Contract rates for safety-modified deployments are currently negotiated behind closed doors.</p> <p>Enterprise buyers in regulated sectors such as finance, health care, and defense will need to reassess whether the revised model meets their compliance requirements. Some organizations may need to update internal acceptable-use policies to match the new refusal thresholds. Anthropic has not published a public changelog that details every modified response category, so customers may discover changes through routine usage rather than formal notification.</p> <p>For developers building applications on top of Claude, the update could require changes to prompt engineering and error handling. Applications that previously relied on permissive model behavior for creative or technical writing may need to adjust inputs to avoid triggering the stricter safety layers.</p> <p>The Times of Israel report frames the update as evidence that AI safety is moving from theoretical research to operational policy. Whether the new rules reduce real-world harm without creating excessive friction for legitimate users remains an open question that will be answered by deployment data and third-party testing in the coming months.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQV83YUduUks4ZC1ZRlk4Vk9IRm00SGxxOUdMaUpLbEhNQjJpbDNNa19nUnJKZFNJenNXTDBoeVY1dW5WVjJwMzZVSVVSRkNHMGFRR3pfZ2E3TTNLbko1UGh6ZVpUM2JWVkFXUVNCbzI3dnZjNWdZM1ZacVVFZFdJeG5VNjZwMkRZM3hibERwRkNDV3NfV2FGRVZUdnhjbl91amVqX2tWMXVqWmYtTGV3YnRtOHJwNTA?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797916675",
     slug: "introducing-chatgpt-for-excel-and-new-financial-data-in",
     title: "Introducing ChatGPT for Excel and new financial data integrations",
