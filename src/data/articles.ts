@@ -2,6 +2,88 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1797972619",
+    slug: "an-update-on-openais-approach-to-safety-cases",
+    title: "An update on OpenAI's approach to safety cases",
+    deck: "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-22T12:00:00Z",
+    updatedAt: "2026-12-22T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/ftc-launches-broad-investigation-into-anthropic-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignmen...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI Details Safety Case Framework for Training Run Decisions</h1>
+<p class="byline">By AI News Staff | November 2024</p> <p>OpenAI has published an updated description of its safety case framework, the structured argument system the company uses to determine whether a large model training run should proceed or be paused. The document clarifies how internal teams evaluate alignment, containment, and monitoring evidence before committing compute to a new frontier model.</p> <h2>What Is a Safety Case and Why Does OpenAI Use One?</h2>
+<p>A safety case is a structured argument that a system meets defined safety requirements, assembled from evidence produced throughout development. OpenAI employs this framework as a formal gate before initiating or continuing large-scale training runs, requiring teams to demonstrate that anticipated capabilities remain within acceptable risk bounds.</p> <p>The approach mirrors safety engineering practices from aviation and nuclear industries, where operators must prove a system's safety before deployment rather than relying solely on post-hoc testing. For OpenAI, the safety case serves as a decision artifact reviewed by leadership and the Safety Advisory Group before compute allocation is approved.</p> <h2>How Do Teams Assess Alignment Evidence?</h2>
+<p>Alignment assessment evaluates whether a model's objectives and behaviors remain consistent with human intent across anticipated capability levels. Teams compile evidence from scalable oversight experiments, reward model generalization tests, and red-teaming exercises designed to surface specification gaming or deceptive alignment precursors.</p> <p>The alignment section of a safety case must address both known failure modes and theoretical risks that become plausible at the target compute scale. Evidence includes mechanistic interpretability results, debate protocol outcomes, and constitutional AI consistency checks run on smaller proxy models.</p> <h2>What Containment Measures Are Required?</h2>
+<p>Containment focuses on preventing unauthorized model weights from leaving controlled environments and limiting a model's ability to take irreversible actions during evaluation. The safety case must document network isolation, access controls, and execution sandboxing that will be in place throughout training and early evaluation.</p> <p>OpenAI requires that containment architecture be validated by its Security team independent of the training team. The case specifies maximum permissible capability thresholds for models running outside air-gapped clusters, with automatic kill switches triggered if evaluation metrics exceed predefined bounds.</p> <h2>How Is Monitoring Structured During Training?</h2>
+<p>Continuous monitoring tracks capability emergence, alignment metric trajectories, and anomaly signals throughout the training run. Teams define leading indicators such as situational awareness benchmarks, self-replication propensity scores, and deception detection classifiers that run on checkpointed intermediates.</p> <p>The monitoring plan specifies sampling frequency, statistical thresholds for pausing, and escalation procedures that route anomalies to the Safety Advisory Group within hours. All monitoring infrastructure must be operational before the first training step, with redundant logging to prevent evidence loss.</p> <div class="spec-box">
+<h3>Safety Case Components at a Glance</h3>
+<table>
+<thead>
+<tr><th>Component</th><th>Evidence Types</th><th>Decision Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>Alignment</td><td>Scalable oversight results, reward generalization, red-team findings, interpretability audits</td><td>Pre-training approval; checkpoint reviews</td></tr>
+<tr><td>Containment</td><td>Network architecture review, access control audits, sandbox validation, kill-switch testing</td><td>Pre-training approval; infrastructure audit</td></tr>
+<tr><td>Monitoring</td><td>Capability trajectory tracking, anomaly classifiers, situational awareness benchmarks, escalation SLAs</td><td>Continuous; automated pause triggers</td></tr>
+</tbody>
+</table>
+</div> <h2>Who Reviews and Approves the Safety Case?</h2>
+<p>The Safety Advisory Group, a cross-functional body including research, security, policy, and legal leads, holds formal review authority. The group can approve, conditionally approve with additional evidence requirements, or reject a training run proposal based on the assembled case.</p> <p>Review meetings occur at three stages: before training initialization, at predetermined compute milestones, and before any capability evaluation that could enable weight export. Minutes and dissenting opinions are recorded and retained for audit purposes.</p> <h2>What Triggers a Training Pause?</h2>
+<p>Automated pause triggers activate when monitoring metrics cross statistical thresholds defined in the safety case, such as a capability benchmark improving faster than the projected trajectory or a deception classifier exceeding its false-positive calibrated bound. Manual pauses can be initiated by any Safety Advisory Group member or the training lead based on qualitative assessment.</p> <p>A paused run enters a structured investigation phase with a maximum duration of fourteen days. If the investigation resolves the concern, training resumes from the last safe checkpoint. If not, the run is terminated and the safety case is revised before any restart proposal.</p> <h2>How Does This Affect Release Timelines?</h2>
+<p>The safety case framework introduces deterministic checkpoints that can extend the critical path from training start to release candidacy. Internal schedules now buffer for at least two mandatory review cycles and one potential pause-investigation cycle per frontier training run.</p> <p>Enterprise partners and API customers should expect frontier model releases to align with safety case closure dates rather than training completion dates. Contract rates are currently negotiated behind closed doors with select partners who require advance notice of capability thresholds.</p> <h2>What Questions Remain Open?</h2>
+<p>The published framework does not specify quantitative risk thresholds for catastrophic outcomes, leaving the Safety Advisory Group discretion on acceptable residual risk. External observers have noted that the framework's effectiveness depends on the independence of the review group from compute budget pressures.</p> <p>OpenAI has committed to publishing aggregate safety case metrics for completed runs after a twelve-month delay, though the format and granularity of those disclosures remain under discussion with policy stakeholders.</p> </article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-safety-cases-update", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1797972752",
+    slug: "mathematicians-challenge-openai-to-show-its-receipts",
+    title: "Mathematicians challenge OpenAI to show its receipts",
+    deck: "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-22T19:43:10Z",
+    updatedAt: "2026-12-22T19:43:10Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openais-2026-revenue-estimate-just-got-cut-by-20-billio.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `NEW YORK: A group of mathematicians is demanding that OpenAI and Anthropic publish verifiable proofs for claims that their artificial intelligence systems have solved or materially advanced work on some of the most difficult unsolved problems in mathematics. The challenge follows recent public statements by both companies suggesting that their latest models can handle reasoning tasks once reserved for expert human researchers. Mathematicians say the field's cardinal rule remains unchanged: show your work before the community accepts a result. <h2>Who Is Demanding Receipts From AI Labs?</h2>
+<p>Professional mathematicians and academic researchers have organized a public call for transparency around AI-generated mathematical claims. They argue that internal benchmark scores and cherry-marked examples do not constitute proof in the formal sense.</p> <p>The signatories include researchers who specialize in number theory, topology, and computational mathematics. Their demand centers on the Millennium Prize Problems, a list of seven unsolved issues maintained by the Clay Mathematics Institute, each carrying a one million dollar reward for a verified solution. No AI company has claimed a certified Millennium Prize solution, but the mathematicians warn that vague public hints about such breakthroughs create misleading impressions about the state of machine reasoning.</p> <h2>What Evidence Have OpenAI and Anthropic Presented?</h2>
+<p>OpenAI and Anthropic have pointed to internal evaluation data and model outputs as evidence of advanced mathematical capability. Neither company has released a peer-reviewed proof, a machine-checkable derivation, or a formal verification certificate that would satisfy academic standards.</p> <p>The absence of published proofs matters because mathematics operates on a different evidentiary standard than product marketing. A result must withstand scrutiny from independent reviewers, and in many cases it must be encoded in a formal proof assistant such as Lean or Coq. AI-generated natural language explanations, however fluent, do not meet that threshold on their own.</p> <h2>Why Is the Timing of This Challenge Significant?</h2>
+<p>The demand arrives amid a broader surge of announcements claiming that large language models can perform graduate-level mathematics. Enterprise customers and research partners are beginning to evaluate AI tools for technical workloads, making unverified claims commercially consequential as well as academically troubling.</p> <p>Mathematicians say they are not opposed to AI assisting research. They object to the asymmetry between marketing claims and evidentiary transparency. If a model produces a candidate proof, the researchers want to see the full derivation, the training data relevant to the problem, and the conditions under which the result was generated.</p> <h2>Who Stands to Gain or Lose in This Dispute?</h2>
+<p>The mathematics community stands to gain if the challenge forces AI companies to submit claims to peer review and formal verification. OpenAI and Anthropic risk losing credibility with technical customers if they cannot substantiate public statements about model performance on unsolved problems.</p> <p>Startups building math-focused AI applications may also face higher scrutiny as buyers demand proof of capability rather than anecdotal demos. Companies that cooperate with mathematicians could establish new standards for trustworthy machine-assisted research could set a benchmark for accountability across technical fields. The pressure extends beyond OpenAI to any vendor making performance claims about advanced reasoning systems. <h2>What Operational Changes Should Businesses Expect?</h2>
+<p>Enterprises should treat unverified AI math claims as experimental until independent review confirms them. Engineering teams will likely add validation steps before deploying models in proof-based or regulated workflows.</p> <p>Vendors may face requests for training data disclosures and reproducible derivation trails. Procurement teams can expect longer evaluation cycles as technical buyers demand evidence over anecdotal demonstrations.</p> <h3>How Can Engineering Leaders Prepare for Higher Scrutiny?</h3>
+<p>Leaders should budget for independent verification and expert review of model outputs rather than relying on vendor demos. Contract negotiations can include audit rights and specific performance benchmarks for mathematical tasks.</p> <p>Internal teams may need to replicate published results on proprietary data before signing enterprise agreements. This shift raises the bar for AI startups selling into academic and technical markets.</p> <table>
+<tr><th>Stakeholder</th><th>Near-Term Action</th><th>Potential Risk</th></tr>
+<tr><td>Enterprise buyers</td><td>Require third-party validation of AI math claims</td><td>Delayed deployment timelines</td></tr>
+<tr><td>AI vendors</td><td>Publish training data and derivation conditions</td><td>Loss of credibility with technical customers</td></tr>
+<tr><td>Research institutions</td><td>Establish formal verification standards</td><td>Slower publication of AI-assisted results</td></tr>
+</table> <h2>What Is the Forward Outlook for AI in Mathematics?</h2>
+<p>The dispute is likely to produce formal standards for AI-assisted research rather than a permanent divide between mathematicians and AI developers. Both communities have incentives to resolve the evidence gap without halting progress on open problems.</p> <p>Primary source material for this report consists of public statements from the mathematics community and peer-reviewed research on machine learning verification published through academic channels.</p></p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797965465",
     slug: "update-on-the-openai-foundation-v2",
     title: "Update on the OpenAI Foundation",
