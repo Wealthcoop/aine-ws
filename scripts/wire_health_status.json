@@ -1,10 +1,12 @@
 {
-  "last_run_utc": "2026-12-22T01:53:09.232006+00:00",
+  "last_run_utc": "2026-12-22T03:04:45.029031+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Voyager' after multiple attempts.",
-    "Google AI News: Failed to generate story content for 'Analysis: 70 of our most helpful tips and prompts of 2026' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'The next generation of game development' after multiple attempts.",
+    "Google AI News: Failed to generate story content for '70 of our most helpful tips and prompts of 2026' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Claude Sonnet 5.6 caught 94% of planted errors in a document test, Anthropic says - CEO Economy' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
