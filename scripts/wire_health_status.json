@@ -1,9 +1,10 @@
 {
-  "last_run_utc": "2026-12-22T13:39:13.135840+00:00",
+  "last_run_utc": "2026-12-22T18:02:58.484540+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'Google admits AI search is making 'far fewer people' visit websites' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Opening an OpenAI Office in Canada' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Update on the OpenAI Foundation' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
