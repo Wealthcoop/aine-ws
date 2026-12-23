@@ -1,12 +1,9 @@
 {
-  "last_run_utc": "2026-12-23T05:10:07.446733+00:00",
+  "last_run_utc": "2026-12-23T05:52:11.803209+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Extending single-minus amplitudes to gravitons' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Understanding AI and learning outcomes' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant: Smoother, more useful everyday conversations' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant System Card' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Extending single-minus amplitudes to gravitons' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
