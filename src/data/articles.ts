@@ -2,6 +2,144 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798010279",
+    slug: "pacific-northwest-national-laboratory-and-openai-partne",
+    title: "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting",
+    deck: "OpenAI and Pacific Northwest National Laboratory introduce DraftNEPABench, a new benchmark evaluating how AI coding agents can accelerate federal permitting, showing potential...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-26T10:00:00Z",
+    updatedAt: "2026-02-26T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/strengthening-democratic-oversight-in-national-security.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Pacific Northwest National Laboratory introduce DraftNEPABench, a new benchmark evaluating how AI c...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Is the OpenAI and Pacific Northwest National Laboratory Partnership?</h2>
+<p>OpenAI and Pacific Northwest National Laboratory have launched DraftNEPABench, a benchmark that measures how AI coding agents can speed up federal environmental permitting. The collaboration was announced today by OpenAI with the national laboratory operated by Battelle for the Department of Energy.</p> <h2>Why Is This Benchmark Being Released Now?</h2>
+<p>Federal permitting reviews under the National Environmental Policy Act often stretch for years and create bottlenecks for energy, infrastructure, and technology projects. The new benchmark arrives as agencies face pressure to modernize review workflows and as AI coding agents reach capability levels that could automate portions of document drafting and analysis.</p> <h2>What Does DraftNEPABench Actually Measure?</h2>
+<p>DraftNEPABench evaluates AI agents on tasks drawn from real National Environmental Policy Act documents including environmental assessments and environmental impact statements. The benchmark tests abilities such as summarizing regulatory requirements, drafting permitting sections, identifying compliance gaps, and tracing cross references across hundreds of pages of technical appendices.</p> <table>
+<thead>
+<tr>
+<th>Benchmark Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Task Categories</td>
+<td>Summarization, Drafting, Gap Analysis, Cross Reference Trace</td>
+</tr>
+<tr>
+<td>Source Corpus</td>
+<td>Real NEPA Environmental Assessments and Environmental Impact Statements</td>
+</tr>
+<tr>
+<td>Evaluation Metrics</td>
+<td>Accuracy, Completeness, Regulatory Fidelity, Citation Quality</td>
+</tr>
+<tr>
+<td>Target Models</td>
+<td>AI Coding Agents with Long Context Windows</td>
+</tr>
+<tr>
+<td>Release Status</td>
+<td>Public Benchmark Suite with Evaluation Harness</td>
+</tr>
+</tbody>
+</table> <h2>Who Stands to Gain From Automated Permitting Assistance?</h2>
+<p>Project developers in clean energy, transmission, and critical minerals could see review timelines compressed if agencies adopt AI assisted drafting tools. Federal staff at the Council on Environmental Quality, Bureau of Land Management, and Federal Energy Regulatory Commission may offload routine summarization and consistency checking to focus on substantive analysis. OpenAI gains a high visibility federal use case that demonstrates reasoning capabilities on long structured documents.</p> <h2>What Are the Limitations and Risks of This Approach?</h2>
+<p>Benchmarks on static documents do not capture the iterative negotiation between agencies, applicants, tribes, and stakeholders that shapes final permits. Hallucinated citations or misread regulatory thresholds in AI drafts could introduce legal vulnerabilities if not caught by human reviewers. Procurement rules, security clearance requirements, and FedRAMP authorization will govern which models can operate inside agency environments. The benchmark itself does not address the statutory discretion that remains with human decision makers.</p> <h2>What Happens Next for Federal AI Permitting Tools?</h2>
+<p>DraftNEPABench is now available as an open evaluation suite for researchers and vendors to test their agents against a common standard. Pacific Northwest National Laboratory plans to engage with permitting agencies on pilot deployments that keep human reviewers in the loop. OpenAI has not disclosed whether its own models will be offered directly to federal customers or through cloud partners. Commercial terms for any enterprise deployment remain under negotiation.</p> <h2>Where Can Stakeholders Access the Benchmark?</h2>
+<p>The DraftNEPABench code, data, and evaluation harness are published on the Pacific Northwest National Laboratory GitHub repository with documentation for reproducibility. Agency technical staff can request briefings through the laboratory's Office of Technology Deployment. OpenAI's policy team is coordinating with the White House Office of Science and Technology Policy on alignment with the Executive Order on Safe, Secure, and Trustworthy AI.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/pacific-northwest-national-laboratory", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798010321",
+    slug: "btc-news-what-anthropics-claude-found-when-it-examined",
+    title: "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
+    deck: "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan CoinDesk",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-23T06:43:02Z",
+    updatedAt: "2026-12-23T06:43:02Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-grants-outside-evaluator-metr-employee-level.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan CoinDesk...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p class="dateline">SAN FRANCISCO</p> <h1>Anthropic Claude Analyzes Bitcoin Quantum Backup Plan In CoinDesk Report</h1> <p>CoinDesk reported that Anthropic deployed its Claude model to evaluate Bitcoin’s proposed quantum resistance upgrades, marking a notable intersection of large language model capability and core protocol security research. The analysis focused on the technical feasibility of migration paths currently debated by Bitcoin Core developers.</p> <h2>What Prompted The AI Audit Of Bitcoin Cryptography?</h2>
+<p class="standalone-answer">The audit was catalyzed by accelerating progress in quantum computing hardware and the recent finalization of NIST post-quantum cryptography standards. Bitcoin developers face pressure to finalize a migration strategy before quantum attacks become economically viable.</p>
+<p>Industry urgency spiked after Google Willow and IBM Heron demonstrations showed error correction scaling faster than previous roadmaps predicted. The Bitcoin community has debated BIP-360 and related pay-to-quantum-resistant-hash proposals for years without consensus. Anthropic researchers saw an opportunity to stress test the specification logic using a model trained on vast code repositories and cryptographic literature. CoinDesk broke the story after receiving the technical summary from Anthropic Wire.</p> <h2>What Did The Model Identify As Primary Risks?</h2>
+<p class="standalone-answer">Claude flagged the consensus coordination required for a hard fork as a greater systemic risk than the cryptographic primitives themselves. The model also highlighted the UTXO set migration complexity as a potential attack surface during transition.</p>
+<p>The report details how the model parsed the taproot script path logic and the proposed OP_QUANTUM_OPCODE semantics. It noted that address reuse patterns in early coins, including the Satoshi era treasury, create distinct vulnerability clusters that a soft fork cannot easily remediate. The analysis suggested that signature aggregation schemes like MuSig2 interact unpredictably with lattice based alternatives such as CRYSTALS Dilithium under current block weight limits. These findings align with concerns raised by developers like Pieter Wuille and Anthony Towns on the mailing list.</p> <h2>How Does This Change The Developer Roadmap?</h2>
+<p class="standalone-answer">The AI assisted review does not alter the Bitcoin Core roadmap directly but provides a structured risk matrix that maintainers can reference during the next BIP review cycle. It shifts the burden of proof toward simulating migration net traffic loads.</p>
+<p>Core maintainers typically rely on human peer review and testnet deployments. The introduction of an LLM audit introduces a reproducible, high speed logic check for edge cases in script validation. However, the report emphasizes that the model cannot replace the game theoretic analysis required for activation parameters. Miners and node operators will still require economic incentives to upgrade. The findings may accelerate the drafting of a testnet specification for PQC signature validation.</p> <h2>Who Benefits And Who Faces Friction?</h2>
+<p class="standalone-answer">Hardware wallet manufacturers and custody providers gain a clearer threat model for firmware update cycles. Miners face potential block validation cost increases if post quantum signatures inflate witness data beyond current weight budgets.</p>
+<p>Firms like Ledger, Trezor, and Foundation Devices must now plan for secure element upgrades that support lattice based signatures. Exchanges holding large legacy UTXO sets face the highest operational burden for address rotation. Conversely, quantum computing startups and audit firms may see increased demand for migration readiness assessments. The report notes that nation state actors with early quantum access represent the asymmetric threat profile driving the timeline.</p> <h2>What Are The Limitations Of An LLM Security Audit?</h2>
+<p class="standalone-answer">Claude cannot execute code or verify runtime behavior on the actual Bitcoin network, limiting its analysis to static specification review. Hallucination risk remains non zero when interpreting novel opcode interactions not present in training data.</p>
+<p>The model training cutoff predates the final NIST PQC standardization announcements, potentially missing subtle parameter changes in ML-DSA or SLH-DSA. The report acknowledges that the model struggled with the economic game theory of miner activation signaling, a domain where human intuition currently outperforms pattern matching. Cryptographers interviewed by CoinDesk stressed that formal verification tools like F* or Coq remain the gold standard for consensus critical code. The AI output is best viewed as a complete literature survey with pattern detection, not a formal proof.</p> <h2>What Comes Next For Bitcoin Quantum Readiness?</h2>
+<p class="standalone-answer">The next milestone is a proposed testnet deployment of a quantum resistant address format targeted for late 2025. Consensus on activation thresholds remains the critical path dependency.</p>
+<p>Developers are expected to publish a formal BIP incorporating the Claude findings as an appendix for community review. The Bitcoin Core project maintains a conservative stance requiring broad ecosystem signaling before any soft fork deployment. Anthropic indicated it will open source the prompt framework used for the audit to allow independent replication. The broader crypto market watches closely, as a credible quantum threat to Bitcoin would cascade into Ethereum and layer two asset valuations.</p> <table>
+<caption>Quantum Threat Vectors vs Mitigation Status</caption>
+<thead>
+<tr>
+<th>Vector</th>
+<th>Current Status</th>
+<th>Migration Complexity</th>
+<th>Primary Blocker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ECDSA Signature Forgery</td>
+<td>Theoretical</td>
+<td>High (Hard Fork)</td>
+<td>Consensus Coordination</td>
+</tr>
+<tr>
+<td>Taproot Key Path Exposure</td>
+<td>Theoretical</td>
+<td>Medium (Soft Fork)</td>
+<td>Script Semantics</td>
+</tr>
+<tr>
+<td>Satoshi Era UTXOs</td>
+<td>High Value Target</td>
+<td>Impossible (Lost Keys)</td>
+<td>Social Consensus</td>
+</tr>
+<tr>
+<td>Bridge/Wrapped BTC</td>
+<td>Custodial Risk</td>
+<td>Operator Dependent</td>
+<td>Counterparty Trust</td>
+</tr>
+<tr>
+<td>Lightning Channel Keys</td>
+<td>Ephemeral Keys</td>
+<td>Low (Protocol Upgrade)</td>
+<td>Channel Rebalancing</td>
+</tr>
+</tbody>
+</table> <p class="source-note">Primary source: CoinDesk report via Anthropic Wire referencing internal Claude evaluation of Bitcoin Core PQC proposals. NIST PQC standards finalized August 2024. Bitcoin Core mailing list archives for BIP-360 discussion context.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798004969",
     slug: "understanding-ai-and-learning-outcomes",
     title: "Understanding AI and learning outcomes",

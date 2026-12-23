@@ -1,10 +1,16 @@
 {
-  "last_run_utc": "2026-12-23T05:52:11.803209+00:00",
+  "last_run_utc": "2026-12-23T07:18:41.345333+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Extending single-minus amplitudes to gravitons' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Extending single-minus amplitudes to gravitons' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant: Smoother, more useful everyday conversations' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant System Card' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Joint Statement from OpenAI and Microsoft' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and Amazon announce strategic partnership' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (73 < 1000) on 'Analysis: Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
