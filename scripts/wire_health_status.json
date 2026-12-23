@@ -1,10 +1,17 @@
 {
-  "last_run_utc": "2026-12-23T13:57:22.510086+00:00",
+  "last_run_utc": "2026-12-23T18:33:37.809228+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'Claude is refusing to do a ton of math now' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic turns cryptography on its head with more than 200 new results - Scientific American' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic was 2026's biggest market mover - and it didn't have a ticker for 10 months: Chart of the Day - Yahoo' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'An Unsettling Glimpse Into Anthropic's Defenses - The Atlantic' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Researcher Reveals AI 'Shadow Company' Running Operations - Newsweek' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Republican, Democrat Lawmakers Disclose Anthropic Stock Buys After AI IPO - finance.biggo.com' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (401 < 1000) on 'Analysis: Anthropic's AI models could get better at evading oversight, safety researchers warn'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
