@@ -1,13 +1,13 @@
 {
-  "last_run_utc": "2026-12-23T19:11:07.718727+00:00",
+  "last_run_utc": "2026-12-23T23:14:39.685835+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'OpenAI Codex and Figma launch seamless code-to-design experience' after multiple attempts.",
-    "The Verge AI Wire: Failed to generate story content for 'Anthropic's AI models could get better at evading oversight, safety researchers warn' after multiple attempts."
+    "The Verge AI Wire: Failed to generate story content for 'Anthropic's AI models could get better at evading oversight, safety researchers warn' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why Anthropic Stock Surged Today - The Motley Fool' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (228 < 550) on 'OpenAI and Amazon announce strategic partnership'"
+    "Word count guardrail failed (387 < 1000) on 'Analysis: OpenAI and Amazon announce strategic partnership'"
   ],
   "note": "Published 2 article(s) cleanly."
 }

@@ -2,6 +2,117 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798066652",
+    slug: "openai-codex-and-figma-launch-seamless-code-to-design-e",
+    title: "OpenAI Codex and Figma launch seamless code-to-design experience",
+    deck: "OpenAI and Figma launch a new Codex integration that connects code and design, enabling teams to move between implementation and the Figma canvas to iterate and ship faster.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-26T06:00:00Z",
+    updatedAt: "2026-02-26T06:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sophos-cuts-threat-investigation-time-by-96-with-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Figma launch a new Codex integration that connects code and design, enabling teams to move between ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What does the OpenAI Codex-Figma integration deliver?</h2>
+<p>OpenAI and Figma announced a new integration between Codex and the Figma canvas, allowing developers to generate and sync code directly from design files. The feature aims to reduce context-switching and accelerate the journey from prototype to production.</p> The integration establishes a bidirectional link between OpenAI’s code-generation system and Figma’s design platform. When a designer selects a component or layer in Figma, Codex can produce corresponding HTML, CSS, or React code that reflects the exact styling, spacing, and structure of the selection. Conversely, developers can push refined code back into Figma, where it updates the corresponding design nodes. This flow eliminates the need for manual asset exports, hand-coded bridges, or fragmented version-control hand-offs. Early access participants report that iterative cycles which previously required toggling between code editors and design tools now complete within a single workspace, shortening feedback loops and reducing the likelihood of pixel-to-code drift. <h3>How do teams access the Codex-Figma workflow today?</h3>
+<p>The integration is currently available through a limited beta program open to Figma Professional and Enterprise subscribers. OpenAI has not published a public timeline for general availability, and contract rates for enterprise licensing are negotiated behind closed doors. Participants gain access via a Figma plugin that prompts code generation on demand, with options to specify frameworks such as React, HTML/CSS, or plain JavaScript. Figma’s API handles the synchronization of design tokens, ensuring that color palettes, typography styles, and auto-layout constraints are preserved when code is imported or exported.</p> <h3>What implications does the Codex-Figma connection have for product teams?</p>
+<p>By collapsing the distance between visual composition and functional implementation, the integration supports faster decision-making for product managers and reduces the translation overhead for engineering teams. Designers can test code snippets in real time, validating responsiveness and layout integrity without waiting for a development environment to spin up. Engineers, meanwhile, can start from a verified design state, meaning fewer hours are spent reconstructing layouts from static files. The result is a more cohesive product development lifecycle, where the same artifact drives both the user interface and the underlying codebase.</p> <table>
+<colgroup>
+<col width="30%" />
+<col width="70%" />
+</colgroup>
+<thead>
+<tr><th>Specification</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Integration name</td><td>OpenAI Codex-Figma Bridge</td></tr>
+<tr><td>Core capability</td><td>Bidirectional code-design synchronization between Codex and Figma canvas</td></tr>
+<tr><td>Supported outputs</td><td>HTML, CSS, React components; design tokens preserved</td></tr>
+<tr><td>Access model</td><td>Limited beta for Figma Professional and Enterprise users</td></tr>
+<tr><td>Pricing structure</td><td>Enterprise licensing terms remain undisclosed; negotiated per contract</td></tr>
+</tbody>
+</table> <p>OpenAI and Figma have emphasized that the integration is designed as a productivity layer rather than a replacement for existing workflows. Teams comfortable with hand-coded pipelines or design-to-development tools such as Zeplin or Storybook can continue using those pathways alongside the new Codex connection. The companies have also indicated that future updates may expand framework support, incorporate design-system metadata more deeply, and offer granular control over which design elements trigger code generation. As the beta progresses, participant feedback is expected to shape the roadmap, particularly around reliability of complex layout translations and the handling of interactive components.</p> <p>Industry analysts note that the move reflects a broader trend toward unifying design and development environments, driven by the increasing velocity of digital product cycles and the pressure to ship experiences across multiple platforms simultaneously. By leveraging Codex’s code-generation capabilities within Figma’s design-first interface, OpenAI and Figma aim to address one of the longest-standing friction points in digital product teams: the gap between what is envisioned and what is delivered. The integration’s success may influence how other AI-assisted coding tools interface with creative platforms, potentially reshaping the tooling market in the months ahead.</p></h3></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/figma-partnership", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798067679",
+    slug: "why-anthropic-stock-surged-today-yahoo-finance",
+    title: "Why Anthropic Stock Surged Today - Yahoo Finance",
+    deck: "Why Anthropic Stock Surged Today Yahoo Finance",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-23T22:32:01Z",
+    updatedAt: "2026-12-23T22:32:01Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/breakingviews-commentary-anthropics-2-trln-goal-is-ais.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Why Anthropic Stock Surged Today Yahoo Finance...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <h1>Why Anthropic Stock Surged Today: What the Yahoo Finance Headline Actually Measures</h1> <p class="byline">AI News | Breaking Analysis</p> <p>Search interest in the phrase "Anthropic stock surged today" spiked again this week, pushing a familiar query back onto Yahoo Finance ticker pages and retail forums. The answer requires a correction before anything else: Anthropic has no public shares, no ticker symbol, and no quarterly earnings call on any exchange. What moves is a set of estimates, private transactions, and sentiment toward a small group of listed backers.</p> <h2>Does Anthropic have a publicly traded stock?</h2> <p>No. Anthropic is a privately held AI company, so there is no ticker to surge and no exchange to print a closing price. Every "Anthropic stock" quote circulating on finance portals is an estimate, a secondary transaction reference, or a proxy for a listed partner.</p> <p>The company was founded in 2021 by former OpenAI researchers and builds the Claude family of models. Its capital has come through private rounds, with Amazon and Alphabet among the strategic investors that also supply cloud capacity. Valuation marks surface only when the company or its backers choose to disclose them, and those disclosures typically arrive weeks after the transaction that produced them.</p> <h2>What is actually moving when Anthropic exposure reprices?</h2> <p>Private secondary pricing, tender offer levels, and sentiment toward a short list of listed strategic backers move first. Public quotation services then translate those marks into a headline that reads like a market open.</p> <p>Employees and early investors sell through approved tender offers and secondary platforms. Those transactions are negotiated bilaterally rather than discovered continuously, so a single large print can shift an implied valuation by billions without a single share changing hands on an exchange. Quotation pages that label this activity "Anthropic stock" are compressing a negotiated deal and a listed security into the same frame.</p> <h2>Which listed names get treated as Anthropic proxies?</h2> <p>The two documented ones are Amazon and Alphabet, both strategic investors that also supply cloud capacity. Neither is close to a pure play, and neither discloses enough segment detail for a clean attribution.</p> <table>
+<caption>Ways investors track Anthropic exposure, and what each route actually delivers</caption>
+<thead>
+<tr>
+<th>Route</th>
+<th>Mechanism</th>
+<th>What the holder owns</th>
+<th>Key limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon</td>
+<td>Equity stake plus AWS compute relationship</td>
+<td>Diversified retail and cloud earnings</td>
+<td>Anthropic contribution sits inside a segment, not a line item</td>
+</tr>
+<tr>
+<td>Alphabet</td>
+<td>Equity stake plus Google Cloud capacity</td>
+<td>Search, advertising, and cloud cash flows</td>
+<td>Exposure diluted across product lines</td>
+</tr>
+<tr>
+<td>Secondary platforms</td>
+<td>Approved private sales and tender offers</td>
+<td>Direct shares, subject to restrictions</td>
+<td>Eligibility checks, lockups, long settlement windows</td>
+</tr>
+<tr>
+<td>Private funds and vehicles</td>
+<td>SPVs and venture funds holding positions</td>
+<td>Indirect interest, net of fees</td>
+<td>Stale valuations, no daily price discovery</td>
+</tr>
+</tbody>
+</table> <h2>What operating news tends to reprice Anthropic?</h2> <p>Model releases, coding agent adoption, and compute commitments reprice expectations faster than any accounting disclosure. Because no public filings exist, traders react to product cadence and contract chatter instead.</p> <p>Claude releases, enterprise deployments of Claude Code, and multi year compute arrangements with cloud partners all feed the narrative. Enterprise licensing terms remain undisclosed, so observers infer contract scale from hiring, data center, and capacity announcements rather than from reported revenue. That inference gap is where most of the volatility in the headline lives.</p> <h2>What should investors check before trading a headline?</h2> <p>Verify whether the story cites a completed transaction, an announced funding round, or a secondary estimate. Only the first two are reportable events, and the third is an opinion with a price attached.</p> <div class="spec-box">
+<p><strong>Specification check for any "Anthropic stock" claim:</strong></p>
+<ul>
+<li>Named counterparty on the transaction?</li>
+<li>Disclosed price per share, or only an implied valuation?</li>
+<li>Filed with a regulator, or confirmed verbally?</li>
+<li>Transfer restrictions and settlement date?</li>
+<li>Date of the mark versus date of publication?</li>
+</ul>
+</div> <h2>What would change this picture?</h2> <p>A public listing, a large tender at a disclosed price, or a regulatory filing would create a real reference price. Until then, headlines about Anthropic stock surging describe sentiment, not settlement.</p> <p>Until one of those events occurs, readers should treat the phrase as shorthand for private market momentum and for the trading mood around two large public companies. The underlying business may be growing quickly. The ticker does not exist.</p> </article>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2F6cWs0cFlVRWZsWEFzWkxINHZGSGJEcGswUDJLbm1CM0lyYTZyX05PUWd5endIY0RUaDFfbldhU1F0RGJpaElFc2FxeEw2R3BmeFRXU1RCQ1NKLXRPam9QWGpneVR5aTdKeTBEQW9yNWk0cVY0T0VYOGdLdDF3ZE1tRDJOV1I2NG0zRXNEQWNGR2JTLXVodXZ0UEY?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798052206",
     slug: "arvind-kc-appointed-chief-people-officer",
     title: "Arvind KC appointed Chief People Officer",
