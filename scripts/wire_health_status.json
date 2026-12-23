@@ -1,14 +1,8 @@
 {
-  "last_run_utc": "2026-12-23T01:05:44.061146+00:00",
+  "last_run_utc": "2026-12-23T01:51:19.692455+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.4 Thinking System Card' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design - BeInCrypto' after multiple attempts."
-  ],
-  "guardrail_failures": [
-    "Word count guardrail failed (340 < 550) on 'Opening an OpenAI Office in Canada'"
-  ],
+  "errors": [],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
