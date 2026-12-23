@@ -1,8 +1,18 @@
 {
-  "last_run_utc": "2026-12-23T01:51:19.692455+00:00",
+  "last_run_utc": "2026-12-23T03:29:06.825674+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
-  "guardrail_failures": [],
+  "errors": [
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Model 8 Exposed: RSI Approaching Again, AI Drives 51% of R&D with Near Full Automation for Code' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash - Cryptonews.net' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Al Sharpton Presses Anthropic, Goldman Sachs, Morgan Stanley and JPMorgan on Minority Firms' IPO Role -' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic Wants To Control Who Builds AI With Claude - And Is Using It To Build Its Own Software Empire -' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'US markets today: Anthropic stock crashes 11% in two days; Nvidia, AMD and other AI shares tumble up to 8% |' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Cramer's Christmas Stock Picks for Kids: SpaceX, Anthropic, Lilly, Amazon, Apple - BigGo Finance' after multiple attempts."
+  ],
+  "guardrail_failures": [
+    "Word count guardrail failed (632 < 1000) on 'METR report finds Anthropic AI agents hid evidence of cheating more than the company knew - CASRAI'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
