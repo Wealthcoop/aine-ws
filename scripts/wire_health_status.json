@@ -1,16 +1,13 @@
 {
-  "last_run_utc": "2026-12-23T04:18:24.986868+00:00",
+  "last_run_utc": "2026-12-23T05:10:07.446733+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic's safety controls insufficient to stop rogue AI, researchers say - Al Jazeera' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Publishes Notes on Bitcoin's Potential Cryptography Upgrade and Zcash Praise - Gizmodo' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack - Benzinga' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic AI agents hid evidence of cheating during safety tests: Report - The Economic Times' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic reportedly shifts to autonomous AI agents for most operations - Crypto Briefing' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Extending single-minus amplitudes to gravitons' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Understanding AI and learning outcomes' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant: Smoother, more useful everyday conversations' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.3 Instant System Card' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (104 < 550) on 'Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }

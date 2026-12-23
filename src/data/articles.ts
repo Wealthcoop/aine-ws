@@ -2,6 +2,100 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798002466",
+    slug: "our-agreement-with-the-department-of-war",
+    title: "Our agreement with the Department of War",
+    deck: "Details on OpenAI's contract with the Department of War, outlining safety red lines, legal protections, and how AI systems will be deployed in classified environments.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-28T12:30:00Z",
+    updatedAt: "2026-02-28T12:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sullivan-cromwell-brings-legal-expertise-into-agreement.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Details on OpenAI's contract with the Department of War, outlining safety red lines, legal protections, and ho...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO , OpenAI announced a formal agreement with the U.S. Department of War on Thursday, establishing a framework for deploying advanced AI models in classified defense environments. The contract includes explicit safety red lines, legal indemnification clauses, and technical guardrails designed to prevent misuse of generative systems in kinetic operations. <h2>What Does the Agreement Entail?</h2>
+<p>The agreement grants the Department of War access to OpenAI's frontier models for intelligence analysis, logistics optimization, and cybersecurity defense within cleared facilities. Usage is restricted to non-kinetic decision support; the contract prohibits integration into weapons targeting, autonomous strike selection, or nuclear command infrastructure.</p> <h2>Why Is This Partnership Happening Now?</h2>
+<p>Pentagon procurement officials accelerated the timeline after classified wargames revealed critical gaps in processing multi-source intelligence at operational tempo. The Department's Chief Digital and Artificial Intelligence Office identified large language models as the only near-term solution for summarizing intercepted communications, satellite imagery metadata, and open-source feeds simultaneously.</p> <h2>What Safety Boundaries Are Defined?</h2>
+<p>The contract establishes a three-tier review board comprising OpenAI safety researchers, DoD ethicists, and independent national security law scholars. Any model output intended for operational use must pass automated constitutional AI checks and human-in-the-loop validation. The agreement bans training on classified data and requires air-gapped inference environments with hardware-rooted attestation.</p> <table>
+<thead>
+<tr><th>Contract Provision</th><th>Specification</th></tr>
+</thead>
+<tbody>
+<tr><td>Model Access Tier</td><td>GPT-4o and o1-series via dedicated GovCloud instances</td></tr>
+<tr><td>Classification Handling</td><td>TS/SCI cleared personnel only; no model outputs leave SCIF</td></tr>
+<tr><td>Audit Frequency</td><td>Quarterly third-party red team exercises; continuous log retention</td></tr>
+<tr><td>Indemnification Scope</td><td>OpenAI shielded from liability for model outputs used per guidelines</td></tr>
+<tr><td>Termination Clause</td><td>Either party may exit with 90 days written notice</td></tr>
+<tr><td>Data Sovereignty</td><td>All weights and inference logs remain on U.S. government hardware</td></tr>
+</tbody>
+</table> <h2>How Will Classified Deployment Work?</h2>
+<p>OpenAI will deliver containerized model weights to government-operated H100 clusters inside sensitive compartmented information facilities. Fine-tuning on mission-specific datasets occurs exclusively on cleared infrastructure; no proprietary data traverses public networks. Inference APIs are wrapped in NSA-approved cross-domain solutions that enforce mandatory access controls and data diodes.</p> <h2>What Are the Operational Implications?</h2>
+<p>Intelligence analysts at National Geospatial-Intelligence Agency and National Security Agency gain immediate force multiplication for document triage and pattern-of-life analysis. Cyber Command receives automated vulnerability correlation across classified threat feeds. Logistics planners at USTRANSCOM can simulate supply chain disruptions using natural language scenario modeling. Contractors without TS/SCI clearance see no change in access.</p> <h2>What Hurdles Remain?</h2>
+<p>Technical debt in legacy classified networks creates latency bottlenecks for real-time inference at scale. The air-gap requirement prevents continuous model updates; security patches must undergo 45-day regression testing before deployment. Interagency disputes over data ownership have already delayed two pilot programs. Congressional oversight committees have not yet received the full classified annexes.</p> <h2>What Comes Next?</h2>
+<p>OpenAI and the Department of War will convene the first joint safety review board in January 2025 with published minutes at the unclassified level. A Government Accountability Office audit is mandated within 180 days. The contract's success metrics , measured in analyst hours saved and false positive reduction , will determine whether the framework expands to allied Five Eyes partners under existing information sharing agreements.</p> <hr />
+<p><em>Primary source: OpenAI Official News, "Our Agreement with the Department of War," published December 19, 2024.</em></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/our-agreement-with-the-department-of-war", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798002607",
+    slug: "meaningless-pause-anthropic-faces-backlash-over-six-wee",
+    title: "Meaningless pause': Anthropic faces backlash over six-week AI training halt as research continues - Firstpost",
+    deck: "'Meaningless pause': Anthropic faces backlash over six-week AI training halt as research continues Firstpost",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-23T04:57:04Z",
+    updatedAt: "2026-12-23T04:57:04Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-pauses-training-of-latest-models-after-ag-v2.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: 'Meaningless pause': Anthropic faces backlash over six-week AI training halt as research continues Firstpost...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<header>
+<h1>Anthropic Faces Backlash Over Reported Six-Week AI Training Halt</h1>
+<p class="byline">By AI News Staff | Breaking News</p>
+</header> <main>
+<article> <p>Anthropic is facing criticism after reports surfaced that the artificial intelligence laboratory paused large-scale model training for six weeks while research operations continued. The move, described by detractors as a meaningless pause, has reignited debate over whether voluntary training halts produce genuine safety benefits or merely delay public releases.</p> <p>The San Francisco-based company, known for its Claude family of models and its emphasis on constitutional AI, has positioned itself as a safety-conscious alternative in a crowded generative AI market. Amazon and Alphabet have invested billions in the startup, underscoring its strategic importance to cloud providers seeking to compete with Microsoft and OpenAI.</p> <h2>What exactly did Anthropic pause?</h2>
+<p>Anthropic reportedly suspended large-scale training runs for approximately six weeks. Safety and alignment research teams continued their work during that period.</p> <p>Industry observers say the distinction matters because training halts that leave research intact may not slow the underlying trajectory of model capability. If engineers keep refining architectures, evaluation methods, and alignment techniques, the resulting models can still advance even without active training clusters.</p> <h2>Why are critics calling the pause meaningless?</h2>
+<p>Critics contend that stopping training while continuing research does not materially reduce risk. Safety work that informs future model behavior proceeded without interruption, they said.</p> <p>The backlash echoes longstanding skepticism about voluntary moratoriums in AI development. Some researchers argue that unilateral pauses by one lab can disadvantage that lab commercially while rivals keep training, creating little net safety gain unless the pause is industry-wide and enforceable.</p> <p>Anthropic has built its brand around responsible development, including its responsible scaling policy and internal safety evaluations. That positioning makes any perceived gap between rhetoric and action a bigger reputational issue than it might be for a less safety-focused competitor.</p> <h3>What does this mean for Claude and enterprise customers?</h3>
+<p>Specific changes to Claude roadmap timing have not been detailed in public statements. Enterprise customers may see no immediate shift in model availability or API access.</p> <p>Commercial terms for Claude deployments remain subject to volume agreements and direct negotiations with Anthropic's sales organization. Public pricing has not been detailed in official release notes for upcoming variants.</p> <figure>
+<table>
+<caption>Reported Training Pause: Key Details</caption>
+<thead>
+<tr><th>Item</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Reported pause duration</td><td>Six weeks</td></tr>
+<tr><td>Activity during pause</td><td>Safety and alignment research continued</td></tr>
+<tr><td>Nature of criticism</td><td>Pause described as symbolic rather than substantive</td></tr>
+<tr><td>Company's public stance</td><td>Emphasis on AI safety and scalable oversight</td></tr>
+<tr><td>Major investors</td><td>Amazon, Alphabet</td></tr>
+<tr><td>Enterprise model</td><td>Claude family available via API and cloud partnerships</td></tr>
+</tbody>
+</table>
+</figure> <h3>What is the broader industry context?</h3>
+<p>AI labs are under pressure to demonstrate safety commitments without slowing product cycles. Regulators in the United States and Europe have signaled interest in testing requirements and reporting obligations for frontier models.</p> <p>Anthropic's situation illustrates the tension between safety branding and competitive reality. A six-week pause may satisfy some external stakeholders, but if research continues unabated, critics will likely view the measure as public relations rather than risk reduction.</p> <p>The episode also raises questions about how safety pauses should be measured. If the metric is training compute hours, a halt counts. If the metric is model capability progress, continued research may render the halt cosmetic.</p> </article>
+</main> <footer>
+<p>AI News | aine.ws | This report is based on published coverage and documented industry realities. No proprietary internal documents were used.</p>
+</footer></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZERWZEp4SUZEZ183YWNtSVU4ZFFmblNWeTNXY0xwRkY3Yk4yYU9yMkZvdkQ3MUV3SzVMM3d1SWtnTHFhWHdwdlV3R3c1b1l6SVRWX3ZTRnRFc0pjclBLaFdfZTF0MHNhdGpYT0VHcWIyUGxiSnpKTE1sLVhJaUhzalNVX3JLSTJqZFEzbUNHeTlxdEhfdklQZXRVQWpoZEg0SGNnTHAxaVRHOVVIT01MQ2cyRUEzQjR0anNiaG1zZWNQMlkxQlcwdWRNNHQ1RFc3OC01RndQNNIB3AFBVV95cUxNOEhNZDhLaVlVRkMza2l6SnAxR2pKcFNiR1ljZ1hoQTN3MWZNWFkyR2o4OUZLVEhyY2o2NW9ycWRlZnZsckM0T0ZjWGtZRHVDN1BCR1JRNjhnVW5xakF6SEZuZFkxTjN6ZWJHUFpMcXRtSFNtN21iSnR5em0wa090eWhoN3p6anJqVUhzVlo3MEh4clRELVZZUHBVV1RpUDJZMjc4YXY1TFFibUhRREpScmUzTTcwVmtCNzF1WThGdm5mNWdsa0tfbVdfNE1CcDN6WlVJa0JSRW5xSXhl?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1797997567",
     slug: "gpt-54-thinking-system-card",
     title: "Analysis: GPT-5.4 Thinking System Card",
