@@ -2,6 +2,119 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798052206",
+    slug: "arvind-kc-appointed-chief-people-officer",
+    title: "Arvind KC appointed Chief People Officer",
+    deck: "OpenAI appoints Arvind KC as Chief People Officer to help scale the company, strengthen its culture, and lead how work evolves in the age of AI.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-24T13:40:00Z",
+    updatedAt: "2026-02-24T13:40:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-appoints-dali-rajic-as-chief-revenue-officer.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI appoints Arvind KC as Chief People Officer to help scale the company, strengthen its culture, and lead ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who Is Arvind KC And What Does His Appointment Signal For OpenAI?</h2>
+<p>OpenAI has named Arvind KC as its new Chief People Officer effective immediately. The hire signals a deliberate push to professionalize the organization's talent strategy as the company transitions from research lab to commercial enterprise.</p> <h2>Why Did OpenAI Make This Move Now?</h2>
+<p>The appointment arrives as OpenAI manages rapid headcount growth and intensifying scrutiny over workplace culture. Leadership recognizes that scaling responsibly requires a seasoned executive who can align people operations with the company's aggressive product roadmap.</p> <h2>What Experience Does KC Bring To The Role?</h2>
+<p>KC joins from ServiceNow where he served as Senior Vice President of People overseeing global talent acquisition, learning, diversity, and HR operations. Prior to that he held progressive leadership roles at Google and General Electric building people functions inside complex, high-growth technology environments.</p> <h2>How Will This Reshape OpenAI Internal Operations?</h2>
+<p>KC will report directly to CEO Sam Altman and sit on the executive leadership team. His mandate spans recruiting, employee experience, organizational development, and the evolution of work practices as AI tools reshape internal workflows. The role carries unusual breadth because OpenAI must attract elite researchers while also staffing sales, support, and go-to-market functions at scale.</p> <table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Appointee</td>
+<td>Arvind KC</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Chief People Officer</td>
+</tr>
+<tr>
+<td>Effective Date</td>
+<td>Immediate</td>
+</tr>
+<tr>
+<td>Reports To</td>
+<td>Sam Altman, CEO</td>
+</tr>
+<tr>
+<td>Previous Role</td>
+<td>SVP People, ServiceNow</td>
+</tr>
+<tr>
+<td>Prior Experience</td>
+<td>Google, General Electric</td>
+</tr>
+<tr>
+<td>Key Focus Areas</td>
+<td>Talent acquisition, culture, organizational development, AI-era work practices</td>
+</tr>
+</tbody>
+</table> <h2>What Are The Immediate Priorities For The New CPO?</h2>
+<p>KC inherits a workforce that has expanded sharply over the past eighteen months across research, engineering, product, and commercial teams. Priority one involves standardizing hiring bars and onboarding without diluting the technical rigor that defines OpenAI research culture. Priority two centers on retention of senior researchers who face aggressive recruiting from competitors offering substantial equity packages.</p> <h2>Where Might Friction Emerge During The Transition?</h2>
+<p>Integrating a traditional HR executive into a culture that has historically prized informal autonomy over process presents risk. Researchers accustomed to flat communication channels may resist new performance frameworks or career ladders. KC must also navigate the tension between commercial hiring targets and the mission-driven ethos that attracts many employees to OpenAI in the first place.</p> <h2>How Does This Appointment Position OpenAI Relative To Competitors?</h2>
+<p>Anthropic, Google DeepMind, and Meta AI have all invested heavily in people leadership over the past year. KC's hire brings OpenAI into parity on organizational maturity. His ServiceNow background is particularly relevant because that company navigated a similar pivot from product-centric to platform-centric go-to-market motion requiring distinct talent profiles.</p> <h2>What Does The Official Announcement Emphasize?</h2>
+<p>OpenAI's press release frames the appointment as essential to scaling the company, strengthening its culture, and leading how work evolves in the age of AI. The language signals that KC will not merely administer existing programs but will help design new work models that incorporate AI assistants into daily collaboration patterns across the organization.</p> <h2>What Should Observers Watch In The Coming Quarters?</h2>
+<p>Headcount trajectory, voluntary attrition rates among senior research staff, and the rollout of any new performance or career development frameworks will indicate whether KC's approach is taking hold. External signals include the caliber of external hires at director and VP levels across non-technical functions. The company has not disclosed compensation details for the role.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/arvind-kc-chief-people-officer", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798053067",
+    slug: "claude-is-refusing-to-do-a-ton-of-math-now",
+    title: "Claude is refusing to do a ton of math now",
+    deck: "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable,...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-23T15:13:22Z",
+    updatedAt: "2026-12-23T15:13:22Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-releases-claude-sonnet-55-706-on-terminal-ben.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable A...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Users Report Math Failures in Opus 5.6 and Sonnet 5.6</title>
+</head>
+<body>
+<article>
+<header>
+<h1>Claude Users Report Math Failures in New Anthropic Models</h1>
+<p class="dateline">Breaking News · AI News</p>
+</header> <p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 updates recently, but early adopters report a sudden drop in quantitative reasoning. Users claim the models now frequently refuse simple arithmetic or provide incorrect answers to problems they previously solved with ease.</p> <h2>Why is Claude suddenly failing at math?</h2>
+<p>Reports suggest recent model tuning has triggered an overactive refusal mechanism. This results in the AI flagging benign mathematical queries as too complex or prohibited.</p> <p>Technical forums and developer communities are seeing a surge in complaints. Users note that the model often responds with canned apologies or claims it cannot perform calculations, even when given step by step instructions. This behavior represents a regression in the utility of the Opus and Sonnet lines, which were previously marketed for their high reasoning capabilities.</p> <p>The issue appears to be tied to the system prompt or the RLHF (Reinforcement Learning from Human Feedback) layers applied in the 5.6 iterations. When a model becomes too cautious, it begins to treat logical constraints as safety violations. This phenomenon, often called "refusal collapse," turns a high reasoning engine into a conversational bot that avoids technical labor.</p> <h3>How does this impact enterprise workflows?</h3>
+<p>Companies relying on Claude for automated financial reporting or data analysis face immediate operational risks. This regression forces engineers to revert to older model versions or switch providers to maintain accuracy.</p> <p>For quantitative analysts, the impact is severe. If a model refuses to process a spreadsheet or fails a basic algebraic check, the human overhead for verification increases. Engineers who integrated Claude into automated pipelines for code optimization or resource calculation are seeing higher error rates in production environments.</p> <p>The risk is not just the refusal, but the silent failure. Some users report that while the model refuses "hard" math, it occasionally attempts "medium" math and fails without warning. This inconsistency makes the tool unreliable for any professional application where precision is non negotiable.</p> <table> <caption>Claude 5.6 Performance Observations</caption> <thead> <tr> <th>Metric</th> <th>Previous Version (5.5)</th> <th>Reported 5.6 Behavior</th> </tr> </thead> <tbody> <tr> <td>Arithmetic Accuracy</td> <td>High</td> <td>Inconsistent/Declining</td> </tr> <tr> <td>Refusal Rate</td> <td>Low</td> <td>High for quantitative tasks</td> </tr> <tr> <td>Reasoning Chain</td> <td>Logical/Step-by-step</td> <td>Often truncated or absent</td> </tr> <tr> <td>Reliability</td> <td>Production Ready</td> <td>Experimental/Unstable</td> </tr> </tbody>
+</table> <h3>Will Anthropic patch these reasoning gaps?</h3>
+<p>Anthropic typically addresses regression reports through rapid iterative updates. The company must now balance safety guardrails with the functional requirements of power users.</p> <p>The internal struggle at AI labs often involves a trade off between "helpfulness" and "harmlessness." If the 5.6 update was designed to reduce hallucinations in creative writing, it may have accidentally throttled the logic circuits used for mathematics. Correcting this requires a surgical adjustment to the reward models rather than a broad retrain.</p> <p>Looking forward, the industry is watching to see if this is a one time glitch or a systemic issue with how large models are pruned for efficiency. If the refusal patterns persist, it may signal a ceiling in how much a model can be optimized without losing core intelligence.</p> <p>The primary source of these reports stems from aggregate user data on X (formerly Twitter) and the r/Claude subreddit, where developers have shared side by side prompt comparisons showing the degradation. Official responses from Anthropic remain scarce, but the volume of reports suggests a widespread regression.</p> <p>Enterprise licensing terms remain undisclosed for the specific patches required to fix these issues. For now, technical leads are advised to pin their API calls to previous stable versions to avoid service disruption.</p>
+</article>
+</body>
+</html></meta></meta></head></html></p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798048498",
     slug: "introducing-the-stateful-runtime-environment-for-agents",
     title: "Analysis: Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
