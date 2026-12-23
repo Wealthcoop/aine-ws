@@ -1,11 +1,9 @@
 {
-  "last_run_utc": "2026-12-23T09:48:26.063541+00:00",
+  "last_run_utc": "2026-12-23T13:57:22.510086+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Extending single-minus amplitudes to gravitons' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'OpenAI, Anthropic pump out new models despite rising dangers of AI - TechTarget' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'David Zell: Anthropic's Dangerous Power Games Risk The World - Bitcoin Magazine' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."

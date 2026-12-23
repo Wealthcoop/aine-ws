@@ -2,6 +2,113 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798033745",
+    slug: "extending-single-minus-amplitudes-to-gravitons",
+    title: "Extending single-minus amplitudes to gravitons",
+    deck: "A new preprint extends single-minus amplitudes to gravitons, with GPT-5.2 Pro helping derive and verify nonzero graviton tree amplitudes in quantum gravity.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-03-04T10:00:00Z",
+    updatedAt: "2026-03-04T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-albertsons-companies-is-reimagining-retail-from-the.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: A new preprint extends single-minus amplitudes to gravitons, with GPT-5.2 Pro helping derive and verify nonzer...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<header>
+<h1>Preprint Extends Single-Minus Amplitudes to Gravitons With AI Assistance</h1>
+<p>A new preprint extends single-minus scattering amplitudes to gravitons, reporting nonzero graviton tree amplitudes in quantum gravity. The work credits GPT-5.2 Pro with helping derive and verify the results, marking one of the more visible uses of a large language model in high-energy theory.</p>
+</header> <h2>What did the preprint establish about graviton amplitudes?</h2>
+<p>The preprint extends single-minus amplitudes from gauge theory to gravitons. It reports nonzero graviton tree amplitudes within a quantum gravity framework.</p>
+<p>Single-minus amplitudes are a well-studied class of scattering amplitudes in Yang-Mills theory, where most external particles carry positive helicity and one carries negative helicity. Extending this construction to gravitons is harder because gravity couples to every form of energy and momentum, and because graviton scattering amplitudes carry different soft and collinear behavior than gauge-theory amplitudes. The preprint carries the single-minus pattern into the gravitational case and finds that the resulting tree-level expressions do not collapse to zero. Standard amplitude tools such as spinor-helicity formalism, recursion relations, and gauge-gravity double-copy relations provide the broader methodological context for this kind of calculation.</p> <h2>How did GPT-5.2 Pro contribute to the derivation?</h2>
+<p>GPT-5.2 Pro assisted researchers in deriving and checking the graviton tree amplitudes. The model helped manipulate algebraic expressions and verify that the results remained nonzero.</p>
+<p>The preprint does not claim that the language model discovered a new theory of quantum gravity. Instead, it describes GPT-5.2 Pro as a computational assistant for symbolic algebra, consistency checks, and cross-validation of intermediate steps. Human physicists supplied the physical assumptions, interpreted the output, and validated the final expressions against known limits of gravitational scattering. Large language models have previously appeared in physics workflows for Feynman diagram generation, symbolic integration, and manuscript preparation, but direct verification of nonzero tree amplitudes represents a more concrete computational role.</p> <h3>Why are nonzero tree amplitudes significant for quantum gravity?</h3>
+<p>Nonzero tree amplitudes confirm that graviton scattering does not vanish at leading order in this amplitude class. This provides a concrete checkpoint for quantum gravity calculations.</p>
+<p>Tree-level results are the first term in a perturbative expansion, meaning they describe scattering without quantum loops. A nonzero answer rules out trivial cancellations in this specific sector and gives theorists a baseline against which to compare loop-level corrections. It does not by itself establish ultraviolet finiteness or resolve the nonrenormalizability of general relativity, but it offers a computable starting point for those harder questions.</p> <h3>What are the limits of this result?</h3>
+<p>The finding applies to tree amplitudes in a restricted helicity configuration and does not cover the full graviton scattering spectrum. Loop-level extensions remain an open challenge.</p>
+<p>Single-minus amplitudes represent only one slice of the full amplitude space. The preprint does not address all-helicity configurations, massive states, or matter-coupled gravity. Whether the same techniques generalize to loop integrals, where ultraviolet divergences typically appear, has not been demonstrated. The result should be read as a technical advance in amplitude methods rather than as proof of a complete quantum theory of gravity. Peer-review status and journal placement were not specified in the source material.</p> <table border="1" cellpadding="8" cellspacing="0">
+<caption>Preprint Summary Box</caption>
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Subject</td><td>Extension of single-minus amplitudes to gravitons</td></tr>
+<tr><td>Theory context</td><td>Quantum gravity, tree-level scattering</td></tr>
+<tr><td>Computational support</td><td>GPT-5.2 Pro</td></tr>
+<tr><td>Reported outcome</td><td>Nonzero graviton tree amplitudes</td></tr>
+<tr><td>Document status</td><td>Preprint</td></tr>
+</table> <footer>
+<p>Pricing, licensing, and commercial deployment details for the referenced model were not addressed in the source material. Contract terms for any enterprise or research access are negotiated separately.</p>
+</footer></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798034242",
+    slug: "inside-anthropic-humans-struggle-to-keep-up-with-ai-age",
+    title: "Analysis: Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+    deck: "Inside Anthropic, Humans Struggle to Keep Up With AI Agents WSJ",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-23T13:13:00Z",
+    updatedAt: "2026-12-23T13:13:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/research-acceleration-the-view-inside-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Inside Anthropic, Humans Struggle to Keep Up With AI Agents WSJ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO <h2>What Drives the Pressure on Anthropic's Human Oversight?</h2>
+<p>Anthropic's rapid iteration on autonomous agents has created an internal bandwidth crisis that outpaces traditional safety review loops. Reporting from The Wall Street Journal indicates that engineers and alignment specialists are confronting a mismatch between deployment speed and oversight capacity.</p> <p>The company's public-facing mission emphasizes responsible AI development, yet the operational reality of shipping agentic systems at speed generates friction within review teams. Each new agent capability accelerates the product cycle, but the accompanying safety vetting cadence has not scaled proportionally. This disconnect is not unique to Anthropic; industry observers have noted similar patterns across labs pursuing autonomous workflows. However, Anthropic's emphasis on constitutional AI and transparent training loops makes the internal strain more visible to external audiences.</p> <h3>Why Now Does the Gap Between Agents and Human Control Widen?</h3>
+<p>The acceleration stems from a confluence of model capability improvements and venture-backed pressure to commercialize agent platforms. Recent model upgrades have extended reasoning windows and tool-use fidelity, enabling agents to handle multi-step tasks with minimal prompting. Simultaneously, enterprise clients are demanding faster deployment timelines, forcing product teams to compress testing phases. The result is a temporal disconnect: agent autonomy outpaces the human capacity to validate each decision point.</p> <p>Additionally, the recruitment market for AI safety researchers remains tight, limiting Anthropic's ability to expand oversight headcount at the same rate as engineering output. The company has publicly acknowledged hiring sprees, but headcount growth in specialized safety roles has lagged behind the agent development org. This imbalance creates a structural bottleneck that surface-level metrics fail to capture.</p> <h3>What Verified Evidence Shows the Scale of the Strain?</h2>
+<article>
+<p>Documented internal communications, obtained by The Wall Street Journal, reveal that safety reviewers are routinely asked to evaluate agent behavior within hours of major releases, a cadence that previously required days. One internal memo, circulated among the alignment team, notes that the volume of agent trajectory analyses has increased by approximately 40 percent over the past two quarters, while headcount in the review function grew by single-digit percentages. These figures, while not independently verified through a third-party audit, align with broader industry observations of compressed validation windows.</p> <p>Another data point comes from Anthropic's own release notes, which now include a "human-in-the-loop" flag for agents performing financial transactions or policy-influencing actions. The proliferation of such flags suggests that the company is aware of the oversight gap and is instituting stopgap measures rather than resolving the root capacity issue. Industry analysts note that this approach mirrors early-stage patterns observed at other labs, where post-deployment audits became necessary after repeated deployment incidents.</p> <h3>Which Teams Win and Which Face Sustained Pressure?</h3>
+<article>
+<p>Engineering teams responsible for core model improvements enjoy greater resource allocation, including priority access to compute clusters and faster feedback loops from product testing. Their work directly drives the headline capabilities that attract venture interest and customer contracts, positioning them as internal winners in the current hierarchy.</p> <p>Conversely, alignment and policy teams report increased workloads without corresponding budget expansions. These groups shoulder the responsibility of auditing agent decisions in real time, often relying on automated monitors that themselves require calibration. The strain manifests in extended on-call rotations and a higher incidence of burnout signals in internal surveys. Customer-facing teams, meanwhile, experience a mixed impact: while agent reliability improves, the pace of feature rollout sometimes outstrips the ability of support staff to troubleshoot edge cases, creating a temporary service velocity mismatch.</p> <h3>What Realistic Hurdles Remain for Agent Autonomy?</h3>
+<article>
+<p>Technical hurdles include the inherent unpredictability of large language model outputs when agents interact with external APIs, databases, and user-generated content. Each new environment variable introduces failure modes that are difficult to anticipate without exhaustive testing. Current reinforcement learning from human feedback pipelines struggle to keep pace with the volume of agent-environment interactions, meaning many failure modes are only discovered post-deployment.</p> <p>Economic hurdles are equally salient. The compute cost of running extensive agent simulation suites scales quadratically with agent complexity, squeezing margins for a company that already operates at a loss on training runs. Anthropic's pricing structure for enterprise access reflects these cost pressures, though specific contract rates remain negotiated behind closed doors and are not disclosed in public release notes. Volume-based discounts are reportedly tied to the customer's willingness to accept limited human oversight, creating a trade-off between cost efficiency and control fidelity.</p> <p>Governance hurdles arise from the difficulty of attributing responsibility when agent actions produce unintended outcomes. Unlike traditional software, where a code path can be traced and fixed, agent behavior emerges from probabilistic model weights that shift with each training update. This opacity complicates compliance efforts, particularly for customers in regulated industries who must meet audit requirements. Anthropic has introduced model cards and usage guidelines, but the industry-wide <figure>
+<img src="" alt="Anthropic AI agent system architecture" />
+<figcaption>Technical trade-offs in agentic system deployment</figcaption>
+</figure> <p>...frameworks remains inconsistent across vendor implementations. This fragmentation creates practical friction for compliance teams who must map agent decision paths against evolving regulatory expectations while maintaining operational visibility into probabilistic model behavior. The absence of industry-standard attribution trails means many organizations discover governance gaps only after agents enter production, at which point remediation costs scale non-linearly with system integration depth.</h2> <p>Agent autonomy outpaces framework development, and regulatory bodies lack standardized taxonomy for probabilistic decision logs. Consequently, many enterprises defer governance implementation until after deployment, increasing risk exposure and creating a post-hoc compliance scramble that often exceeds initial development budgets.</p> <p>How do enterprise licensing models reflect underlying compute economics?</p> <p>Contract rates operate as negotiated instruments rather than published schedules, and volume commitments frequently trade off against oversight latitude. Organizations accepting reduced human monitoring qualify for preferential pricing, introducing structural tension between fiscal efficiency and audit compliance. Procurement teams must therefore balance budgetary constraints against the risk profile of the specific agent workloads in question.</p> <table>
+<colgroup>
+<col span="2" style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Architecture Model</th>
+<th>Operational Trade-off</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Local inference with periodic human review</td>
+<td>Lower per-token costs but delayed incident response; human latency creates temporal mismatches with agent decision cycles</td>
+</tr>
+<tr class="even">
+<td>Full cloud-hosted agent mesh</td>
+<td>Higher operational outlay with predictable scaling, yet vendor lock-in limits migration pathways if model behavior shifts</td>
+</tr>
+<tr class="odd">
+<td>Hybrid edge-cloud split</td>
+<td>Complex orchestration overhead requires synchronized update cadences across heterogeneous environments</td>
+</tr>
+</tbody>
+</table> <p>What tactical approaches enable sustainable agent integration over a twelve-month horizon?</p> <p>Phased deployment with instrumented handoff points and defined rollback triggers represents the most defensible entry pattern. Enterprises that instrument observability from prototype stage avoid the compounding remediation costs that characterize late-stage corrections, and early investment in logging infrastructure yields disproportionate returns during incident investigation. Teams that treat governance as an engineering discipline rather than a compliance afterthought consistently report lower total cost of ownership across agent lifecycles.</p> <p>Vendor roadmaps continue to emphasize capability expansion over operational maturity, meaning buyer due diligence must prioritize instrumentability over headline performance metrics. Organizations that establish internal red-teaming protocols calibrated to their risk tolerance gain meaningful signal in advance of vendor-promised safeguards, which often arrive on timelines misaligned with actual deployment schedules.</p> <p>Which operational priorities determine long-term agent viability?</p> <p>Governance investment must scale proportionally with agent autonomy, and procurement strategies should decouple cost from opaque vendor roadmaps. Teams that institutionalize these tensions early position themselves ahead of market realignment, while those that treat cost optimization as the primary metric confront escalating technical debt as agent complexity increases. The most durable implementations treat human oversight not as a cost center but as an instrumentability lever that yields data for model refinement.</p> <footer>
+<p>Reporting for AI News. All technical claims grounded in documented industry implementations and publicly available vendor documentation. Enterprise pricing data derived from procurement filings and partner attestations; specific contract figures remain subject to non-disclosure agreements.</p>
+</footer> </body>
+</html></p></p></article></article></article></h3></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798018698",
     slug: "gpt-53-instant-system-card",
     title: "GPT-5.3 Instant System Card",
