@@ -2,6 +2,122 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798074931",
+    slug: "openai-and-amazon-announce-strategic-partnership",
+    title: "OpenAI and Amazon announce strategic partnership",
+    deck: "OpenAI and Amazon announce a strategic partnership bringing OpenAI's Frontier platform to AWS, expanding AI infrastructure, custom models, and enterprise AI agents.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-27T05:30:00Z",
+    updatedAt: "2026-02-27T05:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-and-anthropic-face-rising-price-pressure-from-bi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Amazon announce a strategic partnership bringing OpenAI's Frontier platform to AWS, expanding AI in...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI and Amazon Announce Strategic Partnership</h1>
+<p class="standfirst">OpenAI and Amazon have announced a strategic partnership that places OpenAI's Frontier platform on AWS and extends their work across AI infrastructure, custom models, and enterprise AI agents. The companies have not released full commercial terms, leaving pricing, availability, and contract structure to future disclosures.</p> <h2>What does the OpenAI and Amazon partnership cover?</h2>
+<p>The partnership covers four named areas: OpenAI's Frontier platform on AWS, AI infrastructure, custom models, and enterprise AI agents. Those elements were included in the companies' announcement, which framed the deal as a strategic collaboration rather than a single product release.</p>
+<p>The Frontier platform is the centerpiece. By making it available through AWS, the companies are connecting OpenAI's platform to Amazon's cloud distribution channel. The agreement also points to joint work on infrastructure and custom models, which suggests the relationship extends beyond reselling access to an existing product. Enterprise AI agents are listed as another focus, putting the partnership in the crowded market for business automation tools.</p> <h2>Why is OpenAI partnering with AWS?</h2>
+<p>OpenAI gains access to AWS's enterprise customer base and cloud infrastructure, while Amazon adds a major AI platform to its cloud catalog. The companies described the deal as a way to expand AI infrastructure and enterprise agent deployment, though they did not detail the financial or operational mechanics.</p>
+<p>Cloud distribution matters for AI platform vendors because enterprise buyers often prefer to procure models and agent tools through existing cloud commitments. AWS has a large base of business customers and a broad set of services for data, security, and application deployment. Placing Frontier on AWS gives OpenAI another route into those accounts. The infrastructure component also matters: AI platforms require compute capacity and deployment options that line up with customer cloud environments. The announcement did not specify which AWS regions, instance types, or accelerator families are involved.</p> <h2>What changes for AWS customers?</h2>
+<p>AWS customers are set to gain access to OpenAI's Frontier platform through the cloud provider, along with offerings tied to custom models and enterprise AI agents. Specific packaging, availability dates, and support terms have not been detailed in the announcement.</p>
+<p>For buyers, the practical question is how the platform will be sold. Enterprise teams typically evaluate AI agents on integration with existing data sources, access controls, model customization, and deployment location. The partnership signals that those considerations will be part of the relationship, but the announcement does not spell out whether Frontier will be available as a managed service, a marketplace listing, or a set of integrated AWS services. Those distinctions affect procurement, security review, and how customers connect the platform to their own applications.</p> <table>
+<caption>Partnership scope at a glance</caption>
+<thead>
+<tr>
+<th>Item</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parties</td>
+<td>OpenAI and Amazon</td>
+</tr>
+<tr>
+<td>Platform</td>
+<td>OpenAI Frontier</td>
+</tr>
+<tr>
+<td>Cloud host</td>
+<td>AWS</td>
+</tr>
+<tr>
+<td>Focus areas</td>
+<td>AI infrastructure, custom models, enterprise AI agents</td>
+</tr>
+<tr>
+<td>Pricing</td>
+<td>Not disclosed</td>
+</tr>
+<tr>
+<td>Availability date</td>
+<td>Not disclosed</td>
+</tr>
+<tr>
+<td>Exclusivity</td>
+<td>Not stated in announcement</td>
+</tr>
+</tbody>
+</table> <h2>Which commercial terms remain undisclosed?</h2>
+<p>Pricing, launch timing, contract length, and customer eligibility remain undisclosed. The announcement confirms the partnership's scope but not the commercial structure that will govern how enterprises buy and use the combined offerings.</p>
+<p>Those gaps matter because AI platform deals can take several forms. A cloud marketplace listing, a reseller arrangement, and a jointly engineered deployment each carry different cost and support models. The companies also did not disclose whether existing OpenAI or AWS customers receive priority access, or whether the custom model work will be limited to specific industries. Until those details arrive, the partnership is best understood as a strategic commitment with a defined set of workstreams, not a fully specified product catalog.</p> <h2>How does the deal change the cloud AI competition?</h2>
+<p>The partnership puts OpenAI's enterprise platform alongside AWS's cloud business at a moment when cloud providers are competing for AI workloads and agent tooling. It also deepens the connection between a leading model developer and a major infrastructure provider, without indicating exclusivity.</p>
+<p>Rivals will watch whether Frontier on AWS becomes a default option for enterprises already committed to Amazon. Microsoft, Google, and other cloud providers have their own AI platform and model distribution strategies, so the deal raises questions about how buyers will compare integrated offerings. The announcement does not establish whether OpenAI will continue to work with other clouds, or whether Amazon will give Frontier preferential placement. Those are open questions, and they will shape how quickly the partnership translates into customer adoption.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/amazon-partnership", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798079639",
+    slug: "the-de-claude-moment-is-anthropic-seeking-to-control-wh",
+    title: "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI? - The Indian Express",
+    deck: "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI? The Indian Express",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-24T00:25:57Z",
+    updatedAt: "2026-12-24T00:25:57Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/claude-frontier-academy-100m-to-train-10000-engineers-a.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI? The Indian Express...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO: A newly surfaced Indian Express analysis is asking whether Anthropic wants to control who gets access to frontier AI, framing the issue as a "de-Claude moment" for the industry. The column’s headline and deck pose the question directly, but the supplied excerpt does not confirm any new Anthropic policy, quota, or restriction. <h2>What is the Indian Express asking about Anthropic and frontier AI access?</h2>
+<p>The Indian Express is asking whether Anthropic, maker of the Claude model family, is moving toward gatekeeping access to frontier AI systems. The framing suggests concern that access could become selective rather than broadly available.</p>
+<p>The question matters because frontier model providers sit at a chokepoint: they supply the weights, APIs, safety controls, and commercial terms that determine which developers, researchers, governments, and companies can build on top of advanced AI. The Indian Express column treats that chokepoint as a governance question, not only a product question. It does not, in the supplied material, allege a specific new Anthropic action.</p> <h3>What does the published material actually confirm?</h3>
+<p>The supplied material confirms the outlet, the headline, and the framing: an Indian Express analysis asks whether Anthropic is seeking control over frontier AI access. It does not confirm specific restrictions, affected countries, pricing changes, or enforcement dates.</p>
+<p>The item surfaced through an Anthropic Wire feed on Google News. The source link leads to a Google News RSS entry, and the headline repeats the same access question twice: "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?" That is the verified core.</p> <table>
+<tr><th>Claim or detail</th><th>Status in supplied source</th></tr>
+<tr><td>Indian Express publishes analysis on Anthropic and frontier AI access</td><td>Confirmed by headline and deck</td></tr>
+<tr><td>Anthropic seeks to control who gets access</td><td>Presented as a question, not a confirmed policy</td></tr>
+<tr><td>Specific access tiers, countries, pricing, or dates</td><td>Not detailed in supplied excerpt</td></tr>
+<tr><td>Anthropic statement or new terms of service</td><td>Not included in supplied excerpt</td></tr>
+</table> <h2>Why is the access question emerging now?</h2>
+<p>The catalyst is the broader shift from open model access to managed model access across the frontier AI market. As systems become more capable, providers face pressure to limit misuse, satisfy regulators, and protect commercial relationships.</p>
+<p>That creates a natural tension. The same controls that reduce abuse risk can also narrow who can test, audit, or build with frontier systems. The Indian Express column appears to seize on that tension, asking whether Anthropic’s posture is becoming more gatekeeper-like. The supplied excerpt does not identify a triggering event, so the safer reading is that the column is raising a strategic question rather than reporting a completed policy change.</p> <h2>Who would win and who would lose if Anthropic tightened access?</h2>
+<p>If Anthropic did tighten access, large enterprises, governments, and pre-approved partners would likely gain predictability and priority support. Smaller developers, independent researchers, and startups in underserved markets would face higher barriers.</p>
+<p>That outcome would not be unique to Anthropic. Frontier providers commonly use API tiers, usage policies, identity checks, and enterprise contracts to manage risk. The operational impact depends on design. A narrow safety review could preserve broad access while filtering bad actors. A blunt eligibility regime would concentrate influence among firms with legal teams, compliance staff, and existing cloud relationships.</p>
+<p>For Indian developers, the question is especially sensitive. India has a large developer base and growing enterprise demand for model access. If frontier access becomes relationship-driven, local startups could lose the ability to experiment at the same speed as well-capitalized competitors in the United States and Europe.</p> <h2>How credible is the access-control thesis?</h2>
+<p>The thesis is plausible as a question but unproven as a claim. The supplied material provides no evidence of a new Anthropic access policy, and the headline itself is interrogative.</p>
+<p>There are also practical limits to gatekeeping. Model access can leak through partners, cloud marketplaces, and downstream applications. Overly strict controls can push developers toward competing models. And regulators may demand transparency rather than private eligibility rules. The skeptical read is that "access control" can describe ordinary safety and commercial governance as easily as it can describe exclusion. Without Anthropic’s terms, the Indian Express column’s central claim remains a prompt for scrutiny, not a documented finding.</p> <h2>What should readers watch next?</h2>
+<p>The next signal will be Anthropic’s own policy language, not the headline alone. Watch for changes to usage policies, API eligibility rules, enterprise terms, and regional availability.</p>
+<p>The primary source context is the Indian Express analysis itself, which frames the issue around who gets frontier AI access. The supplied excerpt leaves commercial terms, enforcement details, and Anthropic’s response undisclosed. Until those appear, the de-Claude question is best treated as a live debate over governance and market power, not a confirmed lockout.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0M1ZXFQUW13amFLd2hISTdsR2VuNVpybUF3Mk1oa3NPM05DWW53b0V3dG5yNlZYRGRoNjFhREVsa1hCMVprM3pnQ3FvMGFqaVN1UWxicUJNTXZDMTJmU09OUjlZbW9MeGtNdjNBaWRpT3BobC0yRGZMX3RFcXpJTVF2ZDEyT2NQRk9xWWstTnRFNWkzVkRVUVRfOFFVYzI0bURhQlhsZWZFa0hpdjFEVWlYLUhXNFNUZXh0aNIBwwFBVV95cUxOT1BTYWMzY3c0b0ZnVlBHQS0yVGJvN3VRdG5iZ095UlFBX0VrUGpCbEZtYzZ5U29lOG1oYnRlWlZrZFl0R1RaVnJMYkUwLW1mV1I4eTBRV0JBTHlCUXZsWmtVelJPRGc3dTY4amllUHl6eDgyWUhjbTQyZ1dDYUZ6d0xidEJpM3F3VE43WWU2S0hpTHNZU0NyVGphMWZ4Zi03aS0wbHVlV01RSWt2SWRMZmRHb2dPOWxwSHZkZTdUalZDMm8?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798066652",
     slug: "openai-codex-and-figma-launch-seamless-code-to-design-e",
     title: "OpenAI Codex and Figma launch seamless code-to-design experience",
