@@ -2,6 +2,68 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798137979",
+    slug: "our-first-proof-submissions",
+    title: "Our First Proof submissions",
+    deck: "We share our AI model's proof attempts for the First Proof math challenge, testing research-grade reasoning on expert-level problems.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-20T14:30:00Z",
+    updatedAt: "2026-02-20T14:30:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/partnering-with-codeai-to-prepare-the-first-ai-generati.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: We share our AI model's proof attempts for the First Proof math challenge, testing research-grade reasoning on...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# OpenAI Publishes Its First Proof Math Submissions, Opening Up Research-Grade Reasoning to Outside Scrutiny **SAN FRANCISCO** , OpenAI has released its model's proof attempts for the First Proof math challenge, publishing the raw output on the company's official newsroom as a demonstration of research-grade reasoning against expert-level problems. The post, titled "Our First Proof submissions," positions the material as a direct look at how the model attacks problems written at the level of practicing mathematicians rather than standardized test items. OpenAI's release does not frame the attempts as a finished body of verified theorems, but as submissions: candidate proofs offered up for inspection. ## What did OpenAI actually publish? OpenAI published its AI model's proof attempts for the First Proof math challenge, a record the company describes as a test of research-grade reasoning on expert-level problems. The material is presented as the model's submissions rather than as a curated set of confirmed results. That distinction matters, because proof attempts expose the reasoning path, including the steps that do not hold up. The emphasis is on the difficulty tier. First Proof tasks sit above the competition-style material that frontier labs have used as a public proving ground in recent years, and OpenAI's framing treats the challenge as an evaluation of expert-level problem solving. Readers get the attempts themselves, which means failures and dead ends are part of the record alongside the correct arguments. ## Why is OpenAI sharing proof attempts now? Mathematical reasoning has become the most visible arena for demonstrating model capability, and competition-style problems have been widely used as a public yardstick by labs across the industry. Submitting to an external challenge is a different posture from publishing a curated benchmark chart from a press release. By opening its First Proof attempts, OpenAI hands critics the raw material to assess, rather than asking them to trust a summary. There is also a credibility dynamic at work. As model vendors increasingly claim research-level ability, the burden shifts to verification by people who are not on the vendor's payroll. Proof attempts are unusually well suited to that kind of outside audit, because a mathematician can disagree with a single line and demonstrate why. <table>
+<tr><th>Submission at a glance</th><th>Detail</th></tr>
+<tr><td>Publisher</td><td>OpenAI, via its official newsroom</td></tr>
+<tr><td>Challenge</td><td>First Proof, a math challenge built on expert-level problems</td></tr>
+<tr><td>Material released</td><td>The model's proof attempts</td></tr>
+<tr><td>Stated purpose</td><td>Testing research-grade reasoning</td></tr>
+<tr><td>Format</td><td>Written proofs and reasoning paths, not a curated score</td></tr>
+<tr><td>Access</td><td>Publicly posted newsroom entry</td></tr>
+<tr><td>Primary source</td><td>openai.com/index/first-proof-submissions</td></tr>
+</table> ## What does the submission record show about research-grade reasoning? The record shows written proof attempts on problems pitched at expert level, with the reasoning laid out for review. What it does not do, on its own, is settle correctness. Per-problem adjudication, the challenge's grading rubric, and any third-party referee findings belong to the organizers' own records, not to this newsroom entry. Anyone citing a solve rate should trace that number to the graders who produced it. Enterprise licensing terms are beside the point here; nothing in the post is presented as a commercial product listing. ## Who gains and who gets squeezed? Gains go first to working mathematicians and graduate students, who get free transcripts of an expert-level solver stalling, backtracking, and occasionally getting it right. Challenge organizers gain visibility and a second data point on how outside models perform. Researchers studying reasoning evaluation get a public artifact they can re-grade. The squeeze lands on vendors that prefer to advertise mathematical ability through summary statistics alone. When one lab shows its workings, closed claims about research-level performance become harder to sustain without comparable disclosure. Teams that built evaluations on private, non-reproducible problem sets face the same pressure; transparency at one end of the market raises the expected disclosure bar everywhere. ## What are the limits of a published proof attempt? A proof attempt is not a proof. A plausible-looking chain of steps can contain an error that only a specialist referee catches, and language models are known to produce reasoning that reads fluently while failing on a subtle inference. Fluent prose is not evidence of validity. There are also structural hurdles. Expert-level problems are expensive to grade, so outside verification will move slowly. Public posting raises contamination questions for any challenge whose problem set is meant to stay fresh. And a submission record documents one attempt under one set of conditions, which is thin ground for general claims about mathematical capability. ## What comes next? Expect more labs to publish raw reasoning artifacts as scrutiny of summary claims intensifies, and expect verification tooling and referee networks to matter more than launch-day charts. The First Proof submission record is a snapshot: it documents what OpenAI's model produced, and invites the mathematicians best equipped to judge it to do so. The primary source is OpenAI's official newsroom entry at openai.com/index/first-proof-submissions, which carries the company's own framing of the submission alongside the proof attempts themselves.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/first-proof-submissions", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798138411",
+    slug: "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
+    title: "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+    deck: "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-24T18:00:00Z",
+    updatedAt: "2026-12-24T18:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/gpt-61-sol-helps-coderabbit-strengthen-security-across.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Rabbit R1 OS3: A Software Rebirth for Struggling Hardware</h1> <p>Rabbit is attempting to salvage the reputation of its R1 handheld through a massive software overhaul called OS3. This update shifts the device from a standalone AI assistant toward a more flexible interface that integrates better with existing ecosystems.</p> <h2>What changes does OS3 bring to the R1?</h2>
+<p>OS3 introduces a redesigned user interface and deeper integration with third party services to reduce reliance on the flawed Rabbit OS. It focuses on improving the reliability of the Large Action Model (LAM) while adding more traditional utility functions.</p> <p>The initial launch of the R1 was marred by reports of poor battery life and a lack of basic functionality. Many users found the "AI agent" promises to be exaggerated. OS3 addresses this by streamlining how the device handles requests and updating the visual language of the screen. The company is positioning this update as a "rebirth," acknowledging that the first version of the software failed to meet market expectations.</p> <p>Technical improvements center on the interaction model. Instead of forcing every action through a complex cloud chain, the OS3 update optimizes how the device triggers apps. This reduces latency and minimizes the "hallucinations" where the device claimed to perform a task it could not actually execute.</p> <h3>How does the "Rabbit Brain" evolve in OS3?</h3>
+<p>The Rabbit Brain now supports expanded connectivity options and more refined voice recognition. These updates aim to make the R1 a more reliable companion for real world tasks rather than a novelty gadget.</p> <p>The core value proposition of the R1 was the Large Action Model, which promised to navigate apps on behalf of the user. In practice, this was often just a wrapper for existing APIs. OS3 attempts to bridge this gap by improving the precision of these triggers. The software now handles context better, meaning it remembers previous prompts more effectively during a single session.</p> <p>Despite these gains, the hardware limitations remain. The R1 still relies on a small screen and a specialized camera. OS3 attempts to make the "Rabbit Eye" more useful by refining the image recognition software, allowing the device to identify objects and text with higher accuracy.</p> <h2>Can software fix the R1 hardware flaws?</h2>
+<p>Software updates can optimize power consumption and improve speed, but they cannot change the physical components. OS3 cannot increase the battery capacity or change the screen resolution of the device.</p> <p>Critically, the R1 has struggled with battery drain, often failing to last a full day of moderate use. OS3 introduces more aggressive power management profiles to mitigate this. By optimizing background processes and refining the wireless handshake with the cloud, Rabbit hopes to extend the interval between charges.</p> <p>The market for dedicated AI hardware is crowded and skeptical. With smartphones integrating LLMs directly into the operating system, the R1 must prove it offers a utility that a phone app cannot. OS3 is an admission that the original "agent" vision was too ambitious for the initial launch. The focus has shifted toward stability and practical use cases.</p> <table> <caption>Rabbit R1 OS3 Specifications & Changes</caption> <thead> <tr> <th>Feature</th> <th>OS1 / OS2 Status</th> <th>OS3 Update</th> </tr> </thead> <tbody> <tr> <td>UI Design</td> <td>Basic, high latency</td> <td>Redesigned, streamlined</td> </tr> <tr> <td>Action Model</td> <td>Prone to hallucinations</td> <td>Refined trigger precision</td> </tr> <tr> <td>Power Management</td> <td>Rapid battery drain</td> <td>Aggressive power profiles</td> </tr> <tr> <td>Context Window</td> <td>Short memory</td> <td>Improved session retention</td> </tr> <tr> <td>Vision (Rabbit Eye)</td> <td>Basic identification</td> <td>Enhanced OCR and object detection</td> </tr> </tbody>
+</table> <h3>What is the long term strategy for Rabbit?</h3>
+<p>Rabbit is pivoting toward a platform play where the software can potentially exist beyond its own proprietary hardware. OS3 serves as a testbed for a more mature version of the LAM that could be licensed or integrated elsewhere.</p> <p>The company is fighting a war of attrition against the smartphone. If OS3 cannot turn the R1 into a tool that users reach for daily, the hardware becomes a footnote in the AI race. For now, the "rebirth" provides a lifeline for existing owners. New buyers, however, will likely wait to see if these software gains translate into actual productivity.</p> <p>Commercial terms for future hardware iterations remain under wraps. The company has not detailed if OS3 features will be available for free to all early adopters or if a subscription model will be tightened. For the moment, the focus is purely on survival through software iteration.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798133644",
     slug: "scaling-social-science-research",
     title: "Scaling social science research",

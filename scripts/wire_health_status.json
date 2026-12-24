@@ -1,19 +1,8 @@
 {
-  "last_run_utc": "2026-12-24T18:20:39.280957+00:00",
+  "last_run_utc": "2026-12-24T18:53:31.743467+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Our First Proof submissions' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Beyond rate limits: scaling access to Codex and Sora' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - USA Today' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Claude Code's desktop pivot, Gray Swan's $300k test and the \"nerfed model\" myth - Dealroom' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review -' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic overtakes SpaceX as sixth-most valuable company - Breakingthenews.net' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
