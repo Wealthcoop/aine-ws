@@ -2,6 +2,97 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798133644",
+    slug: "scaling-social-science-research",
+    title: "Scaling social science research",
+    deck: "GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and images into quantitative data, helping social scientists analyze research at scale.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-13T09:00:00Z",
+    updatedAt: "2026-02-13T09:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-jump-trading-is-scaling-quant-research-with-chatgpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and images into quanti...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI's GABRIEL targets the social science bottleneck: turning text and images into data</h1> <p>OpenAI has introduced GABRIEL, an open-source toolkit that uses GPT to convert qualitative text and images into quantitative data for social science research. The release addresses a long-standing constraint in fields where evidence is rich but structured data is scarce.</p> <h2>What is GABRIEL and why does it matter for social science?</h2>
+<p>GABRIEL is an open-source toolkit from OpenAI that applies GPT to qualitative text and images so researchers can produce quantitative data for analysis at scale. Its importance lies in the gap between the volume of material social scientists collect and the manual effort required to code it.</p>
+<p>Social science research often depends on labor-intensive interpretation. Ethnographers sort field notes, survey researchers classify open-ended responses, historians index archival documents, and media scholars annotate images. Those workflows can produce defensible variables, but they scale poorly when archives grow faster than coding teams. GABRIEL places a general-purpose model inside that workflow, with the explicit goal of turning unstructured material into data that can be analyzed statistically.</p> <h2>How does the toolkit turn qualitative material into quantitative data?</h2>
+<p>The toolkit uses GPT as the processing layer between unstructured inputs and structured outputs, according to OpenAI's release description. Researchers provide qualitative text or images, and the system is intended to produce quantitative data that can be analyzed statistically.</p>
+<p>The practical appeal is workflow compression. A model-assisted pass can label documents, extract categories, or convert open responses into variables, while human review remains part of the research design. That does not make the model a neutral coder. It makes the model an instrument that must be documented, tested, and audited like any other measurement tool.</p> <table>
+<caption>GABRIEL specification box</caption>
+<tbody>
+<tr><th>Developer</th><td>OpenAI</td></tr>
+<tr><th>Status</th><td>Open-source toolkit</td></tr>
+<tr><th>Core technology</th><td>GPT</td></tr>
+<tr><th>Inputs</th><td>Qualitative text and images</td></tr>
+<tr><th>Outputs</th><td>Quantitative data</td></tr>
+<tr><th>Intended users</th><td>Social scientists</td></tr>
+<tr><th>Primary goal</th><td>Research analysis at scale</td></tr>
+<tr><th>Not detailed in source</th><td>Accuracy benchmarks, licensing terms, model access requirements</td></tr>
+</tbody>
+</table> <h2>Where will researchers use it first?</h2>
+<p>The clearest early use cases are research workflows with large volumes of text or visual material and a need for structured variables. Interview transcripts, open-ended survey responses, archival documents, and image collections are natural candidates.</p>
+<p>OpenAI's framing points to analysis at scale rather than a single study. For research teams, the near-term value is likely in assisted coding and extraction, where a model can reduce repetitive labeling while researchers retain control over categories, sampling, and interpretation.</p> <h2>What are the limits and governance questions?</h2>
+<p>Model-assisted coding can speed up research, but it does not remove the need for validation, documentation, and ethical review. The source material does not detail GABRIEL's accuracy, licensing terms, or model access requirements, so those questions remain open.</p>
+<p>For social scientists, the key question is not whether GPT can label text. It is whether the resulting variables meet a study's evidentiary standard. That requires clear records of prompts, model versions, sampling decisions, and human correction rates, plus attention to privacy and consent when research data includes identifiable material.</p> <h2>What should researchers watch next?</h2>
+<p>The next signals will be independent validation studies, clear documentation of model versions and prompts, and transparent licensing. Without those, adoption will depend on individual labs' tolerance for methodological risk.</p>
+<p>GABRIEL arrives as research teams face growing archives and flat coding budgets. Open-source availability may lower the barrier to experimentation, but it also shifts responsibility for audit and reproducibility to users. For now, GABRIEL is best understood as infrastructure for assisted coding, not a substitute for research judgment.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/scaling-social-science-research", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798136439",
+    slug: "anthropic-gave-researchers-access-to-its-internal-syste",
+    title: "Anthropic gave researchers access to its internal systems - Root-Nation.com",
+    deck: "Anthropic gave researchers access to its internal systems Root-Nation.com",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-24T16:43:38Z",
+    updatedAt: "2026-12-24T16:43:38Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic gave researchers access to its internal systems Root-Nation.com...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Opened Its Internal Systems to Outside Researchers, Report Says</h1>
+<p><strong>SAN FRANCISCO</strong> , Anthropic granted researchers access to its internal systems, according to a report from Root-Nation.com that surfaced through Anthropic Wire within the past day. The item describes a rare arrangement in which an outside party was permitted into infrastructure the company normally keeps sealed, though the report does not specify which systems, which researchers, or what they were permitted to do once inside.</p>
+<p>The disclosure lands amid intensifying outside pressure on frontier developers to let independent evaluators see how production models actually behave, rather than relying on vendor-published safety cards and curated benchmarks.</p> <h2>What exactly was opened, and to whom?</h2>
+<p>The report states that Anthropic provided researchers with access to internal systems but stops short of identifying the specific environments involved. Those environments could range from model evaluation harnesses to red-team sandboxes to live production metrics, and the distinction matters enormously for anyone trying to assess what the access actually means.</p>
+<p>Root-Nation.com frames the move as access granted to researchers rather than to regulators or competitors. Anthropic has not published a companion technical note, blog post, or policy update matching the description, and the company's public communication channels do not yet carry a matching announcement. Whether the access came through a formal external research program, a government-adjacent testing arrangement, or an ad hoc partnership remains an open question.</p> <table>
+<tr><th>Element</th><th>Stated in report</th><th>Unresolved</th></tr>
+<tr><td>Scope of access</td><td>Internal systems</td><td>Which systems, and at what depth</td></tr>
+<tr><td>Participants</td><td>Described as researchers</td><td>Institutions, names, affiliations</td></tr>
+<tr><td>Oversight</td><td>Not detailed</td><td>Logging, sandboxing, and read-only limits</td></tr>
+<tr><td>Duration</td><td>Not detailed</td><td>One-off session versus standing program</td></tr>
+<tr><td>Output rights</td><td>Not detailed</td><td>Whether findings can be published freely</td></tr>
+</table> <h2>Why is this happening now?</h2>
+<p>Governments and standards bodies have spent the past two years pushing for third-party visibility into frontier model development, and access deals have become a way for labs to answer that demand without opening their codebase. Pre-deployment testing agreements with public safety institutes, expanded bug bounty programs, and external red-teaming contracts have all become routine instruments in the sector.</p>
+<p>The timing also reflects a competitive dimension. Anthropic has built much of its public identity around safety research, and demonstrating that outsiders can inspect its systems serves that positioning at a moment when every major lab is being asked to prove its claims. Access programs are cheaper than throttling capability and they generate goodwill among the researchers who might otherwise publish critical work.</p> <h2>Who wins and who loses?</h2>
+<p>Independent researchers gain a rare look at the gap between documented behavior and operational reality, which is precisely where the most useful findings tend to sit. That is a clear win for academic evaluators, who have repeatedly complained that they can only study models through public APIs that expose nothing about training, filtering, or deployment.</p>
+<p>Anthropic gains credibility and an early-warning signal on flaws it might otherwise discover through a public failure. The losers are less obvious: competitors that do not run comparable programs will face questions about why they still expect the public to take their safety documentation on trust.</p> <h2>What are the skeptical caveats?</h2>
+<p>Access is not the same as transparency, and the gap between the two is where most of these arrangements quietly fail. A researcher seated inside a logged, sandboxed environment with a company minder watching every query learns far less than the headline implies, and publication restrictions routinely delay or bury findings.</p>
+<p>There is also the question of selection. Programs that admit a small number of researchers, chosen by the company, tend to produce findings favorable to the company. Without knowing how participants were picked, what the terms of access were, and whether results can be published without sign-off, the announcement reads more as a signal of intent than as verifiable oversight.</p> <h2>What happens next?</h2>
+<p>The near-term test is whether Anthropic confirms the arrangement and publishes the rules governing it. A short document describing scope, oversight, and publication rights would settle most of the ambiguity in a single move, and its absence over the coming days would itself be informative.</p>
+<p>Until then, this sits where most access arrangements sit: a report with a real headline and an empty technical annex. The primary source material is the Root-Nation.com item carried via Anthropic Wire, and it establishes that access was described as given, not what the access achieved.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXQ0amxsQnIyTExBM0hNOWdHbDRycnIxTU8zZ1c1TGZOdTlSejBfb19EVmVONFJ0ZDVhSV9PTmEzLVFiUWVkaDVMd3QwLW1xNUJGclZpbTRXSW05TW1TaHBmckRwVi1vTlFnbm5XVUxvZlQ2ZTY0T1ExSWx5UHAxZHFJVTltRXFRMExTbWJ5M29yVHM?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798129372",
     slug: "introducing-openai-for-india",
     title: "Introducing OpenAI for India",
