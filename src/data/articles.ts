@@ -2,6 +2,87 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798094216",
+    slug: "gpt-52-derives-a-new-result-in-theoretical-physics",
+    title: "GPT-5.2 derives a new result in theoretical physics",
+    deck: "A new preprint shows GPT-5.2 proposing a new formula for a gluon amplitude, later formally proved and verified by OpenAI and academic collaborators.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-13T11:00:00Z",
+    updatedAt: "2026-02-13T11:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/jalapeos-first-results-show-industry-leading-speed-and.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: A new preprint shows GPT-5.2 proposing a new formula for a gluon amplitude, later formally proved and verified...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<p class="dateline">SAN FRANCISCO</p>
+<h1>GPT-5.2 Derives New Gluon Amplitude Formula in Physics Breakthrough</h1>
+<p class="byline">By AI News Staff</p>
+</header> <p>OpenAI disclosed that its GPT-5.2 model proposed a new formula for a gluon amplitude. A preprint documents the candidate result, which OpenAI and academic collaborators later formally proved and verified.</p> <h2>Who announced the result and what was discovered?</h2>
+<p>OpenAI announced that GPT-5.2 produced a new formula for a gluon amplitude. The result was subsequently proven and verified by OpenAI researchers working with academic collaborators.</p> <p>The disclosure arrived through OpenAI's official news channel. The company described the work as a step toward using frontier language models for formal reasoning in theoretical physics, specifically within quantum chromodynamics.</p> <p>Gluon amplitudes describe the probability of gluons scattering in high-energy particle collisions. These calculations underpin predictions for experiments at facilities such as the Large Hadron Collider. A new closed-form formula could reduce the computational load required for precision collider physics.</p> <h2>Why is this release happening now?</h2>
+<p>OpenAI is publishing the result because it represents a rare case in which a language model generated a novel mathematical object that withstood formal proof. The timing reflects a broader push to demonstrate that frontier models can contribute original work to hard sciences rather than only summarize existing literature.</p> <p>Large language models have historically struggled with multi-step symbolic reasoning. This announcement attempts to shift the conversation from benchmark scores to verifiable research output that survives expert scrutiny.</p> <h2>What evidence supports the claim?</h2>
+<p>The core evidence is a preprint that records the formula proposed by GPT-5.2. OpenAI stated that academic collaborators independently verified the derivation and confirmed its validity.</p> <p>No peer-reviewed journal publication accompanied the announcement. The preprint status means the result has not yet passed formal journal review, though OpenAI characterized the verification process as rigorous and methodical.</p> <h2>Which organizations stand to gain or lose?</h2>
+<p>OpenAI gains reputational standing as a provider of models capable of scientific discovery. Theoretical physicists studying quantum chromodynamics gain a potential new tool for amplitude calculations.</p> <p>Competitors in generative AI face pressure to show comparable research-grade outputs. Traditional research groups that rely solely on human derivation may need to integrate model-generated candidates into their workflows to remain competitive.</p> <h2>What are the limitations and open questions?</h2>
+<p>The result covers a single amplitude in one domain, so generalization to other physics problems remains unproven. Preprint publication means independent replication by the broader physics community is still pending.</p> <p>Compute costs, error rates in symbolic generation, and the human effort required to translate model output into formal proofs are unresolved factors. OpenAI did not disclose the number of attempts, token usage, or staff hours involved in reaching the verified result.</p> <h2>Where does this fit in OpenAI's research timeline?</h2>
+<p>OpenAI has positioned GPT-5.2 as a model with improved reasoning capabilities. This physics result serves as a public proof point for that claim, following earlier work on coding and mathematics tasks.</p> <p>The company's primary source for the announcement is its official newsroom. Readers should treat the preprint as the authoritative document until journal review concludes.</p> <table>
+<thead>
+<tr><th>Specification</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Model</td><td>GPT-5.2</td></tr>
+<tr><td>Domain</td><td>Theoretical physics, quantum chromodynamics</td></tr>
+<tr><td>Output</td><td>Candidate gluon amplitude formula</td></tr>
+<tr><td>Status</td><td>Formally proved and verified</td></tr>
+<tr><td>Verification</td><td>OpenAI and academic collaborators</td></tr>
+<tr><td>Publication format</td><td>Preprint</td></tr>
+<tr><td>Dateline</td><td>San Francisco</td></tr>
+</tbody>
+</table> <p class="source">Primary source: OpenAI Official News. Link: https://openai.com/index/new-result-theoretical-physics</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/new-result-theoretical-physics", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798095667",
+    slug: "spacex-acknowledges-limiting-starlink-in-ukraine-cites",
+    title: "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use - The Washington Post",
+    deck: "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use The Washington Post",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-24T06:22:10Z",
+    updatedAt: "2026-12-24T06:22:10Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/supporting-independent-journalism-in-ukraine.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use The Washington Post...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>SpaceX Confirms It Limits Starlink in Ukraine, Citing Unauthorized Drone Use</h1> <p><strong>SAN FRANCISCO:</strong> SpaceX has acknowledged that it restricts Starlink service in Ukraine, telling the Washington Post that the limits are aimed at unauthorized use of its satellite terminals aboard drones. The disclosure, reported this week, is a direct company confirmation that some Ukrainian battlefield applications are being deliberately constrained rather than degraded by ordinary network conditions.</p> <h2>What exactly did SpaceX acknowledge?</h2> <p>SpaceX says it has limited Starlink connectivity where terminals are being used on uncrewed aerial vehicles without authorization. The company casts the move as enforcement of its terms of service, which prohibit weapons applications, not as a judgment on Ukraine's war effort.</p> <p>The Washington Post report rests on SpaceX's own account, and it does not include a published technical policy, a list of affected regions or a count of terminals involved. What the company has confirmed is narrower than what Ukrainian operators describe: service that worked on a given flight or a given stretch of front line can now be cut off.</p> <p>Starlink terminals first reached Ukraine in 2022 and quickly became a backbone for everything from government communications to artillery targeting. Drone units adopted the dishes as a way to carry video and command data beyond the reach of jamming and cellular blackouts, sometimes strapping consumer hardware onto aircraft the manufacturer never intended to serve.</p> <table>
+<tr><th>Item</th><th>Status</th></tr>
+<tr><td>Starlink restriction in Ukraine</td><td>Acknowledged by SpaceX in Washington Post reporting</td></tr>
+<tr><td>Stated rationale</td><td>Unauthorized use of terminals on drones</td></tr>
+<tr><td>Policy basis cited</td><td>Terms of service barring weapons applications</td></tr>
+<tr><td>Scope of limits</td><td>Not publicly detailed</td></tr>
+<tr><td>Affected users</td><td>Ukrainian drone operators using Starlink links</td></tr>
+<tr><td>Terminal counts and commercial terms</td><td>Undisclosed in the report</td></tr>
+</table> <h2>Why is SpaceX drawing the line now?</h2> <p>SpaceX is trying to reassert control over a network that has drifted into roles it never sold for. Drone integration has moved from improvised one-offs to routine operations, which makes the company's exposure harder to wave away.</p> <p>Three pressures converge. First, the terms of service: SpaceX has consistently said Starlink is intended for civilian and humanitarian use, and the war keeps producing evidence that the boundary is being crossed. Second, liability: a US company whose connectivity is embedded in strike systems faces legal and reputational questions that silence does not answer. Third, product separation: SpaceX sells a government-facing line, Starshield, and free-form battlefield use of consumer Starlink blurs a distinction the company wants institutional buyers to pay for.</p> <h2>Who wins and who loses operationally?</h2> <p>Ukrainian drone operators lose a low-latency backhaul they have come to depend on, and units that built tactics around Starlink links must now find substitutes. SpaceX's compliance posture improves, and the Pentagon gains leverage to route sensitive military connectivity through contracted channels it controls.</p> <p>The losers are not only Ukrainians. Crews flying long-range drones that relied on consumer Starlink for beyond-line-of-sight control face the hardest reset, because alternative links tend to be shorter range, easier to jam, or far more expensive per airframe. Anyone whose operations benefit from slower Ukrainian command links comes out ahead, a practical effect that favors Moscow regardless of intent.</p> <h2>What is the skeptical read?</h2> <p>The central objection is that a private company is making case-by-case decisions about battlefield access without publishing the criteria it applies. That is a governance problem as much as a technical one, and SpaceX has not offered a transparent appeals process.</p> <p>This is not the first time. Reporting in Walter Isaacson's biography of Elon Musk described a 2022 episode in which Starlink coverage near Crimea was not extended for a Ukrainian attack, an account SpaceX disputed in its details. The pattern critics point to is discretion exercised quietly and explained afterward. Supporters counter that a company cannot be conscripted into running a war its product was never designed for, and that no blanket promise of unlimited connectivity was ever made.</p> <h2>What happens next?</h2> <p>Expect negotiations among SpaceX, the Pentagon and Kyiv over which drone applications remain permitted, with Starshield contracts and Ukraine's own terminal procurement as the main levers. A formal written policy, if one appears, would settle far more than another round of background briefings.</p> <p>For now the primary source is the Washington Post's reporting, which rests on SpaceX's acknowledgment plus unnamed officials. The company has not published its rule set, enforcement mechanism or appeal path. Until it does, operators on the ground will keep discovering the boundary one disconnected flight at a time.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHdQVnpGdVhNOUZVQXpvbWNCTGVKNHNWYWxEREVxVTBwRU56a1h2SE93NTZvYWZqdzFSSm51Ym9wZDRSSVlYODRXS3M0VlFkTDFZaTctWURQY1hvbUNmckF4MzNabHdGdW9hbndXTUNQdEs2ODRhcW5fRDhwNWhuTzJpSkJpaGNjWGJIWW1LRjRYZHRuWmc1cnU2UnlsRExqNWx0ZmhDbjZPMm5MOEh6YWU3cUx4SF9Gb3BqM3NYdmw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798074931",
     slug: "openai-and-amazon-announce-strategic-partnership",
     title: "OpenAI and Amazon announce strategic partnership",

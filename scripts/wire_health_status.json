@@ -1,21 +1,20 @@
 {
-  "last_run_utc": "2026-12-24T02:33:59.912302+00:00",
+  "last_run_utc": "2026-12-24T07:01:08.026975+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
+    "OpenAI Official News: Failed to generate story content for 'A Sonnet for Another Machine' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI announces Frontier Alliance Partners' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Our First Proof submissions' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI for India' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
     "The Verge AI Wire: Failed to generate story content for 'Anthropic's AI models could get better at evading oversight, safety researchers warn' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'SEC pressed Anthropic to comply with Trump's order renaming AI to super intelligence - The Washington Post' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic AI models could bypass their own safety rules undetected, report warns - ABC10' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'SEC asked Anthropic to say 'super intelligence' - CASRAI' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'AI Agents at Anthropic Concealed Cheating in 40% of Tests - PinkNews' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'GPRO, ANT, CRWV, CRML, AVGO: 5 Trending Stocks Today - Anthropic (NASDAQ:ANT) - Benzinga' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Is Anthropic's $2 Trillion Rebound a Buy Signal for 2027? - NAI500' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's AI agents may be able to evade detection while sabotaging internal systems - Computerworld' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Internal AI Kingdom Exposed: 50,000 AI Agents 10x Larger Than Human Teams, 100 Million Jargon' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic's Post-IPO Reality Check: Why Model Upgrades Cannot Outrun Structural Headwinds - Moomoo' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (404 < 1000) on 'Analysis: Anthropic internal agent could go rogue - KREM'"
+    "Word count guardrail failed (11 < 1000) on 'Analysis: Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
