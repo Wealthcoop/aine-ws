@@ -1,19 +1,14 @@
 {
-  "last_run_utc": "2026-12-24T21:00:09.384292+00:00",
+  "last_run_utc": "2026-12-24T22:13:17.777549+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Advancing independent research on AI alignment' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Advancing independent research on AI alignment' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Scaling social science research' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex-Spark' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Bringing ChatGPT to GenAI.mil' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Making AI work for everyone, everywhere: our approach to localization' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'A Biologist on Collaborating with Anthropic on the Claude Conjectures - Nautilus | Science Connected' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Hits $160, Nearly Doubling Its IPO Price in Just Five Weeks - Coinpaper' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic rally helps lift Nasdaq 1.2% during Christmas week (MU) - Seeking Alpha' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic rally helps lift Nasdaq 1.2% during Christmas week - TradingView' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (646 < 1000) on 'Analysis: Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - The'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
