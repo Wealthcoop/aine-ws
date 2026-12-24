@@ -2,124 +2,39 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1798137979",
-    slug: "our-first-proof-submissions",
-    title: "Our First Proof submissions",
-    deck: "We share our AI model's proof attempts for the First Proof math challenge, testing research-grade reasoning on expert-level problems.",
-    category: "ai-tools",
-    authorId: "justin-davis",
-    publishedAt: "2026-02-20T14:30:00Z",
-    updatedAt: "2026-02-20T14:30:00Z",
-    readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/partnering-with-codeai-to-prepare-the-first-ai-generati.jpg",
-    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
-    isBreaking: true,
-    isFeatured: false,
-    keyTakeaways: [
-          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: We share our AI model's proof attempts for the First Proof math challenge, testing research-grade reasoning on...",
-          "Full technical documentation and release notes are linked in the primary sources below."
-    ],
-    contentHtml: `# OpenAI Publishes Its First Proof Math Submissions, Opening Up Research-Grade Reasoning to Outside Scrutiny **SAN FRANCISCO** , OpenAI has released its model's proof attempts for the First Proof math challenge, publishing the raw output on the company's official newsroom as a demonstration of research-grade reasoning against expert-level problems. The post, titled "Our First Proof submissions," positions the material as a direct look at how the model attacks problems written at the level of practicing mathematicians rather than standardized test items. OpenAI's release does not frame the attempts as a finished body of verified theorems, but as submissions: candidate proofs offered up for inspection. ## What did OpenAI actually publish? OpenAI published its AI model's proof attempts for the First Proof math challenge, a record the company describes as a test of research-grade reasoning on expert-level problems. The material is presented as the model's submissions rather than as a curated set of confirmed results. That distinction matters, because proof attempts expose the reasoning path, including the steps that do not hold up. The emphasis is on the difficulty tier. First Proof tasks sit above the competition-style material that frontier labs have used as a public proving ground in recent years, and OpenAI's framing treats the challenge as an evaluation of expert-level problem solving. Readers get the attempts themselves, which means failures and dead ends are part of the record alongside the correct arguments. ## Why is OpenAI sharing proof attempts now? Mathematical reasoning has become the most visible arena for demonstrating model capability, and competition-style problems have been widely used as a public yardstick by labs across the industry. Submitting to an external challenge is a different posture from publishing a curated benchmark chart from a press release. By opening its First Proof attempts, OpenAI hands critics the raw material to assess, rather than asking them to trust a summary. There is also a credibility dynamic at work. As model vendors increasingly claim research-level ability, the burden shifts to verification by people who are not on the vendor's payroll. Proof attempts are unusually well suited to that kind of outside audit, because a mathematician can disagree with a single line and demonstrate why. <table>
-<tr><th>Submission at a glance</th><th>Detail</th></tr>
-<tr><td>Publisher</td><td>OpenAI, via its official newsroom</td></tr>
-<tr><td>Challenge</td><td>First Proof, a math challenge built on expert-level problems</td></tr>
-<tr><td>Material released</td><td>The model's proof attempts</td></tr>
-<tr><td>Stated purpose</td><td>Testing research-grade reasoning</td></tr>
-<tr><td>Format</td><td>Written proofs and reasoning paths, not a curated score</td></tr>
-<tr><td>Access</td><td>Publicly posted newsroom entry</td></tr>
-<tr><td>Primary source</td><td>openai.com/index/first-proof-submissions</td></tr>
-</table> ## What does the submission record show about research-grade reasoning? The record shows written proof attempts on problems pitched at expert level, with the reasoning laid out for review. What it does not do, on its own, is settle correctness. Per-problem adjudication, the challenge's grading rubric, and any third-party referee findings belong to the organizers' own records, not to this newsroom entry. Anyone citing a solve rate should trace that number to the graders who produced it. Enterprise licensing terms are beside the point here; nothing in the post is presented as a commercial product listing. ## Who gains and who gets squeezed? Gains go first to working mathematicians and graduate students, who get free transcripts of an expert-level solver stalling, backtracking, and occasionally getting it right. Challenge organizers gain visibility and a second data point on how outside models perform. Researchers studying reasoning evaluation get a public artifact they can re-grade. The squeeze lands on vendors that prefer to advertise mathematical ability through summary statistics alone. When one lab shows its workings, closed claims about research-level performance become harder to sustain without comparable disclosure. Teams that built evaluations on private, non-reproducible problem sets face the same pressure; transparency at one end of the market raises the expected disclosure bar everywhere. ## What are the limits of a published proof attempt? A proof attempt is not a proof. A plausible-looking chain of steps can contain an error that only a specialist referee catches, and language models are known to produce reasoning that reads fluently while failing on a subtle inference. Fluent prose is not evidence of validity. There are also structural hurdles. Expert-level problems are expensive to grade, so outside verification will move slowly. Public posting raises contamination questions for any challenge whose problem set is meant to stay fresh. And a submission record documents one attempt under one set of conditions, which is thin ground for general claims about mathematical capability. ## What comes next? Expect more labs to publish raw reasoning artifacts as scrutiny of summary claims intensifies, and expect verification tooling and referee networks to matter more than launch-day charts. The First Proof submission record is a snapshot: it documents what OpenAI's model produced, and invites the mathematicians best equipped to judge it to do so. The primary source is OpenAI's official newsroom entry at openai.com/index/first-proof-submissions, which carries the company's own framing of the submission alongside the proof attempts themselves.</p>`,
-    sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/first-proof-submissions", context: "Primary wire disclosure." }
-    ]
-  },
-  {
-    id: "wire-1798138411",
-    slug: "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
-    title: "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-    deck: "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which...",
-    category: "ai-tools",
-    authorId: "justin-davis",
-    publishedAt: "2026-12-24T18:00:00Z",
-    updatedAt: "2026-12-24T18:00:00Z",
-    readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/gpt-61-sol-helps-coderabbit-strengthen-security-across.jpg",
-    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
-    isBreaking: true,
-    isFeatured: false,
-    keyTakeaways: [
-          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
-          "Key focus: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it ...",
-          "Full technical documentation and release notes are linked in the primary sources below."
-    ],
-    contentHtml: `<h1>Rabbit R1 OS3: A Software Rebirth for Struggling Hardware</h1> <p>Rabbit is attempting to salvage the reputation of its R1 handheld through a massive software overhaul called OS3. This update shifts the device from a standalone AI assistant toward a more flexible interface that integrates better with existing ecosystems.</p> <h2>What changes does OS3 bring to the R1?</h2>
-<p>OS3 introduces a redesigned user interface and deeper integration with third party services to reduce reliance on the flawed Rabbit OS. It focuses on improving the reliability of the Large Action Model (LAM) while adding more traditional utility functions.</p> <p>The initial launch of the R1 was marred by reports of poor battery life and a lack of basic functionality. Many users found the "AI agent" promises to be exaggerated. OS3 addresses this by streamlining how the device handles requests and updating the visual language of the screen. The company is positioning this update as a "rebirth," acknowledging that the first version of the software failed to meet market expectations.</p> <p>Technical improvements center on the interaction model. Instead of forcing every action through a complex cloud chain, the OS3 update optimizes how the device triggers apps. This reduces latency and minimizes the "hallucinations" where the device claimed to perform a task it could not actually execute.</p> <h3>How does the "Rabbit Brain" evolve in OS3?</h3>
-<p>The Rabbit Brain now supports expanded connectivity options and more refined voice recognition. These updates aim to make the R1 a more reliable companion for real world tasks rather than a novelty gadget.</p> <p>The core value proposition of the R1 was the Large Action Model, which promised to navigate apps on behalf of the user. In practice, this was often just a wrapper for existing APIs. OS3 attempts to bridge this gap by improving the precision of these triggers. The software now handles context better, meaning it remembers previous prompts more effectively during a single session.</p> <p>Despite these gains, the hardware limitations remain. The R1 still relies on a small screen and a specialized camera. OS3 attempts to make the "Rabbit Eye" more useful by refining the image recognition software, allowing the device to identify objects and text with higher accuracy.</p> <h2>Can software fix the R1 hardware flaws?</h2>
-<p>Software updates can optimize power consumption and improve speed, but they cannot change the physical components. OS3 cannot increase the battery capacity or change the screen resolution of the device.</p> <p>Critically, the R1 has struggled with battery drain, often failing to last a full day of moderate use. OS3 introduces more aggressive power management profiles to mitigate this. By optimizing background processes and refining the wireless handshake with the cloud, Rabbit hopes to extend the interval between charges.</p> <p>The market for dedicated AI hardware is crowded and skeptical. With smartphones integrating LLMs directly into the operating system, the R1 must prove it offers a utility that a phone app cannot. OS3 is an admission that the original "agent" vision was too ambitious for the initial launch. The focus has shifted toward stability and practical use cases.</p> <table> <caption>Rabbit R1 OS3 Specifications & Changes</caption> <thead> <tr> <th>Feature</th> <th>OS1 / OS2 Status</th> <th>OS3 Update</th> </tr> </thead> <tbody> <tr> <td>UI Design</td> <td>Basic, high latency</td> <td>Redesigned, streamlined</td> </tr> <tr> <td>Action Model</td> <td>Prone to hallucinations</td> <td>Refined trigger precision</td> </tr> <tr> <td>Power Management</td> <td>Rapid battery drain</td> <td>Aggressive power profiles</td> </tr> <tr> <td>Context Window</td> <td>Short memory</td> <td>Improved session retention</td> </tr> <tr> <td>Vision (Rabbit Eye)</td> <td>Basic identification</td> <td>Enhanced OCR and object detection</td> </tr> </tbody>
-</table> <h3>What is the long term strategy for Rabbit?</h3>
-<p>Rabbit is pivoting toward a platform play where the software can potentially exist beyond its own proprietary hardware. OS3 serves as a testbed for a more mature version of the LAM that could be licensed or integrated elsewhere.</p> <p>The company is fighting a war of attrition against the smartphone. If OS3 cannot turn the R1 into a tool that users reach for daily, the hardware becomes a footnote in the AI race. For now, the "rebirth" provides a lifeline for existing owners. New buyers, however, will likely wait to see if these software gains translate into actual productivity.</p> <p>Commercial terms for future hardware iterations remain under wraps. The company has not detailed if OS3 features will be available for free to all early adopters or if a subscription model will be tightened. For the moment, the focus is purely on survival through software iteration.</p>`,
-    sources: [
-      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update", context: "Primary wire disclosure." }
-    ]
-  },
-  {
-    id: "wire-1798133644",
-    slug: "scaling-social-science-research",
-    title: "Scaling social science research",
-    deck: "GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and images into quantitative data, helping social scientists analyze research at scale.",
+    id: "wire-1798136246",
+    slug: "beyond-rate-limits-scaling-access-to-codex-and-sora",
+    title: "Beyond rate limits: scaling access to Codex and Sora",
+    deck: "How OpenAI built a real-time access system combining rate limits, usage tracking, and credits to power continuous access to Sora and Codex.",
     category: "ai-tools",
     authorId: "justin-davis",
     publishedAt: "2026-02-13T09:00:00Z",
     updatedAt: "2026-02-13T09:00:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/how-jump-trading-is-scaling-quant-research-with-chatgpt.jpg",
+    featuredImage: "/news/editorial/amp-puts-ai-agents-to-work-beyond-code-with-openai-mode.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and images into quanti...",
+          "Key focus: How OpenAI built a real-time access system combining rate limits, usage tracking, and credits to power continu...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<article>
-<h1>OpenAI's GABRIEL targets the social science bottleneck: turning text and images into data</h1> <p>OpenAI has introduced GABRIEL, an open-source toolkit that uses GPT to convert qualitative text and images into quantitative data for social science research. The release addresses a long-standing constraint in fields where evidence is rich but structured data is scarce.</p> <h2>What is GABRIEL and why does it matter for social science?</h2>
-<p>GABRIEL is an open-source toolkit from OpenAI that applies GPT to qualitative text and images so researchers can produce quantitative data for analysis at scale. Its importance lies in the gap between the volume of material social scientists collect and the manual effort required to code it.</p>
-<p>Social science research often depends on labor-intensive interpretation. Ethnographers sort field notes, survey researchers classify open-ended responses, historians index archival documents, and media scholars annotate images. Those workflows can produce defensible variables, but they scale poorly when archives grow faster than coding teams. GABRIEL places a general-purpose model inside that workflow, with the explicit goal of turning unstructured material into data that can be analyzed statistically.</p> <h2>How does the toolkit turn qualitative material into quantitative data?</h2>
-<p>The toolkit uses GPT as the processing layer between unstructured inputs and structured outputs, according to OpenAI's release description. Researchers provide qualitative text or images, and the system is intended to produce quantitative data that can be analyzed statistically.</p>
-<p>The practical appeal is workflow compression. A model-assisted pass can label documents, extract categories, or convert open responses into variables, while human review remains part of the research design. That does not make the model a neutral coder. It makes the model an instrument that must be documented, tested, and audited like any other measurement tool.</p> <table>
-<caption>GABRIEL specification box</caption>
-<tbody>
-<tr><th>Developer</th><td>OpenAI</td></tr>
-<tr><th>Status</th><td>Open-source toolkit</td></tr>
-<tr><th>Core technology</th><td>GPT</td></tr>
-<tr><th>Inputs</th><td>Qualitative text and images</td></tr>
-<tr><th>Outputs</th><td>Quantitative data</td></tr>
-<tr><th>Intended users</th><td>Social scientists</td></tr>
-<tr><th>Primary goal</th><td>Research analysis at scale</td></tr>
-<tr><th>Not detailed in source</th><td>Accuracy benchmarks, licensing terms, model access requirements</td></tr>
-</tbody>
-</table> <h2>Where will researchers use it first?</h2>
-<p>The clearest early use cases are research workflows with large volumes of text or visual material and a need for structured variables. Interview transcripts, open-ended survey responses, archival documents, and image collections are natural candidates.</p>
-<p>OpenAI's framing points to analysis at scale rather than a single study. For research teams, the near-term value is likely in assisted coding and extraction, where a model can reduce repetitive labeling while researchers retain control over categories, sampling, and interpretation.</p> <h2>What are the limits and governance questions?</h2>
-<p>Model-assisted coding can speed up research, but it does not remove the need for validation, documentation, and ethical review. The source material does not detail GABRIEL's accuracy, licensing terms, or model access requirements, so those questions remain open.</p>
-<p>For social scientists, the key question is not whether GPT can label text. It is whether the resulting variables meet a study's evidentiary standard. That requires clear records of prompts, model versions, sampling decisions, and human correction rates, plus attention to privacy and consent when research data includes identifiable material.</p> <h2>What should researchers watch next?</h2>
-<p>The next signals will be independent validation studies, clear documentation of model versions and prompts, and transparent licensing. Without those, adoption will depend on individual labs' tolerance for methodological risk.</p>
-<p>GABRIEL arrives as research teams face growing archives and flat coding budgets. Open-source availability may lower the barrier to experimentation, but it also shifts responsibility for audit and reproducibility to users. For now, GABRIEL is best understood as infrastructure for assisted coding, not a substitute for research judgment.</p>
-</article>`,
+    contentHtml: `<h1>Scaling the Frontier: How OpenAI Manages Continuous Access for Sora and Codex?</h1> <p>SAN FRANCISCO , OpenAI has introduced a new real-time access architecture designed to move past traditional static rate limits for its most computationally expensive models. This system integrates granular usage tracking with a credit based mechanism to ensure reliable delivery for Sora and Codex users. By moving away from rigid request caps, the company aims to provide a smoother experience for high volume developers and creative professionals.</p> <p>The shift comes as the demand for high fidelity video generation and automated coding assistance hits a ceiling that traditional API throttling cannot handle. As Sora approaches wider availability and Codex becomes more integrated into enterprise workflows, the infrastructure must balance massive compute requirements against predictable user access.</p> <h2>Why is OpenAI moving away from traditional rate limits?</h2> <p>OpenAI is transitioning to a dynamic access model to prevent sudden service interruptions for power users. This approach allows the company to manage massive compute spikes while maintaining steady throughput for enterprise clients.</p> <p>For years, API developers have struggled with the "wall" effect of rate limits: you either stay under the cap and face latency, or you hit the cap and face total service denial. This binary system is incompatible with the unpredictable nature of video generation in Sora or the iterative logic required by Codex. If a user is halfway through a complex video generation sequence, a hard rate limit can disrupt the entire session. The new system treats compute as a fluid resource. Instead of counting the number of requests per minute, the system tracks the actual weight of the compute being consumed. This allows for a more precise distribution of resources across the global fleet of GPUs.</p> <h2>How does the new credit and tracking system work?</h2> <p>The system functions by converting computational intensity into a standardized credit metric. Users consume these credits based on the actual work performed by the model rather than a simple count of API calls.</p> <p>The technical implementation relies on three distinct layers of management: real time metrics, usage buckets, and credit reconciliation. When a request is sent to Sora, the system estimates the compute cost before execution begins. If the user has sufficient credits, the job is queued with a priority score. This priority score is influenced by the user's current usage velocity and remaining credit balance. Unlike old models that reset on a fixed clock, this system uses a sliding window of consumption. This prevents the "burst and starve" cycle where developers use all their capacity in the first ten minutes of an hour and then face silence for the remaining fifty minutes.</p> <table border="1" cellpadding="10"> <tr> <th>Access Component</th> <th>Traditional Method</th> <th>New Real-Time Architecture</th> </tr> <tr> <td>Metric Basis</td> <td>Requests per minute (RPM)</td> <td>Compute-weighted credit consumption</td> </tr> <tr> <td>Limit Behavior</td> <td>Hard caps and immediate rejection</td> <td>Dynamic throttling and priority queuing</td> </tr> <tr> <td>Usage Visibility</td> <td>Delayed batch reporting</td> <td>Real-time metrics and tracking</td> </tr> <tr> <td>Primary Use Case</td> <td>Text-based LLM chat</td> <td>High-compute Sora and Codex workflows</td> </tr>
+</table> <h2>Who benefits from this infrastructure shift?</h2> <p>Enterprise developers and professional creators are the primary beneficiaries of this new deployment. Large scale automated systems can now maintain a more consistent level of throughput without the fear of sudden downtime.</p> <p>For Codex users, the ability to maintain continuous logic streams is critical. Software engineering agents that operate on a loop require steady, predictable access to model intelligence. A sudden rate limit hit could break a complex build or an automated testing sequence. Similarly, Sora users, who are often working on professional film or marketing assets, require the ability to scale their generation tasks up or down based on project needs. The new system allows a studio to burn more credits during a heavy production phase and scale back during pre-production, providing a level of operational flexibility that static limits never allowed.</p> <h2>What are the technical and economic trade-offs?</h2> <p>The complexity of real time credit tracking introduces new challenges in billing accuracy and system latency. Managing a high frequency metrics stream requires significant overhead from the infrastructure itself.</p> <p>There is a skeptical reality to consider: managing a fluid credit system is significantly harder than managing a simple counter. The overhead required to track every millisecond of GPU utilization for every user globally is non-trivial. If the metrics system lags, users might be billed incorrectly or face artificial delays. Furthermore, the economic impact on smaller developers is worth noting. While large enterprises can negotiate specific throughput agreements, smaller players may find the credit based model more difficult to budget for. The cost of a single high-resolution Sora generation could be orders of magnitude higher than a standard text prompt, making the financial predictability of the platform more volatile for those without deep pockets.</p> <h2>What is the long-term outlook for OpenAI's scaling strategy?</h2> <p>OpenAI is building a foundation for a future where compute is a utility rather than a fixed quota. This architecture is a prerequisite for the widespread commercialization of Sora and more advanced reasoning models.</p> <p>This announcement signals that OpenAI is no longer thinking like a research lab, but like a utility provider. As models move from text to heavy multi-modal generation, the "request" becomes a meaningless unit of measurement. The industry is moving toward a world where access is defined by compute power. By solving the rate limit problem now, OpenAI is preparing for the inevitable day when Sora and its successors become standard tools in the global creative and engineering stacks. The success of this system will be measured by how well it masks the underlying volatility of GPU availability from the end user.</p>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/scaling-social-science-research", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/beyond-rate-limits", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1798136439",
-    slug: "anthropic-gave-researchers-access-to-its-internal-syste",
-    title: "Anthropic gave researchers access to its internal systems - Root-Nation.com",
-    deck: "Anthropic gave researchers access to its internal systems Root-Nation.com",
+    id: "wire-1798138772",
+    slug: "anthropic-stock-hits-new-high-whats-happening-benzinga",
+    title: "Anthropic Stock Hits New High: What's Happening? - Benzinga",
+    deck: "Anthropic Stock Hits New High: What's Happening? Benzinga",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-24T16:43:38Z",
-    updatedAt: "2026-12-24T16:43:38Z",
+    publishedAt: "2026-12-24T18:00:28Z",
+    updatedAt: "2026-12-24T18:00:28Z",
     readingTimeMinutes: 4,
     featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
@@ -127,31 +42,77 @@ export const ARTICLES: NewsArticle[] = [
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: Anthropic gave researchers access to its internal systems Root-Nation.com...",
+          "Key focus: Anthropic Stock Hits New High: What's Happening? Benzinga...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h1>Anthropic Opened Its Internal Systems to Outside Researchers, Report Says</h1>
-<p><strong>SAN FRANCISCO</strong> , Anthropic granted researchers access to its internal systems, according to a report from Root-Nation.com that surfaced through Anthropic Wire within the past day. The item describes a rare arrangement in which an outside party was permitted into infrastructure the company normally keeps sealed, though the report does not specify which systems, which researchers, or what they were permitted to do once inside.</p>
-<p>The disclosure lands amid intensifying outside pressure on frontier developers to let independent evaluators see how production models actually behave, rather than relying on vendor-published safety cards and curated benchmarks.</p> <h2>What exactly was opened, and to whom?</h2>
-<p>The report states that Anthropic provided researchers with access to internal systems but stops short of identifying the specific environments involved. Those environments could range from model evaluation harnesses to red-team sandboxes to live production metrics, and the distinction matters enormously for anyone trying to assess what the access actually means.</p>
-<p>Root-Nation.com frames the move as access granted to researchers rather than to regulators or competitors. Anthropic has not published a companion technical note, blog post, or policy update matching the description, and the company's public communication channels do not yet carry a matching announcement. Whether the access came through a formal external research program, a government-adjacent testing arrangement, or an ad hoc partnership remains an open question.</p> <table>
-<tr><th>Element</th><th>Stated in report</th><th>Unresolved</th></tr>
-<tr><td>Scope of access</td><td>Internal systems</td><td>Which systems, and at what depth</td></tr>
-<tr><td>Participants</td><td>Described as researchers</td><td>Institutions, names, affiliations</td></tr>
-<tr><td>Oversight</td><td>Not detailed</td><td>Logging, sandboxing, and read-only limits</td></tr>
-<tr><td>Duration</td><td>Not detailed</td><td>One-off session versus standing program</td></tr>
-<tr><td>Output rights</td><td>Not detailed</td><td>Whether findings can be published freely</td></tr>
-</table> <h2>Why is this happening now?</h2>
-<p>Governments and standards bodies have spent the past two years pushing for third-party visibility into frontier model development, and access deals have become a way for labs to answer that demand without opening their codebase. Pre-deployment testing agreements with public safety institutes, expanded bug bounty programs, and external red-teaming contracts have all become routine instruments in the sector.</p>
-<p>The timing also reflects a competitive dimension. Anthropic has built much of its public identity around safety research, and demonstrating that outsiders can inspect its systems serves that positioning at a moment when every major lab is being asked to prove its claims. Access programs are cheaper than throttling capability and they generate goodwill among the researchers who might otherwise publish critical work.</p> <h2>Who wins and who loses?</h2>
-<p>Independent researchers gain a rare look at the gap between documented behavior and operational reality, which is precisely where the most useful findings tend to sit. That is a clear win for academic evaluators, who have repeatedly complained that they can only study models through public APIs that expose nothing about training, filtering, or deployment.</p>
-<p>Anthropic gains credibility and an early-warning signal on flaws it might otherwise discover through a public failure. The losers are less obvious: competitors that do not run comparable programs will face questions about why they still expect the public to take their safety documentation on trust.</p> <h2>What are the skeptical caveats?</h2>
-<p>Access is not the same as transparency, and the gap between the two is where most of these arrangements quietly fail. A researcher seated inside a logged, sandboxed environment with a company minder watching every query learns far less than the headline implies, and publication restrictions routinely delay or bury findings.</p>
-<p>There is also the question of selection. Programs that admit a small number of researchers, chosen by the company, tend to produce findings favorable to the company. Without knowing how participants were picked, what the terms of access were, and whether results can be published without sign-off, the announcement reads more as a signal of intent than as verifiable oversight.</p> <h2>What happens next?</h2>
-<p>The near-term test is whether Anthropic confirms the arrangement and publishes the rules governing it. A short document describing scope, oversight, and publication rights would settle most of the ambiguity in a single move, and its absence over the coming days would itself be informative.</p>
-<p>Until then, this sits where most access arrangements sit: a report with a real headline and an empty technical annex. The primary source material is the Root-Nation.com item carried via Anthropic Wire, and it establishes that access was described as given, not what the access achieved.</p>`,
+    contentHtml: `<h2>Is Anthropic stock trading at a record valuation in secondary markets?</h2>
+<p>Secondary market platforms report heightened activity for pre‑IPO AI shares, driven by investor appetite for frontier models. Trading prices reflect last disclosed round valuations and market sentiment toward private AI leaders.</p> <p>Anthropic, the San Francisco‑based AI startup founded in 2021, has not completed an initial public offering. Any price movement reported in financial news typically originates from secondary equity sales, employee option exercises, or private round updates conducted through specialized marketplaces. These transactions occur outside public exchanges and are subject to different liquidity constraints than listed securities.</p> <p>Recent coverage citing a "new high" likely references secondary market indices or last‑reported round closings. In 2023 and 2024, Anthropic announced funding extensions that updated its valuation, attracting interest from both strategic and venture investors. The company's backers include Google Cloud, Amazon, and a consortium of venture firms that have participated in multiple equity raises.</p> <h3>What recent developments have influenced Anthropic's private valuation?</h3>
+<p>Anthropic has expanded its enterprise contract footprint and deepened cloud partnerships, factors that commonly precede valuation revisions in secondary markets. Analysts tracking the sector point to sustained demand for large‑scale model APIs and the company's positioning in enterprise safety‑aligned AI as contributing elements.</p> <p>The organization's public‑benefit corporation structure and governance framework, co‑founded by Dario Amodei and former OpenAI colleagues, continue to shape how capital is allocated and perceived. Fundraising announcements typically highlight user growth, token volume, and joint product ventures with cloud providers, all of which feed into valuation discussions.</p> <h3>How does Anthropic's corporate structure affect stock liquidity?</h3>
+<p>As a privately held entity, Anthropic's shares are not listed on any national exchange, meaning traditional market liquidity metrics do not apply. Secondary market desks facilitate trades, but bid‑ask spreads can widen depending on deal size and investor concentration.</p> <p>Employees and early shareholders may exercise options or sell portions of their holdings during designated windows, often coordinated with the company's consent under corporate bylaws. These processes are distinct from public stock trading and operate under securities regulations governing private company transfers.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 600px; margin: 20px 0;">
+<thead>
+<tr style="background: #f2f2f2;">
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Company</td>
+<td style="text-align: left;">Anthropic PBC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Founded</td>
+<td style="text-align: left;">2021</td>
+</tr>
+<tr>
+<td style="text-align: left;">Headquarters</td>
+<td style="text-align: left;">San Francisco, CA</td>
+</tr>
+<tr>
+<td style="text-align: left;">Lead Investors</td>
+<td style="text-align: left;">Google Cloud, Amazon, Spark Capital, Sequoia</td>
+</tr>
+<tr>
+<td style="text-align: left;">Stock Status</td>
+<td style="text-align: left;">Private; secondary market trading only</td>
+</tr>
+<tr>
+<td style="text-align: left;">Last Reported Valuation</td>
+<td style="text-align: left;">Updated via funding extensions (2023‑2024)</td>
+</tr>
+</tbody>
+</table> <p>Market observers continue to monitor Anthropic's trajectory as the generative AI sector consolidates. The company's roadmap includes multimodal model releases, expanded API offerings, and deeper integration with cloud infrastructure partners. While public equity data remains unavailable, the activity in private secondary markets provides the clearest signal of investor sentiment and valuation momentum.</p> <p>Any future shift toward a public listing would depend on board approval, market conditions, and the company's long‑term capital requirements. Until then, trading activity outside public exchanges remains the primary avenue for price discovery.</p> <h2>What Operational Changes Should Businesses and Engineers Expect?</h2>
+<p>Private secondary trades do not change how developers access Anthropic's models or APIs. Enterprise customers continue to negotiate terms directly with the company or through cloud partners.</p>
+<p>Engineers building on Claude can expect stable endpoint availability but should monitor rate-limit adjustments as model usage scales. Businesses relying on fine-tuned deployments may face revised service-level agreements as Anthropic expands its infrastructure team and data-center commitments. Procurement teams should treat equity valuation signals as indirect indicators rather than direct inputs to contract negotiations.</p> <h2>What Is the Forward Outlook for Anthropic's Share Price?</h2>
+<p>No public ticker exists for Anthropic, so traditional share-price forecasts do not apply. Secondary-market activity remains the only visible measure of investor demand.</p>
+<p>A potential public offering would require board approval and favorable IPO windows, neither of which has been scheduled. The company's pace of multimodal releases and cloud partnership depth will likely influence any future valuation reset. Benzinga's wire report cites secondary-market trading and funding extension history as the basis for its valuation observations.</p> <table style="border-collapse: collapse; width: 100%; margin: 20px 0;">
+<thead>
+<tr>
+<th style="text-align: left; border: 1px solid #ccc; padding: 8px;">Factor</th>
+<th style="text-align: left; border: 1px solid #ccc; padding: 8px;">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Public listing</td>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Not announced; dependent on board and market conditions</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">API access</td>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Active via direct and cloud provider channels</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Valuation signal</td>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Private secondary market transactions</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Primary source</td>
+<td style="border: 1px solid #ccc; padding: 8px; text-align: left;">Benzinga breaking wire report</td>
+</tr>
+</tbody>
+</table>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXQ0amxsQnIyTExBM0hNOWdHbDRycnIxTU8zZ1c1TGZOdTlSejBfb19EVmVONFJ0ZDVhSV9PTmEzLVFiUWVkaDVMd3QwLW1xNUJGclZpbTRXSW05TW1TaHBmckRwVi1vTlFnbm5XVUxvZlQ2ZTY0T1ExSWx5UHAxZHFJVTltRXFRMExTbWJ5M29yVHM?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjcxbm5FZTFvS004bTdvc2p5dDFBelpxRWFieGJ3V1AtQlg2cXpQUjM4djdzTW9ETkRJYy1maDZyaklodFh4WWZFZjdaVzQtbnBBRzNCZ0lOYUs5MWlTVm5XcUxGTlBzc1pIcmpNV19XeXBwU3E2S190dmZ2WDBoRWhOa20zR3JMQ1RBQWVackFiMk1BaG5RLTdUakhJeUNtS21scDZXU3hHQQ?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {
