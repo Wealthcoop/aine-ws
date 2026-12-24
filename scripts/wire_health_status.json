@@ -1,15 +1,13 @@
 {
-  "last_run_utc": "2026-12-24T12:40:56.407485+00:00",
+  "last_run_utc": "2026-12-24T16:24:12.494147+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'OpenAI resumes testing model that wrote poetry and held a wedding' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call - Yahoo Finance' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic requires Claude grant applicants to waive claims over similar independent research - The Decoder' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call - GuruFocus' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Our First Proof submissions' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Advancing independent research on AI alignment' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (310 < 550) on 'What OpenAI's New Cry for Help Means for Anthropic Stock - Barron's'"
+    "Word count guardrail failed (21 < 550) on 'Advancing independent research on AI alignment'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
