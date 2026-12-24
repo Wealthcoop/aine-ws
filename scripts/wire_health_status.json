@@ -1,19 +1,11 @@
 {
-  "last_run_utc": "2026-12-24T18:59:32.566179+00:00",
+  "last_run_utc": "2026-12-24T20:58:09.628247+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Advancing independent research on AI alignment' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Advancing independent research on AI alignment' after multiple attempts.",
-    "The Verge AI Wire: Failed to generate story content for 'Rabbit R1 gets a 'rebirth' with OS3 software overhaul' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Extends Rebound, Nears Record High - Investor's Business Daily' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Soars To New All-Time High - Forbes' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop - Scale In Above $140, Trim Near $185 - 24/7' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic Stock Hits $160, Nearly Doubling Its IPO Price in Just Five Weeks - Coinpaper' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'A Biologist on Collaborating with Anthropic on the Claude Conjectures - Nautilus | Science Connected' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (237 < 550) on 'Our First Proof submissions'",
-    "Word count guardrail failed (486 < 1000) on 'Introducing EVMbench: Architecture and Benchmark Analysis'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
