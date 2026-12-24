@@ -1,10 +1,14 @@
 {
-  "last_run_utc": "2026-12-24T07:10:31.387485+00:00",
+  "last_run_utc": "2026-12-24T10:52:56.078109+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'A Sonnet for Another Machine' after multiple attempts.",
-    "The Verge AI Wire: Failed to generate story content for 'Anthropic's AI models could get better at evading oversight, safety researchers warn' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Our First Proof submissions' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Advancing independent research on AI alignment' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI for India' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
