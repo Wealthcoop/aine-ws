@@ -1,11 +1,21 @@
 {
-  "last_run_utc": "2026-12-25T04:03:22.599221+00:00",
+  "last_run_utc": "2026-12-25T04:03:53.697047+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex-Spark' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Making AI work for everyone, everywhere: our approach to localization' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing OpenAI Frontier' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing GPT-5.3-Codex' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5.3-Codex System Card' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Silver lining playbook: Likely China-origin activity targeting US persons' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (803 < 1000) on 'Analysis: Romance scams: AI-enabled romance scam workflows'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
