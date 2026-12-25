@@ -1,24 +1,13 @@
 {
-  "last_run_utc": "2026-12-25T17:41:01.996931+00:00",
+  "last_run_utc": "2026-12-25T18:53:31.146018+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Silver lining playbook: Likely China-origin activity targeting US persons' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Trolling Stone\": Russia-linked influence activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Inside OpenAI's in-house data agent' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Keeping your data safe when an AI agent clicks a link' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'PVH reimagines the future of fashion with OpenAI' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'TRUSTBANK uses AI agents to personalize Furusato Nozei gifts' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Scaling PostgreSQL to power 800 million ChatGPT users' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (140 < 1000) on 'Analysis: Introducing OpenAI Frontier'",
-    "Word count guardrail failed (572 < 1000) on 'Introducing Prism: Architecture and Benchmark Analysis'",
-    "Word count guardrail failed (475 < 1000) on 'Analysis: Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative'",
-    "Word count guardrail failed (578 < 1000) on 'Analysis: PaperCut print servers stay exposed until a fix on 28 December - The Next Web'"
+    "Word count guardrail failed (190 < 550) on 'Operation \"Fish Food\": Russia-origin content farm activity'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
