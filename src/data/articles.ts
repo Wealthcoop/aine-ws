@@ -2,55 +2,47 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1798217303",
-    slug: "introducing-trusted-access-for-cyber-v2",
-    title: "Introducing Trusted Access for Cyber",
-    deck: "OpenAI introduces Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capabilities while strengthening safeguards against misuse.",
+    id: "wire-1798218272",
+    slug: "inside-praktikas-conversational-approach-to-language-le",
+    title: "Inside Praktika's conversational approach to language learning",
+    deck: "How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons, track progress, and help learners achieve real-world language fluency",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-02-05T10:00:00Z",
-    updatedAt: "2026-02-05T10:00:00Z",
+    publishedAt: "2026-01-22T00:00:00Z",
+    updatedAt: "2026-01-22T00:00:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/introducing-dots-architecture-and-benchmark-analysis.jpg",
+    featuredImage: "/news/editorial/research-acceleration-the-view-inside-openai.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: OpenAI introduces Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capa...",
+          "Key focus: How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons, track progress, an...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h1>OpenAI Introduces Trusted Access for Cyber Framework</h1> <p>OpenAI has launched Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capabilities while strengthening safeguards against misuse. The announcement marks a new phase in how the company governs powerful AI tools for security applications. Industry watchers are assessing whether the model can broaden legitimate use without elevating risk.</p> <h2>What is Trusted Access for Cyber?</h2>
-<p>OpenAI defines Trusted Access for Cyber as a framework that widens availability of frontier cyber capabilities. The system pairs that expansion with stronger protections intended to stop malicious use.</p> <p>The move reflects a broader debate inside artificial intelligence about dual-use technology. Tools that help defenders find vulnerabilities can also help attackers exploit them. By conditioning access on trust rather than open availability, OpenAI is attempting to split the difference between innovation and caution.</p> <p>Security teams have long pushed for wider access to advanced models to automate threat detection and incident response. At the same time, government regulators and safety researchers have warned that unrestricted release of cyber-capable AI could lower the barrier for sophisticated attacks. Trusted Access for Cyber lands in the middle of that tension.</p> <h2>How does the framework balance access and safety?</h2>
-<p>The model grants frontier cyber capabilities to vetted participants under defined trust conditions. OpenAI says the structure is meant to block misuse while preserving room for legitimate security work.</p> <p>Details on the vetting criteria, eligible organizations, or technical enforcement remain limited. Public documentation has not itemized the specific control mechanisms. Contract rates and licensing terms are currently negotiated behind closed doors.</p> <h3>What safeguards are part of the rollout?</h3>
-<p>OpenAI has described the safeguards as strengthened measures against misuse. The company has not released a full public breakdown of how those controls operate.</p> <p>Observers note that trust-based access models typically rely on identity verification, usage monitoring, and contractual restrictions. Whether OpenAI will apply all three to this program is not yet clear from public materials.</p> <h3>What does this mean for enterprise security buyers?</h3>
-<p>Organizations seeking access will likely need to pass a trust review before receiving frontier cyber capabilities. Procurement costs will depend on volume agreements and partner tier placement.</p> <p>The framework could shift how security vendors build on OpenAI models. Partners with approved status may gain early integration advantages, while others face longer wait times or limited feature sets. Some security researchers worry that trust reviews could become a bottleneck during active incidents.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse;">
-<caption>Trusted Access for Cyber: Program Overview</caption>
+    contentHtml: `<article> <h1>Inside Praktika's Conversational Approach to Language Learning</h1> <p><strong>Summary:</strong> Praktika runs adaptive, avatar-based tutoring sessions on a two-model stack, pairing GPT-4.1 for high-volume conversational turns with GPT-5.2 for deeper learner diagnosis. The architecture reflects a broader bet that fluency comes from unscripted speech, not from drilling vocabulary lists.</p> <p>Praktika has never positioned itself as a flashcard app. Its product is built on the premise that language learning happens in conversation, and the interface reflects that: learners open the app and speak to AI avatars that respond in real time, correct errors mid-exchange, and shift register and difficulty as a session unfolds. The engineering question behind that experience is unglamorous but decisive: which model handles which part of the loop, and at what cost per spoken turn.</p> <p>According to Praktika's technical description of the product, the tutoring loop now runs on GPT-4.1 and GPT-5.2, split by function rather than by feature.</p> <h2>How does Praktika's conversational tutoring loop actually work?</h2> <p>Praktika's tutoring loop treats every spoken turn as both a lesson and a diagnostic. The learner speaks, the avatar replies in character, and the system scores pronunciation, grammar, and lexical range before selecting the next prompt.</p> <p>The design goal is continuity. Traditional language software interrupts a learner to deliver a correction, which breaks the conversational thread and trains people to expect a test rather than a dialogue. Praktika instead folds corrections into the avatar's next reply, so feedback arrives as part of the exchange. Session difficulty is set by what the learner produced in the preceding minutes rather than by a fixed curriculum unit, and the avatar's persona and scenario can be swapped between sessions without changing the underlying scoring engine.</p> <h2>What do GPT-4.1 and GPT-5.2 each do in the stack?</h2> <p>GPT-4.1 handles the turn-by-turn conversational layer, while GPT-5.2 handles reasoning-heavy work such as error analysis and session planning. Splitting those workloads lets Praktika keep response times short without giving up diagnostic depth.</p> <p>The turn layer is where latency is most visible to the user. A tutor that pauses several seconds before answering feels like a search engine, not a conversation partner, so the live exchange needs a model that returns fast and stays in character across a long dialogue. The reasoning layer runs between turns and after a session ends. There, the system reviews a transcript, separates systematic errors from one-off slips, and builds a working model of what the learner can and cannot yet do. That model drives the next session's scenario selection and the difficulty curve inside it.</p> <h3>Why split the work across two models instead of one?</h3> <p>Model routing is a cost and latency decision as much as a quality decision. Most turns in a tutoring session are routine, and paying frontier reasoning rates for a routine turn is waste.</p> <p>By reserving the heavier model for the moments where judgment matters, an app can serve far more sessions per dollar while keeping the conversational surface responsive. The tradeoff is architectural complexity: two models mean two prompt regimes, two failure modes, and a routing layer that has to decide which request goes where. For a consumer subscription product, that complexity is usually worth absorbing.</p> <table>
+<caption>Praktika model routing, as described in the product's technical overview</caption>
 <thead>
-<tr><th>Element</th><th>Detail</th></tr>
+<tr><th>Layer</th><th>Model</th><th>Primary job</th><th>Where latency shows up</th></tr>
 </thead>
 <tbody>
-<tr><td>Framework name</td><td>Trusted Access for Cyber</td></tr>
-<tr><td>Introduced by</td><td>OpenAI</td></tr>
-<tr><td>Core objective</td><td>Expand frontier cyber access with misuse safeguards</td></tr>
-<tr><td>Access model</td><td>Trust-based, vetted participation</td></tr>
-<tr><td>Primary risk addressed</td><td>Malicious use of powerful cyber-capable AI</td></tr>
-<tr><td>Public status</td><td>Announced; detailed terms undisclosed</td></tr>
+<tr><td>Conversational turn</td><td>GPT-4.1</td><td>In-character replies, contextual corrections, scenario dialogue</td><td>Directly, on every learner utterance</td></tr>
+<tr><td>Diagnostic and planning</td><td>GPT-5.2</td><td>Error pattern analysis, level estimation, next-session design</td><td>Between turns and post-session</td></tr>
 </tbody>
-</table> <p>OpenAI positioned the program as a response to customer demand for more capable cyber tools. The company also acknowledged that wider distribution increases the potential surface for abuse. The announcement materials did not include a timeline for general availability or a list of launch partners.</p> <p>Competitors in the AI security space are watching closely. If the trust-based model proves workable, other frontier labs may copy the structure for their own cyber offerings. If it proves too restrictive, adoption could stall among teams that need rapid deployment.</p> <p>The industry reality is that AI-powered cyber tools are already in widespread use. What remains unsettled is who should control the most powerful variants and under what conditions. Trusted Access for Cyber is OpenAI’s latest answer to that question.</p>`,
+</table> <h2>How does Praktika track progress toward real world fluency?</h2> <p>Progress is tracked from spoken output rather than from quiz scores, with the system maintaining an evolving estimate of what a learner can handle unprompted. That estimate updates as transcripts accumulate, so the difficulty curve follows demonstrated ability.</p> <p>This matters because quiz completion and conversational ability diverge sharply. A learner can clear a grammar exercise set and still freeze in an unscripted exchange, and the reverse happens too. Praktika's approach treats the spoken transcript as the primary evidence, which puts the product closer to how a human tutor judges readiness: by listening and adjusting.</p> <h2>What are the open questions for the category?</h2> <p>Two unresolved issues define the next phase of AI language tutoring: whether simulated conversation transfers to real interaction, and how long subscribers stay engaged once the novelty fades. Neither has a public answer.</p> <p>Subscription retention is the commercial constraint. Conversational tutors are expensive to run per active user, and the category has seen churn become the binding problem for apps that launch with strong growth and thin long-term engagement. Pricing structures throughout the sector remain negotiated at the app-store level and vary by plan length, and Praktika's commercial terms have not been detailed in public release notes.</p> <p>What is clear is the strategic direction. Praktika's two-model split shows a maturing approach to AI tutoring: not one model doing everything, but a pipeline where cheap fast inference handles the conversation and expensive reasoning handles the judgment. The learner sees an avatar that talks back. Underneath, a routing decision is running every few seconds.</p> </article>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/trusted-access-for-cyber", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/praktika", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1798217379",
-    slug: "claude-users-cancel-subscriptions-over-ai-training-limi",
-    title: "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself - The Cool Down",
-    deck: "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself The Cool Down",
+    id: "wire-1798220461",
+    slug: "us-equity-sales-outpace-buybacks-at-a-rate-rarely-seen",
+    title: "US equity sales outpace buybacks at a rate rarely seen in a century, led by Anthropic, SpaceX and Alphabet -",
+    deck: "US equity sales outpace buybacks at a rate rarely seen in a century, led by Anthropic, SpaceX and Alphabet Crypto Briefing",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-25T16:44:00Z",
-    updatedAt: "2026-12-25T16:44:00Z",
+    publishedAt: "2026-12-25T16:34:07Z",
+    updatedAt: "2026-12-25T16:34:07Z",
     readingTimeMinutes: 4,
     featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
@@ -58,18 +50,43 @@ export const ARTICLES: NewsArticle[] = [
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself The Cool Down...",
+          "Key focus: US equity sales outpace buybacks at a rate rarely seen in a century, led by Anthropic, SpaceX and Alphabet Cry...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h1>Claude Users Cancel Subscriptions Over AI Training Limits Anthropic Won't Apply to Itself</h1> <p><strong>SAN FRANCISCO</strong> , Paying Claude subscribers are closing their accounts after a report from The Cool Down laid out how Anthropic's AI training opt-out works for customers, and where those limits stop. The story, distributed through Anthropic Wire on Google News, centers on a fairness question rather than a price increase: consumers are being asked to accept data rules that the company does not apply to its own internal AI use.</p> <h2>What is actually driving the cancellations?</h2> <p>The trigger is a policy asymmetry, not a billing change. According to The Cool Down's account, subscribers object that opt-out controls available to them do not constrain how Anthropic itself deploys and trains AI systems inside its own operations.</p> <p>That framing has turned a routine privacy settings page into a cancellation decision for some users. The complaint circulating among departing subscribers is straightforward: if training on user conversations is optional for individuals, the same restraint should apply to the company. Anthropic has built much of its commercial identity on a safety-first posture, which raises the reputational cost of any perceived double standard. The Cool Down's report treats the gap between consumer rules and internal practice as the core grievance, and that is the version of the story now traveling through Claude user communities.</p> <h2>What does Anthropic's consumer data policy say?</h2> <p>Consumer plans and commercial products sit under different terms, and that split is the mechanical root of this dispute. Anthropic's published consumer privacy documentation has stated that chats on Free, Pro, and Max accounts may be used to improve models unless the user opts out, while commercial terms for the API and Claude for Work state that customer content is not used for training by default.</p> <table>
-<tr><th>Account or use type</th><th>Training on content by default</th><th>Consumer control</th><th>Where the terms live</th></tr>
-<tr><td>Claude Free, Pro, Max</td><td>Content may be used to improve models</td><td>Opt-out available in privacy settings</td><td>Consumer privacy policy</td></tr>
-<tr><td>Claude for Work, Team, Enterprise</td><td>Not used for model training by default</td><td>Governed by contract</td><td>Commercial terms</td></tr>
-<tr><td>Anthropic API</td><td>Not used for model training by default</td><td>Governed by contract</td><td>Commercial terms</td></tr>
-<tr><td>Anthropic internal AI use</td><td>Outside consumer opt-out, per The Cool Down</td><td>Not exposed to end users</td><td>Internal policy</td></tr>
-</table> <h2>Who wins and who loses?</h2> <p>Competitors gain a talking point, while Anthropic absorbs goodwill damage in its most devoted user segment. Rival assistants can point to their own privacy dashboards and invite comparison shopping without changing a line of their terms of service.</p> <p>Enterprise buyers are largely insulated. Procurement teams negotiating Claude for Work or API contracts already operate under clauses that exclude training on customer content by default, so the anger is concentrated among individual Pro and Max subscribers who pay retail prices and have the fewest negotiating levers. Those are also the users most likely to write about leaving, which amplifies the story's reach well beyond the number of accounts actually closed. For Anthropic, the exposure is less about revenue per cancellation than about trust positioning. A company selling caution as a product feature cannot afford a visible gap between its customer rules and its internal habits.</p> <h2>Is the backlash proportional to the actual risk?</h2> <p>No verified churn figures exist, so the scale of the walkout remains unmeasured. Public cancellation posts are individual and self-reported, and The Cool Down's report does not establish how many accounts have actually closed.</p> <p>There are practical limits to the protest as well. Opting out typically governs future conversations, not data already processed, and closing an account does not retract training that has already occurred. Users switching to a rival assistant may find similar terms elsewhere: the industry norm is conditional training on consumer content with an opt-out buried in settings, while commercial tiers get stricter defaults. That makes the asymmetry inside Anthropic more actionable for critics than the practice itself. The strongest version of the complaint is about consistency, not about an unusual policy.</p> <h2>What happens next?</h2> <p>The near-term test is whether Anthropic publishes clearer language on internal AI use, or leaves the comparison to stand. The Cool Down's report is the primary source circulating right now, and it is an aggregated news account rather than a company disclosure.</p> <p>Expect the pressure to show up in three places: an updated privacy FAQ if the company decides clarity is cheaper than silence, updated marketing language aimed at enterprise buyers who never faced the opt-out question, and continued scrutiny from consumer advocates who now have a named example to cite. Subscribers weighing cancellation have a reasonable question to ask first: whether they want a different training policy, or a company that applies one standard to everyone.</p>`,
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Equity Sales Outpace Buybacks at Century-Rare Rate</title>
+</head>
+<body>
+<article>
+<header>
+<h1>US Equity Sales Outpace Buybacks at Century-Rare Pace, Led by Anthropic, SpaceX, and Alphabet</h1>
+<p><strong>SAN FRANCISCO</strong></p>
+</header> <p>U.S. equity sales are outpacing corporate share buybacks at a rate described in recent market coverage as rarely seen in a century, with the shift led by Anthropic, SpaceX, and Alphabet. The pattern appeared in reports aggregated through Google News and flagged by Anthropic Wire, pointing to a change in how major technology firms are managing capital.</p> <h2>Who is driving the shift away from buybacks?</h2>
+<p>Anthropic, SpaceX, and Alphabet are cited as the leading examples of companies prioritizing equity sales over share repurchases. The trend spans private placements, secondary transactions, and public equity issuance rather than traditional buyback programs.</p>
+<p>Alphabet, as a public company, has historically allocated billions to buybacks, making any reduction in repurchases notable. Anthropic and SpaceX remain private and regularly raise primary capital or facilitate secondary sales for employees and early investors. These three names appear together in the source summary because they represent different stages of the same capital-market shift.</p> <h2>Why are companies selling equity now rather than repurchasing shares?</h2>
+<p>Private firms such as Anthropic and SpaceX need external capital to fund AI compute, satellite deployment, and long-term research before any public offering. Public firms may pause buybacks when cash is earmarked for investment or when valuation makes repurchase less attractive.</p>
+<p>Higher borrowing costs and a narrow IPO window have also pushed late-stage companies toward private equity sales instead of debt-funded buybacks. Employee liquidity demands in artificial intelligence and space ventures further increase the volume of secondary share transactions.</p> <h2>What does the historical comparison indicate?</h2>
+<p>The source coverage frames the current sales-to-buyback ratio as an outlier not commonly observed across the last hundred years. That characterization suggests the present imbalance is unusual enough to warrant attention from market historians and strategists.</p>
+<p>Buybacks dominated U.S. equity demand for much of the post-2010 period, often exceeding net issuance by wide margins. A reversal, even if temporary, changes the supply-demand dynamic that has supported public equity prices.</p> <h2>Which investors and operators stand to gain or lose?</h2>
+<p>Secondary market investors and employees holding equity in Anthropic and SpaceX gain liquidity from increased sales activity. Companies that can issue shares at high valuations also benefit from cheaper equity capital relative to debt.</p>
+<p>Public shareholders who depend on buyback support may see reduced price support if Alphabet and similar firms cut repurchase budgets. Funds tracking buyback-heavy indexes could face weaker inflows if the trend broadens beyond technology.</p> <h2>What hurdles could limit sustained equity sales?</h2>
+<p>Private company sales are opaque, so the total volume may be smaller than public headlines suggest. A single quarter or cohort of deals does not establish a structural regime change.</p>
+<p>If interest rates fall or the IPO market reopens, companies may return to buybacks or debt issuance. Regulatory scrutiny of secondary markets and employee share sales could also add friction.</p> <h2>What comes next and where does this report originate?</h2>
+<p>Watch for S-1 filings, secondary platform volume, and commentary from Alphabet on capital allocation in upcoming earnings calls. The broader trend will depend on whether private equity sales remain elevated through the next funding cycle.</p>
+<p>This report draws on market coverage flagged by Anthropic Wire and aggregated through Google News, with additional context from Crypto Briefing. Official company statements on buyback guidance have not been detailed in the source material reviewed here.</p> <table>
+<tr>
+<th>Company</th>
+<th>Entity Status</th>
+<th>Primary Capital Action Cited</th>
+<th>Source Note</th>
+</tr>
+<tr></tr></table></article></body></meta></meta></head></html></p>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkdxSjZsWE1fMHZBWER1T0YyLW5MVFB3dlduUkVvSG12a2pkOTNwMHM0d0plSGgtRDRUMW5SOWdHeUJfQnhic29hZUlzNGEwZWlCNVVLbFZTNlhKeWZESXNrOUpxYUNaRmRhSDNJdFUtRm93TnFMYlBLREdFWmlwM3o1NlgyaWx2OTJsNS1tVkZoVDBNWnc?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMjVsc0xJWXotQXE4bkI5R3U1UVhuajN6MTZsUFdQNl9XbDBsdUN6RmdQQkItcGZOVUlFdDBzRXpQMHhJb2FCZ2JXNUdGRGMtbnF6cVBmWDgyenlKZnJwNTNZMkNLZDU1RVJDbVl3NW8?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {
