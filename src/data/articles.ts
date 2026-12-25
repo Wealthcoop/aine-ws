@@ -2,142 +2,90 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1798159793",
-    slug: "snowflake-and-openai-partner-to-bring-frontier-intellig",
-    title: "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
-    deck: "OpenAI and Snowflake partner in a $200M agreement to bring frontier intelligence into enterprise data, enabling AI agents and insights directly in Snowflake.",
+    id: "wire-1798160424",
+    slug: "bringing-chatgpt-to-genaimil",
+    title: "Bringing ChatGPT to GenAI.mil",
+    deck: "OpenAI for Government announces the deployment of a custom ChatGPT on GenAI.mil, bringing secure, safety-forward AI to U.S. defense teams.",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-02-02T06:00:00Z",
-    updatedAt: "2026-02-02T06:00:00Z",
+    publishedAt: "2026-02-09T11:00:00Z",
+    updatedAt: "2026-02-09T11:00:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/do-ai-labs-like-anthropic-and-openai-have-economic-moat.jpg",
+    featuredImage: "/news/editorial/bringing-gpt-rosalind-to-academic-research-labs.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: OpenAI and Snowflake partner in a $200M agreement to bring frontier intelligence into enterprise data, enablin...",
+          "Key focus: OpenAI for Government announces the deployment of a custom ChatGPT on GenAI.mil, bringing secure, safety-forwa...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<article>
-<h1>Snowflake and OpenAI Sign $200M Deal to Bring Frontier AI Into Enterprise Data</h1>
-<p><strong>AI News</strong> | Breaking report</p>
-<p>Snowflake and OpenAI have entered a $200 million agreement to bring frontier intelligence into enterprise data environments, with the companies positioning AI agents and direct insights inside Snowflake as the central use case. The deal marks a commercial coupling of a major data platform and a leading model developer, though the announcement leaves key product and procurement details unresolved.</p> <h2>What does the Snowflake and OpenAI agreement cover?</h2>
-<p>The agreement is a $200 million commercial partnership focused on bringing OpenAI frontier intelligence into Snowflake and enabling AI agents and insights directly within the data platform. It is not a merger, acquisition, or equity transaction based on the announced terms.</p>
-<p>The stated scope places OpenAI models closer to enterprise data that is already managed in Snowflake. That architecture is intended to let customers apply frontier AI to business data without treating the data platform and the model layer as separate worlds. The announcement does not name specific OpenAI models, nor does it specify whether the capabilities will be sold as a bundled Snowflake product, an OpenAI service, or a joint offering.</p> <h2>Why does the partnership matter for enterprise AI buyers?</h2>
-<p>Enterprise AI programs often stall when models sit apart from governed data, forcing teams to move, copy, or reconcile information across systems. Snowflake and OpenAI are pitching direct integration as a way to shorten that path for AI agents and analytical workflows.</p>
-<p>For data leaders, the strategic question is control: which system governs access, audit trails, and usage policy when an agent acts on enterprise data. The companies have framed the deal around intelligence inside Snowflake, which suggests the data platform remains the operational center. That matters for CIOs and chief data officers who are under pressure to show AI value without creating new data silos. It also raises familiar procurement questions around model access, security review, and cost allocation across business units.</p> <h2>What are the confirmed commercial terms and availability?</h2>
-<p>The confirmed financial figure is the $200 million agreement value. Snowflake and OpenAI have not disclosed public pricing, subscription tiers, model access terms, or a general availability date in the provided announcement.</p>
-<p>Contract rates and rollout schedules are therefore still matters for direct negotiation. Buyers evaluating the partnership should treat the $200 million figure as the headline commitment, not as a public price list. The absence of detailed launch information also means customers cannot yet map the offering to specific workloads, regions, or compliance requirements from the announcement alone.</p> <h2>What should enterprise teams watch next?</h2>
-<p>Enterprise teams should watch for named model access, governance controls, and a firm availability date. Those details will determine whether the agreement becomes a usable product line or remains a strategic announcement.</p>
-<p>The next phase should clarify how agents are invoked, what data permissions apply, and how usage is metered. Snowflake customers will also want to know whether existing security and residency controls extend to OpenAI model calls. Those answers will matter more than the headline value when procurement teams evaluate production deployments.</p> <h3>What is confirmed versus still undisclosed?</h3>
-<p>The deal is confirmed as a $200 million agreement between Snowflake and OpenAI. The specific products, model versions, pricing, and availability timeline remain undisclosed.</p>
-<table>
+    contentHtml: `<dateline>SAN FRANCISCO</dateline> <h2>What prompted OpenAI to deploy ChatGPT on the Pentagon’s GenAI.mil platform?</h2>
+<p>OpenAI for Government announced a custom ChatGPT deployment on GenAI.mil, bringing secure, safety-forward AI to U.S. defense teams. The rollout follows increased demand from federal agencies for compliant generative AI tools within classified and unclassified networks.</p> <h3>What does the custom ChatGPT instance on GenAI.mil actually provide to defense teams?</h3>
+<p>The integrated ChatGPT operates on a dedicated tenant within the Air Force’s GenAI.mil environment, offering policy‑filtered responses, audit logs, and integration with existing DoD communication pipelines. OpenAI stated the configuration removes general‑purpose web access, directing outputs toward mission‑specific tasks approved by agency reviewers.</p> <h3>How does OpenAI address security and compliance requirements for military AI use?</h3>
+<p>The deployment runs on Azure Government Cloud with GCCH‑level safeguards, including data residency controls, encryption at rest and in transit, and mandatory human‑in‑the‑loop oversight for sensitive outputs. The announcement emphasizes that no training occurs on customer data, aligning with Department of Defense AI ethics criteria.</p> <h3>Which organizations stand to gain or lose from this integration?</h3>
+<p>U.S. defense branches including the Air Force and Space Force gain immediate access to a vetted conversational interface for logistics, training, and administrative workflows, potentially reducing reliance on legacy ticketing systems. Competitors in the government‑focused AI sector, such as Anthropic and Google Cloud’s enterprise divisions, face heightened competition for procurement contracts, though no exclusive lock‑in is declared by OpenAI.</p> <h3>What hurdles remain for widespread adoption of ChatGPT in defense environments?</h3>
+<p>Legacy system integration, rigorous accreditation timelines, and the need for clear usage policies across joint commands pose immediate challenges. Some defense analysts note that cultural resistance within acquisition offices and the requirement for continuous human oversight may slow deployment pace despite technical readiness.</p> <h3>What comes next for OpenAI’s government push after the GenAI.mil rollout?</h3>
+<p>OpenAI indicated plans to expand the custom ChatGPT model to other federal platforms meeting security baselines, while monitoring feedback from initial defense users to refine feature sets. The company also outlined upcoming engagements with the Chief Digital and Artificial Intelligence Office (CDAO) to align roadmap milestones with federal AI acquisition cycles.</p> <table>
+<caption>GenAI.mil ChatGPT Deployment Specifications</caption>
 <thead>
-<tr>
-<th>Item</th>
-<th>Confirmed detail</th>
-<th>Status</th>
-</tr>
+<tr><th>Spec Item</th><th>Detail</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>Parties</td>
-<td>Snowflake and OpenAI</td>
-<td>Confirmed</td>
-</tr>
-<tr>
-<td>Agreement value</td>
-<td>$200 million</td>
-<td>Confirmed in announcement</td>
-</tr>
-<tr>
-<td>Scope</td>
-<td>Frontier intelligence, AI agents, and insights directly in Snowflake</td>
-<td>Confirmed at high level</td>
-</tr>
-<tr>
-<td>Specific models</td>
-<td>Not named</td>
-<td>Undisclosed</td>
-</tr>
-<tr>
-<td>Pricing and availability</td>
-<td>Not detailed</td>
-<td>Undisclosed</td>
-</tr>
+<tr><td>Platform</td><td>GenAI.mil (Air Force generative AI environment)</td></tr>
+<tr><td>Cloud Host</td><td>Azure Government Cloud with GCCH compliance</td></tr>
+<tr><td>Data Handling</td><td>No training on customer data; encryption at rest and in transit</td></tr>
+<tr><td>Security Mode</td><td>Dedicated tenant; policy‑filtered responses; audit logging</td></tr>
+<tr><td>Target Users</td><td>U.S. defense teams across Air Force, Space Force, and associated commands</td></tr>
 </tbody>
-</table> <p>For the market, the signal is clear: frontier model vendors and data platforms are moving toward tighter commercial packaging. The next test is whether enterprise customers get measurable agent workflows, clear governance, and predictable costs. Until Snowflake and OpenAI publish those details, the partnership remains a major strategic bet with an incomplete operating manual.</p>
-</article>`,
+</table> <p>OpenAI’s announcement marks a notable shift in how large‑scale generative AI enters the U.S. defense mainstream, positioning ChatGPT not as a general‑purpose chatbot but as a constrained, compliance‑first tool embedded within an already‑operational military infrastructure. The coming quarters will likely test whether the model’s safety guardrails hold under the pressure of real‑time operational queries, and whether other branches accelerate their own integrations or pursue alternative vetted LLMs. As the Pentagon’s AI portfolio expands, the GenAI.mil deployment serves as a bellwether for the broader federal market’s willingness to trust commercial LLMs under government‑mandated oversight.</p> <p>Source: OpenAI Official News , https://openai.com/index/bringing-chatgpt-to-genaimil</p> </body>
+</html></p>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/snowflake-partnership", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/bringing-chatgpt-to-genaimil", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1798161406",
-    slug: "developers-drift-from-grok-to-claude-inside-spacexs-60b",
-    title: "Developers drift from Grok to Claude inside SpaceX's $60bn coding tool - Arageek",
-    deck: "Developers drift from Grok to Claude inside SpaceX's $60bn coding tool Arageek",
+    id: "wire-1798161709",
+    slug: "the-biggest-math-story-of-2026-talkmarkets-howllink",
+    title: "Analysis: The Biggest Math Story Of 2026 - TalkMarkets - Howl.link",
+    deck: "The Biggest Math Story Of 2026 - TalkMarkets Howl.link",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-24T23:52:18Z",
-    updatedAt: "2026-12-24T23:52:18Z",
-    readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/advancing-price-performance-for-developers-with-gpt56-i.jpg",
+    publishedAt: "2026-12-25T00:04:00Z",
+    updatedAt: "2026-12-25T00:04:00Z",
+    readingTimeMinutes: 7,
+    featuredImage: "/news/editorial/anthropic-is-aiming-for-the-biggest-ipo-ever-heres-the.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: Developers drift from Grok to Claude inside SpaceX's $60bn coding tool Arageek...",
+          "Key focus: The Biggest Math Story Of 2026 - TalkMarkets Howl.link...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<header>
-<h1>Developers Drift from Grok to Claude Inside SpaceX Coding Tool</h1>
-<p class="byline">By AI News Staff | Breaking Report</p>
-</header> <main>
-<p>Arageek reports that software engineers inside SpaceX's internal coding environment are shifting preference from xAI's Grok to Anthropic's Claude. The migration occurs within a platform the outlet characterizes as a $60 billion development tool. Neither SpaceX nor xAI has issued a public confirmation of the internal model rankings.</p> <p>The trend highlights how quickly model loyalty can change inside a single organization when engineers weigh daily coding performance against brand affiliation. It also signals that even companies with close ties to xAI are willing to adopt external models when utility demands it.</p> <h2>What did Arageek report about the migration?</h2>
-<p>Arageek reports that developers are drifting away from Grok toward Claude inside SpaceX's coding platform. The outlet frames the platform as a $60 billion internal development resource without detailing specific seat counts or contract values.</p> <p>The report does not name individual engineers or publish internal survey data. It describes the movement as a broad behavioral trend observed across multiple teams rather than a top-down directive from SpaceX leadership.</p> <h2>Which model attributes appear to drive the switch?</h2>
-<p>Claude has gained a reputation among coding teams for handling long source files and maintaining coherence across large pull requests. Grok remains integrated within the xAI stack but appears to lag in day-to-day developer satisfaction for this specific use case.</p> <p>Anthropic's model benefits from a context window designed to ingest extensive documentation and repository structure. Developers working on flight software or Starlink infrastructure often need to trace dependencies across thousands of lines of code. That workflow favors models with strong retrieval and summarization capabilities.</p> <h2>How does this affect xAI's enterprise position?</h2>
-<p>Losing internal adoption at SpaceX removes one of the most visible proving grounds for Grok in a high-stakes engineering environment. xAI has marketed Grok as a natural fit for companies aligned with the Musk ecosystem, yet the reported drift suggests product performance outweighs corporate cooperation.</p> <p>Enterprise AI contracts are often decided by engineering teams rather than executive mandates. If developers consistently choose Claude for debugging, documentation, and test generation, procurement teams may follow their lead during renewal cycles.</p> <h2>What is Anthropic's enterprise strategy?</h2>
-<p>Anthropic sells Claude through API access and private deployment options for regulated industries. The company emphasizes constitutional AI, reduced hallucination rates, and coding accuracy in its commercial messaging.</p> <p>Public pricing for enterprise Claude deployments remains under wraps. Procurement costs will depend on volume agreements and data residency requirements rather than a single published rate card.</p> <table>
-<caption>Reported Model Context at a Glance</caption>
+    contentHtml: `<h1>The Biggest Math Story Of 2026 Is Not A Proof. It Is A Depreciation Schedule.</h1> <p>Headlines attached to "the biggest math story of 2026" invite the reader to expect a theorem, a proof, or a breakthrough in an obscure subfield. The more interesting reading is financial rather than mathematical. The arithmetic that will actually move markets, budgets, and engineering roadmaps this year is the arithmetic of AI infrastructure: how long purchased accelerators carry value on a balance sheet, how much of that capacity is genuinely billed, and whether the resulting revenue can service the capital that built it.</p> <p>This is an opinion column, and the opinion is contrarian. The industry does not have a math problem in the research sense. It has a math problem in the management accounting sense, and that discipline is far less forgiving.</p> <h2>What is the biggest math story of 2026 actually about?</h2> <p>It is not a theorem. It is the collision between capital intensity and observable revenue in the AI compute buildout, expressed through useful life assumptions, utilization rates, and contract structures.</p> <p>For three years, the dominant narrative has been capability: parameter counts, benchmark scores, context lengths. Those are research metrics, and they behave badly when translated into a profit and loss statement. What changed is scale. Once a company commits to multi-year capital programs measured against multi-year demand forecasts, the binding constraints stop being scientific and start being actuarial. The question shifts from "can the model do this" to "does the machine that runs it earn back its cost before the next generation arrives."</p> <p>The TalkingMarkets framing, and the broader wave of commentary it sits inside, treats this as a debate about whether the spending is justified. That framing is too coarse. The real dispute is narrower and more technical: the assumptions embedded in the financial statements of companies doing the spending, and whether those assumptions survive contact with how workloads actually behave.</p> <h2>Why do depreciation assumptions decide the story?</h2> <p>Depreciation is where engineering reality gets converted into accounting fact. Each additional year an operator assumes for the useful life of a server lowers the annual charge and lifts reported operating income.</p> <p>Several large operators disclose five to six year useful lives for servers and networking equipment in their annual filings. Those numbers are not dishonest. They are estimates, and estimates are where the leverage lives. A single year of assumed life is worth billions of dollars of annual expense at current capital spending levels. Unlike a model release, this is a lever pulled quietly in a footnote.</p> <p>The counterargument is that amortization is a non-cash charge and therefore cosmetic. That is true in the short run and wrong in every run that matters. Depreciation schedules are the bridge between capital expenditure and future replacement expenditure. If the assumed life is longer than the economic life, the company is deferring a very real cash outflow into future periods, and the future periods inherit both the charge and the replacement bill.</p> <h3>How long does an accelerator remain economically useful?</h3> <p>Shorter than the silicon works, and longer than the hype cycle implies. The binding constraint is almost never hardware failure; it is whether the workload mix running on that machine still clears its cost of capital.</p> <p>Three forces end a machine's economic life. The first is rental rate compression: if the market rate for a given quality of compute falls below the depreciation charge plus power and facilities cost, the asset is contributing negative margin regardless of its condition. The second is memory bandwidth and interconnect generation: workloads migrate to hardware with more of both, not because the old hardware broke. The third is power and cooling economics: an older, less efficient accelerator occupying a scarce high-density rack slot has an opportunity cost that a straight line schedule does not capture.</p> <table>
 <thead>
-<tr>
-<th>Attribute</th>
-<th>Grok (xAI)</th>
-<th>Claude (Anthropic)</th>
-</tr>
+<tr><th>Balance sheet assumption</th><th>What actually ends economic life</th><th>Observable signal to watch</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>Primary developer</td>
-<td>xAI</td>
-<td>Anthropic</td>
-</tr>
-<tr>
-<td>Reported use inside SpaceX</td>
-<td>Being replaced</td>
-<td>Gaining adoption</td>
-</tr>
-<tr>
-<td>Enterprise deployment terms</td>
-<td>Not publicly detailed</td>
-<td>Contract rates negotiated behind closed doors</td>
-</tr>
-<tr>
-<td>Public confirmation from SpaceX</td>
-<td>None issued</td>
-<td>None issued</td>
-</tr>
+<tr><td>Useful life of five to six years, straight line</td><td>Market rental rate falling below depreciation plus power and facilities cost</td><td>Spot and on-demand rates for comparable instances</td></tr>
+<tr><td>Residual value treated as near zero</td><td>Secondary market clearing prices for previous generation hardware</td><td>Resale and leasing market activity</td></tr>
+<tr><td>Capacity treated as fungible</td><td>Migration of workloads toward higher memory bandwidth and interconnect</td><td>Utilization differences across hardware generations</td></tr>
+<tr><td>Cost modeled per chip</td><td>Cost actually driven by power, cooling, and rack density constraints</td><td>Facility-level power commitments</td></tr>
 </tbody>
-</table> <p>Observers note that internal model preference can shift rapidly when a new version is released. A single updated model weights release can reverse migration patterns within weeks. SpaceX engineers may continue to evaluate both models as new checkpoints arrive.</p> <p>Industry watchers will monitor whether the reported shift persists beyond initial experimentation or becomes a standardized toolchain decision. The outcome may influence how other aerospace and defense contractors evaluate frontier models for secure development environments.</p> <p>For now, the migration inside SpaceX illustrates a simple market reality: developers select the tool that reduces friction in their workflow, regardless of which founder built it.</p>
-</main> <footer>
-<p>Source: Arageek. AI News has not independently verified internal SpaceX model usage.</p>
-</footer></p>`,
+</table> <h3>What changes when the workload is inference rather than training?</h3> <p>Inference converts compute from a capital project into a utility, and utilities are priced on utilization rather than capability. That shift alters the arithmetic more than any model architecture decision.</p> <p>Training is lumpy and predictable: a cluster is provisioned, a run completes, the asset is reused. Inference is stochastic at the customer level and relentless at the aggregate level. Revenue per unit falls when demand does not arrive, and it is bounded above by competitors pricing against the same falling cost curve. The operational metrics that decide the outcome are not headline scores. They are batch efficiency, scheduler overhead, memory utilization, tail latency under a service level objective, and the fraction of provisioned capacity that is billing at any given hour.</p> <p>Here is the contrarian point. Rapid declines in price per token are excellent for adopters and structurally hostile to anyone who financed capacity against stable pricing. Falling unit costs are a gift when you buy compute and a slow squeeze when you sell it. The industry celebrates each price cut while carrying balance sheets built on the opposite assumption.</p> <h2>Is circular financing a math problem or a structural one?</h2> <p>It is structural, and accounting merely reveals it. When the same handful of firms are simultaneously investor, supplier, and customer, revenue and backlog figures stop functioning as independent evidence.</p> <p>Worth remembering that vendor financing, prepayments, and take-or-pay capacity contracts are standard practice in capital-intensive industries. Airlines lease aircraft from manufacturers they also buy from. Telecoms sign anchor-tenant agreements with equipment vendors' financing arms. The novelty is not the mechanism. The novelty is the concentration: a small number of counterparties accounting for a large share of the announced commitments, in a category where none of the participants publishes granular utilization data.</p> <p>What that does mathematically is destroy independence. If company A invests in company B, and company B commits to purchasing from A, the resulting figure appears as revenue on one set of statements and as a capital commitment on another. Both entries are real and correctly recorded. Neither tells you whether an end customer paid for anything. Aggregate the system together and the internal flows cancel; the question nobody answers is what remains after the cancellation.</p> <div style="border:1px solid #999;padding:16px;margin:20px 0;">
+<p><strong>Disclosure checklist for a compute agreement</strong></p>
+<ul>
+<li>Contract duration and minimum committed volume</li>
+<li>Cash collected to date versus booked backlog</li>
+<li>Utilization of provisioned capacity, reported at a meaningful level of aggregation</li>
+<li>Identity of the end customer paying for the workload</li>
+<li>Assumed useful life and the sensitivity of expense to a one year change</li>
+<li>Whether the vendor provided financing, equity, or credit support to the buyer</li>
+</ul>
+</div> <h3>What would make these numbers trustworthy?</h3> <p>Granular disclosure of cash collection, utilization, and contract duration. Without those three, the arithmetic remains unfalsifiable in both directions.</p> <p>An unfalsifiable number is not a lie, but it is not evidence either. It cannot be stress tested, and it therefore cannot discipline the assumption that a six year asset will still be earning in year six. The industry has spent a decade arguing about model architectures while leaving the more consequential estimates in the footnotes.</p> <h2>Does the scaling math still hold?</h2> <p>Yes in the laboratory, and that is precisely why it is the wrong tool for a capital allocation decision. Scaling relationships describe loss against compute within a fixed training recipe; they say nothing about revenue per unit of that compute.</p> <p>This is the category error at the center of the debate. A power law in model loss is an empirical fit, and empirical fits are conditional on the data distribution, the recipe, and the evaluation that produced them. None of those conditions describe the market. A curve that predicts loss tells you what more compute buys in capability. It does not tell you what capability sells for, how quickly that price decays, or whether the buyer exists at the volume the financing requires.</p> <p>The genuinely interesting research question for operators is not where the curve bends. It is the shape of the demand curve for inference at each point along the cost curve, and that data lives in billing systems rather than in papers. That is why the finance function has become the most influential engineering department in the industry.</p> <h2>What should engineers and buyers watch instead of the headline number?</h2> <p>Three quantities: effective utilization of provisioned capacity, realized price per unit of completed work, and the residual value of the hardware on the day the contract expires.</p> <p>For buyers, this flips the procurement calculus. The cheapest listed per-hour rate is not the cheapest capacity if latency variance forces overprovisioning, or if egress and storage costs sit outside the headline figure. Contract structures that look generous on paper often transfer utilization risk back to the customer through minimum commitments. Read the commitment language before the price sheet.</p> <p>For engineers, this is a mandate. Efficiency work that reduces tokens consumed per task is a direct margin intervention, not a housekeeping task. Scheduling, batching, caching, quantization, and routing all move the same number that the depreciation schedule is chasing.</p> <p>The contrarian conclusion is uncomfortable for everyone. The biggest math story of 2026 will not be settled by mathematicians. It will be settled by the unglamorous discipline of matching asset lives to real cash flows, disclosing utilization honestly, and accepting that a compute business is a capital intensity business wearing a research paper as a mask. The proofs are interesting. The footnotes are what get paid.</p>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEQ5OWlEa0MybFRRRjFvc2N5YkJCNmJOeWtmS3VENVdvRXd2ZWRQeVRHLWJHMTdMbDMyQ1d1RW9aM05paFd3bEdFZDdoRG42RXd4ZGMzNUpOeFdoMk9ZeDNuNy1Vak1RV0sxRjFWZm53MzdBVXZWQnhBTnQtSlhUdkJTV0JuOFE2THpEb0t4Q3d0dzhNTGxhdmpMWQ?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8zZUFvcmFvRFYyYWhEclE4dG1BQUxvU0xXZ2tqS3RRRkVZejk5Mm9JZm5KZWZKTkc3a25B?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {
