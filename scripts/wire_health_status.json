@@ -1,19 +1,22 @@
 {
-  "last_run_utc": "2026-12-24T23:36:20.859333+00:00",
+  "last_run_utc": "2026-12-25T01:16:46.641913+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex-Spark' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Bringing ChatGPT to GenAI.mil' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Making AI work for everyone, everywhere: our approach to localization' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Making AI work for everyone, everywhere: our approach to localization' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing GPT-5.3-Codex' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.3-Codex System Card' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Researchers identify security vulnerabilities in Anthropic agent monitoring systems - SC Media' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: GPT-5.3-Codex System Card' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Andrej Karpathy Muted on First Day at OpenAI? Anthropic Bans Team from Open Research Exposed - 36Kr' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic offers $100m to test Claude's biology ideas, but applicants must waive overlap claims - Arageek' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'From OpenAI to Anthropic: Leading large model companies are becoming the center of the AI security game. - 36Kr' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (365 < 550) on 'Bringing ChatGPT to GenAI.mil'",
+    "Word count guardrail failed (768 < 1000) on 'Analysis: GPT-5 lowers the cost of cell-free protein synthesis'",
+    "Word count guardrail failed (693 < 1000) on 'Analysis: Introducing GPT-5.3-Codex'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
