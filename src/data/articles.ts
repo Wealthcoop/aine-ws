@@ -2,6 +2,77 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798217303",
+    slug: "introducing-trusted-access-for-cyber-v2",
+    title: "Introducing Trusted Access for Cyber",
+    deck: "OpenAI introduces Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capabilities while strengthening safeguards against misuse.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-05T10:00:00Z",
+    updatedAt: "2026-02-05T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-dots-architecture-and-benchmark-analysis.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI introduces Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capa...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Introduces Trusted Access for Cyber Framework</h1> <p>OpenAI has launched Trusted Access for Cyber, a trust-based framework that expands access to frontier cyber capabilities while strengthening safeguards against misuse. The announcement marks a new phase in how the company governs powerful AI tools for security applications. Industry watchers are assessing whether the model can broaden legitimate use without elevating risk.</p> <h2>What is Trusted Access for Cyber?</h2>
+<p>OpenAI defines Trusted Access for Cyber as a framework that widens availability of frontier cyber capabilities. The system pairs that expansion with stronger protections intended to stop malicious use.</p> <p>The move reflects a broader debate inside artificial intelligence about dual-use technology. Tools that help defenders find vulnerabilities can also help attackers exploit them. By conditioning access on trust rather than open availability, OpenAI is attempting to split the difference between innovation and caution.</p> <p>Security teams have long pushed for wider access to advanced models to automate threat detection and incident response. At the same time, government regulators and safety researchers have warned that unrestricted release of cyber-capable AI could lower the barrier for sophisticated attacks. Trusted Access for Cyber lands in the middle of that tension.</p> <h2>How does the framework balance access and safety?</h2>
+<p>The model grants frontier cyber capabilities to vetted participants under defined trust conditions. OpenAI says the structure is meant to block misuse while preserving room for legitimate security work.</p> <p>Details on the vetting criteria, eligible organizations, or technical enforcement remain limited. Public documentation has not itemized the specific control mechanisms. Contract rates and licensing terms are currently negotiated behind closed doors.</p> <h3>What safeguards are part of the rollout?</h3>
+<p>OpenAI has described the safeguards as strengthened measures against misuse. The company has not released a full public breakdown of how those controls operate.</p> <p>Observers note that trust-based access models typically rely on identity verification, usage monitoring, and contractual restrictions. Whether OpenAI will apply all three to this program is not yet clear from public materials.</p> <h3>What does this mean for enterprise security buyers?</h3>
+<p>Organizations seeking access will likely need to pass a trust review before receiving frontier cyber capabilities. Procurement costs will depend on volume agreements and partner tier placement.</p> <p>The framework could shift how security vendors build on OpenAI models. Partners with approved status may gain early integration advantages, while others face longer wait times or limited feature sets. Some security researchers worry that trust reviews could become a bottleneck during active incidents.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse;">
+<caption>Trusted Access for Cyber: Program Overview</caption>
+<thead>
+<tr><th>Element</th><th>Detail</th></tr>
+</thead>
+<tbody>
+<tr><td>Framework name</td><td>Trusted Access for Cyber</td></tr>
+<tr><td>Introduced by</td><td>OpenAI</td></tr>
+<tr><td>Core objective</td><td>Expand frontier cyber access with misuse safeguards</td></tr>
+<tr><td>Access model</td><td>Trust-based, vetted participation</td></tr>
+<tr><td>Primary risk addressed</td><td>Malicious use of powerful cyber-capable AI</td></tr>
+<tr><td>Public status</td><td>Announced; detailed terms undisclosed</td></tr>
+</tbody>
+</table> <p>OpenAI positioned the program as a response to customer demand for more capable cyber tools. The company also acknowledged that wider distribution increases the potential surface for abuse. The announcement materials did not include a timeline for general availability or a list of launch partners.</p> <p>Competitors in the AI security space are watching closely. If the trust-based model proves workable, other frontier labs may copy the structure for their own cyber offerings. If it proves too restrictive, adoption could stall among teams that need rapid deployment.</p> <p>The industry reality is that AI-powered cyber tools are already in widespread use. What remains unsettled is who should control the most powerful variants and under what conditions. Trusted Access for Cyber is OpenAI’s latest answer to that question.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/trusted-access-for-cyber", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798217379",
+    slug: "claude-users-cancel-subscriptions-over-ai-training-limi",
+    title: "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself - The Cool Down",
+    deck: "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself The Cool Down",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-25T16:44:00Z",
+    updatedAt: "2026-12-25T16:44:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself The Cool Down...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Claude Users Cancel Subscriptions Over AI Training Limits Anthropic Won't Apply to Itself</h1> <p><strong>SAN FRANCISCO</strong> , Paying Claude subscribers are closing their accounts after a report from The Cool Down laid out how Anthropic's AI training opt-out works for customers, and where those limits stop. The story, distributed through Anthropic Wire on Google News, centers on a fairness question rather than a price increase: consumers are being asked to accept data rules that the company does not apply to its own internal AI use.</p> <h2>What is actually driving the cancellations?</h2> <p>The trigger is a policy asymmetry, not a billing change. According to The Cool Down's account, subscribers object that opt-out controls available to them do not constrain how Anthropic itself deploys and trains AI systems inside its own operations.</p> <p>That framing has turned a routine privacy settings page into a cancellation decision for some users. The complaint circulating among departing subscribers is straightforward: if training on user conversations is optional for individuals, the same restraint should apply to the company. Anthropic has built much of its commercial identity on a safety-first posture, which raises the reputational cost of any perceived double standard. The Cool Down's report treats the gap between consumer rules and internal practice as the core grievance, and that is the version of the story now traveling through Claude user communities.</p> <h2>What does Anthropic's consumer data policy say?</h2> <p>Consumer plans and commercial products sit under different terms, and that split is the mechanical root of this dispute. Anthropic's published consumer privacy documentation has stated that chats on Free, Pro, and Max accounts may be used to improve models unless the user opts out, while commercial terms for the API and Claude for Work state that customer content is not used for training by default.</p> <table>
+<tr><th>Account or use type</th><th>Training on content by default</th><th>Consumer control</th><th>Where the terms live</th></tr>
+<tr><td>Claude Free, Pro, Max</td><td>Content may be used to improve models</td><td>Opt-out available in privacy settings</td><td>Consumer privacy policy</td></tr>
+<tr><td>Claude for Work, Team, Enterprise</td><td>Not used for model training by default</td><td>Governed by contract</td><td>Commercial terms</td></tr>
+<tr><td>Anthropic API</td><td>Not used for model training by default</td><td>Governed by contract</td><td>Commercial terms</td></tr>
+<tr><td>Anthropic internal AI use</td><td>Outside consumer opt-out, per The Cool Down</td><td>Not exposed to end users</td><td>Internal policy</td></tr>
+</table> <h2>Who wins and who loses?</h2> <p>Competitors gain a talking point, while Anthropic absorbs goodwill damage in its most devoted user segment. Rival assistants can point to their own privacy dashboards and invite comparison shopping without changing a line of their terms of service.</p> <p>Enterprise buyers are largely insulated. Procurement teams negotiating Claude for Work or API contracts already operate under clauses that exclude training on customer content by default, so the anger is concentrated among individual Pro and Max subscribers who pay retail prices and have the fewest negotiating levers. Those are also the users most likely to write about leaving, which amplifies the story's reach well beyond the number of accounts actually closed. For Anthropic, the exposure is less about revenue per cancellation than about trust positioning. A company selling caution as a product feature cannot afford a visible gap between its customer rules and its internal habits.</p> <h2>Is the backlash proportional to the actual risk?</h2> <p>No verified churn figures exist, so the scale of the walkout remains unmeasured. Public cancellation posts are individual and self-reported, and The Cool Down's report does not establish how many accounts have actually closed.</p> <p>There are practical limits to the protest as well. Opting out typically governs future conversations, not data already processed, and closing an account does not retract training that has already occurred. Users switching to a rival assistant may find similar terms elsewhere: the industry norm is conditional training on consumer content with an opt-out buried in settings, while commercial tiers get stricter defaults. That makes the asymmetry inside Anthropic more actionable for critics than the practice itself. The strongest version of the complaint is about consistency, not about an unusual policy.</p> <h2>What happens next?</h2> <p>The near-term test is whether Anthropic publishes clearer language on internal AI use, or leaves the comparison to stand. The Cool Down's report is the primary source circulating right now, and it is an aggregated news account rather than a company disclosure.</p> <p>Expect the pressure to show up in three places: an updated privacy FAQ if the company decides clarity is cheaper than silence, updated marketing language aimed at enterprise buyers who never faced the opt-out question, and continued scrutiny from consumer advocates who now have a named example to cite. Subscribers weighing cancellation have a reasonable question to ask first: whether they want a different training policy, or a company that applies one standard to everyone.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkdxSjZsWE1fMHZBWER1T0YyLW5MVFB3dlduUkVvSG12a2pkOTNwMHM0d0plSGgtRDRUMW5SOWdHeUJfQnhic29hZUlzNGEwZWlCNVVLbFZTNlhKeWZESXNrOUpxYUNaRmRhSDNJdFUtRm93TnFMYlBLREdFWmlwM3o1NlgyaWx2OTJsNS1tVkZoVDBNWnc?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798211036",
     slug: "gpt-53-codex-system-card-v2",
     title: "Analysis: GPT-5.3-Codex System Card",
