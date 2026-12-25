@@ -1,18 +1,18 @@
 {
-  "last_run_utc": "2026-12-25T09:39:28.000058+00:00",
+  "last_run_utc": "2026-12-25T10:10:59.565515+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing Trusted Access for Cyber' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'GPT-5.3-Codex System Card' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Silver lining playbook: Likely China-origin activity targeting US persons' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Operation \"Date Bait\": AI-enabled scam targeting loveseekers' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"No Bell\": Coordinated criticism of the US and allies' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Trolling Stone\": Russia-linked influence activity' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Date Bait\": AI-enabled scam targeting loveseekers' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic expects AI that can improve itself by next summer, and its CEO wants a speed limit - Yahoo Tech' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead - Tech Funding News' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
