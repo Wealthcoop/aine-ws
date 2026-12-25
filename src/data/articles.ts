@@ -2,93 +2,137 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1798189550",
-    slug: "a-business-that-scales-with-the-value-of-intelligence",
-    title: "A business that scales with the value of intelligence",
-    deck: "OpenAI's business model scales with intelligence, spanning subscriptions, API, ads, commerce, and compute, driven by deepening ChatGPT adoption.",
+    id: "wire-1798189018",
+    slug: "retiring-gpt-4o-gpt-41-gpt-41-mini-and-openai-o4-mini-i",
+    title: "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+    deck: "On February 13, 2026, alongside the previously announced retirement\u2060 of GPT\u20115 (Instant, Thinking, and Pro), we will retire GPT\u20114o, GPT\u20114.1, GPT\u20114.1 mini, and OpenAI o4-mini...",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-01-18T10:00:00Z",
-    updatedAt: "2026-01-18T10:00:00Z",
+    publishedAt: "2026-01-29T00:00:00Z",
+    updatedAt: "2026-01-29T00:00:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/how-nvidia-scales-expertise-with-chatgpt-work.jpg",
+    featuredImage: "/news/editorial/paul-christiano-joins-openai-foundation-board.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: OpenAI's business model scales with intelligence\u2014spanning subscriptions, API, ads, commerce, and compute\u2014drive...",
+          "Key focus: On February 13, 2026, alongside the previously announced retirement\u2060 of GPT\u20115 (Instant, Thinking, and Pro), we...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h2>How does OpenAI's subscription structure reflect intelligence scaling?</h2>
-<p>OpenAI's ChatGPT Plus and Team tiers operate on a flat monthly fee model that grants access to the latest model versions. Enterprise adoption grows as organizations integrate capabilities into workflows requiring sustained model intelligence.</p> <h3>What role does API commerce play in OpenAI's revenue architecture?</h3>
-<p>OpenAI's API pricing is structured around token consumption, with tiered plans designed for startups and large-scale developers. Revenue from API calls scales as downstream applications embed generative capabilities into products and services.</p> <h3>How does compute investment underpin OpenAI's service expansion?</h3>
-<p>Microsoft Azure provides the cloud infrastructure that hosts OpenAI's training and inference workloads. Increased compute allocation enables larger context windows and more frequent model updates.</p> <p>The convergence of subscriptions, interface integration, and backend infrastructure defines how a generative AI enterprise monetizes advancing model capability. ChatGPT's consumer-facing subscription tiers reached maturity as the platform crossed the threshold of mainstream workplace integration. Enterprise contracts expanded in parallel, driven by demand for compliance features, single-sign-on connectivity, and dedicated capacity pools. On the developer side, API access evolved from experimental endpoints to mission-critical pipelines powering customer-facing features across e-commerce, customer service, and content automation. Reporting from industry analysts notes that the company's revenue mix shifted noticeably toward recurring subscription income during the last fiscal cycle, while usage-based API fees maintained steady contribution as new verticals adopted model calls for real-time generation tasks.</p> <p>Advertising as a revenue line remains in the pilot phase. Public statements from the company have confirmed exploratory discussions with advertising partners, but no deployed ad network has been launched to date. Any future deployment would likely be constrained by user experience guidelines and the need to preserve signal quality for paying subscribers. On the commerce front, the GPT Store facilitated third-party model distribution, taking a revenue share on paid submissions. The program attracted thousands of custom agents in its first year, though the majority of traffic and earnings concentration remained with a small cohort of top-rated creators. This dynamic illustrates how value capture extends beyond the core platform to an ecosystem of built tools, each layer scaling with the perceived intelligence of the underlying model.</p> <p>Compute expenditure remains the single largest operating category. Partnerships with cloud providers secures preferential pricing and early access to next-generation silicon, but overhead grows in tandem with model parameter counts and token throughput requirements. Inference demand, fueled by both consumer queries and API bursts, outpaced training spend in recent quarters, reflecting the operational reality of a service consumed at scale. The company's capital allocation strategy prioritizes reliability and latency optimization, factors directly linked to user retention across free and paid tiers.</p> <table>
-<caption>OpenAI Revenue Stream Overview</caption>
+    contentHtml: `<h1>OpenAI Sets February 13, 2026 Retirement for GPT-4o, GPT-4.1, GPT-4.1 mini, and o4-mini in ChatGPT</h1> <p>OpenAI will retire GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini from ChatGPT on February 13, 2026. The same date applies to the already announced retirement of GPT-5 Instant, GPT-5 Thinking, and GPT-5 Pro, according to the retirement notice.</p> <p>The notice is framed around ChatGPT model availability. It does not announce a separate API retirement schedule or name replacement models for each removal.</p> <h2>Which models are being retired from ChatGPT?</h2> <p>ChatGPT will lose four named model options on February 13, 2026: GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini. The retirement notice groups those removals with the previously announced retirement of GPT-5 Instant, GPT-5 Thinking, and GPT-5 Pro on the same date.</p> <table>
 <thead>
 <tr>
-<th>Revenue Stream</th>
-<th>Description</th>
-<th>Current Status</th>
+<th>Model or family</th>
+<th>Action</th>
+<th>Date</th>
+<th>Scope</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ChatGPT Subscriptions</td>
-<td>Tiered monthly plans for individual and team access</td>
-<td>Active deployment across Plus, Team, and Enterprise tiers</tr>
+<td>GPT-4o</td>
+<td>Retire</td>
+<td>February 13, 2026</td>
+<td>ChatGPT</td>
+</tr>
 <tr>
-<td>API Access</td>
-<td>Usage-based billing per token processed</td>
-<td>Usage-based billing active; enterprise contracts negotiated privately</tr>
+<td>GPT-4.1</td>
+<td>Retire</td>
+<td>February 13, 2026</td>
+<td>ChatGPT</td>
+</tr>
 <tr>
-<td>Advertising</td>
-<td>Promotional units under integration evaluation</td>
-<td>Pilot reporting; no public launch announced</tr>
+<td>GPT-4.1 mini</td>
+<td>Retire</td>
+<td>February 13, 2026</td>
+<td>ChatGPT</td>
+</tr>
 <tr>
-<td>GPT Store Commerce</td>
-<td>Revenue share on third-party agent sales</td>
-<td>Program operational; earnings concentrated among top creators</tr>
+<td>OpenAI o4-mini</td>
+<td>Retire</td>
+<td>February 13, 2026</td>
+<td>ChatGPT</td>
+</tr>
 <tr>
-<td>Compute Partnerships</td>
-<td>Cloud infrastructure agreements for model hosting</td>
-<td>Azure partnership active; infrastructure costs scale with usage</tr>
+<td>GPT-5 Instant, Thinking, and Pro</td>
+<td>Previously announced retirement</td>
+<td>February 13, 2026</td>
+<td>ChatGPT</td>
+</tr>
 </tbody>
-</table> <p>Market observers continue to track how the company balances growth ambition with the fiscal reality of scaling intelligence-dependent services. The interplay between model capability upgrades and subscriber retention will likely shape the next phase of product roadmap decisions. Whether advertising integration materializes or remains a contingency option, the company's existing scaffolding of subscription and usage-based models provides a stable cash-flow foundation. Enterprise demand, particularly for regulated-industry deployments, suggests a sustained need for customized feature sets and SLA-backed performance guarantees. As model intelligence advances, the company's ability to translate incremental capability into renewed or expanded paid access will remain the primary lever for revenue growth.</p></td></tr></td></tr></td></tr></td></tr></td></tr></tbody></table>`,
+</table> <p>The schedule is a retirement notice, not a product roadmap. It does not say whether OpenAI will add new default models or change plan entitlements on the same date.</p> <h2>Why is OpenAI retiring these models now?</h2> <p>The notice does not provide a model-by-model rationale for the retirements. It places the four removals alongside the already announced GPT-5 retirements on the same date.</p> <p>That grouping points to portfolio consolidation in ChatGPT, not a single-model correction. It also gives users one deadline to move away from several older options at once.</p> <p>The same-day timing matters because it removes multiple fallback choices simultaneously. A user who switches between GPT-4o for drafting and o4-mini for quick checks will need two replacements, not one. OpenAI's notice does not state which successor model should replace each retired option.</p> <h2>What does the retirement mean for ChatGPT users?</h2> <p>Users who depend on the four models have until February 13, 2026 to adjust their ChatGPT workflows. After that date, the listed model options will no longer be available in the product.</p> <p>The change is specific to ChatGPT in the notice. Teams that built habits around a particular model's tone, speed, or output style should retest prompts against supported alternatives before the cutoff.</p> <p>The loss is less about a single conversation and more about learned behavior. ChatGPT users often choose models by habit, and those habits can be embedded in team documents, screenshots, and training material.</p> <h3>Which users are most exposed?</h3> <p>Users with pinned prompts, saved custom instructions, or repeatable workflows tied to GPT-4o or o4-mini face the most immediate rework. Those users may not notice the dependency until a saved workflow fails to select the old model.</p> <p>Casual users can switch models manually, but teams with shared procedures need a broader review. The notice does not identify any automatic migration path for saved ChatGPT configurations.</p> <h3>What should teams do before the cutoff?</h3> <p>Teams should inventory prompts, exports, and internal guidance that name a retiring model before February 13, 2026. They should then assign each use case to a supported model and compare outputs on representative tasks.</p> <p>It is also sensible to document the change for staff who may still search for GPT-4o or o4-mini by name. A short internal note can prevent confusion after the model picker changes.</p> <h3>Will historical chats be deleted?</h3> <p>The notice does not state that historical chats will be deleted. It addresses model availability, not conversation history retention.</p> <p>Users who need a durable record should still export important conversations before the date. That step is prudent even when a retirement notice is limited to model access.</p> <h3>Is this an API retirement?</h3> <p>The notice is framed around ChatGPT and does not announce API retirements</p>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/retiring-gpt-4o-and-older-models", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1798190119",
-    slug: "anthropics-market-cap-hits-2099-trillion-just-8-billion",
-    title: "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX - Eyeing No. 6 Worldwide - BigGo Finance",
-    deck: "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX , Eyeing No. 6 Worldwide BigGo Finance",
+    id: "wire-1798191567",
+    slug: "anthropic-reportedly-bans-employees-from-open-research",
+    title: "Anthropic Reportedly Bans Employees From Open Research; Karpathy Faces Open-Source Community Scrutiny Upon",
+    deck: "Anthropic Reportedly Bans Employees From Open Research; Karpathy Faces Open-Source Community Scrutiny Upon Joining BigGo Finance",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-25T08:25:00Z",
-    updatedAt: "2026-12-25T08:25:00Z",
-    readingTimeMinutes: 4,
+    publishedAt: "2026-12-25T08:05:00Z",
+    updatedAt: "2026-12-25T08:05:00Z",
+    readingTimeMinutes: 6,
     featuredImage: "/news/editorial/anthropic-grants-outside-evaluator-metr-employee-level.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX \u2014 Eyeing No. 6 Worldwide BigGo Fina...",
+          "Key focus: Anthropic Reportedly Bans Employees From Open Research; Karpathy Faces Open-Source Community Scrutiny Upon Joi...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `# Anthropic's Market Cap Hits $2.099 Trillion, $8 Billion Behind SpaceX, Eyeing No. 6 Worldwide **SAN FRANCISCO.** Anthropic's market capitalization has reached $2.099 trillion in BigGo Finance's latest valuation tracking, a mark that leaves the AI developer roughly $8 billion behind SpaceX and a single step away from sixth place among the world's most valuable companies. The figure began circulating through Anthropic Wire's Google News feed within the past hour, and it lands at a moment when private AI valuations and public aerospace multiples are being compared in the same rankings for the first time. <h2>Why is Anthropic suddenly sitting next to SpaceX in global rankings?</h2> <p>Anthropic's valuation has climbed to within $8 billion of SpaceX, according to BigGo Finance, putting an AI lab founded to build safe frontier models beside the dominant private aerospace contractor. The comparison is now consequential because the two companies compete for the same pool of late stage institutional capital, sovereign wealth money, and cloud partner commitments.</p> <p>The ranking shift reflects two forces moving at once: sustained investor appetite for model developers after a year of enterprise contract growth, and a steadier, more disciplined private market for aerospace assets. BigGo Finance treats the gap as narrow enough that ordinary secondary market movement could close it. Anthropic's position is derived from private market data rather than a newly executed public listing, which matters for how the number should be read.</p> <table>
-<tr><th>Metric</th><th>Figure as reported</th></tr>
-<tr><td>Anthropic market capitalization</td><td>$2.099 trillion</td></tr>
-<tr><td>SpaceX market capitalization (implied)</td><td>~$2.107 trillion</td></tr>
-<tr><td>Stated gap</td><td>~$8 billion</td></tr>
-<tr><td>Next rank in play</td><td>No. 6 worldwide</td></tr>
-<tr><td>Valuation type</td><td>Private market mark</td></tr>
-<tr><td>Primary source</td><td>BigGo Finance, via Anthropic Wire</td></tr>
-</table> <h2>What does a $2.099 trillion mark actually measure?</h2> <p>The number is a private market valuation, not a public float, so it reflects negotiated transactions and investor marks rather than continuous exchange pricing. That distinction means the $8 billion gap to SpaceX can widen or close without any change to either company's underlying revenue.</p> <p>Private marks in the AI sector have a history of moving in large steps when a fresh tender or structured sale resets the reference price. Publicly traded aerospace peers, by contrast, reprice every trading session. The two figures are therefore adjacent in BigGo Finance's ranking but not symmetrical in how they are produced, and stakeholders should treat the proximity as directional rather than precise.</p> <h2>Who gains and who loses from this ranking?</h2> <p>Anthropic gains negotiating leverage, since customers, cloud partners, and prospective hires now anchor the company against the most valuable private firms on earth. Competitors selling against Anthropic in enterprise procurement lose a simple argument, because the scale objection is harder to make once a vendor sits in the global top ten.</p> <p>SpaceX loses nothing operationally, but it now shares a percentile band with a software company that did not exist as a commercial entity a few years ago, which reframes how allocators think about hard infrastructure compared with model development. Legacy conglomerates ranked near slot six face a different problem: capital that once rotated into their buybacks can now be directed toward private AI positions. Cloud providers with Anthropic commitments also see their equity stakes marked higher, which quietly improves the balance sheets of the companies backing the lab.</p> <h2>What hurdles stand between Anthropic and the No. 6 slot?</h2> <p>Closing an $8 billion gap sounds simple, but private marks are lumpy and a single large block sale can move the figure either direction. Anthropic also faces real cost pressure from training runs and inference capacity, which consume cash faster than enterprise revenue arrives.</p> <p>Three constraints deserve scrutiny. First, private valuation marks are illiquid, so a headline number does not convert to cash without a buyer at that price. Second, enterprise licensing terms remain under negotiation behind closed doors, so the revenue durability behind the mark is not publicly auditable. Third, competitive pricing pressure from rival labs could compress contract economics before the next tender resets the valuation. None of these blocks the ascent, but each makes the $8 billion cushion thinner than it appears.</p> <h2>What should observers watch next?</h2> <p>The next signal is any priced transaction that either validates or resets the $2.099 trillion reference. A tender offer, a structured secondary sale, or a disclosed anchor investment would convert the BigGo Finance mark into a firmer data point.</p> <p>Anthropic has not published a formal statement on the ranking, and commercial terms attached to its most recent investor arrangements remain under wraps. The original report, published by BigGo Finance and aggregated through Anthropic Wire, is available at the link below. Until a transaction confirms the figure, treat the SpaceX comparison as a snapshot of investor sentiment rather than a settled index value, and watch whether the seventh place mark erodes before Anthropic can close the gap. **Primary source:** BigGo Finance, distributed via Anthropic Wire (Google News, 1 hour ago). [View original report](https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5)</p>`,
+    contentHtml: `<h1>Anthropic Reportedly Bans Employees From Open Research; Karpathy Faces Open-Source Community Scrutiny Upon Joining BigGo Finance</h1> <p><strong>SAN FRANCISCO</strong>: Anthropic has reportedly restricted employees from publishing open research, according to an item carried by Anthropic Wire and indexed through Google News within the past hour. The same aggregated entry attaches a new employer, BigGo Finance, to Andrej Karpathy, a claim that has not been corroborated elsewhere and that conflicts with the destination he described publicly in 2025.</p> <p>Both claims arrive through a single syndication point rather than a primary document, and that provenance matters for how the rest of this story should be read. Anthropic is one of a small number of labs whose publication habits shape hiring, conference agendas, and the pace at which safety techniques circulate outside corporate walls. A restriction on employee publication is therefore a structural story, not a personnel footnote, and it lands in the same week that the open-source community is already primed to scrutinize anyone with a frontier lab badge.</p> <h2>What exactly is Anthropic reported to be restricting?</h2> <p>Anthropic is reported to be limiting what its employees can publish as independent open research, but the scope, enforcement mechanism, and effective date are absent from the available source material. No dated internal memo, named employee, or company spokesperson has confirmed the restriction on the record.</p> <p>The distinction between a review requirement and an outright prohibition is the whole story, and the headline does not draw it. Research organizations routinely route external publications through legal, communications, and safety review, which can delay a paper by weeks without ever preventing it. A hard ban looks different: it would block arXiv postings, conference submissions, standalone repositories, and personal blogs regardless of topic. Nothing in the current reporting establishes which of these two regimes is actually in force, and the difference decides whether this is a governance adjustment or a genuine break with the company's self-description as a publisher of safety work.</p> <h2>Why is the story surfacing now?</h2> <p>The report arrives while publication norms across frontier labs are already contested, which makes any new restriction newsworthy rather than routine. The immediate trigger is an aggregation event, not a documented policy change.</p> <p>Google News feeds reward recency and headline contrast, and a headline pairing an internal policy claim with a celebrity researcher move will outrank a quieter version of the same report. That is a distribution effect, not evidence about substance. What it does reveal is that the open-source community is actively watching corporate research policy in a way it was not two years ago. When a fed item states that a lab has banned open research, an audience of people who ship on weekends and post to arXiv takes it personally, and the reaction frequently outpaces the underlying fact base.</p> <h3>What does Anthropic's publication record actually show?</h3> <p>Anthropic publishes model cards, system cards, and safety research, so it is not a closed shop by default. The question this report raises is narrower: whether staff can publish under their own names without prior corporate review.</p> <p>That gap between institutional publishing and individual publishing is where most frontier labs quietly draw a line. An official company post goes through editorial and legal channels and speaks in a corporate voice. An employee blog post or an independent repository speaks as an individual and carries the employer's implied endorsement whether or not it was intended. Labs tolerate the first and increasingly hesitate over the second, particularly where capability details, evaluation methodology, or capability thresholds appear in the text. The reported restriction, if real, most likely targets that second category, and the reporting has not made the distinction.</p> <h2>What can be independently verified?</h2> <p>Very little in the headline is confirmable from primary sources at the time of writing. What exists is a single aggregator entry pointing at a Google News redirect, with no attached document, no byline, and no canonical publisher URL.</p> <table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Attributed to</th>
+<th>Verification status</th>
+<th>What would settle it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anthropic limits employee publication of open research</td>
+<td>Anthropic Wire (aggregator feed)</td>
+<td>Unconfirmed. No memo, policy page, or spokesperson found</td>
+<td>Dated internal communication, company statement, or employee confirmation</td>
+</tr>
+<tr>
+<td>Scope covers arXiv, conference submissions, or personal repositories</td>
+<td>Not specified in source</td>
+<td>Unknown</td>
+<td>Explicit policy language listing covered channels</td>
+</tr>
+<tr>
+<td>Restriction is new rather than a restatement of existing review rules</td>
+<td>Not specified in source</td>
+<td>Unknown</td>
+<td>Prior policy baseline for comparison</td>
+</tr>
+<tr>
+<td>Karpathy joining BigGo Finance</td>
+<td>Aggregator feed</td>
+<td>Unverified and inconsistent with his own prior public statements</td>
+<td>Direct confirmation from Karpathy's own accounts</td>
+</tr>
+<tr>
+<td>BigGo Finance operates in AI research</td>
+<td>None located</td>
+<td>No established industry footprint found</td>
+<td>Corporate site, filings, or named executives</td>
+</tr>
+</tbody>
+</table> <h3>How reliable is the Karpathy half of the item?</h3> <p>The Karpathy claim is the weaker half and should be treated as unverified until he addresses it himself. The feed attributes a new employer to him, and no part of that attribution has been matched against his own posts or a company announcement.</p> <p>Karpathy is not a passive subject in this story. He has spent years building public credibility around independently produced educational material, and that credibility is a direct function of publishing in the open. Any move that appears to constrain open work therefore registers with his audience faster than it registers with general news readers. If the employer named in the feed is inaccurate, as the available evidence suggests, then this portion of the report is a good example of how a single mislabeled aggregation gets folded into a larger narrative about a lab restricting openness, and the two claims start to reinforce each other without either one carrying its own weight.</p> <h2>Who gains and who loses under tighter publication rules?</h2> <p>The clearest short-term gainers are competitors who face less externalized technical detail, and the clearest losers are junior researchers whose careers depend on visible output. That trade-off is common to every frontier lab, which is why the report matters beyond one company.</p> <ul>
+<li><strong>Winners</strong>: competitors reading the external feed, recruiters who can offer publication freedom, and enterprise buyers who prefer that safety internals stay commercial rather than public.</li>
+<li><strong>Losers</strong>: early-career researchers, university collaborators who co-author with lab staff, and the open-source maintainers who depend on timely disclosure of evaluation methodology.</li>
+<li><strong>Ambiguous</strong>: the lab itself, which trades reputational capital for competitive insulation and has to judge whether the exchange is worth it.</li>
+</ul> <p>Enterprise buyers are the underrated party here. Large customers negotiating contracts increasingly want assurance that published material will not undercut their deployment plans, and a quieter publication posture is easy to sell in a procurement conversation even when it is never written down. That commercial pull is a more likely driver of tightened review than any single competitive leak.</p> <h2>What are the realistic hurdles?</h2> <p>Retention is the binding constraint, because research staff weigh publication records when choosing employers. A blunt rule invites attrition, quiet leakage, and work that simply migrates to personal time and personal accounts.</p> <p>Enforcement has practical limits. Conference deadlines are fixed and public, so a lab that blocks submissions will see paper counts drop in figures anyone can check. Review processes also create ambiguity about what counts as independent work, particularly for staff with academic appointments, advisory roles, or ongoing collaborations with universities. Any policy that treats a NeurIPS submission the same as a personal blog post will be resisted internally, and any policy that carves out peer review while blocking everything else is closer to a delay mechanism than a ban.</p> <p>Skeptically: this is the sort of report that often begins as a real change in</p>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtRHA0Q3dud2dGMjVORDB0dFI2dk52dE96WVM4SFZGUnJNdTNtN2RLSTVPSnJKVTZJWW95QUY5MGR3SjdLVUZyRU5ucEtqcE5GeUJBTU5oc3dKelhfNUs2TTFvenFDb3oyX2ltdkN4NzJXNnNtUEE?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {
