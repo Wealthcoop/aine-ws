@@ -1,13 +1,8 @@
 {
-  "last_run_utc": "2026-12-25T10:14:33.077547+00:00",
+  "last_run_utc": "2026-12-25T12:52:11.640405+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead - Tech Funding News' after multiple attempts."
-  ],
-  "guardrail_failures": [
-    "Word count guardrail failed (377 < 1000) on 'Introducing EVMbench: Architecture and Benchmark Analysis'"
-  ],
+  "errors": [],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
