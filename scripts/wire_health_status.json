@@ -1,23 +1,15 @@
 {
-  "last_run_utc": "2026-12-25T04:15:01.904757+00:00",
+  "last_run_utc": "2026-12-25T05:19:31.122217+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing GPT-5.3-Codex-Spark' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Making AI work for everyone, everywhere: our approach to localization' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards -' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Tops $2 Trillion as Nasdaq-100 Inclusion Turns Passive Funds Into AI Shareholders - BigGo Finance' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans - The Economic Times' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'OpenAI, Anthropic and Meta race to own next era of voice AI - T\u00fcrkiye Today' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... -' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic co-founder wants to give 20 million US kids a share. Who qualifies? - India Today' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (343 < 1000) on 'Analysis: Introducing OpenAI Frontier'",
-    "Word count guardrail failed (167 < 550) on 'OpenAIs Altman warns AI reached turning point, urges stronger federal oversight - Livemint'",
-    "Word count guardrail failed (824 < 1000) on 'METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is'"
+    "Word count guardrail failed (482 < 1000) on 'Introducing EVMbench: Architecture and Benchmark Analysis'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
