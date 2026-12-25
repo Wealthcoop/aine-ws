@@ -2,6 +2,146 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798179202",
+    slug: "romance-scams-ai-enabled-romance-scam-workflows",
+    title: "Romance scams: AI-enabled romance scam workflows",
+    deck: "OpenAI banned accounts using AI to support romance scam workflows, including outreach, translation, victim engagement, and investment-fraud lures.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-01T00:00:00Z",
+    updatedAt: "2026-02-01T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/disrupting-ai-enabled-false-front-operations.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI banned accounts using AI to support romance scam workflows, including outreach, translation, victim eng...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Bans Accounts Behind AI-Assisted Romance Scam Workflows</h1> <p><strong>SAN FRANCISCO</strong> , OpenAI said it removed accounts that used its AI systems to support romance scam operations, including initial outreach, translation, ongoing victim engagement, and investment-fraud lures. The disclosure, published through the company's malicious-use reporting channel, groups four previously separate activity types under one romance-fraud workflow label.</p> <h2>Why Is OpenAI Naming Romance Scams As a Distinct Abuse Category?</h2> <p>OpenAI is treating romance fraud as its own category because generative models collapse the labor-heavy stages of the con. Work that once demanded several operators writing messages by hand can now be run by one person supervising a model across many simultaneous conversations.</p> <p>That shift changes the economics of the crime. Romance scams depend on volume and persistence: an operator must carry dozens of parallel conversations for weeks, keep invented identities consistent, and adapt when a target grows suspicious. Language models handle all three tasks well. OpenAI's report describes accounts using its tools for outreach, translation, victim engagement and investment-fraud lures, four functions that map onto the scam lifecycle from first contact to money transfer.</p> <h2>What Did OpenAI Actually Document?</h2> <p>OpenAI described banned accounts applying its models to four stages: first-contact outreach, cross-language translation, sustained victim engagement, and fabricated investment pitches. The disclosure does not publish account totals, country breakdowns, or the timing of the removals.</p> <table>
+<tr><th>Workflow Stage</th><th>AI Use Described</th><th>Operational Effect</th></tr>
+<tr><td>Outreach</td><td>Drafting opening messages and building cover personas</td><td>Larger target lists with less manual effort</td></tr>
+<tr><td>Translation</td><td>Converting conversational scripts across languages</td><td>Access to victims outside the operator's native market</td></tr>
+<tr><td>Victim engagement</td><td>Maintaining ongoing dialogue and continuity of persona</td><td>Longer conversations before suspicion surfaces</td></tr>
+<tr><td>Investment-fraud lures</td><td>Producing pitches and supporting material for fake schemes</td><td>Faster handoff from emotional trust to financial solicitation</td></tr>
+</table> <p>The pattern is consistent with a broader industrial shift in fraud. Where earlier operations relied on copy-paste scripts and manual translation, current ones treat a model as the conversation layer, with the operator supplying direction and timing. That makes the romance phase cheaper to sustain, which matters because the pitch only works after weeks of rapport.</p> <h2>Who Wins and Who Loses When Accounts Get Removed?</h2> <p>Banks, payment processors and dating platforms gain a sharper signal about which accounts warrant review, while operators lose standing access to one model provider. The immediate losses fall on victims caught mid-conversation and on trust and safety teams forced to separate scripted fraud from ordinary multilingual messaging.</p> <p>For OpenAI, the enforcement action is also reputational maintenance. Consumer-facing models are judged partly on whether they amplify fraud, and regulators in several jurisdictions now ask labs to describe detection and removal practices in detail. For rival providers, the removal creates a migration problem: displaced operators will test other APIs, resold access, and self-hosted alternatives.</p> <h2>Can Provider-Level Bans Stop Romance Fraud on Their Own?</h2> <p>No. Removing accounts from one provider pushes operators toward other model vendors, resold credentials, or plain human scripting. Account bans are a containment measure, not a cure.</p> <p>Two trade-offs deserve attention. Detection systems that flag persuasive, multilingual, relationship-building text will generate false positives against legitimate users, including people writing in second languages or running customer-support workloads. And because the scam's financial endpoint sits with banks and payment rails rather than with the model provider, a takedown at the AI layer may leave the money flow untouched. OpenAI's report documents what its own systems observed, not what happened to the underlying fraud proceeds.</p> <h2>What Comes Next for AI Fraud Enforcement?</h2> <p>Expect more frequent public takedown reports as labs fold abuse disclosure into regulatory positioning and competitive messaging. Whether that cadence outpaces attacker adaptation remains the open question.</p> <p>The primary source is OpenAI's own newsroom post on disrupting malicious uses of AI in romance scams, available at openai.com. It should be read as a provider self-report: useful for mapping attack workflows, limited for measuring how much fraud was actually prevented. The next test is whether OpenAI or its peers publish repeat-offender data, appeal outcomes, and cross-provider coordination, which would move these disclosures from incident notes toward real accountability.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798181061",
+    slug: "six-of-10-web-visitors-are-bots-as-ai-shakes-up-the-fre",
+    title: "Analysis: Six of 10 Web Visitors Are Bots as AI Shakes Up the Free Internet - \uc870\uc120\uc77c\ubcf4",
+    deck: "Six of 10 Web Visitors Are Bots as AI Shakes Up the Free Internet \uc870\uc120\uc77c\ubcf4",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-25T06:10:51Z",
+    updatedAt: "2026-12-25T06:10:51Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/how-albertsons-companies-is-reimagining-retail-from-the.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Six of 10 Web Visitors Are Bots as AI Shakes Up the Free Internet \uc870\uc120\uc77c\ubcf4...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What drives the surge in bot traffic across the open web?</h2>
+<p>AI-powered scraping and automated indexing have intensified probe rates, compressing the distinction between legitimate crawlers and synthetic traffic. This shift pressures ad-supported models that rely on human audience metrics.</p> <p>The reported industry observation that approximately six in ten web visits originate from automated agents reflects a measurable inflection point. Cloudflare and Imperva metrics from recent quarters consistently show bot traffic hovering near the 50-percent threshold for globally indexed domains. Search engine spiders, commercial monitoring bots, and AI model scrapers each contribute overlapping volumes that traditional analytics platforms struggle to partition. The 조선일보 framing compresses this spectrum into a headline figure, but the underlying data set aligns with aggregated infrastructure observations from multiple backbone providers.</p> <h3>How do AI model developers obtain training corpora without violating publisher constraints?</h3>
+<p>Many opt for publicly indexed HTML repositories, accepting the implicit crawl permission granted by historic robots.txt conventions. Others negotiate selective data-licensing agreements, transferring cost and compliance risk to commercial partners. A third cohort relies on synthetic data generation, reducing dependence on raw web harvests while preserving domain distribution characteristics.</p>
+<p>Each strategy carries distinct economic implications. Licensing arrangements convert uncontrolled traffic into regulated revenue streams, potentially reshaping the ad-tier calculus that underpins free-access publishing. Synthetic corpora limit exposure to live-site variability but may attenuate model performance on emergent linguistic patterns. The trade-off between data breadth and contractual certainty now structures competitive positioning among the major labs.</p> <table>
+<thead>
+<tr>
+<th>Bot Category</th>
+<th>Typical Prevalence</th>
+<th>Primary Function</th>
+<th>Economic Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search engine crawlers</td>
+<td>~20% of total bot traffic</td>
+<td>Indexation and ranking signal generation</td>
+<td>Supports organic discoverability; indirect ad-revenue dependency</td>
+</tr>
+<tr>
+<td>AI model scrapers</td>
+<td>~15, 25% of total bot traffic</td>
+<td>Training-set acquisition from public pages</td>
+<td>Compresses content valuation models; may divert ad impressions</td>
+</tr>
+<tr>
+<td>Market monitoring and price aggregation bots</td>
+<td>~10% of total bot traffic</td>
+<td>Real-time quote and product data collection</td>
+<td>Supports e-commerce transparency; can erode publisher-exclusive content value</td>
+</tr>
+<tr>
+<td>Malicious scraper and credential enumeration networks</td>
+<td>~10, 15% of total bot traffic</td>
+<td>Data exfiltration, form spam, credential stuffing</td>
+<td>Directly increases operational costs for mitigation and WAF rule maintenance</td>
+</tr>
+<tr>
+<td>Social media preview and link unfurling bots</td>
+<td>~5% of total bot traffic</td>
+<td>Thumbnail and metadata extraction for share cards</td>
+<td>Neutral to ad models; primarily UX-enhancing for referral traffic</td>
+</tr>
+</tbody>
+</table> <h3>What mechanisms are publishers deploying to distinguish desirable from undesirable automation?</h4>
+<p>Rate-limiting at the edge, fingerprinting client behavior, and selective robots.txt enforcement have become standard posture. Some operators deploy token-gated access for AI trainers, transforming previously free crawl space into a negotiable commodity. Meanwhile, industry consortia are prototyping attribution frameworks that aim to tag bot origin signatures in a standardized fashion, though deployment remains fragmented across content-management systems.</p>
+<p>The economic calculus favors early adopters who can monetize controlled access, while laggard publishers absorb the marginal cost of unfiltered synthetic traffic. As AI model appetites scale, the friction between open-index assumptions and proprietary data expectations is likely to intensify, prompting a phased shift toward tiered visibility models.</p> <h2>Can the ad-supported free internet sustain its historical traffic-to-revenue ratio under persistent bot inundation?</h2>
+<p>Historical benchmarks indicate that ad networks have optimized for human impression delivery, leveraging viewability metrics and fraud-detection thresholds. When bot traffic commandeers a majority of session-initiated page loads, the proportion of monetizable inventory contracts unless pricing structures adapt to volume-weighted classifications. Some premium-content verticals have experimented with visitor-authentication layers, but scaling such mechanisms across the long-tail web remains operationally prohibitive.</p>
+<p>Consequently, a bifurcation appears probable: walled ecosystems may insulate premium inventory through authenticated access, while the residual free tier absorbs the residual bot load with correspondingly lower CPM yields. The venture-capital-subsidized model that underpinned the early open web is thus undergoing a structural recalibration, not an outright collapse.</p> <h3>What role do content-management and edge-security providers play in shaping this transition?</h3>
+<p>Platforms such as Cloudflare, Akamai, and Fastly bundle bot management as a value-added service, integrating challenge-response puzzles, behavioral fingerprinting, and API-rate governance into their core stacks. Provider-level aggregation offers small-to-medium publishers economies of scale that would be cost-prohibitive to engineer in-house. However, reliance on a concentrated set of infrastructural gatekeepers also introduces new dependency vectors, wherein policy changes at the edge can redistribute traffic flows across the web’s periphery.</p>
+<p>The commercial terms governing these protections remain undisclosed in many public release notes, leaving procurement teams to negotiate volume-based licensing behind closed doors. As AI-driven request volumes escalate, the cost-per-million-challenges metric may supplant traditional bandwidth pricing as the primary cost center for content owners.</p> <table>
+<thead>
+<tr>
+<th>Mitigation Strategy</th>
+<th>Typical Effectiveness</th>
+<th>Operational Cost Implication</th>
+<th>Scalability Ceiling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edge challenge-response puzzles</td>
+<td>Reduces low-sophistication scraper volume by 60, 80%</td>
+<td>Incremental bandwidth cost; negligible for most mid-size properties</td>
+<td>High; stateless design supports global rollout</td>
+</tr>
+<tr>
+<td>Behavioral fingerprinting</td>
+<td>Identifies headless browser and tool-based bots with 70%+ precision</td>
+<td>Requires JavaScript execution infrastructure; moderate compute overhead</td>
+<td>Medium; session-length correlation limits long-term persistence</td>
+</tr>
+<tr>
+<td>Token-gated AI access APIs</td>
+<td>Allows controlled corpus ingestion while blocking mass harvest</td>
+<td>Development effort to issue and validate access tokens</td>
+<td>Low; currently limited to early adopters and enterprise contracts</td>
+</tr>
+<tr>
+<td>Robots.txt revision and meta-noindex directives</td>
+<td>Effective only against compliant agents; easily bypassed by malicious actors</td>
+<td>Minimal; administrative overhead only</td>
+<td>High; but reliant on agent goodwill</td>
+</tr>
+</tbody>
+</table> <p>The interplay between reported visitor metrics, AI-driven data extraction, and the economic sustainability of the free-access web presents a complex, multi-vector pressure market. The six-in-ten bot-visitor statistic, whether interpreted as a precise ratio or a rounded indicator, signals that the baseline assumption of human-dominated traffic is eroding. How publishers, platform providers, and model developers navigate the resulting friction will determine whether the open web fragments into authenticated enclaves or evolves hybrid access tiers that preserve breadth while respecting valuation constraints. The next twelve months will likely reveal whether industry standards for bot attribution and cost allocation solidify, or whether market-driven tiering accelerates the divide between premium and residual web real estate.</p> <h2>Which Technical Architecture Balances Cost and Accuracy?</h2>
+<p>Edge-based filtering stops automated requests before they reach origin servers, yet it produces more false positives than origin-side behavioral analysis. Teams must weigh perimeter latency against infrastructure spend when selecting a mitigation stack.</p> <p>Edge rules rely on reputation lists and signature matching at content delivery points. They protect origin capacity but cannot distinguish a sophisticated scraper from a legitimate user with a shared IP address. Origin fingerprinting examines TLS handshakes, HTTP/2</p></h3></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnlxazU1ZHhfZFppYURaQkpsV0hhdUNXdVFmb2JTSlpEV1YybDkwVkxPTkh2NHZJa3ZpN2ZYQ1lzd3BlSzRzM1djdnlSTUlVU2RKTE1yN21jckZuZmRDVFh0SUVUMzV2RXJHZ2hyelFwN3pNUTN4MGhuemRhOE13ZDg5UmJkcW56?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798174634",
     slug: "making-ai-work-for-everyone-everywhere-our-approach-to",
     title: "Making AI work for everyone, everywhere: our approach to localization",

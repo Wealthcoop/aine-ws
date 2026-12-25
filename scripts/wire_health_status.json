@@ -1,15 +1,20 @@
 {
-  "last_run_utc": "2026-12-25T05:19:31.122217+00:00",
+  "last_run_utc": "2026-12-25T06:44:21.439530+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'OpenAI, Anthropic and Meta race to own next era of voice AI - T\u00fcrkiye Today' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... -' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic co-founder wants to give 20 million US kids a share. Who qualifies? - India Today' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'GPT-5 lowers the cost of cell-free protein synthesis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing Trusted Access for Cyber' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing OpenAI Frontier' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Artificial intelligence enters the cybersecurity fray: Anthropic announces the addressing of 21,000' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (482 < 1000) on 'Introducing EVMbench: Architecture and Benchmark Analysis'"
+    "Word count guardrail failed (100 < 550) on 'GPT-5.3-Codex System Card'",
+    "Word count guardrail failed (328 < 1000) on 'OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report - Firstpost'",
+    "Word count guardrail failed (852 < 1000) on 'Analysis: AI: Into 2027, Seven Takes, Mild to Spicy. AI-RTZ #1311 - AI: Reset to Zero'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
