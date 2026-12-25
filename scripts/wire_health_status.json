@@ -1,19 +1,15 @@
 {
-  "last_run_utc": "2026-12-25T14:12:52.284716+00:00",
+  "last_run_utc": "2026-12-25T14:17:00.759243+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing EVMbench: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing Trusted Access for Cyber' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'GPT-5.3-Codex System Card' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Silver lining playbook: Likely China-origin activity targeting US persons' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Date Bait\": AI-enabled scam targeting loveseekers' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Trolling Stone\": Russia-linked influence activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Inside OpenAI's in-house data agent' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Silver lining playbook: Likely China-origin activity targeting US persons' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (85 < 550) on 'Introducing Trusted Access for Cyber'",
+    "Word count guardrail failed (492 < 1000) on 'Analysis: GPT-5.3-Codex System Card'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
