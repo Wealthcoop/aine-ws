@@ -1,13 +1,15 @@
 {
-  "last_run_utc": "2026-12-25T18:53:31.146018+00:00",
+  "last_run_utc": "2026-12-25T23:21:10.304747+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Trolling Stone\": Russia-linked influence activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Inside OpenAI's in-house data agent' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Keeping your data safe when an AI agent clicks a link' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (190 < 550) on 'Operation \"Fish Food\": Russia-origin content farm activity'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
