@@ -2,6 +2,138 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798246828",
+    slug: "operation-trolling-stone-russia-linked-influence-activi",
+    title: "Operation \"Trolling Stone\": Russia-linked influence activity",
+    deck: "OpenAI banned accounts linked to a previously unreported operation we dubbed \"Trolling Stone\", using AI to generate comments about an alleged Russian cult leader's arrest in...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-01T00:00:00Z",
+    updatedAt: "2026-02-01T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/disrupting-a-new-covert-influence-campaign-from-russia.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI banned accounts linked to a previously unreported operation we dubbed \"Trolling Stone\", using AI to gen...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpenAI Bans Accounts in ‘Trolling Stone’ Russia-Linked Influence Operation</title>
+</head>
+<body>
+<article> <h1>OpenAI Bans Accounts in ‘Trolling Stone’ Russia-Linked Influence Operation</h1> <p class="dek">A previously unreported network used AI-generated comments to amplify a narrative about an alleged Russian cult leader’s arrest. The takedown shows how small influence operations blend synthetic text with breaking-news hooks.</p> <h2>What did OpenAI disclose about Trolling Stone?</h2>
+<p>OpenAI banned accounts linked to a previously unreported, Russia-linked influence operation it calls Trolling Stone. The operation used AI to generate comments about the arrest of a figure described as an alleged Russian cult leader.</p>
+<p>The disclosure names a specific narrative rather than a sprawling bot farm. That matters because influence campaigns often hide in plain sight: one arrest, one charged label, and a stream of comments that look like organic reaction. OpenAI’s action removes the accounts, but it does not settle who directed them or how far the narrative traveled before removal.</p> <h2>What are the known elements of the operation?</h2>
+<p>The public account identifies a name, a platform action, and a narrative focus. It does not provide a full inventory of accounts, reach, or command structure.</p> <table>
+<caption>Known elements of the Trolling Stone case</caption>
+<thead>
+<tr>
+<th>Element</th>
+<th>Detail in the disclosed account</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Operation name</td>
+<td>Trolling Stone</td>
+</tr>
+<tr>
+<td>Platform action</td>
+<td>OpenAI banned linked accounts</td>
+</tr>
+<tr>
+<td>Narrative focus</td>
+<td>Comments about the arrest of an alleged Russian cult leader</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>AI-generated comments</td>
+</tr>
+<tr>
+<td>Attribution</td>
+<td>Russia-linked influence activity</td>
+</tr>
+<tr>
+<td>Unresolved details</td>
+<td>Arrest location, leader identity, account count, and operator identities are not specified in the provided account</td>
+</tr>
+</tbody>
+</table> <h2>How did AI change the influence playbook?</h2>
+<p>AI made it cheaper to produce many plausible comments around a breaking-news peg. The Trolling Stone case is a narrow example: synthetic text attached to one arrest, not a broad disinformation campaign.</p>
+<p>That narrowness is the point. Operators do not need a large publishing operation to shape a conversation. A narrative that fits an existing political or cultural frame can be seeded with a few accounts and then left for algorithms and audiences to amplify. Comment sections are attractive because they sit close to news content and often receive less scrutiny than articles or broadcast clips.</p> <h2>Why is the cult leader arrest a useful narrative?</h2>
+<p>An arrest supplies a ready-made news hook that can be framed as persecution, state overreach, or proof of hidden networks. The cult-leader label adds drama and ambiguity, which helps a story travel beyond specialists.</p>
+<p>Russia-linked influence activity often borrows from real events and bends them toward a preferred story. The goal is not always to invent a crisis. It can be to attach a preferred interpretation to a real headline, then let repetition do the work. A comment thread is a low-cost place to test that interpretation and see which versions get engagement.</p> <h2>What does Russia-linked attribution mean here?</h2>
+<p>Russia-linked describes an apparent connection to Russian actors or narratives, not a confirmed order from the Kremlin. Attribution in influence cases usually rests on infrastructure, behavior, and narrative alignment.</p>
+<p>That distinction is important for reporters and analysts. A platform ban can show that accounts violated rules and acted inauthentically. It does not by itself prove state direction, financing, or coordination with a specific agency. The stronger the claim, the more evidence needs to be shown: account metadata, payment trails, shared infrastructure, or repeated behavior across campaigns.</p> <h2>What should platforms and researchers watch next?</h2>
+<p>The next signals are account reuse, cross-platform copying, and whether the arrest narrative appears in other languages or communities. Platforms should preserve comment-level metadata because text-only takedowns can erase the evidence needed for attribution.</p>
+<p>Researchers should also track how the narrative mutates. An operation built around one arrest can reappear as a meme, a video clip, or a quote card. Each format leaves different traces. The useful question is not whether the same accounts return. It is whether the same story reappears with new packaging and a new audience.</p> <h2>What remains unknown?</h2>
+<p>The disclosed account leaves key operational details unresolved, including the arrest location, the identity of the cult leader, the number of banned accounts, and the operators’ exact ties to Russian entities. Those gaps separate a localized influence stunt from a larger coordinated campaign.</p>
+<p>Until those details surface, Trolling Stone should be treated as a named case with a clear method and an incomplete attribution picture. The platform action is real. The strategic significance is still being established.</p></article></body></meta></head></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798248194",
+    slug: "anthropic-oss-scanner-flags-85077-open-source-flaws-213",
+    title: "\u200bAnthropic OSS Scanner flags 85,077 open-source flaws, 21,337 fixed - The 420.in",
+    deck: "\u200bAnthropic OSS Scanner flags 85,077 open-source flaws, 21,337 fixed The 420.in",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-26T00:34:33Z",
+    updatedAt: "2026-12-26T00:34:33Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-bans-ai-model-abuse-tightens-rules-on-decepti.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: \u200bAnthropic OSS Scanner flags 85,077 open-source flaws, 21,337 fixed The 420.in...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic OSS Scanner Flags 85,077 Open Source Flaws, 21,337 Fixed</h1> <p class="lead">Anthropic's OSS Scanner has flagged 85,077 flaws in open source software, with 21,337 of those issues fixed, according to a report from The 420.in. The gap between detection and remediation is the central story: roughly three quarters of the flagged flaws remain unresolved in the reported figures.</p> <h2>What did Anthropic's OSS Scanner find?</h2> <p>Anthropic's OSS Scanner identified 85,077 open source flaws and 21,337 fixes, according to The 420.in. Those numbers describe the scanner's output, not a complete census of all open source risk.</p> <p>The report frames the scanner as a large scale review of open source components. That scope matters because open source libraries sit inside commercial software, cloud services, and internal tooling across nearly every sector. A scanner that surfaces tens of thousands of issues is producing a triage problem as much as a security finding. The 21,337 fixed cases show that remediation is happening, but they also show that detection is running ahead of repair.</p> <h2>Why were only 21,337 flaws fixed?</h2> <p>Only 21,337 of the 85,077 flagged flaws were fixed in the reported data, leaving 63,740 unresolved. The fix count reflects the practical limits of maintainer capacity, patch adoption, and disclosure coordination.</p> <p>Open source remediation is rarely a single action. A flaw must be confirmed, a patch must be written and reviewed, a release must be cut, and downstream users must update. Many projects are maintained by small volunteer teams, and a scanner report can arrive faster than those teams can respond. Enterprises that consume the affected components also move slowly because upgrades can break production systems. The result is a queue in which detection outpaces repair.</p> <h3>What does the fix rate imply for open source security?</h3> <p>The reported fix rate is about 25.1 percent, which indicates that detection alone does not solve the problem. Security teams should treat scanner output as an inventory to prioritize, not a checklist to clear in one pass.</p> <p>A 25.1 percent fix rate does not prove that the remaining issues are all exploitable or urgent. It does show that broad scanning creates volume that must be ranked by severity, reachability, and business impact. Organizations that lack a patch pipeline will struggle to convert findings into fixes, even when vulnerabilities are well understood.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Figure</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flaws flagged by OSS Scanner</td>
+<td>85,077</td>
+<td>Reported by The 420.in</td>
+</tr>
+<tr>
+<td>Flaws fixed</td>
+<td>21,337</td>
+<td>Reported by The 420.in</td>
+</tr>
+<tr>
+<td>Unresolved balance</td>
+<td>63,740</td>
+<td>Calculated from reported figures</td>
+</tr>
+<tr>
+<td>Share fixed</td>
+<td>25.1%</td>
+<td>Calculated from reported figures</td>
+</tr>
+</tbody>
+</table> <h2>What remains unknown about the program?</h2> <p>The report does not detail the scanner's methodology, disclosure timeline, or the severity distribution of the 85,077 findings. Enterprise licensing terms for the scanner remain undisclosed.</p> <p>Those omissions matter for interpretation. A raw count of flaws says little about how many are critical, how many affect widely deployed packages, or how many were already known. The report also does not specify whether every fix was upstreamed, backported, or handled through a private patch. Public pricing and contract terms have not been detailed in the available release notes. Until those details are published, the 21,337 figure should be read as a reported milestone rather than a measure of industry wide progress.</p> <h2>What should security teams do now?</h2> <p>Security teams should use the reported figures as a prompt to inventory open source dependencies and rank findings by reachability. The practical next step is a patch workflow that can move faster than the discovery queue.</p> <p>That means generating a software bill of materials, mapping components to running services, and setting deadlines for critical fixes. It also means tracking maintainer response times, because a flaw in an unmaintained package may require a fork, a compensating control, or removal. The scanner count is a signal. The fix count is the measure that matters.</p> <p>The 420.in report places Anthropic's OSS Scanner in the broader debate over open source security: detection tools are scaling faster than remediation capacity. The 85,077 and 21,337 numbers make that imbalance visible, and they set a baseline for judging future claims about scanner performance and patch velocity.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTZvd0Zobk8xbmM0TkZQVGRiel92S3J1Z0EtVU1NVEVRYTFNUTZGMGhfanBQUnZnVVN4OHVQUlJtSENldGFqNTNxcGtMRG83RVhTN0pmUk5xakZIYjJUMHFIbmlCTmNfc2RKNHdUUExhT3RvS3ljWnVkX1RCeXQtLXlUaWE4Yi1ENFE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798240528",
     slug: "pvh-reimagines-the-future-of-fashion-with-openai",
     title: "PVH reimagines the future of fashion with OpenAI",
