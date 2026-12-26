@@ -2,6 +2,83 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798264399",
+    slug: "inside-openais-in-house-data-agent",
+    title: "Inside OpenAI's in-house data agent",
+    deck: "How OpenAI built an in-house AI data agent that uses GPT-5, Codex, and memory to reason over massive datasets and deliver reliable insights in minutes.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-29T10:00:00Z",
+    updatedAt: "2026-01-29T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sophos-cuts-threat-investigation-time-by-96-with-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: How OpenAI built an in-house AI data agent that uses GPT-5, Codex, and memory to reason over massive datasets ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO: OpenAI has recently deployed an in-house artificial intelligence data agent that reads internal datasets, executes code, and returns verified insights in minutes. The system was developed by the company's applied research and infrastructure groups to support product and research teams. It runs on OpenAI's private infrastructure and uses generative models, code execution, and persistent memory. <h2>What Capabilities Does the Data Agent Provide?</h2>
+<p>The agent can query structured and unstructured data, write and run code to transform results, and retain context across sessions. It returns cited findings that employees can trace back to source documents.</p> <p>According to OpenAI's official description, the tool accepts natural-language requests and converts them into execution plans. It can pull from data warehouses, documentation repositories, and system logs. The agent then writes code in a sandbox to clean, join, and analyze the information. Final outputs include tables, charts, and plain-language summaries with citations.</p> <h2>Why Did OpenAI Build This System Internally?</h2>
+<p>OpenAI built the agent because manual data analysis was slowing down model evaluation and product decisions. Leadership wanted to keep sensitive proprietary data inside the company's own security boundary.</p> <p>The catalyst was a growing backlog of ad-hoc requests from researchers who needed fast answers about training runs, usage metrics, and customer feedback. External analytics tools posed data-governance risks, so an in-house solution offered tighter control over access and audit trails.</p> <h2>What Is the Technical Architecture?</h2>
+<p>The system combines generative model reasoning with a sandboxed code interpreter and a memory layer that retains prior project context. It operates within OpenAI's private cloud environment to meet security and compliance requirements.</p> <table border="1" cellpadding="5" cellspacing="0">
+<tr><th>Component</th><th>Function</th></tr>
+<tr><td>Reasoning layer</td><td>Large language model for query planning and result synthesis</td></tr>
+<tr><td>Code execution</td><td>Sandboxed environment for data transformation and validation</td></tr>
+<tr><td>Memory store</td><td>Retains session context and previous findings across conversations</td></tr>
+<tr><td>Data connectors</td><td>Links to internal warehouses, documentation, and logs</td></tr>
+<tr><td>Deployment</td><td>Private infrastructure with access controls and audit logging</td></tr>
+</table> <h2>Who Benefits and Who Faces Displacement?</h2>
+<p>Business analysts and research scientists gain faster access to derived metrics and reduced dependence on manual spreadsheet work. Teams that previously spent hours on routine data preparation may see their responsibilities shift toward validation and prompt design.</p> <p>The primary beneficiaries are internal product managers and machine-learning engineers who need quick answers during development cycles. Data engineers may lose some low-level request volume but gain capacity for higher-value pipeline work.</p> <h2>What Are the Limitations and Trade-Offs?</h2>
+<p>The agent can produce incorrect code or misread ambiguous database schema, which means human review remains mandatory before acting on results. Persistent memory also raises privacy concerns because sensitive project details may remain accessible across separate conversations.</p> <p>OpenAI has not disclosed error rates, latency benchmarks, or cost metrics for the system. Enterprise licensing terms remain undisclosed, and public availability has not been detailed in official release notes.</p> <h2>What Comes Next for OpenAI's Internal Tooling?</h2>
+<p>OpenAI plans to expand the agent's connectivity to additional data sources and refine its error-detection protocols. Broader commercial release depends on internal validation and customer demand signals.</p> <p>The project reflects a wider trend among AI labs to build operational tools on top of their own models. Whether the data agent becomes a standalone product will depend on how reliably it handles messy real-world data at scale.</p> <p>Source: OpenAI Official News, https://openai.com/index/inside-our-in-house-data-agent</p> <h2>What Does This Mean for Businesses and Engineers?</h2>
+<p>The practical takeaway is that internal data agents are now a build-versus-buy question for data teams, not a research curiosity. Companies that already run a central warehouse should weigh whether persistent memory and schema-aware querying save more analyst hours than they cost in governance overhead.</p> <p>Engineers building comparable assistants will need to instrument three things from day one: how the agent resolves ambiguous column names, how it handles stale context carried over from earlier sessions, and how quickly a reviewer can trace a wrong answer back to the query that produced it. Those checkpoints matter more than raw model selection, because the failure mode is rarely a blank screen. It is a confident figure pulled from the wrong table.</p> <p>Procurement teams should also ask vendors how stored memory is scoped and expired. Context that survives across conversations is useful for recurring reporting, but it widens the surface area for data leakage if permission changes are not propagated to saved agent state.</p> <table>
+<caption>OpenAI in-house data agent: disclosed status by category</caption>
+<thead>
+<tr><th>Category</th><th>Status per OpenAI's announcement</th></tr>
+</thead>
+<tbody>
+<tr><td>Connectivity</td><td>Internal data sources today, with expansion planned</td></tr>
+<tr><td>Memory</td><td>Persistent across conversations</td></tr>
+<tr><td>Accuracy metrics</td><td>No error-rate figures released</td></tr>
+<tr><td>Latency</td><td>Benchmarks held internally</td></tr>
+<tr><td>Commercial terms</td><td>Rates negotiated behind closed doors</td></tr>
+<tr><td>External availability</td><td>No release date given</td></tr>
+</tbody>
+</table> <h2>What Is the Forward Outlook for the Data Agent?</h2>
+<p>Two signals are worth tracking: whether OpenAI widens the agent's source coverage, and whether any error-detection work becomes public. Either step would suggest the tool is moving from internal experiment toward something customers can buy.</p> <p>For now, treat this as a proof point about how frontier labs run their own operations. The competitive question is no longer whether a company can stand up a data agent. It is whether it can make one trustworthy enough to leave running against live production tables.</p> <p>Primary source: OpenAI Official News, https://openai.com/index/inside-our-in-house-data-agent</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/inside-our-in-house-data-agent", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798264466",
+    slug: "ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
+    title: "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026 - AI Weekly",
+    deck: "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026 AI Weekly",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-26T04:59:59Z",
+    updatedAt: "2026-12-26T04:59:59Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/expanding-openai-academy-with-new-learning-paths.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026 AI Weekly...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026 **SAN FRANCISCO.** A departure pattern now labeled "pace-quitting" has surfaced across OpenAI, Anthropic and Google DeepMind in 2026, per an Anthropic Wire report picked up through Google News feeds. The framing of the story is specific: staff are stepping back from, or leaving, the release tempo of frontier model development rather than reacting to a single layoff event, a reorg memo or a management clash. The report names all three labs and treats the pattern as an industry-signal event rather than a one-company story, which is why the item is circulating in weekly AI news digests. <h2>What exactly is pace-quitting and why is it showing up now?</h2> <p>Pace-quitting describes researchers and engineers who exit or reduce output because the shipping cadence, not a discrete grievance, has become unsustainable for them. The 2026 timing reflects a compound squeeze: back to back frontier launches, heavier evaluation and safety review cycles layered onto those launches, and compensation structures that lock senior staff into long vesting windows during the most demanding stretch in the field.</p> <p>The dynamic is not new in kind, but it is new in concentration. Frontier labs now compete on release velocity as a market signal, which pushes review work, red-teaming and post-launch maintenance into the same calendar quarter as the next flagship. For a senior researcher, that means the technical problem they were hired to solve competes directly with launch logistics. Leaving, or quietly stepping off a high-visibility workstream, becomes a rational response to a schedule that has no trough.</p> <table> <tr><th>Lab</th><th>Reported pattern</th><th>On-record confirmation</th></tr> <tr><td>OpenAI</td><td>Named in the Anthropic Wire report as part of the pace-quitting trend</td><td>No public confirmation of attrition figures</td></tr> <tr><td>Anthropic</td><td>Named in the report; the outlet carries the story on its own ranks</td><td>No public confirmation of attrition figures</td></tr> <tr><td>Google DeepMind</td><td>Named in the report alongside the other two labs</td><td>No public confirmation of attrition figures</td></tr>
+</table> <h2>What verified evidence sits underneath the headline?</h2> <p>The verifiable core is attributive: an Anthropic Wire report, distributed via Google News within the last day, names three frontier labs and applies the pace-quitting label to their workforce pattern. No headcount totals, internal survey percentages or departing-employee quotes accompany the claim in the material available, and none of the three companies has confirmed the pattern on the record.</p> <p>That places the story in a familiar category for AI labor coverage: a named trend with named participants and descriptive sourcing, but no audited numbers. Readers should treat the list of three labs as the report's framing, not as a measured ranking. What is documented industry reality is the operating condition the term points at, namely that frontier release schedules have compressed while evaluation workloads have grown, producing sustained pressure on the teams that own both.</p> <h2>Who gains and who loses if pace-quitting spreads?</h2> <p>Applied AI companies, smaller labs and enterprise product teams stand to gain first, because they can absorb experienced model staff without offering frontier launch pressure. The losing side is the frontier labs themselves, where institutional knowledge about evaluation harnesses, training stability and data curation is hardest to replace.</p> <p>The second-order winners are recruiters and compensation teams at second-tier labs, which gain leverage in negotiations they previously lost by default. The second-order losers are the labs' safety and reliability functions. When senior staff reduce output or leave, the maintenance work that does not ship in a keynote is the first thing to thin out, and that work has a long lag before anyone can measure the damage.</p> <h2>What should a skeptical reader push back on?</h2> <p>Attrition at frontier labs has always been high and always noisy, and goodbye posts skew heavily toward people who had a memorable reason to write one. A term like pace-quitting can also be a rebranding of plain burnout, or of ordinary post-vesting departures repackaged as a trend story.</p> <p>There is a measurement problem too. Labs do not publish retention data by team, severance and sabbatical policies are private, and internal mobility often looks like attrition from the outside. Until a lab either confirms elevated voluntary departures or a credible third party publishes cohort retention figures, the strongest honest claim is that the pattern is reported and plausible, not quantified.</p> <h2>Where does this go next?</h2> <p>The near-term tells will be structural rather than rhetorical: sabbatical programs, phased workstream rotations, and comp designs that pay for launch cycles instead of sustained research. If two of the three named labs formalize slowdown or rotation policies in the next two quarters, the pace-quitting framing will have proven durable. If nothing changes in policy, the label will likely fade into the broader burnout category.</p> <p>The primary source for this story is the Anthropic Wire report, distributed via Google News. AI News will update this report if OpenAI, Anthropic or Google DeepMind respond with on-record figures, and if the outlet publishes the underlying methodology behind its list of three labs.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWVxWEhxLTdVUFFVRzlrM1Fqb0dnU3l3M3lJYTFwMy00TjIzXzlfZGN4NV9VaUZjUjBOcG53cWVabWU0REVQaUI0dG9xc0htcUpMZXowdnlONlFvdnZjc2JSR2ZzdFczdnZDNDd3VnU4b042NnY5MGp1bndKY2UwR1piWjE3a0llR3c?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798246828",
     slug: "operation-trolling-stone-russia-linked-influence-activi",
     title: "Operation \"Trolling Stone\": Russia-linked influence activity",

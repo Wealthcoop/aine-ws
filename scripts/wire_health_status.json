@@ -1,13 +1,10 @@
 {
-  "last_run_utc": "2026-12-26T01:23:14.338894+00:00",
+  "last_run_utc": "2026-12-26T05:54:26.945437+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Stanford researcher says Claude Opus silently removed protein sequences from training data - Arageek' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'AI hacking fears mount after 26-year-old Chinese hacker uses Anthropic tool to target South Korean banks:' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'bndrw88 pitches Bob, a tiny 3D engine with big Blender claims - Digg' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
