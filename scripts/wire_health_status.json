@@ -1,11 +1,17 @@
 {
-  "last_run_utc": "2026-12-26T05:54:26.945437+00:00",
+  "last_run_utc": "2026-12-26T10:05:01.232117+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Keeping your data safe when an AI agent clicks a link' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Where Will Anthropic Stock Be in 5 Years? - The Motley Fool' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Claude Opus 5.6 takes rule-following too far and silently deletes research data - the-decoder.com' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic \"Has Never Made a Profit (With Some Asterisks Around Q2)\" and Is Worth More Than Meta. Buy Meta? -' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (118 < 550) on 'Introducing OpenAI Frontier'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
