@@ -728,14 +728,23 @@ AI_KEYWORDS_REGEX = re.compile(
     re.IGNORECASE
 )
 
+# Block retail stock-picking clickbait and off-topic political stories
+WIRE_SPAM_BLOCK_REGEX = re.compile(
+    r'(the motley fool|should you buy|winning ai stocks|dip-buy zone|'
+    r'stock will be worth|stocks to double up|stock\'s price in 1 year|'
+    r'buybacks at a rate|news\.com\.au|\balbo\b|buy alphabet stock|'
+    r'buy anthropic near)',
+    re.IGNORECASE
+)
+
 # ── Auto-Repair & Sanitization Engine ────────────────────────────────────────
 def auto_repair_title(raw_title, feed_name=""):
     """Repairs messy feed titles into clean, journalistic AP headlines."""
     if not raw_title:
         return "Frontier AI Operational Intelligence and Performance Benchmarks"
 
-    # 1. Unescape all HTML entities (&amp;, &lt;, &#39;, etc.)
-    t = html.unescape(raw_title)
+    # 1. Unescape all HTML entities (&amp;, &lt;, &#39;, etc.) and strip zero-width chars
+    t = html.unescape(raw_title).replace('\u200b', '').replace('\ufeff', '')
     # 2. Strip HTML tags
     t = re.sub(r'<[^>]+>', ' ', t)
     # 3. Normalize quotes and dashes
@@ -1447,7 +1456,7 @@ def main():
                 if any(bad in (item.get("link", "") + " " + item.get("title", "")).lower() for bad in ["wikipedia.org", "wikipedia", "elfsight.com", "widget"]):
                     continue
                 full_text = f"{item['title']} {item['summary']}"
-                if not AI_KEYWORDS_REGEX.search(full_text):
+                if not AI_KEYWORDS_REGEX.search(full_text) or WIRE_SPAM_BLOCK_REGEX.search(full_text):
                     continue
                 is_dup, _ = db.is_duplicate(item['link'], item['title'])
                 if is_dup:
@@ -1513,7 +1522,7 @@ def main():
         for item in items:
             # Check relevance
             full_text = f"{item['title']} {item['summary']}"
-            if not AI_KEYWORDS_REGEX.search(full_text):
+            if not AI_KEYWORDS_REGEX.search(full_text) or WIRE_SPAM_BLOCK_REGEX.search(full_text):
                 continue
 
             # Check duplication

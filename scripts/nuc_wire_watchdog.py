@@ -142,7 +142,7 @@ def commit_and_push():
     run(["git", "config", "user.name", "AINE NUC Watchdog"])
     run(["git", "config", "user.email", "bot@aine.ws"])
     run(["git", "add", "src/data/articles.ts", "scripts/news_dedup.db", "WIRE_PUBLISHING_LEDGER.md", "scripts/wire_health_status.json"])
-    run(["git", "commit", "-m", "chore(watchdog): NUC auto-recovery wire publish [skip ci]"])
+    run(["git", "commit", "-m", "chore(watchdog): NUC auto-recovery wire publish"])
     push_res = run(["git", "push", "origin", "main"])
     if push_res.returncode == 0:
         return "pushed", ""
