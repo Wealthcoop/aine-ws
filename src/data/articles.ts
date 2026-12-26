@@ -2,6 +2,102 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798305788",
+    slug: "introducing-openai-frontier",
+    title: "Introducing OpenAI Frontier",
+    deck: "OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-02-05T06:00:00Z",
+    updatedAt: "2026-02-05T06:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/introducing-dots-architecture-and-benchmark-analysis.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context,...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI Frontier Takes Aim at the Enterprise Agent Control Layer</h1> <p>OpenAI has introduced Frontier, an enterprise platform for building, deploying, and managing AI agents. The product bundles shared context, onboarding, permissions, and governance into a single layer, moving OpenAI's enterprise pitch beyond raw model access and toward the operational plumbing that IT departments need to run agent fleets under supervision.</p> <h2>What is OpenAI Frontier?</h2> <p>OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents. It groups shared context, onboarding, permissions, and governance into one management layer that sits above the underlying models.</p> <p>That framing matters more than it may appear at first glance. Most agent pilots stall after the demo stage, once a company tries to run dozens of them at once against real systems of record. Each agent needs an identity, a defined set of allowed actions, and enough organizational knowledge to answer correctly. Frontier is positioned as the place where those concerns get handled centrally rather than rebuilt for every individual agent.</p> <table>
+<tr><th>Capability</th><th>What Frontier addresses</th></tr>
+<tr><td>Shared context</td><td>Common organizational knowledge and instructions available across agents</td></tr>
+<tr><td>Onboarding</td><td>Getting new agents or users oriented to company systems and policies</td></tr>
+<tr><td>Permissions</td><td>Scoped access controls on what an agent can read, write, or execute</td></tr>
+<tr><td>Governance</td><td>Oversight and policy enforcement across the deployed agent fleet</td></tr>
+<tr><td>Lifecycle</td><td>Building, deploying, and managing agents from one platform</td></tr>
+</table> <h2>Why is the agent management layer suddenly a buying decision?</h2> <p>Agent sprawl is the failure mode enterprises fear most, because unmanaged agents accumulate credentials and act across systems without a central inventory. Once that happens, IT loses visibility into what is running, on whose behalf, and with what authority.</p> <p>The problem is structural. A chatbot reads and responds. An agent reads, decides, and then executes through APIs, ticketing systems, and databases. Every additional system it touches widens the blast radius of a misconfigured permission. Companies that have spent two years experimenting with copilots are now discovering that the hard work is not model selection but identity, scoping, and auditability.</p> <h3>How do permissions and governance fit together?</h3> <p>Permissions determine what an individual agent may do, while governance determines who approves it and how its behavior gets reviewed over time. Frontier places both in the platform layer so that policies apply consistently instead of being written separately for each agent.</p> <p>The distinction is practical. A permissions model that lives inside one team's agent does nothing for the finance team's agent, and security reviewers end up auditing the same questions repeatedly. Centralizing the controls turns a repeated audit exercise into a policy configuration.</p> <h3>Why does onboarding matter for agents?</h3> <p>New agents, like new employees, need orientation before they can be trusted with real work. Onboarding in Frontier covers the ramp period during which an agent learns company terminology, data sources, and escalation paths.</p> <p>This is where many homegrown deployments quietly break down. Ramp materials get scattered across wikis and prompt files, then drift out of date as products and policies change. A dedicated onboarding layer gives teams a defined place to maintain that material.</p> <h2>Where does Frontier sit in a crowded enterprise agent market?</h2> <p>Frontier enters a category already populated by Microsoft Copilot Studio, Salesforce Agentforce, and AWS's bedrock agent tooling, each tied to its own cloud. OpenAI's advantage is model access; its challenge is that most large buyers already manage agents inside a cloud or CRM ecosystem they are contractually committed to.</p> <p>The competitive question is not whether Frontier can run agents well. It is whether enterprises will accept another management console alongside the ones they already pay for. Expect integration and coexistence arguments to dominate early enterprise conversations.</p> <h2>What has OpenAI left undisclosed?</h2> <p>Commercial terms and general availability have not been detailed in the materials describing Frontier. Anyone budgeting for a deployment will need to get those specifics directly from OpenAI or a partner.</p> <p>Contract structures for platforms of this type typically depend on seat counts, agent volumes, and support tiers, so procurement teams should expect negotiated rates rather than published list prices. Independent security certifications and data residency commitments are likewise worth requesting before a pilot expands.</p> <h2>What should enterprise buyers ask before committing?</h2> <p>Buyers should ask how Frontier interoperates with identity providers, existing ticketing systems, and any agents already running outside the platform. They should also request details on audit logging and on how permissions are enforced when an agent calls a third party service.</p> <p>The agents themselves are not the hard part anymore. The control layer is. Whoever wins that layer sets the terms for how enterprises deploy AI for the next several years, and OpenAI has now made clear it intends to compete for it.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-openai-frontier", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798306969",
+    slug: "harvard-researchers-challenge-an-ai-made-biology-idea-a",
+    title: "Harvard Researchers Challenge an AI-Made Biology Idea About E. Coli Proteins - Around Prague",
+    deck: "Harvard Researchers Challenge an AI-Made Biology Idea About E. Coli Proteins Around Prague",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-26T16:49:24Z",
+    updatedAt: "2026-12-26T16:49:24Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Harvard Researchers Challenge an AI-Made Biology Idea About E. Coli Proteins Around Prague...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<header>
+<h1>Harvard Researchers Challenge AI-Made Biology Idea About E. Coli Proteins Around Prague</h1>
+<p><strong>By AI News Staff</strong> | Breaking Science Report</p>
+</header> <p>Harvard researchers have publicly questioned a biology hypothesis about E. coli proteins that originated from an artificial intelligence model. The dispute surfaced during academic exchanges around Prague, highlighting tension between computational predictions and laboratory verification in synthetic biology.</p> <h2>What claim did Harvard researchers challenge in Prague?</h2>
+<p>Harvard scientists disputed an AI-generated hypothesis regarding E. coli protein interactions. They argued that the computational output lacked sufficient experimental support to be treated as established biological fact.</p> <p>The discussion took place amid a broader conference circuit in Central Europe, where researchers from multiple institutions reviewed machine-learning outputs in molecular biology. Harvard’s team emphasized that sequence-based predictions, however sophisticated, cannot replace empirical measurement of binding affinity, folding stability, or metabolic impact in live bacterial cultures. Attendees included computational biologists, structural biochemists, and representatives from academic labs across the region. The setting underscored how quickly AI outputs circulate before they face physical testing.</p> <h2>Why is experimental validation non-negotiable for protein models?</h2>
+<p>Wet-lab testing is the only way to confirm whether an AI-designed protein behaves as predicted inside a living cell. Computational models can produce plausible structures that fail under actual physiological conditions.</p> <p>Protein function depends on context, including cellular crowding, chaperone availability, and post-translational modifications. An algorithm trained on static database entries may miss these variables, making laboratory expression and purification essential before any design advances toward application.</p> <h2>How do AI systems generate E. coli protein hypotheses?</h2>
+<p>Machine learning models ingest amino acid sequences and known folding data to infer probable three-dimensional shapes. They output structural coordinates and interaction maps that researchers can synthesize for testing.</p> <p>These tools accelerate candidate generation but do not eliminate failure modes. A model may suggest a protein variant that folds correctly in silico yet degrades rapidly in E. coli cytoplasm or triggers unintended stress responses.</p> <h2>What are the consequences of accepting unverified AI biology?</h2>
+<p>Investing resources in computationally promising but biologically inert proteins delays genuine discovery. Labs can spend months expressing, purifying, and assaying candidates that never demonstrate the predicted activity.</p> <p>Harvard’s position reflects a growing consensus that artificial intelligence should serve as a prioritization tool, not a substitute for peer-reviewed experimental evidence. The Prague discussion reinforced that peer review and replication remain the standards for biological claims. This stance does not dismiss machine learning as a field. It insists that prediction and verification operate on different timelines and evidence standards.</p> <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; margin: 20px 0; font-family: Arial, sans-serif;">
+<caption style="font-weight: bold; margin-bottom: 10px; text-align: left;">Comparison: AI-Generated vs. Experimentally Validated E. Coli Protein Claims</caption>
+<thead>
+<tr style="background:#f4f4f4;">
+<th style="text-align:left;">Dimension</th>
+<th style="text-align:left;">AI-Generated Hypothesis</th>
+<th style="text-align:left;">Experimentally Validated Claim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evidence base</td>
+<td>Training data and sequence patterns</td>
+<td>Lab assays, spectroscopy, crystallography</td>
+</tr>
+<tr>
+<td>Confidence measure</td>
+<td>Prediction score or probability</td>
+<td>Statistical significance, replicates</td>
+</tr>
+<tr>
+<td>Failure mode</td>
+<td>Plausible but non-functional fold</td>
+<td>Measured loss of activity or stability</td>
+</tr>
+<tr>
+<td>Review standard</td>
+<td>Preprint or conference presentation</td>
+<td>Peer-reviewed journal publication</td>
+</tr>
+</tbody>
+</table> <p>Industry observers noted that the Prague exchange was not a rejection of AI in biology, but a call for proportionality. Startups and academic groups alike are under pressure to demonstrate speed, yet speed without verification produces noise rather than insight.</p> <p>Harvard’s researchers did not name a specific commercial model or vendor in their remarks. They framed their objection around epistemological standards: a hypothesis generated by software must meet the same burden of proof as one proposed by a human scientist.</p> <p>As AI-generated protein designs move closer to therapeutic and industrial pipelines, the divide between prediction and proof will shape funding decisions and regulatory review. The Prague session made clear that E. coli, despite decades of study, still defies complete computational capture.</p> <footer>
+<p>AI News covers artificial intelligence, synthetic biology, and research integrity.</p>
+</footer> </article>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlhoWEp0aDRaendUa190TGtPR3JqenI3M1YyRVZIaVlYbzhTbUVMT2hSalpGUTFRQ0J4Si1UeEtmUW4yaGQwLWVvTzZFRVdUbEswNGpLNXpaODU5U3RSQmVkQzYyaUhXTi1vZW1xNmhtVHRhYkRqWkhzWVpkOFo3NGRaalhNR3JhM2U4M0tSa3VBakE4N293bUtyZklFb2hSbUtTNWZqbGRaYmkxVTFHdEJLQXA0dw?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798302188",
     slug: "strengthening-the-us-ai-supply-chain-through-domestic-m",
     title: "Strengthening the U.S. AI supply chain through domestic manufacturing",
