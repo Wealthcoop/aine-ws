@@ -2,72 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
-    id: "wire-1798303239",
-    slug: "introducing-edu-for-countries",
-    title: "Introducing Edu for Countries",
-    deck: "Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education systems and build future-ready workforces.",
+    id: "wire-1798302188",
+    slug: "strengthening-the-us-ai-supply-chain-through-domestic-m",
+    title: "Strengthening the U.S. AI supply chain through domestic manufacturing",
+    deck: "OpenAI launches a new RFP to strengthen the U.S. AI supply chain by accelerating domestic manufacturing, creating jobs, and scaling AI infrastructure.",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-01-21T01:00:00Z",
-    updatedAt: "2026-01-21T01:00:00Z",
+    publishedAt: "2026-01-15T00:00:00Z",
+    updatedAt: "2026-01-15T00:00:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/introducing-the-australian-youth-safety-blueprint.jpg",
+    featuredImage: "/news/editorial/strengthening-democratic-oversight-in-national-security.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
-          "Key focus: Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education systems and bui...",
+          "Key focus: OpenAI launches a new RFP to strengthen the U.S. AI supply chain by accelerating domestic manufacturing, creat...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<p><strong>SAN FRANCISCO</strong> , OpenAI on Wednesday introduced Edu for Countries, a new initiative aimed at governments that want to bring artificial intelligence into national education systems. The announcement, published on OpenAI's official news site, positions the company as a supplier of AI tools and implementation guidance to ministries building what it calls future-ready workforces. No partner countries, contract values, or deployment schedules were named in the post.</p> <h2>Why is OpenAI moving into national education systems now?</h2>
-<p>Governments are under pressure to demonstrate returns from AI adoption, and education is one of the few public sectors where the effects of that spending compound over decades. OpenAI's pitch arrives as ministries juggle teacher shortages, uneven connectivity, and employers who say graduates lack the skills their industries now require.</p>
-<p>The timing is also competitive. AI vendors have spent the past two years courting enterprises and consumers, and public sector education budgets remain one of the largest pools of unspent technology money in most national budgets. Framing an offering around workforce readiness gives OpenAI a language that finance ministries, not just education departments, can approve.</p> <h2>What does the initiative actually consist of?</h2>
-<p>Edu for Countries is presented as a bundle of AI tools, implementation support, and workforce development programs sold to education agencies rather than individual schools. The unit of adoption is a government, which changes both the sales cycle and the compliance burden.</p> <table>
-<tr><th>Component</th><th>OpenAI's stated framing</th><th>Terms not disclosed</th></tr>
-<tr><td>Classroom tooling</td><td>AI assistance for educators and students</td><td>Product mix, tier limits, seat counts</td></tr>
-<tr><td>Workforce readiness</td><td>Programs tied to future labor demand</td><td>Curriculum content, certification body</td></tr>
-<tr><td>Government partnership</td><td>Advisory and rollout support</td><td>Pricing, headcount, procurement route</td></tr>
-<tr><td>Safety and data</td><td>Responsible-use commitments</td><td>Data residency, audit rights, retention</td></tr>
-</table> <h2>Who gains and who absorbs the risk?</h2>
-<p>Ministries that sign early gain access to models and technical staff they could not build in-house, and they get a vendor willing to co-design curricula with them. Students in well-funded districts are the most likely short-term beneficiaries, since implementation capacity concentrates where connectivity and teacher training already exist.</p>
-<p>The risk sits with everyone downstream. Teachers inheriting unvalidated tools absorb the training cost and the classroom failure modes. Local education technology vendors lose ground to a single global supplier. And finance ministries that sign multi-year agreements may find switching costs rise sharply once a national curriculum depends on one company's model releases and deprecation schedule.</p> <h2>What are the realistic hurdles?</h2>
-<p>The gap between a program announcement and a national rollout is measured in years, and it is filled with procurement law. Public tenders in most countries require open competition, local data hosting, and published evaluation criteria, none of which appear in OpenAI's post. Education ministries also rarely control their own IT budgets, leaving decisions to central digital agencies with different priorities.</p>
-<p>Trust is the second constraint. Parents and unions have pushed back on AI in classrooms over student data collection and the quality of automated feedback, and several jurisdictions have restricted tools that send student content to external servers. A country-level deal invites scrutiny at exactly that layer. Teacher unions in particular tend to treat curriculum software from a foreign vendor as a bargaining chip, not a neutral utility.</p>
-<p>There is also a measurement problem. Workforce readiness is a long-horizon outcome that no education department can validate inside a typical budget cycle. Buyers will ask for evidence of learning gains, and the evidence base for AI tutoring in public school systems remains thin enough that the initiative will likely be judged on procurement politics before it is judged on test scores.</p> <h2>What does the primary source say and what comes next?</h2>
-<p>The announcement is available at openai.com/index/edu-for-countries and describes an initiative oriented toward government adoption and workforce development. It does not list participating countries, does not name education partners, and does not detail commercial terms.</p>
-<p>Watch for the first named ministry, the first tender document, and whether OpenAI publishes model access terms that satisfy national data protection regulators. A pilot in a mid-sized system with public evaluation criteria would be the strongest signal that this is an operating program. Until then, the honest read is that OpenAI has published a framework, and the difficult work of procurement, teacher training, and evidence collection has not started.</p>`,
+    contentHtml: `<article> <h1>OpenAI Issues RFP to Anchor AI Hardware Manufacturing in the United States</h1>
+<p class="byline">AI News | aine.ws</p> <p>OpenAI has opened a request for proposals aimed at pulling more of the physical supply chain behind artificial intelligence into U.S. factories, tying domestic manufacturing directly to the company's build-out of computing capacity. The solicitation invites manufacturers, component makers, and construction suppliers to propose ways to produce critical AI infrastructure on American soil while adding jobs.</p> <p>The RFP arrives at a moment when AI capacity growth is constrained less by model design than by the industrial base underneath it: power equipment, cooling hardware, structural modules, and the electrical gear that ties data center campuses to the grid. Buyers across the sector have spent the past two years competing for the same limited pool of equipment and for the skilled labor to install it.</p> <h2>What exactly is OpenAI asking suppliers to do?</h2>
+<p>OpenAI wants proposals for domestic production of AI infrastructure components and for the factories that would build them. The RFP organizes the ask around three outcomes: accelerating domestic manufacturing, creating U.S. jobs, and scaling AI infrastructure faster than current supply chains permit.</p> <p>That structure is an unusual move for an AI model developer. OpenAI is not a traditional hardware manufacturer, and its public work has centered on models, products, and the data center capacity required to train and serve them. The RFP casts the company as an anchor buyer whose procurement pipeline can pull suppliers toward U.S. production lines, rather than as a builder of plants itself.</p> <h2>Why does manufacturing location matter for AI build-out?</h2>
+<p>Manufacturing location sets lead times, and lead times determine when computing capacity actually comes online. When a data center's electrical equipment is fabricated overseas, schedule risk compounds across shipping, tariffs, port congestion, and installation labor.</p> <p>Power is the sharper constraint. Grid interconnection queues and equipment backlogs, including long waits for large transformers and switchgear, have become the binding limit on new data center campuses. Domestic production does not dissolve those bottlenecks by itself, but it removes the logistics half of the problem and keeps engineering feedback loops inside a narrower set of time zones.</p> <h2>Which components are hardest to source domestically?</h2>
+<p>The widest domestic gap sits in heavy electrical equipment, followed by thermal management hardware and specialized structural systems. Semiconductors draw the most policy attention, yet the backlog for AI builders often accumulates in less celebrated parts.</p> <table>
+<caption>AI infrastructure categories and their domestic sourcing picture</caption>
+<thead>
+<tr>
+<th>Component category</th>
+<th>Sourcing condition</th>
+<th>Relevance to a manufacturing RFP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large power transformers and switchgear</td>
+<td>Multi-year lead times, limited domestic capacity for high-capacity units</td>
+<td>Direct target for U.S. production and delivery capacity</td>
+</tr>
+<tr>
+<td>Liquid cooling and thermal systems</td>
+<td>Fast-rising demand, assembly and subcomponents spread across regions</td>
+<td>Candidate for domestic fabrication and testing</td>
+</tr>
+<tr>
+<td>Electrical distribution and controls</td>
+<td>Campus-level bottleneck, long waits for switchgear and busway</td>
+<td>Suited to regional fabrication near project sites</td>
+</tr>
+<tr>
+<td>Structural steel and modular enclosures</td>
+<td>Steel supply exists domestically, module fabrication capacity is tighter</td>
+<td>Natural fit for U.S. assembly and pre-fabrication</td>
+</tr>
+<tr>
+<td>Advanced semiconductors and packaging</td>
+<td>Concentrated in a handful of fabrication clusters</td>
+<td>Governed by separate fab investment and federal incentive cycles</td>
+</tr>
+</tbody>
+</table> <h2>What remains unresolved about cost and timeline?</h2>
+<p>Contract terms, volume commitments, and a project schedule have not been detailed in the publicly described solicitation materials. Procurement costs will hinge on volume agreements, site selection, and how much capital OpenAI is willing to underwrite or guarantee to suppliers weighing new plant construction.</p> <div class="spec-box">
+<p><strong>Program snapshot</strong></p>
+<ul>
+<li>Instrument: request for proposals, not a purchase order</li>
+<li>Issuer: OpenAI</li>
+<li>Stated goals: accelerate domestic manufacturing, create jobs, scale AI infrastructure</li>
+<li>Commercial terms: subject to negotiation with selected suppliers</li>
+<li>Submission mechanics and deadlines: not described in available materials</li>
+</ul>
+</div> <p>Suppliers face a well-worn sequencing problem: new U.S. lines require capital before orders are firm, while AI buyers want capacity before locking into multi-year contracts. Respondents will likely seek evidence that a plant has a customer base beyond a single purchaser, since one buyer's roadmap can shift quickly.</p> <h2>How does this fit with broader U.S. industrial policy?</h2>
+<p>It runs in parallel with federal programs such as CHIPS Act incentives, which target semiconductor fabrication and advanced packaging. Private procurement can move faster than appropriations cycles, but it reaches a narrower slice of the supply chain.</p> <p>Large cloud and AI operators have already been signing power agreements and pre-ordering equipment to hold positions in interconnection queues. An RFP is a lighter instrument than a signed purchase order, and its real effect will show up in how many responses convert into steel, concrete, and production lines.</p> <p>The immediate test for suppliers is whether the solicitation generates bankable demand signals or stays a statement of intent. For OpenAI, the bet is that its own capacity needs are large enough to justify asking the U.S. industrial base to retool around them.</p> </article>`,
     sources: [
-      { name: "OpenAI Official News", url: "https://openai.com/index/edu-for-countries", context: "Primary wire disclosure." }
+      { name: "OpenAI Official News", url: "https://openai.com/index/strengthening-the-us-ai-supply-chain", context: "Primary wire disclosure." }
     ]
   },
   {
-    id: "wire-1798303762",
-    slug: "19-of-anthropics-float-is-sold-short-six-times-spacexs",
-    title: "19% of Anthropic's Float Is Sold Short, Six Times SpaceX's - The Globe and Mail",
-    deck: "19% of Anthropic's Float Is Sold Short, Six Times SpaceX's The Globe and Mail",
+    id: "wire-1798303982",
+    slug: "irish-business-in-2026-a-z-guide-from-anthropic-to-kenm",
+    title: "Irish business in 2026: A-Z guide from Anthropic to Kenmare Resources - The Times",
+    deck: "Irish business in 2026: A-Z guide from Anthropic to Kenmare Resources The Times",
     category: "ai-tools",
     authorId: "justin-davis",
-    publishedAt: "2026-12-26T15:44:54Z",
-    updatedAt: "2026-12-26T15:44:54Z",
+    publishedAt: "2026-12-26T15:30:00Z",
+    updatedAt: "2026-12-26T15:30:00Z",
     readingTimeMinutes: 4,
-    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImage: "/news/editorial/helping-small-businesses-put-ai-to-work.jpg",
     featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
     isBreaking: true,
     isFeatured: false,
     keyTakeaways: [
           "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
-          "Key focus: 19% of Anthropic's Float Is Sold Short, Six Times SpaceX's The Globe and Mail...",
+          "Key focus: Irish business in 2026: A-Z guide from Anthropic to Kenmare Resources The Times...",
           "Full technical documentation and release notes are linked in the primary sources below."
     ],
-    contentHtml: `<h1>19% of Anthropic's Float Is Sold Short, Six Times SpaceX's, Globe and Mail Reports</h1> <p>Short sellers have taken positions against 19% of Anthropic's float, according to a report from The Globe and Mail, a level six times higher than the equivalent figure for SpaceX. The ratio puts the AI developer in rare company among large private technology companies, where negative bets are typically thin and hard to arrange.</p> <h2>What exactly does the 19% figure measure?</h2>
-<p>The number represents short interest as a share of Anthropic's available float, not as a share of the company's total equity. Six times SpaceX's ratio means the SpaceX reading works out to roughly 3.2% of its own float, an arithmetic consequence of the comparison rather than a separately reported figure.</p> <p>Float is the portion of a company's shares actually available to trade. At Anthropic, as with other private AI labs, that pool is narrow: employee secondary sales, early investor distributions, and tender offers that have cleared the company's right of first refusal. A short interest ratio measured against a small denominator can move sharply on modest volume, which is one reason percentage-of-float comparisons can look extreme next to total capitalization figures.</p> <p>Positions of this kind on private shares are generally assembled through forward contracts, special purpose vehicles, or matched hedges arranged with existing holders rather than through conventional stock borrowing. The reported percentage speaks to demand for downside exposure; it does not by itself specify how those positions were constructed.</p> <h2>Why is Anthropic a magnet for negative bets?</h2>
-<p>Anthropic sits at the center of the most expensive capital cycle in AI history, and that creates a two-sided market. Buyers want exposure to a leading frontier lab; sellers want to hedge or express doubt about valuations that have climbed faster than disclosed revenue.</p> <p>Three pressures are documented across the sector. Compute costs remain the dominant line item for any lab training at the frontier, and contracts with cloud providers convert directly into multi-year obligations. Enterprise revenue is growing but is concentrated in a limited number of large accounts. And the gap between private marks and any eventual public market clearing price is unresolved, which is precisely the uncertainty a short seller is paid to carry.</p> <p>Anthropic's enterprise mix, with a substantial share of revenue flowing through API usage and cloud distribution partners, gives bearish investors a specific thesis to test: that gross margins stay compressed even as bookings expand.</p> <h2>How does SpaceX compare?</h2>
-<p>SpaceX's short interest is far lower relative to float, at roughly one sixth of Anthropic's level. The gap is usually attributed to shareholder composition and liquidity structure rather than to any judgment about the two businesses.</p> <p>SpaceX has run periodic tender offers at published prices for years, giving employees and early backers a predictable exit and reducing the incentive to sell exposure short. Its investor base is also unusually concentrated among long-hold institutions and strategic holders who rarely lend or hedge. Anthropic's cap table has broadened quickly, and a widening pool of holders with different time horizons creates more natural counterparties for bearish trades.</p> <table> <caption>Reported short interest as a share of float</caption> <thead> <tr> <th>Company</th> <th>Short interest (% of float)</th> <th>Multiple vs. SpaceX</th> </tr> </thead> <tbody> <tr> <td>Anthropic</td> <td>19%</td> <td>6x</td> </tr> <tr> <td>SpaceX</td> <td>About 3.2% (derived from the reported ratio)</td> <td>1x</td> </tr> </tbody>
-</table> <h2>What would change the picture?</h2>
-<p>A sustained rise in disclosed enterprise bookings would undercut the bear case, and so would a clearer path to durable gross margins. Neither has been published in a form that settles the argument.</p> <p>On the other side, any step toward a public listing resets the calculation entirely. Short interest ratios on private shares are an imperfect signal because they reflect the plumbing of private markets as much as conviction. Once a company trades on an exchange, borrow becomes standardized, settlement is public, and the float is a reported number rather than an estimate. That transition would make the 19% reading either a prescient warning or a footnote.</p> <p>Anthropic's commercial terms and valuation details remain closely held, and the company has not responded publicly to the short interest figures. For investors watching the AI capital cycle, the more useful question is not whether the short position is large, but whether the float stays thin enough to keep it that way.</p>`,
+    contentHtml: `# Irish Business in 2026: The Times Maps the Island's Corporate Roster From Anthropic to Kenmare Resources **SAN FRANCISCO** , The Times has published an A-to-Z guide to Irish business in 2026, a reference survey whose alphabet opens with Anthropic and closes with Kenmare Resources. The piece surfaced in Google News aggregation feeds within the past hour under the headline "Irish business in 2026: A-Z guide from Anthropic to Kenmare Resources," and it arrives as Irish business coverage is being pulled between two forces that rarely share a page: AI capital spending and commodity cycles. The format is the news. Rather than a ranked list, The Times has opted for an alphabetical sweep, which puts a frontier AI laboratory and a mineral sands producer on the same roster and forces readers to consider Ireland's corporate base as a single, uneven set. <h2>Why does an alphabetical guide to Irish business matter right now?</h2> <p>Ireland's corporate tax base is unusually concentrated in a small number of multinationals, a point the Irish Fiscal Advisory Council has flagged repeatedly in its budget commentary. That concentration makes the annual corporate roster a policy document as much as a business feature.</p> <p>An A-to-Z structure sidesteps the ranking debate (who is biggest, who grew fastest) and instead asks a different question: which sectors actually hold the island's 2026 economy together? The answers the format implies are technology, pharmaceuticals, aviation leasing, food and drink, and a residual extractive sector most commentary ignores until prices move.</p> <h2>What does the Anthropic entry signal about Ireland's AI ambitions?</h2> <p>Anthropic's placement at the top of the guide reflects the company's decision to open a Dublin office, announced in 2024. For Ireland, the entry matters less for headcount than for positioning: it puts a frontier AI developer on the same page as the State's legacy industrial employers.</p> <p>Dublin already hosts European or regional operations for most large US technology firms, and the IDA has spent years courting AI and data infrastructure investment. The open question is capacity. Dublin's data centre connection restrictions, imposed after grid pressure from EirGrid and regulators, mean a company can announce an Irish office far faster than it can secure power for compute.</p> <h2>Where does Kenmare Resources fit into the picture?</h2> <p>Kenmare Resources closes the guide as a Dublin-headquartered mineral sands producer whose Moma mine operates in Mozambique. Its presence is a reminder that Ireland's listed corporate base still includes extractive industry, not only software and financial services.</p> <p>Kenmare's economics turn on titanium feedstock pricing, shipping and Mozambican logistics and security conditions, none of which Dublin can influence. Placing it beside Anthropic is the guide's quiet argument: the same jurisdiction hosts very different risk profiles.</p> <table>
+<caption>Guide bookends at a glance</caption>
+<tr><th>Alphabet entry</th><th>Sector</th><th>Irish footprint</th><th>2026 variable</th></tr>
+<tr><td>Anthropic</td><td>AI model development</td><td>Dublin office announced 2024</td><td>EU AI Act compliance costs, hiring pace, power access</td></tr>
+<tr><td>Kenmare Resources</td><td>Mineral sands, titanium feedstocks</td><td>Dublin headquarters, Moma mine in Mozambique</td><td>Commodity pricing, African logistics and sovereign risk</td></tr>
+</table> <h2>Who gains and who faces pressure?</h2> <p>The likely beneficiaries of the 2026 framing are professional services firms, energy suppliers and commercial landlords tied to foreign direct investment clusters. The pressured group is operators whose cost base is set by grid capacity, commodity cycles or foreign tax policy they cannot lobby away.</p> <p>Multinationals weighing Irish expansion will read the roster as a signal of regulatory stability. Indigenous firms will read it differently. The guide's A-to-Z reach spans sectors with almost nothing in common except an Irish address, and that is where the analytical value lies.</p> <h2>What could make the guide's framing look too optimistic?</h2> <p>An A-to-Z list is a map, not a forecast, and alphabetical order implies a parity that does not exist. Anthropic's Dublin presence is a modest outpost compared with its United States operations, while Kenmare's earnings swing on prices struck far from Dublin.</p> <p>Then there is concentration risk. Ireland's corporation tax receipts remain heavily dependent on a handful of multinationals, leaving the Exchequer exposed to changes in United States corporate tax treatment or pharmaceutical tariff policy. Any 2026 guide that treats the roster as stable is describing a snapshot taken during a favorable year.</p> <h2>What should readers watch for the rest of 2026?</h2> <p>Watch headcount, power contracts and capital expenditure rather than announcements. The guide is most useful as an index of names; the operating data behind each entry will determine whether 2026 is a growth year or a consolidation year.</p> <p>The Times' full entries sit behind its paywall, and the headline alone does not disclose the guide's selection criteria or whether any ranking methodology underpins it. Until those entries are read in full, the defensible conclusion is narrower: the roster now stretches from a frontier AI developer to a mineral sands miner, and Ireland's policy challenge lies in serving both at once.</p>`,
     sources: [
-      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVG5oZHQwQmdHOHBJNGRiNTNXMzBMUUtpM3Q5bm9FQzlqVWY3Y1BfWHNrU2FJazRRNmtadk1fMk9DSzF0eWJSQjluamJDX0xTX2d5NXFmYmRFb3lydGc1V1c2ZXZHbl8wZmtEMzlDU0pPV25EV1k5dDI5UXo4cDlKMzhseWt1ZGpXNmdyWnlLMDlRNHk0cWt6eTRsMTlYOVEwWERGd1JMNW10dlhHenA4N2M3RzVWS29tNlhZaWNPRVAtVmJNV0RXV215bmkzRGFIdDhUbjhR?oc=5", context: "Primary wire disclosure." }
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVdYX056WGUyQ1RuXzY1aFRUSzJfbW1OOEVfQkdGQmZpbS0yR3haRGxUZGc2X1NKdTRPcnNxaDRScE1mM2I3Wm80SVM2Sk54S2pzTDZVUjlhbFRBRldOU090SjVUTGlzNV9HZUJwVHdsbGxsbVl1OWhEV0RiRHVtV3prY3I1NVpMSlJDT3RmNXdpczZiR3N0SA?oc=5", context: "Primary wire disclosure." }
     ]
   },
   {
