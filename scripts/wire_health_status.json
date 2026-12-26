@@ -1,23 +1,15 @@
 {
-  "last_run_utc": "2026-12-26T18:28:30.075796+00:00",
+  "last_run_utc": "2026-12-26T21:57:08.047925+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing OpenAI Frontier' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Scaling PostgreSQL to power 800 million ChatGPT users' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Inside GPT-5 for Work: How Businesses Use GPT-5' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'How Higgsfield turns simple ideas into cinematic social videos' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue -' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Why Claude keeps saying no: Anthropic's safety approach is frustrating users - Tom's Guide' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic workers struggle to monitor AI agents, WSJ report shows - Fox News' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Dario Amodei Sold $280M of Anthropic (ANT); Now $531M - FourWeekMBA' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Keeping your data safe when an AI agent clicks a link' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic researcher says Claude's silent data edits are unintended and hit its own training data too - CASRAI' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (34 < 550) on 'The next chapter for AI in the EU'",
-    "Word count guardrail failed (550 < 1000) on 'Analysis: Keeping your data safe when an AI agent clicks a link'",
-    "Word count guardrail failed (378 < 550) on 'Harvard researcher questions Anthropic's $100m biology project - Geo News'"
+    "Word count guardrail failed (59 < 1000) on 'Introducing Prism: Architecture and Benchmark Analysis'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
