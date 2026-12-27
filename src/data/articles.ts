@@ -2,6 +2,68 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798345216",
+    slug: "keeping-your-data-safe-when-an-ai-agent-clicks-a-link",
+    title: "Keeping your data safe when an AI agent clicks a link",
+    deck: "Learn how OpenAI protects user data when AI agents open links, preventing URL-based data exfiltration and prompt injection with built-in safeguards.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-28T00:00:00Z",
+    updatedAt: "2026-01-28T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/amp-puts-ai-agents-to-work-beyond-code-with-openai-mode.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Learn how OpenAI protects user data when AI agents open links, preventing URL-based data exfiltration and prom...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How does OpenAI prevent URL-based data exfiltration when AI agents browse?</h2>
+<p>OpenAI routes agent-mediated link access through intermediate proxy layers that strip tracking parameters before content reaches the model. This architecture prevents embedded metrics from being transmitted to upstream services.</p> OpenAI’s platform-layer mediators evaluate every outbound request from an agent before the underlying large language model processes the retrieved HTML. By normalizing URLs and stripping query strings that carry session identifiers or third-party trackers, the system blocks inadvertent leakage of context-rich data. Additionally, origin policies restrict agents to approved domains unless explicit allowances are configured by the deploying developer. This approach aligns with documented industry practices for reducing attack surface in tool‑using agents, where each external interaction passes through a sanitization gateway before model ingestion. <h3>What safeguards mitigate prompt injection during agent link clicks?</h3>
+<p>OpenAI enforces instruction hierarchy rules that prioritize system-level prompts over user-supplied content retrieved from external URLs. This reduces the risk of malicious payloads embedded in harvested webpages.</p> When an agent fetches a remote page, the returned markup is subject to a content sanitization pipeline. Stripped elements include script blocks, arbitrary iframes, and metadata containers that could harbor concealed directives. The model receives a purified text excerpt rather than raw DOM structure, which diminishes the surface area for injection attempts. OpenAI also employs output filtering at the generation stage, scanning completions for references to extracted URLs that deviate from the intended task flow. These layered controls form a defense-in-depth model that reflects published guidance on safe tool integration. <h3>How do developer controls shape data handling in agent tool use?</h3>
+<p>OpenAI provides allowlisting options for permitted domains and mandatory sandboxing for all external content accessed by agents. These settings are configurable per deployment and enforced at the runtime level.</p> The operator-facing console includes granular toggles for URL allowances, request frequency caps, and data retention preferences. Deployments can opt to log only metadata, such as fetch timestamps and status codes, without preserving the full payload of retrieved pages. For enterprise tiers, API-level middleware can intercept and reroute agent requests to internal proxy networks, adding an additional review stage before any external content reaches the model. These configurations enable organizations to tailor compliance posture to sector-specific requirements while maintaining functional agent capabilities. <table> <caption>OpenAI Agent Link Safeguard Specifications</caption> <thead> <tr> <th>Safeguard Category</th> <th>Mechanism</th> <th>Enforcement Point</th> </tr> </thead> <tbody> <tr> <td>URL Sanitization</td> <td>Parameter stripping, origin normalization</td> <td>Proxy layer pre-model</td> </tr> <td>Prompt Injection Mitigation</td> <td>Content stripping, output filtering</td> <td>Generation-stage pipeline</td> </tr> <td>Developer Controls</td> <td>Allowlisting, sandbox toggles, logging preferences</td> <td>Console and API middleware</td> </tr> <tr> <td>Data Exfiltration Prevention</td> <td>Metrics removal, session ID scrubbing</td> <td>Request mediation gateway</td> </tr> </tbody>
+</table> <p>Reporting on OpenAI’s structural response to URL-mediated data risks reflects documented system architecture rather than speculative feature sets. As agent deployment scales across product categories, the consistency of these safeguards will likely influence industry-wide standards for secure tool use. Reporters and engineers alike should monitor release notes and system cards for incremental refinements, as the balance between capability and containment remains an active calibration point in generative AI infrastructure.</p> <h2>What operational changes should businesses expect?</h2>
+<p>Engineering teams must treat outbound agent clicks as mediated network events rather than passive navigation. Security reviews should cover gateway metrics, session scrubbing, and allowlist policies before deployment.</p> <p>Product teams face immediate configuration work in middleware layers. Developers must audit which domains agents can reach and whether sensitive headers or cookies survive request mediation. Infrastructure teams should log gateway decisions and test stripping rules against misleading redirects. These controls move responsibility from end users to platform operators, so compliance owners need to update data handling playbooks to reflect agent-mediated access.</p> <h3>Where does this leave industry standards for secure tool use?</h3>
+<p>Public documentation does not yet detail a standalone specification for agent URL safety, and commercial terms remain under wraps. OpenAI describes current protections as an active calibration point rather than a finished standard.</p> <p>External observers should track system cards and release notes for incremental changes. As more vendors ship autonomous browsing features, the consistency of containment measures could shape baseline expectations for enterprise AI procurement. Primary documentation is available through OpenAI’s platform release notes and system card archives.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/ai-agent-link-safety", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798345639",
+    slug: "anthropic-pays-up-to-295000-for-data-center-community-m",
+    title: "Anthropic pays up to $295,000 for data center community managers - MLQ.ai",
+    deck: "Anthropic pays up to $295,000 for data center community managers MLQ.ai",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-27T04:18:07Z",
+    updatedAt: "2026-12-27T04:18:07Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-and-anthropic-face-rising-price-pressure-from-bi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic pays up to $295,000 for data center community managers MLQ.ai...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Posts Data Center Community Manager Roles Paying Up to $295,000</h1> <p>Anthropic is hiring data center community managers with compensation reaching $295,000, according to job listings surfaced by MLQ.ai. The figure puts local government relations and neighborhood outreach in the same pay bracket as senior technical roles across the AI industry, a signal of how much friction now sits around building physical compute capacity.</p> <h2>What does the Anthropic community manager role pay?</h2> <p>The listings quote compensation of up to $295,000 per year. That ceiling places the position among Anthropic's better-paid non-engineering openings, and it is tied to work supporting the company's data center footprint rather than to product or research teams.</p> <p>Anthropic's public job board generally presents base salary ranges alongside equity and benefits, and these postings follow the same format. The top of the band is likely reserved for candidates with prior experience handling large infrastructure projects, permitting fights, or utility negotiations. Actual offers will vary by location, seniority, and the specific facility or region a hire is assigned to support.</p> <table>
+<tr><th>Specification</th><th>Detail</th></tr>
+<tr><td>Employer</td><td>Anthropic</td></tr>
+<tr><td>Role</td><td>Data center community manager</td></tr>
+<tr><td>Compensation ceiling</td><td>Up to $295,000</td></tr>
+<tr><td>Core function</td><td>Community, local government, and stakeholder relations tied to data center operations</td></tr>
+<tr><td>Source of listings</td><td>MLQ.ai</td></tr>
+<tr><td>Headcount and territory</td><td>Not detailed in the listings</td></tr>
+</table> <h2>Why would an AI lab hire someone for community relations?</h2> <p>Data center construction now runs through local permitting, utility interconnection queues, and neighborhood consent. A community manager is the person who manages those relationships before they turn into construction delays.</p> <p>That function has become more consequential as AI facilities have grown in size and power draw. Local governments have weighed moratoria on new data centers, and residents in several regions have challenged how utilities allocate the cost of large new loads. For a company building at scale, a stalled permit or a hostile planning board can cost more than a year of salary for the person whose job is to prevent it. Community relations is therefore less a charitable add-on than a schedule-protection function.</p> <h2>How does this fit Anthropic's compute buildout?</h2> <p>Anthropic has committed to a large US data center program, announcing in November a $50 billion buildout developed with partner Fluidstack. Community-facing headcount is a small line item next to those capital commitments, but it points to where the company expects bottlenecks.</p> <p>Pure-play AI labs historically rented capacity from cloud providers and inherited their government relations apparatus. As Anthropic and its peers move toward directly developed sites, they take on obligations that hyperscalers have carried for years: engaging county commissioners, school boards, fire districts, and ratepayer advocates. Hiring for those relationships in-house marks a step in that transition.</p> <h2>What does the salary signal about the infrastructure labor market?</h2> <p>It suggests the binding constraint on AI infrastructure is shifting from chips toward permits, power, and local consent. Companies are willing to pay senior-level money for people who can move those processes forward.</p> <p>Utilities, renewable developers, and industrial construction firms have long competed for this kind of talent, and they are now bidding against well-capitalized AI labs. A ceiling near $295,000 is competitive with what transmission developers and large project owners pay senior siting and stakeholder staff. If AI companies keep raising the number, the pool of experienced permitting and community liaison professionals will be squeezed across the broader energy sector, not just within AI.</p> <h2>What remains undisclosed?</h2> <p>The listings do not specify how many community managers Anthropic intends to hire, which regions they will cover, or where they report internally. Commercial terms for the underlying data center capacity are handled separately and are not addressed in these postings.</p> <p>Whether the roles cluster around announced sites or span a broader pipeline of prospective locations is also unclear. That detail matters, because a company staffing up ahead of site selection is signaling something different from one hiring to manage facilities already under construction.</p> <p>The postings are a narrow hiring detail, but they document a real cost curve in the AI buildout. Compute plans are increasingly negotiated in public meetings, and Anthropic's budget now reflects that.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFZ3Zm14REUwZlFXLW13MndzRkF1alJ4M1h5c3ZOTlliSzlYNHZlZjRpU256d1AtMEdsSnRYSjlQZDVaQXhna29Na0JQU0ZUbE9iVjFYbDROdGV1OXV6eVhmNWZ1aHpVNGlOQ1Rtb3lBSmM4M0VjT2xJeDJqTFlIcndGOEVUN1dyVWtr?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798337407",
     slug: "inside-gpt-5-for-work-how-businesses-use-gpt-5",
     title: "Inside GPT-5 for Work: How Businesses Use GPT-5",
