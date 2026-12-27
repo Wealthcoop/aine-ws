@@ -1,15 +1,18 @@
 {
-  "last_run_utc": "2026-12-27T18:25:05.740531+00:00",
+  "last_run_utc": "2026-12-27T20:55:44.330130+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Productivity Model Tested: The 43,000 Agents Need Managers - Josh Bersin' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's record-breaking $1.5 trillion IPO puts CEO Dario Amodei's warning on AI risks in spotlight |' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic engineer argues AI models should be granted authority to use lethal force like humans - Erithazhal News' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Our approach to advertising and expanding access to ChatGPT' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Investing in Merge Labs: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Building with the GPT-5 Model Series: A Practical Guide' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Is Anthropic Stock a Buy Before 2027? - The Globe and Mail' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027? - Yahoo Finance' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Google restricts cryptography research on Gemini, joining Anthropic and OpenAI - Business Insider' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."

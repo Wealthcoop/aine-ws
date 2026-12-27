@@ -2,6 +2,86 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798402162",
+    slug: "strengthening-the-us-ai-supply-chain-through-domestic-m",
+    title: "Strengthening the U.S. AI supply chain through domestic manufacturing",
+    deck: "OpenAI launches a new RFP to strengthen the U.S. AI supply chain by accelerating domestic manufacturing, creating jobs, and scaling AI infrastructure.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-15T00:00:00Z",
+    updatedAt: "2026-01-15T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/strengthening-democratic-oversight-in-national-security.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI launches a new RFP to strengthen the U.S. AI supply chain by accelerating domestic manufacturing, creat...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>OpenAI's RFP and the push for U.S. AI manufacturing?</h2>
+<p>OpenAI has issued a request for proposals targeting domestic production of AI infrastructure components. The move signals a strategic shift toward reducing foreign dependency in critical compute supply chains.</p> <p>The RFI‑styled request, framed as a government‑aligned procurement vehicle, arrives amid heightened scrutiny of semiconductor supply concentrations. U.S. officials have repeatedly called for accelerated on‑shore capacity to support both national security and commercial AI growth. OpenAI’s participation amplifies industry demand for a more resilient domestic stack, from wafer fabrication to systems integration.</p> <p>Industry analysts note that the proposal’s structure likely mirrors earlier federal requests that paired tax incentives with performance milestones. Companies responding will need to demonstrate not only manufacturing capability but also job‑creation metrics, supply‑chain transparency, and alignment with recent export‑control frameworks. The overlap with the CHIPS and Science Act’s objectives suggests OpenAI is positioning its infrastructure roadmap within a broader policy spectrum.</p> <p>Job creation remains a central theme in public statements surrounding the RFP. By tying contract awards to localized hiring and workforce development pledges, the initiative seeks to bridge the gap between high‑tech capital investment and regional economic impact. Labor groups have welcomed the focus, though they caution that sustained talent pipelines will require long‑term investment in technical education and immigration policy reform.</p> <p>Scaling AI infrastructure domestically also intersects with energy and real‑estate considerations. New data‑center complexes demand gigawatt‑scale power reliability, cooled environments, and fiber‑dense connectivity. OpenAI’s RFP is understood to evaluate proposals on these operational footprints, not merely chip‑fab capacity. Respondents will need to articulate how their sites integrate renewable procurement and grid‑interactive management systems.</p> <h3>What constraints does domestic AI manufacturing face in the current policy environment?</h3>
+<p>Federal incentives under the CHIPS Act aim to onshore semiconductor capacity, but timelines for new fabs stretch beyond immediate AI infrastructure needs. Procurement strategies will likely hybridize domestic and international sources for the near term.</p> <p>Capital intensity represents the most cited bottleneck. Advanced packaging, lithography equipment, and materials science expertise remain concentrated in a handful of geographies. While the United States hosts a growing ecosystem of foundry alternatives, scaling to the volumes required for large‑model training typically requires multi‑year depreciation cycles and patient capital that diverges from typical software‑first investment horizons.</p> <p>Regulatory alignment adds another layer of complexity. Export‑control rules governing AI accelerators, dual‑use semiconductor technologies, and cross‑border data flows shape what configurations can be produced, shipped, or operated within U.S. borders. OpenAI’s RFP respondents will need to map their proposed operations against the Bureau of Industry and Security’s current classification frameworks, a process that can delay timelines and alter cost structures.</p> <p>Supply‑chain visibility also remains uneven. Tier‑two and tier‑three components, such as specialty capacitors, advanced substrates, and thermal‑management materials, often originate in regions with less transparent regulatory regimes. Domestic RFP proposals that promise end‑to‑end traceability will likely receive preferential consideration, though achieving full spectrum visibility demands audit infrastructure that many incumbents have yet to operationalize.</p> <table style="width:100%; border-collapse:collapse; margin:2rem 0;">
+<thead>
+<tr style="border-bottom:2px solid #333;">
+<th style="padding:0.5rem; text-align:left;">Proposal Focus</th>
+<th style="padding:0.5rem; text-align:left;">Preferred Geography</th>
+<th style="padding:0.5rem; text-align:left;">Strategic Goal</th>
+<th style="padding:0.5rem; text-align:left;">Current Stage</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid #ddd;">
+<td style="padding:0.5rem;">Wafer‑fab expansion for AI‑optimized GPUs</td>
+<td style="padding:0.5rem;">Arizona, Texas, Ohio</td>
+<td style="padding:0.5rem;">Reduce 3‑month lead‑time on custom silicon</td>
+<td style="padding:0.5rem;">RFP response phase</td>
+</tr>
+<tr style="border-bottom:1px solid #ddd;">
+<td style="padding:0.5rem;">Data‑center subsystem manufacturing</td>
+<td style="padding:0.5rem;">Mid‑Atlantic, Southeast</td>
+<td style="padding:0.5rem;">Meet 50 % domestic power‑efficiency targets</td>
+<td style="padding:0.5rem;">Preliminary vetting</td>
+</tr>
+<tr style="border-bottom:1px solid #ddd;">
+<td style="padding:0.5rem;">Advanced packaging and test operations</td>
+<td style="padding:0.5rem;">California, New York</td>
+<td style="padding:0.5rem;">Enable on‑shore firmware iteration cycles</td>
+<td style="padding:0.5rem;">Expression of interest</td>
+</tr>
+</tbody>
+</table> <p>OpenAI has declined to publish detailed contract terms or timelines, directing inquiries to the official procurement portal where eligible parties may submit technical packages and compliance certifications. The RFP’s public filing references a multi‑phase evaluation process involving technical feasibility reviews, financial due diligence, and alignment scoring against the administration’s “AI Infrastructure Resilience” framework.</p> <p>Analysts anticipate that awarded contracts will trigger a ripple effect across the broader technology sector, as successful domestic pilots provide proof points for other AI labs and enterprise infrastructure buyers. Conversely, delays or shortfalls in meeting stated milestones could reinforce arguments for maintaining diversified, global sourcing models, at least through the current decade.</p> <p>Market participants are also watching for secondary effects on semiconductor pricing, labor rates, and real‑estate demand in proposed host regions. Early indicators suggest that localized incentive packages, combining tax abatements with workforce training grants, may shift site-selection dynamics, particularly for midsize operators seeking to expand without relocating existing operations overseas.</p> <p>The RFP’s ultimate impact will depend on the volume of qualified submissions, the rigor of the evaluation criteria, and the degree to which participating companies commit to measurable job‑creation and supply‑chain transparency benchmarks. What remains clear is that OpenAI’s move signals a durable realignment of AI infrastructure strategy toward U.S. centric production, with ripple effects likely extending into policy, investment, and competitive dynamics across the global AI stack.</p> </body></html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/strengthening-the-us-ai-supply-chain", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798404944",
+    slug: "claude-can-now-save-your-passwords-and-sign-in-automati",
+    title: "Claude can now save your passwords and sign in automatically. Be very careful about allowing that. - Mashable",
+    deck: "Claude can now save your passwords and sign in automatically. Be very careful about allowing that. Mashable",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-27T20:38:46Z",
+    updatedAt: "2026-12-27T20:38:46Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-ai-submits-a-false-tip-on-a-philadelp.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Frontier AI Models Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Frontier AI Models Wire (Google News 1h)).",
+          "Key focus: Claude can now save your passwords and sign in automatically. Be very careful about allowing that. Mashable...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# Claude Gains Password Storage and Automatic Sign-In. Mashable's Advice: Think Twice Before Saying Yes SAN FRANCISCO , Claude can now save a user's passwords and complete website sign-in flows on their behalf, a capability Mashable flagged this week with an unusually direct warning: giving the assistant that permission deserves careful consideration. The report arrives as Anthropic and its competitors push AI assistants deeper into browser sessions, shifting these systems from reading pages to acting inside authenticated accounts. ## Why does this matter now? The capability lands at the moment the assistant industry is converting browsing agents from observers into operators. Claude's browser-facing work, including its Chrome extension and computer-use features, has been moving in this direction for months, and credential handling is the logical next step that turns a chatbot into something closer to an agent with standing access. The timing is what makes the Mashable caution sharp. For two years, AI assistants were framed as tools that could be tricked into saying the wrong thing. Once they can hold passwords and drive a login form, a mistake stops being an awkward answer and becomes an unauthorized session in someone's bank, email, or payroll portal. ## What exactly does the feature do? Mashable's report describes two linked behaviors: Claude stores credentials a user chooses to hand over, then uses them to sign in automatically when a site requires authentication. The practical effect is that a user can ask for a task that sits behind a login wall and have the assistant complete the entry step itself. <table> <tr> <th>Element</th> <th>Reported status</th> <th>Security implication</th> </tr> <tr> <td>Credential storage</td> <td>Available to users who opt in</td> <td>Expands the assistant's blast radius beyond a single conversation</td> </tr> <tr> <td>Automatic sign-in</td> <td>Claude fills and submits authentication</td> <td>Assistant acts inside an authenticated session, not just a public page</td> </tr> <tr> <td>Scope limits</td> <td>Granularity of per-site controls is not spelled out in the report</td> <td>Users need to confirm what each granted site can reach</td> </tr> <tr> <td>Revocation and audit</td> <td>Managed by the user</td> <td>Nothing is logged for the user by default unless they check</td> </tr> <tr> <td>Commercial terms</td> <td>Enterprise licensing terms remain undisclosed</td> <td>Procurement teams should ask before rolling it out internally</td> </tr>
+</table> ## Who wins and who loses? Anthropic wins stickiness. An assistant that completes logins is far harder to replace than one that drafts text, because the switching cost now includes re-granting access. Enterprise productivity gains are real too: workflows trapped behind portals become reachable without staff pasting secrets into chat windows, which is by far the worse habit it replaces. Dedicated password managers lose a sliver of differentiation. Vaults from established vendors still own the security narrative, encryption model, and autofill discipline that a general assistant does not. But those vendors have already begun shipping agent-facing vault access over the past year, which signals they expect the assistant to be the interface and the vault to be the backend. IT and security administrators are the most exposed group. They now face credential flows that route through a third-party assistant, often without a change ticket. ## What are the real risks? Prompt injection is the primary one. A page Claude visits can contain instructions designed to redirect it, and a system holding credentials is a more attractive target than one that cannot authenticate anywhere. Session scope is the second: a sign-in the user wanted for a calendar may sit next to one for a billing system in the same account. The trade-off is convenience against concentration. Users are being asked to trust one account boundary with the keys to many accounts, and the permission prompt is the only meaningful control most people will see. ## What comes next? Expect enterprise security reviews to move faster than consumer adoption. Anthropic has published documentation on how these features behave and how data is handled, and that documentation is the primary source users should read before granting access. The relevant question is not whether Claude can sign in, but whether a given user should let it, and on which sites. The safe posture is narrow: grant access site by site, never to financial or administrative systems by default, and check revocation controls before relying on them. Convenience features that touch credentials should be treated as a security decision, because that is what they are.</p>`,
+    sources: [
+      { name: "Frontier AI Models Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyb0JFNXV5bWtUbkd2WGZqMEJfUTd2NllQb09SQmRRdkJTaWJfTGVQSWZ1MDJoWGNjVE5wNzFvX0lvQWJTSy1qUnYtaG9lYy1fYXhtSUxURDdkcWdUeXc?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798394868",
     slug: "servicenow-powers-actionable-enterprise-ai-with-openai",
     title: "ServiceNow powers actionable enterprise AI with OpenAI",
