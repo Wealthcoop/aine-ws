@@ -1,15 +1,15 @@
 {
-  "last_run_utc": "2026-12-26T21:57:08.047925+00:00",
+  "last_run_utc": "2026-12-27T02:16:59.552712+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Analysis: Operation \"Fish Food\": Russia-origin content farm activity' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'Keeping your data safe when an AI agent clicks a link' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic researcher says Claude's silent data edits are unintended and hit its own training data too - CASRAI' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Weighs New Model as GPT-6 Astra Hits 13% [2026] - shattered.io' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (59 < 1000) on 'Introducing Prism: Architecture and Benchmark Analysis'"
+    "Word count guardrail failed (886 < 1000) on 'Analysis: The next chapter for AI in the EU'"
   ],
   "note": "Published 2 article(s) cleanly."
 }

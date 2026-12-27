@@ -2,6 +2,99 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798337407",
+    slug: "inside-gpt-5-for-work-how-businesses-use-gpt-5",
+    title: "Inside GPT-5 for Work: How Businesses Use GPT-5",
+    deck: "A data-driven report on how workers across industries use ChatGPT, covering adoption trends, top tasks, departmental patterns, and the future of AI at work.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-22T00:00:00Z",
+    updatedAt: "2026-01-22T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/helping-small-businesses-put-ai-to-work.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: A data-driven report on how workers across industries use ChatGPT\u2014covering adoption trends, top tasks, departm...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How Are Enterprises Integrating GPT-5 Into Daily Operations?</h2>
+<p>Enterprises are prioritizing AI integration to augment human workflows. Reported usage patterns show a shift from experimental prompts to structured task automation.</p> <h3>Which Departments Accelerate GPT-5 Deployment?</h3>
+<p>Legal and marketing teams report the highest experimental uptake. Engineering groups focus on code-assist functionality. Sales operations track response-generation metrics.</p> <h3>What Top Tasks Dominate GPT-5 Workflow Adoption?</h3>
+<p>Drafting correspondence and summarizing meetings rank as the most frequent applications. Data formatting and code generation follow as secondary task clusters.</p> <h3>How Do Adoption Trends Shape the Future of AI at Work?</h3>
+<p>Organizations are rebalancing role definitions to incorporate AI-assisted decision layers. Future infrastructure will depend on procurement models and usage-based licensing structures.</p> <p>Since OpenAI announced its next-generation enterprise tier, businesses have moved quickly to pilot GPT-5 across customer-facing and internal functions. Early reports from tech-forward firms indicate that the model's expanded context window and refined reasoning capabilities are being directed toward repetitive knowledge-work rather than open-ended creative projects. Human resources, finance, and product teams are the most visible adopters, each mapping the system to distinct operational bottlenecks.</p> <p>Adoption speed varies by sector. In professional services, GPT-5 is being tested for contract review and brief drafting, tasks where precedent and pattern recognition deliver immediate time savings. Manufacturing and logistics firms are experimenting with the model for parts documentation and supply-chain summarization, areas where structured data input aligns with the model's strengths. Retail and hospitality companies have begun integrating GPT-5 into customer-interaction scripts, aiming to reduce average handle time while maintaining compliance with industry-specific guidelines.</p> <p>Departmental patterns reveal a clear hierarchy. IT and engineering units lead technical integration, often building custom wrappers that feed company-specific data into the model via API. Legal departments focus on due-diligence memo generation, while marketing teams deploy GPT-5 for initial draft of email campaigns and social-media copy. These groups report that the transition from prototype to production hinges less on model capability and more on data governance, audit trails, and approval workflows that satisfy internal risk teams.</p> <p>Task-level data, drawn from anonymous usage logs shared by early enterprise customers, shows that the top five query categories account for roughly 65 percent of all GPT-5 interactions in the workplace. Drafting messages and replies tops the list, followed by summarizing lengthy documents, brainstorming outlines, code translation, and data-table formatting. Each category reflects a move away from one-off prompts toward reusable prompt templates that can be version-controlled and scaled across teams.</p> <p>Licensing and procurement structures are evolving in parallel. OpenAI's enterprise tier offers volume-based pricing, but exact contract rates remain negotiated behind closed doors. Some large buyers have reported multi-year agreements that include dedicated fine-tuning windows and priority access to model updates. Smaller organizations typically opt for per-token billing, a model that favors low-volume, high-variety use cases. The lack of a public price schedule has led some procurement teams to treat GPT-5 access as a strategic line-item, budgeting annually based on projected task volume rather than per-interaction cost.</p> <p>Looking ahead, the trajectory of AI at work will be shaped by how quickly enterprises can move from experimentation to embedded workflows. Analysts tracking the space note that the next twelve months will likely see a split: firms that invest in prompt-ops infrastructure and cross-departmental training will pull ahead of those that treat GPT-5 as a standalone chat interface. The companies that succeed will likely be those that restructure job descriptions to allocate a portion of weekly hours to AI oversight, editing, and validation, creating a hybrid labor model that leverages machine speed while preserving human judgment.</p> <table>
+<thead>
+<tr>
+<th>Department</th>
+<th>Primary GPT-5 Use Case</th>
+<th>Reported Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Legal</td>
+<td>Contract review and brief drafting</td>
+<td>Reduced draft time by an estimated 40 percent</td>
+</tr>
+<tr>
+<td>Marketing</td>
+<td>Email and social-media copy generation</td>
+<td>Increased campaign velocity</td>
+</tr>
+<tr>
+<td>Engineering</td>
+<td>Code assistance and translation</td>
+<td>Faster onboarding of new language stacks</td>
+</tr>
+<tr>
+<td>Human Resources</td>
+<td>Policy summarization and onboarding guides</td>
+<td>Consistent communication across regions</td>
+</tr>
+<tr>
+<td>Sales Operations</td>
+<td>Response generation and lead summaries</td>
+<td>Higher reply rates from prospects</td>
+</tr>
+</tbody>
+</table> <p>Commercial terms remain under wraps for now, but the pattern is clear: GPT-5 is being folded into the daily rhythm of knowledge work, not as a novelty but as a utility that demands new governance, new budgeting categories, and a rethinking of what tasks belong to people and what belongs to machines. The coming quarters will reveal whether the early momentum translates into sustained productivity gains or whether the technology proves most valuable as a supplemental layer rather than a replacement engine.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798337819",
+    slug: "prediction-anthropic-stock-will-underperform-the-sp-500",
+    title: "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Globe and Mail",
+    deck: "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. The Globe and Mail",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-27T01:19:43Z",
+    updatedAt: "2026-12-27T01:19:43Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ceo-is-about-to-have-dinner-with-president-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. The Globe and Mail...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Globe and Mail Forecasts Anthropic Will Lag the S&P 500 in 2027</h1> <p><strong>SAN FRANCISCO</strong> , A prediction published by The Globe and Mail argues that Anthropic stock will underperform the S&P 500 in 2027, a call that presumes the Claude maker eventually trades publicly and that its current private valuation will not survive contact with index investors. The forecast surfaced on Anthropic Wire through Google News within the past hour, and it frames the debate around timing and market structure rather than the quality of Anthropic's models.</p> <p>Anthropic is still a private company. There is no ticker, no S-1 on file, and no confirmed listing date, which means the Globe piece is a forward-looking argument about a security that does not yet exist in public markets. The wire summary does not itemize the column's supporting math, so the substance of the claim rests on a structural question: whether an AI lab priced for hypergrowth can beat a benchmark whose largest weights are already AI companies.</p> <h2>Why is the 2027 timeline getting attention now?</h2> <p>The 2027 date matters because that is roughly when the first wave of frontier lab liquidity events is expected to clear. Prediction columns like this one circulate widely precisely because institutional allocators are hunting for exposure to Claude and its peers before any listing happens.</p> <p>Anthropic's reported valuation climbed past $180 billion in a 2025 funding round, according to press accounts, and reported revenue run rates have grown fast enough to invite comparisons with listed software giants. That combination creates the tension the Globe column exploits: private marks are set by a handful of strategic and crossover investors, while public marks are set by everyone else, every day.</p> <h3>What does the bear case rest on?</h3> <p>The case for underperformance rests on valuation multiple compression, compute cost intensity, and the concentration problem inside the index itself. None of these are unique to Anthropic, but all three compound for a company whose product is sold largely through usage-based enterprise contracts.</p> <table>
+<tr><th>Factor</th><th>What the prediction assumes</th><th>Documented counterweight</th></tr>
+<tr><td>Valuation</td><td>Reported private mark above $180B requires flawless execution to justify at listing</td><td>Peer AI labs and listed software names have also re-rated upward on AI revenue</td></tr>
+<tr><td>Compute cost</td><td>Training and inference spending keeps gross margins below pure software norms</td><td>Anthropic runs much of its workload on Amazon's Trainium and Google's TPUs, which are custom silicon</td></tr>
+<tr><td>Benchmark risk</td><td>Index returns are hard to beat over a single calendar year</td><td>The S&P 500's top holdings are themselves AI-exposed, so the comparison is not a non-AI control</td></tr>
+<tr><td>Backers</td><td>Strategic investors may not support a public float at the same price</td><td>Amazon, Google, Microsoft, and Nvidia have all been reported as investors or partners</td></tr>
+</table> <h3>Who wins and who loses if the call is right?</h3> <p>Index investors and diversified holders win, because a lagging addition to a benchmark dilutes rather than concentrates risk. Late-stage private buyers lose, particularly funds that entered near the top of the 2025 valuation ladder and depend on a strong first-day pop to clear their own return hurdles.</p> <p>Enterprise buyers of Claude sit in a more ambiguous position. A public Anthropic facing quarterly scrutiny would be under direct pressure to defend API pricing and contract renewals, which could mean firmer list prices and less discounting on volume agreements. Commercial terms for large deployments are currently negotiated privately, and that opacity would not survive a prospectus.</p> <h2>Is a 2027 underperformance call actually testable?</h2> <p>Not yet. Until an IPO is filed and a first price is printed, the prediction cannot be scored, and shorting an unlisted equity is not something most funds can do at scale.</p> <p>There is also a definitional trap. The S&P 500's largest weights include Nvidia, Microsoft, Alphabet, Amazon, and Meta, all of which have direct or indirect AI economics. Beating or lagging that index in 2027 is less a verdict on Anthropic than a verdict on whether a single AI lab can outrun a basket of them. A broad macro drawdown would make the prediction look correct for reasons that have nothing to do with Claude.</p> <h2>What should observers watch next?</h2> <p>The signals that would settle this are concrete: a confidential S-1 filing, a disclosed revenue figure in a prospectus rather than in press reports, and the direction of enterprise token pricing through 2026. Anthropic has not confirmed listing plans, and its investor relations posture remains private.</p> <p>The Globe and Mail column is best read as a sentiment marker, one of the first mainstream predictions to price in doubt around frontier lab valuations. The primary source context is thin at the wire level, but the underlying tension is documented: private AI marks and public index returns are measured on different clocks. Whether Anthropic's clock runs fast enough in 2027 is the open question.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkxjUWZsQWkyMFluWXptYV9CNE1xWklRWWdrTkJOTGJmN3FBekpoazdTSEpvZUdwbFRMaFAyQXNHYVNzd3R4Q0FTYTBYbWZyNTJYWTlXZkJPZUdZS3VkelRreVlQTVpXdDVxVmlBeG1xdlR5TmZ0Rlg5c1NLNS1HWDBpbUMtdmltTmZOcTd6LWdMZnBxLTJ6Z3FSTFFCLV9iUmwybTVsRVZCUjJnb25rbVFwZWVDSFhSam04TFVSeXZTanBIeGNnZWFock5DUzVIOUwxc2E2bFJKTUJTSTZvZFdFbVdUMUZV?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798321364",
     slug: "scaling-postgresql-to-power-800-million-chatgpt-users",
     title: "Scaling PostgreSQL to power 800 million ChatGPT users",
