@@ -2,6 +2,105 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798394868",
+    slug: "servicenow-powers-actionable-enterprise-ai-with-openai",
+    title: "ServiceNow powers actionable enterprise AI with OpenAI",
+    deck: "ServiceNow expands access to OpenAI frontier models to power AI-driven enterprise workflows, summarization, search, and voice across the ServiceNow Platform.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-20T05:45:00Z",
+    updatedAt: "2026-01-20T05:45:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/from-assistance-to-execution-how-enterprises-put-ai-to.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: ServiceNow expands access to OpenAI frontier models to power AI-driven enterprise workflows, summarization, se...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>ServiceNow Expands OpenAI Access Across Enterprise Workflows</h1> <p><strong>AI News (aine.ws)</strong> reports that ServiceNow is widening access to OpenAI frontier models across the ServiceNow Platform, targeting AI-driven enterprise workflows, summarization, search and voice. Financial terms, specific model versions and rollout dates were not disclosed in the announcement.</p> <h2>What exactly did ServiceNow announce?</h2> <p>ServiceNow is expanding access to OpenAI frontier models inside the ServiceNow Platform to support AI-driven enterprise workflows, summarization, search and voice. The company framed the move as a way to connect model access to action inside existing enterprise processes.</p> <p>The announcement places OpenAI models closer to the workflows where employees, agents and service teams already operate. That matters because enterprise AI adoption depends less on access to a model than on whether the model can be invoked inside approved records, permissions and business processes.</p> <h3>Which workflows are in scope?</h3> <p>ServiceNow identifies summarization, search, voice and AI-driven workflows as the main application areas. Those functions align with common enterprise tasks such as service desk triage, knowledge retrieval, case summarization and agent assistance.</p> <p>ServiceNow's platform spans IT service management, customer service, HR delivery and security operations. Expanding OpenAI access across that footprint gives the company a way to position frontier models as infrastructure for workflow execution rather than as a standalone chatbot layer.</p> <h2>Why does model access matter in enterprise software?</h2> <p>Enterprise buyers increasingly want model choice embedded in workflow software instead of bolted on as a separate tool. ServiceNow's move puts OpenAI models closer to the records, permissions and processes where work actually happens.</p> <p>That distribution advantage is important for OpenAI as well. Enterprise software vendors control the interfaces where employees spend their time, and model providers are competing to become the default intelligence layer inside those workflows.</p> <h3>Does this change procurement or pricing?</h3> <p>No public pricing, contract value or licensing structure was disclosed in the announcement. Enterprise licensing terms remain undisclosed, so buyers will need to evaluate costs through their existing ServiceNow agreements and any separate model consumption terms.</p> <p>Procurement teams should expect questions about usage metering, overage handling and whether model consumption is bundled into platform subscriptions. Those commercial details will shape adoption more than the model brand itself.</p> <h2>What are the technical and governance questions?</h2> <p>The announcement does not detail which OpenAI models will be available, how data is routed, or what regional controls apply. Those details matter because enterprise AI workflows often touch sensitive records, customer data and regulated processes.</p> <p>ServiceNow customers will want clarity on data retention, prompt logging, access controls and audit trails. They will also need to know whether model outputs can trigger automated actions or whether human review remains mandatory in high-risk workflows.</p> <h3>How should IT leaders evaluate the integration?</h3> <p>IT leaders should ask which workflows get model access first, how permissions and audit logs are enforced, and whether data can leave approved boundaries. They should also confirm how usage is metered and how outputs are reviewed before actions are taken.</p> <table>
+<caption>ServiceNow and OpenAI: what is confirmed</caption>
+<thead>
+<tr>
+<th>Item</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Platform integration</td>
+<td>Expanded access to OpenAI frontier models across the ServiceNow Platform</td>
+</tr>
+<tr>
+<td>Target functions</td>
+<td>AI-driven workflows, summarization, search and voice</td>
+</tr>
+<tr>
+<td>Model versions</td>
+<td>Not specified in the announcement</td>
+</tr>
+<tr>
+<td>Pricing and contract terms</td>
+<td>Undisclosed</td>
+</tr>
+<tr>
+<td>Availability and rollout dates</td>
+<td>Not detailed</td>
+</tr>
+</tbody>
+</table> <h2>What does this mean for the enterprise AI market?</h2> <p>The announcement reflects a broader pattern: workflow vendors are becoming distribution channels for frontier models. ServiceNow competes with other enterprise software vendors that are embedding multiple model providers into their platforms, turning model selection into a feature of the workflow layer.</p> <p>For OpenAI, the value is reach into complex enterprise processes where model outputs can be tied to tickets, cases, approvals and service requests. For ServiceNow, the value is stronger differentiation as customers demand AI that acts inside existing systems rather than beside them.</p> <h3>What should customers watch next?</h3> <p>Customers should watch for model-level documentation, data residency commitments, admin controls and usage reporting. Those disclosures will determine whether the integration is practical for regulated teams or limited to lower-risk tasks.</p> <h2>What remains unknown?</h2> <p>ServiceNow and OpenAI have not published model names, pricing, availability by region or customer eligibility. Commercial terms remain under wraps, and the announcement does not include benchmark results or deployment timelines.</p> <p>For now, the announcement establishes intent and direction. Enterprise buyers should treat the integration as a signal to review governance and procurement assumptions, not as proof that every ServiceNow workflow will soon run on OpenAI models.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798395905",
+    slug: "venice-token-why-this-crypto-surged-2215-in-2026-as-bit",
+    title: "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Benzinga",
+    deck: "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped Benzinga",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-27T18:00:05Z",
+    updatedAt: "2026-12-27T18:00:05Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-albertsons-companies-is-reimagining-retail-from-the.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped Benzinga...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Venice Token’s 2,215% Surge in 2026: What the Benzinga Report Shows as Bitcoin Slumped</h1>
+<p><strong>SAN FRANCISCO:</strong> Venice Token has become one of the sharpest outliers in crypto this year, with a Benzinga report saying the asset surged 2,215% in 2026 while Bitcoin slumped. The report, surfaced through Google News, puts the token at the center of a divergent market narrative: one asset posting a massive percentage gain in a year when the largest cryptocurrency has moved lower.</p> <h2>Why is Venice Token attracting attention now?</h2>
+<p>The catalyst is a stark performance gap: Benzinga reports a 2,215% gain for Venice Token in 2026 against a Bitcoin decline. That divergence is drawing attention because it challenges the assumption that broad crypto beta drives all token returns.</p>
+<p>The supplied headline and deck do not identify a single corporate event, exchange listing, or partnership as the cause. The verified evidence in the source is the performance comparison itself: Venice Token up 2,215% and Bitcoin lower over the same 2026 window. Traders and reporters are treating the token as an outlier rather than a market-wide signal.</p> <h2>What evidence is verified in the report?</h2>
+<p>The verified claim is narrow: Benzinga reports that Venice Token rose 2,215% in 2026 while Bitcoin slumped. No additional audited figures, trading volume, market capitalization, or named catalysts appear in the supplied headline and deck.</p>
+<p>The table below separates the reported figure from details that remain absent from the source material.</p> <table>
+<caption>Reported performance context for Venice Token</caption>
+<tr><th>Field</th><th>Reported detail</th></tr>
+<tr><td>Asset</td><td>Venice Token</td></tr>
+<tr><td>Reported 2026 move</td><td>Up 2,215%</td></tr>
+<tr><td>Benchmark</td><td>Bitcoin</td></tr>
+<tr><td>Benchmark direction</td><td>Slumped</td></tr>
+<tr><td>Source</td><td>Benzinga, surfaced through Google News</td></tr>
+<tr><td>Verified details</td><td>Headline and deck only</td></tr>
+<tr><td>Not disclosed in source</td><td>Trading volume, market capitalization, liquidity, named catalyst</td></tr>
+</table> <h2>Who wins and who loses from the divergence?</h2>
+<p>Holders of Venice Token are the immediate winners on paper, because a 2,215% advance is far above a slumping Bitcoin market. The losers are investors who assumed broad crypto exposure would capture the move, along with market participants who treat Bitcoin’s direction as a proxy for every token.</p>
+<p>For exchanges, data providers, and portfolio managers, the report reinforces a practical need: monitor token-level performance separately from Bitcoin beta. It also raises diligence questions for allocators who see headline percentage gains without matching liquidity or fundamentals in the source material. The report does not specify trading venues, custody arrangements, or institutional access terms, so those operational details remain outside the verified record.</p> <h2>What should skeptics watch before trusting the headline?</h2>
+<p>A 2,215% gain is a price-performance claim, not proof of durable value or broad participation. The source material does not establish trading volume, liquidity depth, holder concentration, or whether the move was sustained.</p>
+<p>Large percentage gains can be amplified by thin markets, limited float, or short measurement windows, and the supplied report does not disclose its methodology. Bitcoin’s slump is a comparative backdrop, not an explanation for Venice Token’s rise. Until fuller data is reviewed, the safe conclusion is that Venice Token outperformed dramatically, not that the move is fully explained.</p> <h2>What is the outlook and primary source context?</h2>
+<p>The near-term question is whether Venice Token can hold its gains while Bitcoin remains weak, and the Benzinga report does not provide a forecast. The primary source context is a breaking-news item distributed through Google News, so the next checkpoints are follow-up disclosures on trading activity, token supply, and any named adoption events.</p>
+<p><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOczFkOVNVVkxTWjBvVzM0cVlOUlFSUU51c2tNM0FfVFRndlFfNkEtWW94ckthVnhZc0hiNVY2Y1RmTVEwdVJXNGdPNmtjQmk1RFBnWFlLU21lQW9iMWhyMFFLVVBCOG13SUJuNElqZFZWSklrNWJCSmlRMnFMbUZZbjJzV3JISENqZTFRRVRoZGVHTFUxX1p3RlJRNzBTaXR5X0kzWjBRSDlTMG1JT0UydW1JYTY?oc=5">Benzinga’s report</a> is the primary source cited here. It frames Venice Token as a 2026 outlier and Bitcoin as the slumping benchmark. Readers should treat the 2,215% figure as reported performance, not an independently audited return, and should wait for fuller market data before drawing portfolio conclusions.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczFkOVNVVkxTWjBvVzM0cVlOUlFSUU51c2tNM0FfVFRndlFfNkEtWW94ckthVnhZc0hiNVY2Y1RmTVEwdVJXNGdPNmtjQmk1RFBnWFlLU21lQW9iMWhyMFFLVVBCOG13SUJuNElqZFZWSklrNWJCSmlRMnFMbUZZbjJzV3JISENqZTFRRVRoZGVHTFUxX1p3RlJRNzBTaXR5X0kzWjBRSDlTMG1JT0UydW1JYTY?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798376495",
     slug: "how-higgsfield-turns-simple-ideas-into-cinematic-social",
     title: "Analysis: How Higgsfield turns simple ideas into cinematic social videos",
