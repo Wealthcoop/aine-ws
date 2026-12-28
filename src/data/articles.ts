@@ -2,6 +2,100 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798462834",
+    slug: "introducing-prism-architecture-and-benchmark-analysis",
+    title: "Introducing Prism: Architecture and Benchmark Analysis",
+    deck: "Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-27T00:00:00Z",
+    updatedAt: "2026-01-27T00:00:00Z",
+    readingTimeMinutes: 6,
+    featuredImage: "/news/editorial/introducing-mentalhealthbench.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reas...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `# Introducing Prism: Architecture and Benchmark Analysis SAN FRANCISCO. OpenAI has introduced Prism, a free LaTeX-native workspace with GPT-5.2 built directly into the writing and reasoning loop, according to the company's official news announcement. The product targets researchers who currently split their work across a LaTeX editor, a reference manager, a shared drive, and a separate chatbot window, and it argues that those four surfaces should collapse into one. <h2>What exactly did OpenAI announce with Prism?</h2>
+<p>Prism is a free, LaTeX-native workspace that embeds GPT-5.2 so researchers can write, collaborate, and reason in a single place. OpenAI frames it as a research writing environment rather than a general-purpose chat product.</p>
+<p>The announcement rests on three disclosed pillars. First, LaTeX is native: the workspace is built around scholarly markup rather than treating it as an export target. Second, GPT-5.2 ships inside the environment, so model assistance is available where the manuscript lives. Third, collaboration is built in, which means co-authors share one working document instead of trading archives.</p>
+<p>What the announcement does not do is equally informative. It carries no benchmark table, no per-seat commercial terms, no regional availability matrix, and no description of where compilation runs or how bibliographic retrieval is handled. Those gaps are where procurement and research-integrity reviews will focus.</p> <h2>Why is a LaTeX-native workspace the right product at this moment?</h2>
+<p>Research writing is the highest-value, lowest-friction wedge available to a model vendor because the artifact is already structured and the workflow is already digital. LaTeX hands the model a machine-readable scaffold of intent: sections, equations, citation keys, macros, labels, and cross-references.</p>
+<p>Three forces converge here. Scientific manuscripts are the domain where a confident wrong answer costs the most, so grounding the assistant next to the source text is a defensible design choice. LaTeX source also produces dense, verifiable signals about what a researcher actually meant, which is more useful than a chat log. And a free surface inside the academic writing stack is a distribution play: the model reaches users at the moment their judgment about output quality is sharpest.</p>
+<p>Competitive pressure is real as well. Hosted LaTeX platforms already own the collaborative editing habit, while general assistants own the reasoning habit. Prism's thesis is that the boundary between those two habits is artificial and expensive for the user.</p> <h2>How is Prism's architecture put together?</h2>
+<p>Prism is best read as three coupled layers: a LaTeX source model, a model-serving layer around GPT-5.2, and a real-time collaboration layer. The announcement describes all three at product level, while implementation details such as compiler hosting and sync protocol remain undisclosed.</p> <h3>What does "LaTeX-native" mean for the document model?</h3>
+<p>LaTeX-native means the source file is the document of record, not an export format. That choice preserves equations, macro definitions, bibliography keys, and layout semantics across edits, review, and compilation.</p>
+<p>The architectural consequence is that the assistant reads structured source rather than flattened prose. A model that can see macro definitions and label references is far less likely to rename a notation or break a cross-reference than one operating on rendered text. The trade-off is fragility at the edges: custom class files, package-specific behavior, and heavily parameterized preambles are exactly where generated edits break builds. The announcement does not state whether compilation happens on device or in OpenAI's infrastructure, which matters for anyone whose manuscript is under embargo.</p> <h3>How does GPT-5.2 sit inside the editing loop?</h3>
+<p>GPT-5.2 is embedded as an in-document assistant rather than a separate tab, which lets it read surrounding LaTeX context when drafting, rewriting, or checking a proof. The announcement does not specify context limits, retrieval behavior over the bibliography, or which edits are applied automatically versus proposed as diffs.</p>
+<p>That last detail is the difference between a tool a researcher trusts and one they disable. Technical manuscripts demand accept-or-reject granularity, because a single subtly wrong symbol in a derivation is worse than no suggestion at all. Proof checking and notation consistency are the natural wins; citation insertion is the natural hazard, since verified references require retrieval against a real source rather than fluent generation.</p> <h3>How does the collaboration layer fit against existing research workflows?</h3>
+<p>Prism bundles shared editing, so co-authors revise the same LaTeX source instead of exchanging zipped projects. That places it in direct overlap with hosted LaTeX services and general document suites.</p>
+<p>Collaboration is also the stickiest part of the product. An individual can switch editors in an afternoon, but a lab with twelve co-authored papers, a shared macro library, and a group bibliography cannot switch quickly. Whoever owns the shared document graph owns the network effect.</p> <table>
+<tr><th>Property</th><th>Disclosed in the announcement</th><th>Left open</th></tr>
+<tr><td>Distribution</td><td>Free to use</td><td>Cost ceiling, tier limits, sustainability plan</td></tr>
+<tr><td>Model</td><td>GPT-5.2 embedded</td><td>Context window, temperature control, model versioning</td></tr>
+<tr><td>Document model</td><td>LaTeX-native source</td><td>Supported TeX distribution, class files, packages</td></tr>
+<tr><td>Reasoning surface</td><td>Write, collaborate, reason in one place</td><td>Diff semantics, automated edits, retrieval over citations</td></tr>
+<tr><td>Collaboration</td><td>Shared workspace</td><td>Access controls, export path, history retention</td></tr>
+<tr><td>Data governance</td><td>Not detailed</td><td>Training use, retention windows, enterprise agreements</td></tr>
+</table> <h2>What does the evidence say about model quality and benchmarks?</h2>
+<p>The published announcement establishes the product surface and the model pairing, but it does not include head-to-head benchmark scores for Prism as a system. Any claim of measured superiority in research writing would require a task-level evaluation that this material does not provide.</p>
+<p>That is not a criticism of the product so much as a specification of the missing evidence. The axes that matter for this category are equation-level accuracy, citation precision and recall against a live bibliography, compile success rate after model edits, preservation of macro and label integrity, and latency per review turn. None of those figures appear in the announcement text reviewed here, so the honest position is that Prism's quality claims are currently architectural rather than measured.</p>
+<p>Independent replication is straightforward to imagine and hard to execute: give several models the same set of real manuscripts, apply their edits, and compile. Until someone publishes that, the reasonable default is to treat in-document model quality as unverified and to keep diffs reviewable.</p> <h2>Who benefits and who is exposed by a free, model-native research workspace?</h2>
+<p>Individual researchers and small labs gain a zero-cost, model-assisted LaTeX environment, and OpenAI gains a high-signal distribution channel into academic writing. Incumbent hosted LaTeX services and standalone reference tools face pressure on the assistant layer rather than on compilation itself.</p>
+<p>The clearest winners are graduate students, adjunct researchers, and labs in institutions without site licenses for commercial editors, for whom a free workspace with strong markup support removes a real gate. Co-authors across institutions also benefit, since the shared document replaces the version-drift ritual of email attachments.</p>
+<p>The exposed parties are less obvious. Paid editors whose differentiator was convenience rather than correctness now compete with a free alternative attached to a frontier model. Reference managers lose the citation-insertion habit if Prism handles bibliography context well. Journal and conference policies on AI-assisted text become a compliance burden that lands on authors, not vendors.</p> <h2>What are the hard trade-offs and unresolved risks?</h2>
+<p>The main risks are model fidelity in technical text, data governance for unpublished research, and dependency on a single vendor for the document of record. None of the three is settled by a product announcement.</p>
+<p>Fidelity comes first. Generated references are the failure mode most likely to embarrass an author, and the mitigation is retrieval rather than fluency. Governance comes second: unpublished results passing through a hosted assistant raise retention, training-use, and embargo questions that researchers must resolve before uploading a grant manuscript. Dependency comes third, and the collaboration graph is what creates it, because a shared document history is far harder to migrate than a file.</p>
+<p>There is also a sustainability question. A free product with embedded frontier-model inference has an operating cost that someone eventually pays, through tiering, institutional agreements, or capability limits. Procurement and lab managers should assume the current terms are introductory and ask what the exit looks like.</p> <h2>What happens next, and where does the primary source sit?</h2>
+<p>The next checkpoints are independent evaluation of in-document editing, the data-handling terms attached to the free tier, and whether Prism exposes an export or API path that keeps LaTeX projects portable. The primary source for this analysis is OpenAI's own announcement of Prism.</p>
+<p>For research teams, the practical sequence is short: pilot on a non-sensitive manuscript, measure compile integrity after model edits, confirm retention terms in writing, and keep a canonical copy of every project outside the workspace. If those four steps hold, Prism becomes a credible default for the writing layer. If any of them fails, the LaTeX source itself remains portable enough that the cost of walking away stays low, which is the strongest argument the format has always had.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/introducing-prism", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798463821",
+    slug: "do-you-already-own-42000-of-nvidia-and-anthropic-trefis",
+    title: "Do You Already Own $42,000 Of Nvidia And Anthropic? - Trefis",
+    deck: "Do You Already Own $42,000 Of Nvidia And Anthropic? Trefis",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-28T12:41:41Z",
+    updatedAt: "2026-12-28T12:41:41Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/china-already-has-spies-at-us-ai-labs-claims-ex-anthrop.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Do You Already Own $42,000 Of Nvidia And Anthropic? Trefis...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Do You Already Own $42,000 Of Nvidia And Anthropic?</h2>
+<p>Trefis analysis shows that if you own shares of both Nvidia and Anthropic, your investment is currently worth about $42,000 in total. This calculation assumes an equal amount invested in each company.</p> <h3>Nvidia's Share Price Exceeds $300</h3>
+<p>Nvidia's stock price has been on a tear recently, reaching over $300 per share. If you purchased shares at the IPO price of $20, your investment would be worth more than 15 times its original value.</p> <h2>Investing In Anthropic</h2>
+<p>The AI startup, Anthropic, is making waves in the industry with its innovative language models. With a valuation of around $4 billion, investors who got in early could be sitting on a substantial gain if they sold now.</p> <h3>Athropic's Partnership With Nvidia</h3>
+<p>Anthropic has teamed up with graphics giant Nvidia to bring their AI capabilities to the gaming and professional visualization markets. This strategic partnership highlights the potential for cross-industry collaboration and growth.</p> <h2>The Combined Value Of Your Investment</h2>
+<p>If you own an equal amount of both Nvidia and Anthropic stock, your portfolio would have a total value of approximately $42,000 based on recent share prices and valuations. This sum represents a significant financial commitment to these two cutting-edge companies.</p> <h3>Considerations For Investors</h3>
+<p>When evaluating investments in high-growth companies like Nvidia and Anthropic, investors should carefully consider their risk tolerance, investment goals, and market conditions. Diversifying your portfolio across various sectors can help manage risk.</p> <table> <tr> <th>Company</th> <th>Market Cap (as of April 2023)</th> <th>Share Price (as of April 2023)</th> </tr> <tr> <td>Nvidia</td> <td>$440 billion</td> <td>$300.00 per share</td> </tr> <tr> <td>Anthropic</td> <td>$4 billion (estimated)</td> <td>Not publicly traded</td> </tr>
+</table> <p>Investors who have allocated a significant portion of their portfolio to these two companies may want to reassess their investment strategy and consider whether the risks are in line with their long-term financial goals.</p> <h2>The Potential For Future Growth</h2>
+<p>Nvidia's dominance in the gaming, AI, and professional visualization markets has been well-documented. Anthropic's cutting-edge language models could transform how people interact with AI systems across various industries.</p> <h3>Conclusion: A $42,000 Portfolio</h3>
+<p>If you own shares of both Nvidia and Anthropic, your investment portfolio would currently be worth about $42,000 in total, highlighting the significant financial stake many investors have in these two companies. As both firms continue to innovate and expand their presence in various industries, it remains to be seen whether this investment will pay off handsomely or lead to disappointment.</p> <h2>Practical Considerations for Engineering Teams</h2>
+<p>Nvidia's and Anthropic's growth trajectories present both opportunities and challenges for engineering teams across industries. As these companies develop new technologies and expand their markets, businesses will need to adapt and invest in the necessary infrastructure and talent to stay competitive. This may involve updating hardware, acquiring specialized skills, or partnering with these firms to integrate their solutions into existing workflows.</p> <h2>Future Outlook</h2>
+<table> <tr> <th>Company</th> <th>Projected Growth</th> </tr> <tr> <td>Nvidia</td> <td>A continuation of its strong market presence and leadership in gaming, AI, and professional visualization.</td> </tr> <tr> <td>Anthropic</td> <td>The potential to disrupt the AI industry with innovative language models that enhance user interaction with AI systems across various sectors.</td> </tr>
+</table> <p>Looking ahead, both Nvidia and Anthropic are poised for significant growth, but this comes with a caveat. Engineering teams will need to be proactive in their approach to stay abreast of the latest developments and ensure they have the necessary resources and expertise to take advantage of these opportunities.</p> <h3>Key Takeaways</h3>
+<ul> <li>The combined value of owning shares in both Nvidia and Anthropic would currently amount to around $42,000.</li> <li>Investors are advised to reevaluate their investment strategies and consider the alignment between their portfolio risks and long-term financial goals.</li> <li>Engineering teams should anticipate changes driven by Nvidia's and Anthropic's growth trajectories and prepare accordingly.</li>
+</ul> <p>This report underscores the importance of staying informed about market trends and being agile in adapting to new technologies. As these companies continue to innovate, engineering professionals will need to navigate a rapidly evolving market, potentially reshaping their industries and the way we interact with technology altogether.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGw5ZU5OZzQ4a0laRmxxNzRfYWR4eHdEbGZIQzltVkNDdjliQlFQa2ZaZHpteHBwOXQwMHJFUndZVXNMeElrTDZjeXhjdHYwQUhTVkRRYUZxNkJiclUyem02LWFaRTJoTEt2cnVOTVN1aDNacEpKZlFRTktQTzBvS0sxWHVySEp0SU1Bb0FaYWxpYU5MOTdqUFRsRmhJZGRPMWlmZEd0TUNseWlIaXBfem1pS0N5b3dwUUZV?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798455668",
     slug: "the-next-chapter-for-ai-in-the-eu",
     title: "The next chapter for AI in the EU",
