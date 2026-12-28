@@ -2,6 +2,65 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798495066",
+    slug: "datadog-uses-codex-for-system-level-code-review",
+    title: "Datadog uses Codex for system-level code review",
+    deck: "OpenAI and Datadog brand graphic with the OpenAI wordmark on the left, the Datadog logo on the right, and a central abstract brown fur-like texture panel on a white background.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-09T00:00:00Z",
+    updatedAt: "2026-01-09T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/proaction-boosts-sales-60-and-saves-75-hours-with-codex.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Datadog brand graphic with the OpenAI wordmark on the left, the Datadog logo on the right, and a ce...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Datadog Uses OpenAI Codex for System-Level Code Review</h1> <p><strong>SAN FRANCISCO:</strong> Datadog is using OpenAI's Codex for system-level code review, according to an OpenAI customer story published at openai.com/index/datadog. OpenAI framed the deployment as a customer case study, placing Codex inside Datadog's engineering review workflow rather than in a generic coding-assistance role.</p> <h2>Why is Datadog using Codex for code review now?</h2> <p>Datadog is using Codex to review code at the system level, not only isolated code changes. That shift reflects a broader move by AI coding tools from autocomplete and patch generation into review, dependency analysis, and architecture checks.</p> <p>The catalyst is the mounting pressure on engineering teams to review more code faster. AI assistants increase the volume of proposed changes, while large production systems depend on interactions across services, libraries, configuration files, and deployment paths. Traditional line-level review can catch syntax and local logic issues, but it often misses cross-system effects. OpenAI's Datadog story positions Codex as a way to examine those broader relationships before code reaches production.</p> <p>Datadog is a high-scale observability vendor, which makes the case study notable for enterprise buyers. Its own products depend on reliable software delivery, and its engineering organization has a direct interest in reducing review bottlenecks without weakening production safeguards.</p> <h2>What does OpenAI's Datadog story actually confirm?</h2> <p>OpenAI's Datadog page confirms a customer deployment of Codex for system-level code review but does not publish a technical benchmark. The public evidence is the vendor's case study and its joint brand graphic, not independent test data.</p> <p>The published item carries a joint brand graphic with the OpenAI wordmark on the left, the Datadog logo on the right, and a central abstract brown fur-like texture panel on a white background. That visual detail is part of the official page context, but it is not evidence of performance. The stronger factual signal is the stated use case: Codex is being applied to review work that spans systems, not merely individual functions.</p> <table> <caption>Datadog and Codex: public specification box</caption> <tr> <th>Item</th> <th>Publicly stated or observable detail</th> </tr> <tr> <td>Vendor</td> <td>OpenAI</td> </tr> <tr> <td>Customer</td> <td>Datadog</td> </tr> <tr> <td>Product</td> <td>Codex</td> </tr> <tr> <td>Use case</td> <td>System-level code review</td> </tr> <tr> <td>Source</td> <td>OpenAI official customer story at openai.com/index/datadog</td> </tr> <tr> <td>Commercial terms</td> <td>Not detailed in the public customer story</td> </tr> <tr> <td>Published metrics</td> <td>No independent benchmark or review-error rate disclosed</td> </tr>
+</table> <h2>Who benefits and who faces pressure from AI code review?</h2> <p>Datadog's engineering organization is the clearest beneficiary, because review capacity is a direct constraint on release velocity. Code review and static analysis vendors face pressure to show system-level reasoning, not only rule-based checks.</p> <p>For Datadog, the upside is faster triage of complex changes and more consistent review coverage across large codebases. For OpenAI, the case study is a reference account in the enterprise software market, where coding agents are competing on trust, integration, and auditability. The losers are likely to be tools that sell only local linting or narrow pattern matching. Those products can still be useful, but they must prove why they remain necessary when an AI reviewer can inspect broader context.</p> <p>Engineering leaders also win if the deployment reduces reviewer fatigue. Senior developers currently absorb much of the architectural review load, and that work is expensive. A system-level reviewer can route attention toward high-risk changes, provided teams keep human approval in the loop.</p> <h2>What are the risks of trusting Codex with system-level review?</h2> <p>The main risk is that a plausible review can still be wrong, especially when context is incomplete. Datadog and OpenAI have not published error rates, audit controls, or liability terms in the public story.</p> <p>System-level review requires broad context: service boundaries, data flows, deployment constraints, and internal conventions. An AI reviewer that misses one dependency can produce confident but incomplete advice. False positives also carry a cost, because engineers may waste time chasing issues that do not exist. Security and compliance teams will ask where code and review traces are stored, who can access them, and whether outputs are logged for audits. Public materials do not answer those questions.</p> <p>There is also a liability question. A code review tool can flag a problem, but accountability for a production incident remains with the engineering organization. Datadog's deployment does not change that boundary, and enterprises should not treat a vendor case study as proof that human review can be removed.</p> <h2>What should enterprise buyers watch next?</h2> <p>Enterprise buyers should watch for published rollout details, security controls, and review-quality metrics before treating the Datadog case as a template. The primary source is OpenAI's customer story at openai.com/index/datadog, which remains the authoritative public record for now.</p> <p>The next signals to monitor are whether Datadog expands the use case beyond review, whether OpenAI publishes measurable outcomes, and whether enterprise controls such as audit logs and data-residency options appear in later documentation. Until then, the Datadog account is best read as a credible early deployment signal, not a settled verdict on AI code review.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/datadog", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798495587",
+    slug: "every-time-anthropic-introduces-a-more-capable-model-cl",
+    title: "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful - Inc.com",
+    deck: "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful Inc.com",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-28T21:08:27Z",
+    updatedAt: "2026-12-28T21:08:27Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/gpt-6-and-intelligent-ui-for-everyone.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful Inc.com...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO: Anthropic is facing fresh scrutiny over whether its latest Claude models have become less practical for everyday use even as they score higher on capability tests. A report published by Inc.com argues that each time Anthropic introduces a more capable Claude model, the assistant becomes less useful to real users. The criticism arrives as the San Francisco-based AI company competes for enterprise contracts against OpenAI, Google, and Meta. <h2>What did Inc.com report about Claude's usability?</h2>
+<p>Inc.com reported that users perceive a recurring decline in Claude's usefulness whenever Anthropic introduces a more capable model. The report describes a pattern in which newer Claude versions become more restrictive or less direct in their responses.</p>
+<p>The report draws on user accounts in which newer Claude iterations refuse more requests, add unnecessary caveats, or avoid taking clear positions on straightforward questions. Public comment from Anthropic on the report was not immediately available. The pattern echoes longstanding concerns in the AI community that safety tuning can erode helpfulness.</p> <h2>Why is this happening now?</h2>
+<p>Anthropic is under pressure to demonstrate progress on reasoning and safety benchmarks while competing for enterprise customers. The timing reflects a broader industry moment where model developers tune for caution even as users demand straightforward utility.</p>
+<p>Recent months have seen accelerated release cycles across the generative AI sector, with vendors racing to claim leadership on coding, reasoning, and agentic tasks. Anthropic's position as a safety-focused lab means its models are subject to heightened scrutiny when refusals increase. Enterprise buyers are watching closely because unpredictable model behavior complicates deployment plans.</p> <h2>What evidence supports the user complaints?</h2>
+<p>Verified evidence comes from user discussions collected in the Inc.com report and from documented industry behavior around reinforcement learning from human feedback. The report relies on user accounts rather than published benchmarks or internal data.</p>
+<p>Users cited in the report said earlier Claude versions provided direct answers that could be integrated into workflows with minimal editing. Newer versions, according to the same accounts, often respond with hedged language or decline to answer prompts that previous releases handled without issue. These accounts are anecdotal and have not been replicated in controlled testing.</p> <h2>Who wins and who loses in this dynamic?</h2>
+<p>Enterprises that prioritize safety and compliance may benefit from more cautious Claude outputs. Developers and power users who rely on direct, unqualified answers are the ones who lose when refusals and caveats increase.</p>
+<p>Regulated industries such as finance and healthcare may welcome a model that errs on the side of restraint. Software teams building customer-facing chatbots face higher engineering costs if they must work around model refusals or rewrite verbose responses. The divergence creates a split between institutional buyers and individual power users.</p> <h2>What are the hurdles and trade-offs?</h2>
+<p>The central trade-off is between capability on tests and helpfulness in daily workflows. Over-tuning for safety can produce refusals that frustrate customers, while under-tuning risks harmful outputs and reputational damage.</p>
+<p>Anthropic must also manage expectations across a user base that spans casual query-askers and technical integrators. A model that is too conservative may fail benchmarks for helpfulness, while one that is too permissive may generate policy violations. There is no public roadmap indicating how Anthropic will calibrate future releases.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798491613",
     slug: "openai-and-softbank-group-partner-with-sb-energy",
     title: "OpenAI and SoftBank Group partner with SB Energy",
