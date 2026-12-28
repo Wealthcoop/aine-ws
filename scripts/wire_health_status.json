@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-28T20:08:48.763973+00:00",
+  "last_run_utc": "2026-12-28T21:13:35.230492+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Faces Spyware Allegations Over Claude Desktop - BankInfoSecurity' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
