@@ -1,19 +1,21 @@
 {
-  "last_run_utc": "2026-12-28T01:40:24.259992+00:00",
+  "last_run_utc": "2026-12-28T06:35:52.554053+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'When you picture Anthropic, you should picture a company of... - Kottke.org' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'They Grew on Open Research\": Is AI Giant Anthropic \"Kicking Away the Ladder\"? - news.sbs.co.kr' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow - Coinpaper' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Geely Completes First Phase Of Global Satellite Constellation\uff5cDaily News Digest\uff5c2026-12-28\uff5cweb only - \u5929\u4e0b\u96dc\u8a8c' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Bitcoin approaches US$50,000 as quantum problem concern eases - KLSE Screener' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'The next chapter for AI in the EU' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Our approach to advertising and expanding access to ChatGPT' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Building with the GPT-5 Model Series: A Practical Guide' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Inside GPT-5 for Work: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'How OpenAI Uses Codex to Accelerate Engineering' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI partners with Cerebras' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and SoftBank Group partner with SB Energy' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Datadog uses Codex for system-level code review' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (714 < 1000) on 'Analysis: 8:00 36Kr Daily Brief | Lei Jun: No Current Rocket Manufacturing Plans; Jia Guolong's \"Tianbian Yangduo\" First'",
-    "Word count guardrail failed (350 < 1000) on 'Analysis: bndrw88 pitches Bob, a tiny 3D engine with big Blender claims - Digg'",
-    "Word count guardrail failed (109 < 550) on 'Trader Ansem favors four equity and crypto posi... - Pluang'"
+    "Word count guardrail failed (716 < 1000) on 'Analysis: Investing in Merge Labs: Architecture and Benchmark Analysis'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
