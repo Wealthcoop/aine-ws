@@ -2,6 +2,138 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798476429",
+    slug: "our-approach-to-advertising-and-expanding-access-to-cha",
+    title: "Our approach to advertising and expanding access to ChatGPT",
+    deck: "OpenAI plans to test advertising in the U.S. for ChatGPT's free and Go tiers to expand affordable access to AI worldwide, while protecting privacy, trust, and answer quality.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-16T00:00:00Z",
+    updatedAt: "2026-01-16T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/our-approach-to-eu-text-provenance-rules.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI plans to test advertising in the U.S. for ChatGPT's free and Go tiers to expand affordable access to AI...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI to Test Advertising in ChatGPT Free and Go Tiers in the U.S.</h1>
+<p><strong>SAN FRANCISCO</strong>: OpenAI will test advertising inside ChatGPT in the United States for its Free and Go tiers, the company said in an official update, a limited experiment aimed at expanding affordable access to AI worldwide while protecting privacy, trust, and answer quality. The plan is a test, not a full commercial rollout, and it applies only to those U.S. tiers according to the company's post.</p> <h2>What did OpenAI announce?</h2>
+<p>OpenAI announced a U.S. advertising test for ChatGPT's Free and Go tiers. The company framed the effort as a way to broaden affordable access to AI without sacrificing privacy, trust, or answer quality.</p>
+<p>The official post is a policy and product update, not a rate card. It states the company's priorities but leaves ad formats, targeting rules, and commercial terms to future detail.</p> <h3>What are the known details?</h3>
+<p>The confirmed scope is narrow: advertising tests in the U.S. on the Free and Go tiers. OpenAI also lists privacy, trust, and answer quality as guardrails for the effort.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What OpenAI has stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Market</td>
+<td>United States</td>
+</tr>
+<tr>
+<td>ChatGPT tiers</td>
+<td>Free and Go</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Advertising test planned</td>
+</tr>
+<tr>
+<td>Stated priorities</td>
+<td>Privacy, trust, answer quality</td>
+</tr>
+<tr>
+<td>Access goal</td>
+<td>Expand affordable access to AI worldwide</td>
+</tr>
+<tr>
+<td>Commercial terms</td>
+<td>Not detailed in the announcement</td>
+</tr>
+</tbody>
+</table> <h2>Why does OpenAI want ads in ChatGPT?</h2>
+<p>OpenAI's stated reason is access: advertising can help support cheaper or free use of ChatGPT at a larger scale. The company says the test is tied to expanding affordable access worldwide, not to replacing subscriptions outright.</p>
+<p>The timing reflects a broader cost reality in AI. Running models for large free user bases consumes expensive compute, and providers have been searching for revenue mixes that can sustain broad access. Advertising is one route; subscriptions and enterprise contracts are others.</p> <h2>Who gains and who loses?</h2>
+<p>Advertisers gain a potential new channel inside a high-interest conversational product, while OpenAI gains a possible subsidy for free and low-cost access. Users could gain cheaper access, but they also face a new trade-off: ads inside a tool many treat as a neutral assistant.</p>
+<p>For advertisers, ChatGPT offers intent-rich conversations and a large audience; for OpenAI, ad revenue could offset compute costs. The losers are less clear. Privacy advocates may object to ad targeting, and rival AI providers may face pressure to define their own monetization. Publishers and search advertisers will watch whether OpenAI can convert chatbot attention into measurable ad performance.</p> <h2>What are the biggest risks?</h2>
+<p>The main risk is trust: ads can conflict with the perception that ChatGPT is answering in the user's interest. Privacy is the second: advertising often depends on data use and targeting, which OpenAI says it will protect but has not detailed.</p>
+<p>The skeptical read is that ad-supported AI is easier to announce than to operate. Advertisers will demand measurement, brand safety, and targeting; users will demand clear labeling and no degradation in answer quality. Regulators will examine whether ad delivery and model output create new data or consumer-protection problems. OpenAI's post does not resolve those questions, and its test will be judged on whether ads remain clearly separate from answers.</p> <h2>What happens next?</h2>
+<p>OpenAI will run a U.S. test on the Free and Go tiers and use it to learn whether advertising can support broader access without damaging trust. The outcome will shape whether the model expands beyond the U.S. or remains a limited experiment.</p>
+<p>The primary source is OpenAI's official post, “Our approach to advertising and expanding access to ChatGPT.” It is a statement of intent and guardrails, not a final product specification. For advertisers, the near-term question is whether OpenAI will offer clear inventory and measurement. For users, it is whether the free tier stays useful and the paid tiers remain ad-free. For OpenAI, the test is a referendum on a simple proposition: can advertising fund access without eroding the answer quality that makes ChatGPT worth using?</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/our-approach-to-advertising-and-expanding-access", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798477700",
+    slug: "anthropics-push-to-catch-claude-resellers-sparks-a-priv",
+    title: "Anthropic's push to catch Claude resellers sparks a privacy backlash - Business Insider",
+    deck: "Anthropic's push to catch Claude resellers sparks a privacy backlash Business Insider",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-28T16:55:00Z",
+    updatedAt: "2026-12-28T16:55:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/the-crucial-things-anthropics-jumbo-risk-factors-wont-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic's push to catch Claude resellers sparks a privacy backlash Business Insider...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<header>
+<h1>Anthropic Moves to Block Unauthorized Claude Resellers as Privacy Concerns Mount</h1>
+<p>San Francisco. Anthropic is intensifying efforts to identify and shut down third-party sellers offering access to its Claude AI models without authorization, according to reporting by Business Insider. The crackdown has triggered pushback from users and resellers who say the company's verification methods may expose sensitive customer data and compromise private conversations.</p>
+</header> <main>
+<p>Anthropic, the artificial intelligence safety and research firm behind the Claude family of large language models, sells direct API access to businesses and developers. A secondary market has emerged where resellers bundle Claude access into cheaper packages or wrap it inside consumer-facing applications. Anthropic's latest effort to police this market has drawn scrutiny over how the company plans to detect violations without overreaching into user data.</p> <h2>Why is Anthropic targeting Claude resellers?</h2>
+<p>Anthropic seeks to enforce its terms of service and prevent unauthorized redistribution of its API. The company argues that unapproved resellers bypass safety controls and create unmonitored paths to its models.</p> <p>Resellers typically purchase API credits at volume rates and resell them at a markup, or they integrate Claude into tools that do not clearly disclose the underlying model. Anthropic's position is that such arrangements violate its acceptable use policy and make it harder to monitor for misuse, including attempts to generate harmful content or evade rate limits.</p> <p>The company has not published a public list of detection methods. People familiar with the matter told Business Insider that Anthropic is looking at usage patterns, payment anomalies, and account behavior to spot resale operations. That investigative work has alarmed privacy experts who say any deep inspection of traffic could sweep up customer prompts and outputs.</p> <h3>What privacy risks have critics identified?</h3>
+<p>Privacy critics say enforcement could force resellers to disclose user logs or metadata that reveal individual chat histories. They warn this creates tension between stopping unauthorized sales and protecting confidential conversations.</p> <p>Some users on social media and developer forums have described receiving notices that their accounts were under review for possible resale activity. Others reported that Anthropic asked for documentation about end customers. Resellers say those requests can require them to turn over client lists, which they consider proprietary and sensitive.</p> <p>The backlash highlights a split in the AI industry between firms that treat model access as a tightly controlled enterprise product and those that treat it as a commodity. OpenAI, Anthropic's principal rival, has also restricted unauthorized reselling of its API, though it has faced less public scrutiny over the privacy mechanics of its enforcement.</p> <p>Anthropic has positioned itself as a safety-first developer, publishing research on constitutional AI and model alignment. That brand identity makes the current controversy more pointed. If the company is seen as prioritizing revenue protection over user privacy, it risks eroding trust with the enterprise customers it is trying to win.</p> <table border="1" cellpadding="8" cellspacing="0">
+<tr>
+<th style="text-align:left;">Item</th>
+<th style="text-align:left;">Detail</th>
+</tr>
+<tr>
+<td>Company</td>
+<td>Anthropic</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>Claude large language models</td>
+</tr>
+<tr>
+<td>Issue</td>
+<td>Unauthorized third-party resale</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Business Insider</td>
+</tr>
+<tr>
+<td>Core enforcement goal</td>
+<td>Protect API terms and safety controls</td>
+</tr>
+<tr>
+<td>Main criticism</td>
+<td>Potential privacy exposure during detection</td>
+</tr>
+</table> <p>The dispute also reflects the difficulty of policing API access in a market where model weights are not publicly released but inference endpoints are easy to resell. Developers can wrap Claude inside a chatbot, a browser extension, or a spreadsheet plugin without ever telling Anthropic who the end user is. That opacity is what the company says it is trying to reduce.</p> <p>Some resellers have stopped advertising Claude access outright, while others have moved to private Discord channels or invite-only marketplaces. Users who rely on resellers for lower-cost access say they now face higher prices or service interruptions. Anthropic has not provided a grace period for existing customers to migrate to direct contracts.</p> <p>Enterprise licensing terms remain undisclosed. Contract rates are currently negotiated behind closed doors. Public pricing has not been detailed in official release notes. Procurement costs will depend on volume agreements.</p> <p>Anthropic declined to comment on specific enforcement tactics in statements to Business Insider. The company said in general terms that it takes violations of its acceptable use policy seriously and that it works to protect customers and the broader ecosystem from abuse. Resellers contacted for this report did not immediately respond to requests for comment.</p> <p>The situation is still developing. Anthropic has not said how many accounts have been flagged or how many resellers have been cut off. Until it clarifies its detection process, users and resellers are left guessing how much of their data might be subject to review.</p>
+</main></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHlSQ0taN2RfRkxQTDJaTXNPSS0zbkFsQXZUM2xKbGtDZXJnUGVodk5wdEx6a0FjeUIzREJNNVotSnp1UHRvWnlCTnktUFpjaU5XQkdGaDhYN2JkSmt3Ymxlc3hvVUYyTjNOMGthTlhWT3dMODFvNU15RC1zT0EyYmJjWVpBQ3g5V0dyajV2aUk2T1Ja?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798470323",
     slug: "openai-partners-with-cerebras",
     title: "OpenAI partners with Cerebras",
