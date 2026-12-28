@@ -1,8 +1,21 @@
 {
-  "last_run_utc": "2026-12-28T18:01:46.147488+00:00",
+  "last_run_utc": "2026-12-28T18:52:11.262518+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
-  "guardrail_failures": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'How OpenAI Uses Codex to Accelerate Engineering' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and SoftBank Group partner with SB Energy' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Datadog uses Codex for system-level code review' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI for Healthcare: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Netomi's lessons for scaling agentic systems into the enterprise' after multiple attempts.",
+    "Google AI News: Failed to generate story content for '6 ways to stick to your 2027 resolutions with Search' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety - Bloomberg.com' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show' after multiple attempts."
+  ],
+  "guardrail_failures": [
+    "Word count guardrail failed (427 < 550) on 'Our approach to advertising and expanding access to ChatGPT'",
+    "Word count guardrail failed (688 < 1000) on 'Analysis: Investing in Merge Labs: Architecture and Benchmark Analysis'",
+    "Word count guardrail failed (58 < 1000) on 'Inside GPT-5 for Work: Architecture and Benchmark Analysis'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
