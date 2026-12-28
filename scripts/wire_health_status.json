@@ -1,15 +1,10 @@
 {
-  "last_run_utc": "2026-12-28T06:55:40.032692+00:00",
+  "last_run_utc": "2026-12-28T11:15:20.113847+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Introducing GPT-5.3-Codex' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: The next chapter for AI in the EU' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Introducing Prism: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Investing in Merge Labs: Architecture and Benchmark Analysis' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Introducing GPT-5.3-Codex' after multiple attempts."
   ],
-  "guardrail_failures": [
-    "Word count guardrail failed (427 < 550) on 'Our approach to advertising and expanding access to ChatGPT'"
-  ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
