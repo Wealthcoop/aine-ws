@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-28T17:08:20.918723+00:00",
+  "last_run_utc": "2026-12-28T18:01:46.147488+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Google AI News: Failed to generate story content for 'Analysis: 6 ways to stick to your 2027 resolutions with Search' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
