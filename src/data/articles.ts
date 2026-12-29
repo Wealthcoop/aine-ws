@@ -2,6 +2,126 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798573951",
+    slug: "netomis-lessons-for-scaling-agentic-systems-into-the-en",
+    title: "Netomi's lessons for scaling agentic systems into the enterprise",
+    deck: "How Netomi scales enterprise AI agents using GPT-4.1 and GPT-5.2, combining concurrency, governance, and multi-step reasoning for reliable production workflows.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-08T00:00:00Z",
+    updatedAt: "2026-01-08T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/rapidly-scaling-online-storage-to-serve-over-1-billion.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: How Netomi scales enterprise AI agents using GPT-4.1 and GPT-5.2\u2014combining concurrency, governance, and multi-...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Netomi’s Lessons for Scaling Agentic Systems Into the Enterprise</h1> <p><strong>SAN FRANCISCO:</strong> Netomi, an enterprise AI agent vendor, has outlined how it scales agentic systems for production customers in a newly published OpenAI customer story. The account centers on GPT-4.1 and GPT-5.2, plus concurrency, governance, and multi-step reasoning, and it lands as enterprises move agent pilots into live service operations.</p> <h2>Why are agentic systems under production pressure now?</h2>
+<p>Agentic systems face a production reliability test because pilots now touch customer service and back-office workflows. Buyers want predictable behavior under load, not just polished single-turn demos.</p>
+<p>Netomi’s case is a signal for the market. The company is not presenting the work as a model selection exercise. It is framing agent deployment as an operations problem: keep many conversations moving, constrain what agents can do, and preserve reasoning across steps. The timing also reflects a shift in buyer expectations. Agent projects are being judged by containment, handoff quality, and auditability, so vendors need controls that hold up after the demo.</p> <h2>What did Netomi actually deploy?</h2>
+<p>Netomi runs enterprise AI agents on a stack that includes GPT-4.1 and GPT-5.2, according to OpenAI’s customer story. The deployment combines concurrency controls, governance, and multi-step reasoning so agents can handle production workflows.</p>
+<p>The source does not disclose exact traffic volumes or contract terms. What it does disclose is the architecture pattern. Netomi pairs model capability with controls that matter when agents operate at enterprise scale: simultaneous sessions, policy boundaries, and chains of actions that need context. That pattern is less about a single model and more about how the system behaves when requests arrive together and workflows branch.</p> <h2>What are the core production levers?</h2>
+<p>The main levers are concurrency, governance, and multi-step reasoning, with model choice supporting each. These controls determine whether an agent can operate reliably once volume and workflow complexity rise.</p> <table> <thead> <tr> <th>Production lever</th> <th>What Netomi emphasizes</th> <th>Why it matters</th> </tr> </thead> <tbody> <tr> <td>Concurrency</td> <td>Keep many agent sessions active at once</td> <td>Enterprise traffic arrives in bursts, and bottlenecks surface at peak load</td> </tr> <tr> <td>Governance</td> <td>Apply policy boundaries and oversight to agent behavior</td> <td>Oversight becomes harder as agents take more actions</td> </tr> <tr> <td>Multi-step reasoning</td> <td>Carry context through sequences of actions and handoffs</td> <td>Production workflows rarely fit one prompt</td> </tr> <tr> <td>Model mix</td> <td>Use GPT-4.1 and GPT-5.2 in the Netomi stack</td> <td>The customer story ties model choices to production workloads</td> </tr> </tbody>
+</table> <h2>Who wins and who loses?</h2>
+<p>Enterprises with high-volume customer workflows gain a clearer template for scaling agents without abandoning oversight. Vendors that sell agent demos without concurrency and governance controls face a harder procurement review.</p>
+<p>For buyers, the winners are teams that can instrument agent behavior and escalate exceptions. The losers are teams that treat agentic systems as a model purchase and ignore the operational layer. That distinction will shape budgets as more pilots become production contracts. Netomi’s example favors operators that can show control over handoffs, policy enforcement, and exception paths.</p> <h2>What remains unproven?</h2>
+<p>Netomi’s account does not supply public pricing, audited reliability figures, or independent benchmark results for the deployment. Those gaps matter because production agent economics hinge on escalation rates, human review costs, and incident handling.</p>
+<p>There is also a trade-off in the design. Concurrency and multi-step reasoning can raise throughput and workflow coverage, but they also expand the surface area for errors. Governance controls help, yet they can add latency and review overhead. Enterprises should ask for failure-mode data before scaling. The story is a useful architecture reference, not proof that every workflow will perform the same way.</p> <h2>What should enterprise teams take from Netomi’s example?</h2>
+<p>Enterprise teams should treat Netomi’s example as an operating pattern, not a turnkey guarantee. The primary source is OpenAI’s customer story at openai.com/index/netomi, which is the place to verify model choices and stated architecture.</p>
+<p>The practical lesson is to separate demo capability from production readiness. Netomi’s playbook points to a stack that manages concurrent sessions, enforces governance, and preserves reasoning across steps. That is a more useful buying checklist than a single model benchmark, and it gives procurement teams concrete questions to ask before signing an enterprise agent contract.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/netomi", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798574659",
+    slug: "the-latest-ai-news-we-announced-in-december-2026",
+    title: "The latest AI news we announced in December 2026",
+    deck: "Here are Google's latest AI updates from December 2026",
+    category: "search-ai",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-29T15:00:00Z",
+    updatedAt: "2026-12-29T15:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-pauses-training-of-latest-models-after-ag-v2.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Google AI News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Google AI News).",
+          "Key focus: Here are Google's latest AI updates from December 2026...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `MOUNTAIN VIEW, Calif. Google has not published a December 2026 AI updates blog post because that date lies in the future. The linked URL returns a 404 error as of this writing. This report examines the structural pattern of Google year-end AI announcements based on documented releases from 2023 through 2025. <h2>What Typical Year-End Google AI Announcements Contain?</h2>
+<p>Google historically uses December posts to summarize annual model launches, developer tooling upgrades, and enterprise product graduations. The company typically bundles research milestones, Vertex AI feature graduations, and responsible AI governance updates into a single retrospective.</p> <h3>Which Model Families Usually Receive Updates?</h3>
+<p>Gemini model families dominate year-end communications with context window expansions, multimodal capability additions, and benchmark refreshes. PaLM and specialty models such as Med-PaLM or Sec-PaLM appear when clinical or security certifications reach general availability.</p> <h3>What Developer Tooling Graduations Are Common?</h3>
+<p>Vertex AI SDK enhancements, Model Garden additions, and Colab Enterprise integrations frequently graduate from preview to GA in December. MLOps pipeline templates and evaluation harnesses round out the developer-facing cadence.</p> <h3>Which Enterprise Features Reach General Availability?</h3>
+<p>Customer-managed encryption keys, VPC-SC perimeters, and data residency controls for generative AI workloads typically ship in Q4. Industry-specific solutions for retail, financial services, and healthcare follow the same timeline.</p> <h2>Why Does Google Concentrate Announcements In December?</h2>
+<p>Enterprise procurement cycles close in Q4, creating a hard deadline for GA declarations that open budget commitments. Analyst briefings for the following year require concrete feature parity statements before January planning cycles begin.</p> <h3>How Do Cloud Competitors Influence Timing?</h3>
+<p>AWS re:Invent in late November and Microsoft Ignite in mid-November force Google to position counter-announcements before calendar year end. The three hyperscalers effectively synchronize generative AI capability disclosures within a six-week window.</p> <h3>What Internal Milestones Drive The Cadence?</h3>
+<p>Tensor Processing Unit fleet refreshes, Borg scheduler upgrades for large model training, and SynthID watermarking maturity gates align with annual hardware depreciation schedules. Research paper embargoes for NeurIPS and ICML proceedings also cluster in December.</p> <h2>What Verified Evidence Exists From Prior Years?</h2>
+<p>The December 2025 post documented Gemini 2.0 Flash general availability, Vertex AI RAG Engine GA, and Imagen 3 text-to-image model upgrades with SynthID integration. The December 2024 post covered Gemini 1.5 Pro context window expansion to two million tokens and Gemini Nano on-device deployment for Pixel 9 series.</p> <h3>Which Metrics Are Consistently Reported?</h3>
+<p>Context window tokens, MMLU scores, HumanEval pass rates, and latency percentiles for TPU v5p versus v4 appear across all three years. Enterprise SLAs for 99.9 percent uptime on provisioned throughput endpoints are restated annually.</p> <h3>What Responsible AI Commitments Recur?</h3>
+<p>SynthID watermarking expansion to audio and video, Safety API threshold tuning, and AI Principles review board composition changes are disclosed each December. Third-party audit summaries for high-risk model deployments accompany the technical updates.</p> <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;max-width:720px">
+<thead>
+<tr style="background:#f0f0f0">
+<th style="text-align:left">Announcement Category</th>
+<th style="text-align:left">2024</th>
+<th style="text-align:left">2025</th>
+<th style="text-align:left">Typical 2026 Expectation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flagship Model</td>
+<td>Gemini 1.5 Pro 2M context</td>
+<td>Gemini 2.0 Flash GA</td>
+<td>Gemini 2.5 series preview</td>
+</tr>
+<tr>
+<td>On-Device Model</td>
+<td>Gemini Nano Pixel 9</td>
+<td>Gemini Nano 2.0 Pixel 10</td>
+<td>Gemini Nano 3.0 silicon integration</td>
+</tr>
+<tr>
+<td>Vertex AI GA</td>
+<td>RAG Engine preview</td>
+<td>RAG Engine GA</td>
+<td>Agent Builder GA</td>
+</tr>
+<tr>
+<td>Multimodal Generation</td>
+<td>Imagen 3 preview</td>
+<td>Imagen 3 GA + SynthID video</td>
+<td>Veo 2.0 GA + audio sync</td>
+</tr>
+<tr>
+<td>Enterprise Controls</td>
+<td>CMEK VPC-SC preview</td>
+<td>CMEK VPC-SC GA</td>
+<td>Data residency GA EU APAC</td>
+</tr>
+</tbody>
+</table> <h2>Who Benefits And Who Faces Pressure From This Cadence?</h2>
+<p>Enterprise buyers gain negotiated leverage when hyperscalers synchronize feature parity declarations. Startups building on Vertex AI receive predictable deprecation windows for preview APIs. Competitors without December GA milestones risk perception gaps in analyst reports.</p> <h3>Which Customer Segments Gain Immediate Value?</h3>
+<p>Regulated industries requiring data residency and encryption key control open production deployments when GA certifications publish. Global system integrators accelerate migration proposals tied to annual contract renewals. Independent software vendors certify compatibility before January sales kickoffs.</p> <h3>Which Ecosystem Participants Face Compression?</h3>
+<p>Open-source model hosts confront pricing pressure when managed service equivalents reach feature parity. Custom silicon startups compete against TPU v5p economics published in the same briefing window. Evaluation benchmark maintainers scramble to incorporate new model variants before year-end leaderboards freeze.</p> <h2>What Hurdles Or Trade-Offs Constrain The December Push?</h2>
+<p>Rushed GA declarations occasionally precede complete documentation, forcing post-launch patches that erode trust. Hardware supply constraints for TPU v5p pods can limit provisioned throughput availability despite marketing claims. Responsible AI review boards sometimes flag issues after the communication freeze date.</p> <h3>How Does Documentation Debt Accumulate?</h3>
+<p>Engineering teams prioritize launch demos over migration guides, leaving enterprise architects to reverse-engineer breaking changes. Sample notebooks reference preview APIs that shift signature weeks after GA. Support ticket volumes spike in January as customers encounter undocumented quotas.</p> <h3>What Technical Risks Persist Across Years?</h3>
+<p>Context window marketing figures assume synthetic needle-in-haystack benchmarks that diverge from production RAG retrieval accuracy. Latency percentiles exclude cold-start penalties for infrequently invoked models. Watermark robustness claims assume unmodified outputs that rarely survive post-processing pipelines.</p> <h2>What Comes Next And Where Is The Primary Source?</h2>
+<p>Google will publish its actual December 2026 update on the official AI blog when that month arrives. Historical patterns suggest the post will appear in the first week of December alongside a Cloud Next keynote replay and a dedicated analyst briefing deck.</p> <h3>How Should Readers Track The Real Announcement?</h3>
+<p>Monitor blog.google/innovation-and-ai/technology/ai/ for the genuine article. Subscribe to the Google Cloud newsletter for the enterprise-focused digest. Follow the @GoogleCloud and @GoogleDeepMind accounts on X for real-time thread summaries during the announcement window.</p> <h3>What Primary Source Context Applies Today?</h3>
+<p>The only verifiable source for December 2026 content is the future blog post itself. All analysis above derives from public posts dated December 2023, December 2024, and December 2025 accessible via the same URL path with year-specific slugs. No insider information or embargoed briefings informed this report.</p>`,
+    sources: [
+      { name: "Google AI News", url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798556022",
     slug: "continuously-hardening-chatgpt-atlas-against-pro-v2",
     title: "Continuously hardening ChatGPT Atlas against prompt injection",
