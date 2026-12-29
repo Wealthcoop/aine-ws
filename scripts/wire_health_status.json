@@ -1,10 +1,15 @@
 {
-  "last_run_utc": "2026-12-28T22:06:27.818583+00:00",
+  "last_run_utc": "2026-12-29T02:54:33.520772+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic - PYMNTS.com' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI for Healthcare: Architecture and Benchmark Analysis' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (859 < 1000) on 'Analysis: Netomi's lessons for scaling agentic systems into the enterprise'",
+    "Word count guardrail failed (658 < 1000) on 'Analysis: Announcing OpenAI Grove Cohort 2'",
+    "Word count guardrail failed (207 < 1000) on 'Analysis: Anthropic Uses Scientists' Research While Blocking Their Work - \uc870\uc120\uc77c\ubcf4'",
+    "Word count guardrail failed (316 < 550) on 'StartLux releases AI software code with a license excluding Anthropic - Superpower Daily'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
