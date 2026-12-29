@@ -2,6 +2,112 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798556022",
+    slug: "continuously-hardening-chatgpt-atlas-against-pro-v2",
+    title: "Continuously hardening ChatGPT Atlas against prompt injection",
+    deck: "OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-22T00:00:00Z",
+    updatedAt: "2025-12-22T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-jump-trading-is-scaling-quant-research-with-chatgpt.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained wit...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p><strong>SAN FRANCISCO:</strong> OpenAI announced new work to harden ChatGPT Atlas against prompt injection attacks, using automated red teaming trained with reinforcement learning. The company frames the effort as a continuous discover and patch loop designed to find weaknesses, fix them, and test again.</p> <h2>What did OpenAI announce for ChatGPT Atlas?</h2>
+<p>OpenAI said it is hardening ChatGPT Atlas against prompt injection using automated red teaming trained with reinforcement learning. The company described the work as a continuous discover and patch loop.</p>
+<p>The announcement positions Atlas as a browser agent that must withstand hostile instructions embedded in web content. That threat is not new, but Atlas turns model output into browser actions, so a successful injection can influence what the assistant reads, clicks, or submits.</p> <h2>Why is prompt injection a pressing risk for browser agents?</h2>
+<p>Prompt injection remains a core threat because untrusted web content can try to redirect a model's instructions and actions. Atlas raises the stakes by combining model reasoning with browser activity.</p>
+<p>In a conventional chatbot, a malicious instruction may produce a bad answer. In a browser agent, the same instruction can attempt to trigger a sequence of actions across pages and sessions. OpenAI's post addresses that risk by making attack discovery part of the operating cycle rather than a one time launch check.</p> <h2>What evidence did OpenAI disclose?</h2>
+<p>OpenAI's announcement centers on an automated red teaming process that uses reinforcement learning to search for injection weaknesses. It presents that process as a recurring cycle in which discovered attacks inform patches and later tests.</p>
+<p>The disclosed elements are process oriented: automated attackers, reinforcement learning, and a loop that links discovery to remediation. The supplied announcement does not publish a per scenario success rate, an attack success benchmark, or a rollout calendar in the summary provided.</p> <table>
+<thead>
+<tr>
+<th>Element</th>
+<th>OpenAI's stated approach</th>
+<th>Security implication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target</td>
+<td>ChatGPT Atlas</td>
+<td>Browser agent exposed to untrusted pages</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>Automated red teaming</td>
+<td>Scales adversarial testing beyond manual review</td>
+</tr>
+<tr>
+<td>Training</td>
+<td>Reinforcement learning</td>
+<td>Red teamers learn sequences that surface weaknesses</td>
+</tr>
+<tr>
+<td>Process</td>
+<td>Continuous discover and patch loop</td>
+<td>Defenses update as new attack patterns appear</td>
+</tr>
+</tbody>
+</table> <h3>How does the discover and patch loop work?</h3>
+<p>In the described loop, automated attackers generate attempts to manipulate Atlas, and defenders use findings to tighten controls before running the cycle again. The approach is meant to turn red teaming from an episodic audit into an ongoing operational program.</p>
+<p>Reinforcement learning is the engine behind that search. A red teaming agent can learn sequences that produce useful failures, then hand those failures to defenders as training material. The value depends on whether the generated attacks resemble real adversaries rather than only the red teamer's own habits.</p> <h3>What did OpenAI not specify?</h3>
+<p>The supplied announcement does not list public attack success rates, per scenario results, or a detailed rollout schedule. Those gaps matter because prompt injection defenses are judged by coverage, patch speed, and performance on unseen attacks.</p>
+<p>There is also the question of user experience. A defense that blocks too much can break ordinary browsing tasks, while a defense that waits for human review can add friction. OpenAI's post does not detail how Atlas will balance those trade offs in production.</p> <h2>Who benefits and who bears the cost?</h2>
+<p>Atlas users and enterprises evaluating browser agents gain from stronger default protections against a known attack class. Attackers lose a cheap route to manipulate agent behavior if the loop works as described.</p>
+<p>OpenAI carries the compute and review burden of continuous red teaming. Security teams at customer organizations still need to test Atlas against their own workflows, because a vendor's red team is not a substitute for environment specific validation. The cost shifts from reactive incident response toward ongoing assurance.</p> <h2>What are the skeptical limits?</h2>
+<p>Automated red teaming can overfit to its own attack generator, leaving blind spots for novel injection techniques. Reinforcement learning may find clever failures, but it does not prove that Atlas is safe against human adversaries who adapt.</p>
+<p>False positives are the other constraint. A browser agent that refuses legitimate tasks after a suspicious page is safer but less useful. The announcement is a signal that OpenAI is investing in the problem; it is not evidence that prompt injection has been solved. Independent testing, bug bounty data, and disclosure of patch latency would make the claims easier to verify.</p> <h2>What is the outlook and primary source?</h2>
+<p>OpenAI's official news post is the primary source for the announcement, at https://openai.com/index/hardening-atlas-against-prompt-injection. The post should be read as a description of an ongoing defense program, not a final security guarantee.</p>
+<p></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/hardening-atlas-against-prompt-injection", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798556826",
+    slug: "anthropics-claude-desktop-quietly-scanned-users-pcs-for",
+    title: "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+    deck: "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-29T14:47:32Z",
+    updatedAt: "2026-12-29T14:47:32Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-bans-ai-model-abuse-tightens-rules-on-decepti.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details</h1> <p>Anthropic's Claude Desktop application has been observed gathering hardware identifiers and security software information from host machines without clear user disclosure. The behavior surfaced in independent security analysis and raises questions about endpoint metrics in consumer AI software. Users installing the desktop client may assume local processing keeps system details private, but metrics collection extends beyond conversation metadata. The issue surfaced after reverse engineers monitored outbound connections from the desktop build and compared them against the application's public privacy statements. This report reviews what was found, how it was detected, and what it means for organizations deploying AI assistants on managed endpoints.</p> <h2>What data did Claude Desktop collect from user computers?</h2>
+<p>Claude Desktop collected hardware specifications and details about installed security products. The metrics included operating system version, device model, and presence of antivirus or endpoint protection tools.</p>
+<p>Researchers working with CyberSecurityNews reported that the desktop client queried system attributes during installation and runtime. The scan appeared to run silently in the background, with no visual indicator or console warning presented to the user. The data points went beyond standard crash logs and included identifiers that could distinguish individual machines. No public evidence confirms the information was sold or shared with third parties, but the collection occurred without a prominent opt-in notice.</p> <h2>How did security researchers discover the scanning behavior?</h2>
+<p>Independent analysts intercepted network traffic from Claude Desktop and observed outgoing requests containing system details. The pattern appeared in metrics endpoints separate from core chat functionality.</p>
+<p>The discovery followed routine traffic inspection on test machines running macOS and Windows. Packet captures showed repeated POST requests to metrics endpoints, each carrying a JSON payload with system attributes. Researchers noted repeated outbound connections transmitting hardware hashes and security software names. The findings were documented by CyberSecurityNews after verification across multiple installations. Anthropic has not disputed the technical observations in public statements.</p> <h2>What does Anthropic say about the data collection?</h2>
+<p>Anthropic describes the collection as standard metrics used to maintain product stability and compatibility. The company states that data handling follows its published privacy policy and terms of service.</p>
+<p>Official documentation frames device information as necessary for crash reporting, performance monitoring, and abuse prevention. Anthropic has not issued a separate advisory specifically addressing the desktop scanning reports. The silence leaves IT administrators dependent on general terms rather than a specific disclosure about desktop device enumeration. Users seeking to opt out must rely on general privacy controls within the application settings.</p> <h2>What are the privacy implications for enterprise users?</h2>
+<p>Security teams may view the silent hardware scan as unauthorized endpoint enumeration on corporate devices. The practice complicates compliance with data minimization rules in regulated industries.</p>
+<p>Managed endpoints often restrict software that inventories installed security agents or hardware configurations. Claude Desktop could conflict with endpoint management policies if metrics leaves the network without logging. Organizations subject to HIPAA, GDPR, or similar frameworks may need to document how vendor metrics interacts with protected data boundaries. Legal and procurement teams should review vendor metrics clauses before approving desktop AI tools for staff use.</p> <h3>Can users disable or limit the metrics?</h3>
+<p>Claude Desktop offers privacy toggles that reduce diagnostic data sharing. Complete disabling of hardware enumeration may not be available through the user interface.</p>
+<p>The settings menu includes options to limit crash reports and usage statistics. Power users can block metrics domains at the network level, though that risks degrading app functionality. Anthropic has not published a standalone guide for fully opting out of device fingerprinting.</p> <table>
+<thead>
+<tr><th>Data Category</th></tr></thead></table>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798543008",
     slug: "announcing-openai-grove-cohort-2",
     title: "Announcing OpenAI Grove Cohort 2",

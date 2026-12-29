@@ -1,12 +1,14 @@
 {
-  "last_run_utc": "2026-12-29T11:25:26.484626+00:00",
+  "last_run_utc": "2026-12-29T15:07:06.449381+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Netomi's lessons for scaling agentic systems into the enterprise' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Analysis: Netomi's lessons for scaling agentic systems into the enterprise' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Analysis: One in a million: celebrating the customers shaping AI's future' after multiple attempts.",
+    "The Verge AI Wire: Failed to generate story content for 'Claude's office suite is a logical step toward workplace slopification' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (689 < 1000) on 'OpenAI for Healthcare: Architecture and Benchmark Analysis'"
+    "Word count guardrail failed (771 < 1000) on 'OpenAI for Healthcare: Architecture and Benchmark Analysis'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
