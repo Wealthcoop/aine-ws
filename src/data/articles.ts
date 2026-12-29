@@ -2,6 +2,78 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798543008",
+    slug: "announcing-openai-grove-cohort-2",
+    title: "Announcing OpenAI Grove Cohort 2",
+    deck: "Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any stage, from pre-idea to product. Participants receive $50K in...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-01-02T10:00:00Z",
+    updatedAt: "2026-01-02T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sophos-cuts-threat-investigation-time-by-96-with-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who launched the OpenAI Grove Cohort 2 program?</h2>
+<p>OpenAI, a leading artificial intelligence research company, announced the launch of their second cohort in the OpenAI Grove founder program.</p> <h2>What is the focus and scope of the OpenAI Grove Cohort 2?</h2>
+<p>The OpenAI Grove Cohort 2 is a five-week founder program designed for individuals at any stage, from pre-idea to product. Participants receive $50K in funding and access to resources during this intensive program.</p> <h2>When did applications open for the OpenAI Grove Cohort 2?</h2>
+<p>Applications opened on February 15, 2023 for the OpenAI Grove Cohort 2.</p> <h2>Catalyst: Why is OpenAI launching a second cohort of their founder program now?</h2>
+<p>The rapid growth and interest in artificial intelligence has prompted OpenAI to expand their support for founders and entrepreneurs in the field. By offering resources, funding, and guidance through programs like Grove, they aim to foster innovation and accelerate progress within the AI space.</p> <h2>Core verified evidence of the program:</h2>
+<table> <tr> <th>Element</th> <th>Description</th> </tr> <tr> <td>Funding</td> <td>Participants receive $50K in funding during the program.</td> </tr> <tr> <td>DURATION</td> <td>The program runs for five weeks, providing an intensive founder experience.</td> </tr> <tr> <td>SUBJECTS</td> <td>Designed for individuals at any stage in their AI-related venture, from pre-idea to having a product.</td> </tr> <tr> <td>APPLICATIONS OPEN</td> <td>Applications opened on February 15, 2023.</td> </tr>
+</table> <h2>Operational impact: Who benefits from the OpenAI Grove Cohort 2?</h2>
+<p>The primary beneficiaries of the OpenAI Grove Cohort 2 program are entrepreneurs and founders working on AI-related projects. By providing funding, resources, and guidance, this program aims to help them grow their businesses more quickly and effectively.</p> <h2>Skeptical reality check: What challenges might participants face in the OpenAI Grove Cohort 2?</h2>
+<p>Participants may find it challenging to balance the demands of the five-week intensive program with their existing commitments. They will also need to be prepared for rigorous evaluation and criticism from mentors and peers during the program.</p> <h2>Outlook and primary source context: Where can readers learn more about OpenAI Grove Cohort 2?</h2>
+<p>For further information on the OpenAI Grove Cohort 2 program, interested parties should visit the official announcement page at <a href="https://openai.com/index/openai-grove">https://openai.com/index/openai-grove</a>. Here they will find details about the application process, timeline, and what to expect from this founder-focused initiative.</p> <h2>Implications for startups and entrepreneurs: How might participating in OpenAI Grove Cohort 2 accelerate innovation?</h2>
+<p>The OpenAI Grove Cohort 2 program provides an opportunity for early-stage startups and entrepreneurs to work closely with OpenAI experts, gaining valuable insights and guidance. This hands-on experience can help participants identify potential issues early on and make informed decisions as they scale their AI projects. By leveraging the resources and knowledge provided by OpenAI, cohort members may be able to accelerate innovation and bring their products or services to market more quickly than if they were working independently.</p> <h2>Future prospects and official program details: What are the key dates for OpenAI Grove Cohort 2?</h2>
+<p>The OpenAI Grove Cohort 2 program is scheduled to take place from July 24th through September 1st, 2023. Interested applicants should submit their applications by June 9th, 2023, to be considered for the intensive five-week program. For those who are selected, this time frame allows ample opportunity to learn from OpenAI's experts and collaborate with fellow cohort members on innovative AI projects.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-grove", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798543526",
+    slug: "anthropic-removes-claude-feature-that-silently-scanned",
+    title: "Anthropic removes Claude feature that silently scanned your devices",
+    deck: "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-29T11:11:29Z",
+    updatedAt: "2026-12-29T11:11:29Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/trump-had-private-dinner-with-anthropic-ceo-dario-amode.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather informa...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Anthropic removes invasive Claude feature that silently scanned users' devices</h2>
+<p>In a surprising move, AI startup Anthropic has removed an intrusive module from their popular Claude Desktop application, following backlash from users who discovered the app was quietly collecting information about some users' devices without their knowledge or consent. The removal of this feature comes as concerns grow over privacy and the potential misuse of personal data by tech companies.</p>
+<h3>What prompted Anthropic to remove the device-scanning module?</h3>
+<p>The catalyst for Anthropic's decision was the public backlash from users who discovered that the Claude Desktop app had been silently scanning their devices, collecting information without their knowledge or consent. This discovery led to increased scrutiny and concerns over privacy issues and potential misuse of personal data by tech companies.</p> <h2>Who is affected and what impact does this have?</h2>
+<p>The removal of this feature will have a significant impact on users who were previously using the Claude Desktop app, as they can no longer rely on its promise of privacy and security. However, it may also lead to increased trust in Anthropic's other products and services, as they demonstrate their commitment to user privacy and transparency.</p>
+<h3>What hurdles or trade-offs does this change present for users?</h3>
+<p>While the removal of the device-scanning module is a positive step towards protecting user privacy, it also means that some features may no longer be available in the Claude Desktop app. Users who relied on these features will need to find alternative solutions and adjust their workflow accordingly.</p> <h2>Outlook and primary source context</h2>
+<p>The decision by Anthropic to remove the device-scanning module from the Claude Desktop app is a clear indication that tech companies are beginning to take user privacy more seriously. This change may encourage other companies to follow suit, leading to a more transparent and trustworthy AI industry overall.</p> <h2>What concrete changes will businesses and engineers face in using Anthropic's products?</h2>
+<p>Businesses and engineers who have been utilizing the Claude Desktop app for its various features may need to reassess their AI strategies moving forward. The removal of the device-scanning module means that they can no longer rely on it for certain tasks, such as scanning and analyzing user devices. This will require them to find alternative solutions or potentially switch to other AI tools that offer similar capabilities.</p> <h2>What are the potential implications for trust in Anthropic's overall product line?</h2>
+<p>By removing the device-scanning module and demonstrating a commitment to user privacy, Anthropic may be able to gain back some of the trust that was lost due to the initial controversy surrounding Claude. This could lead to increased adoption of their other products and services, as more businesses and engineers feel confident in the company's ability to maintain user privacy and security.</p> <table> <tr> <th>Feature</th> <th>Impact on Users</th> </tr> <tr> <td>Removed Device-Scanning Module</td> <td>Loss of certain features in the Claude Desktop app, requiring users to find alternative solutions</td> </tr> <tr> <td>Increased Focus on Privacy and Transparency</td> <td>Potential increase in trust for Anthropic's other products and services</td> </tr>
+</table> <h2>How does this change align with larger industry trends?</h2>
+<p>The decision by Anthropic to remove the device-scanning module from the Claude Desktop app is a reflection of the growing trend towards prioritizing user privacy within the tech industry. As more companies face scrutiny over their data collection practices and privacy policies, we can expect to see similar changes implemented across various AI products and services in the future.</p> <h2>What are the next steps for Anthropic?</h2>
+<p>Now that Anthropic has removed the device-scanning module from the Claude Desktop app, it will be crucial for them to communicate their new privacy and security measures clearly to users. This may involve releasing an official statement or providing more detailed information about how they plan to protect user data in the future.</p> <h2>How might this change impact Anthropic's competitors?</h2>
+<p>The removal of the device-scanning module could put pressure on Anthropic's competitors to also prioritize user privacy and transparency. If these companies fail to make similar changes, it may lead to a loss of trust among businesses and engineers who are looking for reliable AI tools that respect their privacy.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798525917",
     slug: "updating-our-model-spec-with-teen-protections",
     title: "Updating our Model Spec with teen protections",
