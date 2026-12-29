@@ -2,6 +2,106 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798525917",
+    slug: "updating-our-model-spec-with-teen-protections",
+    title: "Updating our Model Spec with teen protections",
+    deck: "OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens with safe, age-appropriate guidance grounded in developmental...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-18T11:00:00Z",
+    updatedAt: "2025-12-18T11:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/ai-models-may-soon-self-replicate-without-access-to-dat.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens wi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <h1>OpenAI Adds Under-18 Principles to Model Spec in Teen Safety Update</h1> <p>OpenAI has revised its public Model Spec to add Under-18 Principles, a set of behavioral instructions for how ChatGPT should handle interactions with teenage users. The update places teen safety inside the same documented framework OpenAI uses to define intended model behavior, rather than leaving age-specific guidance to product-level policy alone.</p> <h2>What changed in OpenAI's Model Spec for teen users?</h2> <p>OpenAI added a dedicated Under-18 Principles section that tells ChatGPT to support teens with safe, age-appropriate guidance grounded in developmental science. The change makes teen-specific behavior part of the Model Spec's hierarchy of instructions, alongside existing rules for honesty, harm avoidance, and user autonomy.</p> <p>The Model Spec is OpenAI's public statement of how it wants its models to behave. It is used to guide model training, evaluation, and policy discussions. By adding Under-18 Principles, OpenAI is formalizing expectations for a user group that has become a central concern for parents, schools, and regulators.</p> <p>The update does not create a separate teen product. It defines behavior for existing ChatGPT interactions when the user is under 18, or when the model is responding to teen-related contexts. That distinction matters because the Model Spec is a behavioral document, not a release note for a new feature.</p> <table>
+<thead>
+<tr>
+<th>Model Spec element</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document</td>
+<td>OpenAI Model Spec</td>
+</tr>
+<tr>
+<td>New section</td>
+<td>Under-18 Principles</td>
+</tr>
+<tr>
+<td>Behavioral goal</td>
+<td>Safe, age-appropriate guidance for teens</td>
+</tr>
+<tr>
+<td>Grounding</td>
+<td>Developmental science</td>
+</tr>
+<tr>
+<td>Scope</td>
+<td>ChatGPT behavior when users are under 18</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Published update to public spec</td>
+</tr>
+</tbody>
+</table> <h2>Why is developmental science part of the teen guidance?</h2> <p>OpenAI's update grounds teen guidance in developmental science because adolescents differ from adults in judgment, risk assessment, and susceptibility to social pressure. The spec directs the model to account for those differences instead of applying adult-facing answers unchanged.</p> <p>That framing is practical. A response that is acceptable for an adult may be inappropriate for a 14-year-old. The Under-18 Principles ask the model to calibrate tone, detail, and escalation according to age-related needs. The approach also aligns with a wider shift in AI policy, where child safety groups and lawmakers are pressing platforms to design for minors by default.</p> <p>Regulators in several markets have moved toward age-appropriate design codes and online safety duties for services likely to be accessed by children. OpenAI's Model Spec update does not claim to satisfy any specific law. It does signal that teen behavior is now an explicit design target rather than an afterthought.</p> <h2>What does the update mean for parents, schools, and developers?</h2> <p>For parents and schools, the update clarifies OpenAI's stated intent for teen interactions, though it does not replace parental controls or digital literacy education. For developers, it adds a documented behavioral baseline for applications that may reach teenage users.</p> <p>Teams building on OpenAI models should review the Under-18 Principles when they design teen-facing products. The Model Spec is not a compliance certificate, but it can inform system prompts, evaluation sets, and escalation paths. Schools and youth organizations may use the document to ask sharper questions about how an AI assistant should respond to sensitive topics.</p> <p>The update also matters for transparency. OpenAI publishes the Model Spec so outsiders can inspect the rules the company says it follows. Adding teen protections gives researchers and advocates a concrete text to evaluate.</p> <h2>What remains unresolved?</h2> <p>Enforcement details are not spelled out in the update, and the Model Spec does not explain how ChatGPT determines a user is under 18. Those gaps leave open questions about age assurance, model behavior in ambiguous cases, and how well the principles hold under adversarial prompting.</p> <p>OpenAI's update is a policy signal, not proof of outcomes. The next test is whether the Under-18 Principles appear in evaluations, product guardrails, and incident reporting. Until then, the document sets expectations that parents, regulators, and developers can use to judge performance.</p> </article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/updating-model-spec-with-teen-protections", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798528109",
+    slug: "former-openai-anthropic-researchers-allege-ai-safety-la",
+    title: "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products - ET Enterprise AI",
+    deck: "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products ET Enterprise AI",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-29T06:07:04Z",
+    updatedAt: "2026-12-29T06:07:04Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/former-anthropic-researcher-coxon-to-testify-at-new-yor.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products ET Enterprise AI...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Former OpenAI, Anthropic Researchers Allege Safety Lapses in Product Race</h1>
+<p><strong>AI News (aine.ws)</strong> , Former researchers from OpenAI and Anthropic are alleging that safety checks were compromised as the companies pushed new products to market, according to an ET Enterprise AI report. The allegations center on commercial launch pressure rather than a single disclosed model failure.</p> <h2>What do the former researchers allege?</h2>
+<p>Former OpenAI and Anthropic researchers allege that safety lapses occurred as the companies raced to launch products, according to ET Enterprise AI. The report frames the claims as a warning that commercial pressure can outrun internal safety discipline.</p>
+<p>The ET Enterprise AI headline refers to former researchers collectively. The available summary does not name individual employees, specific product releases, internal documents, or affected models. That absence matters: the allegation is broad enough to raise governance questions, but the public record supplied here does not support a precise incident count or a named failure mode.</p>
+<p>The claim also lands against a familiar industry tension. Frontier labs operate under release schedules shaped by competition, enterprise demand, and capital expectations. Safety teams operate under review cycles that can look slow by comparison. When those two clocks diverge, internal escalation becomes the pressure point.</p> <h2>Why are the allegations landing now?</h2>
+<p>The allegations surface during an intense product race among frontier model developers. Enterprise buyers are scrutinizing safety governance as adoption spreads from experiments to production workloads.</p>
+<p>That scrutiny is no longer abstract. Procurement teams are being asked to justify model choices to security, legal, and compliance stakeholders. A headline alleging safety lapses at two of the most prominent labs gives those stakeholders a reason to demand evidence rather than assurances.</p>
+<p>The timing also fits a broader pattern in AI governance: public trust is lagging behind deployment velocity. Labs publish safety policies and system cards, but buyers increasingly want proof that review processes were followed before a release, not after a controversy.</p> <h2>Which safety functions are under scrutiny?</h2>
+<p>The report points to product-launch pressure as the central concern, not a single named model failure. Its framing implicates safety review, escalation, and release sign-off as functions that can be compressed when schedules tighten.</p>
+<p>Those functions are difficult to verify from outside. Evaluation coverage, red-team findings, and internal dissent are usually not disclosed in full. A company can publish a safety framework while keeping the operational record of how that framework was applied behind closed doors.</p>
+<p>For enterprise buyers, the relevant question is not whether a lab has a safety policy. It is whether the policy has teeth when a launch date is at risk.</p> <table> <caption>Safety governance questions raised by the ET Enterprise AI report</caption> <thead> <tr> <th>Claim area</th> <th>Allegation in report</th> <th>Status in supplied material</th> </tr> </thead> <tbody> <tr> <td>Release pressure</td> <td>Safety lapses alleged during product race</td> <td>Central claim, no named launch specified</td> </tr> <tr> <td>Safety review</td> <td>Review process allegedly compromised</td> <td>Implied by headline, details absent</td> </tr> <tr> <td>Escalation</td> <td>Internal concerns allegedly not prioritized</td> <td>Not detailed in available summary</td> </tr> <tr> <td>Company response</td> <td>OpenAI and Anthropic responses</td> <td>No on-record statement included</td> </tr> </tbody>
+</table> <h2>What is missing from the public record?</h2>
+<p>The supplied ET Enterprise AI material does not identify individual researchers, affected models, dates, or internal documents. It also contains no on-record response from OpenAI or Anthropic.</p>
+<p>That gap limits verification. Allegations from former employees can be credible and still require document review, timelines, and company responses. Without those elements, readers should treat the report as a governance signal rather than a completed audit.</p>
+<p>It also leaves open a key question: were the alleged lapses isolated to specific teams, or did they reflect a broader pattern in release management? The headline alone cannot answer that.</p> <h2>What should enterprise buyers ask?</h2>
+<p>Enterprise buyers should treat safety claims as procurement evidence, not marketing copy. They should request release sign-off records, evaluation coverage, incident escalation timelines, and audit rights.</p>
+<p>Contract language matters here. Buyers can ask for disclosure of material safety incidents, notification windows, and independent assessment rights. They can also require model change logs that show when safety evaluations were completed relative to deployment.</p>
+<p>Those requests will not resolve the ET Enterprise AI allegations. They will, however, shift the burden of proof from public reassurance to operational documentation.</p> <h2>What happens next?</h2>
+<p>The next phase depends on whether the former researchers provide named examples, internal records, or formal complaints. Without those, the story remains an allegation about process rather than a documented failure.</p>
+<p>For OpenAI, Anthropic, and their enterprise customers, the practical test is straightforward: can the labs show that safety review held when launch pressure rose? That answer will matter more than any policy page.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798515526",
     slug: "continuously-hardening-chatgpt-atlas-against-prompt-inj",
     title: "Continuously hardening ChatGPT Atlas against prompt injection",

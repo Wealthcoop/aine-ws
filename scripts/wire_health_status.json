@@ -1,16 +1,21 @@
 {
-  "last_run_utc": "2026-12-29T04:20:10.678348+00:00",
+  "last_run_utc": "2026-12-29T07:08:29.652544+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Analysis: OpenAI for Healthcare: Architecture and Benchmark Analysis' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: Netomi's lessons for scaling agentic systems into the enterprise' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI for Healthcare: Architecture and Benchmark Analysis' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Netomi's lessons for scaling agentic systems into the enterprise' after multiple attempts.",
     "OpenAI Official News: Failed to generate story content for 'One in a million: celebrating the customers shaping AI's future' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Continuously hardening ChatGPT Atlas against prompt injection' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'AI literacy resources for teens and parents' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Collected User Keyboard Data Without Consent in Claude App - \uc870\uc120\uc77c\ubcf4' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Research Restrictions Draw Scientist's Ire - remio' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic withdraws Claude fraud-prevention test amid privacy concerns, says data will be deleted - The' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Claude Maker's Engineer Said AI Should Be Allowed To Kill. It Reacts - NDTV' after multiple attempts."
   ],
   "guardrail_failures": [
-    "Word count guardrail failed (416 < 1000) on 'Analysis: Announcing OpenAI Grove Cohort 2'",
-    "Word count guardrail failed (587 < 1000) on 'Analysis: Anthropic removes hidden Claude Desktop module after privacy backlash over device checks - Interesting Engineering'"
+    "Word count guardrail failed (448 < 1000) on 'Analysis: Announcing OpenAI Grove Cohort 2'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
