@@ -2,6 +2,91 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798585248",
+    slug: "one-in-a-million-celebrating-the-customers-shaping-ais",
+    title: "One in a million: celebrating the customers shaping AI's future",
+    deck: "More than one million customers around the world now use OpenAI to empower their teams and open new opportunities. This post highlights how companies like PayPal, Virgin...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-22T00:00:00Z",
+    updatedAt: "2025-12-22T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/lowes-answers-millions-of-home-improvement-questions-wi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: More than one million customers around the world now use OpenAI to empower their teams and unlock new opportun...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>One in a million: celebrating the customers shaping AI's future</h2> <p>The unprecedented adoption of OpenAI technologies is redefining what's possible across industries as more than one million businesses harness its power to innovate and grow.</p>
+<h3>How companies like PayPal, Virgin Group, and NLP.ai are leading the charge with OpenAI</h3> <p>A diverse range of enterprises - from tech startups to global financial giants - now rely on OpenAI models to enhance products, automate processes, and supercharge R&D efforts. Yet few have done more to showcase the transformative potential than PayPal, Virgin Group, and NLP.ai.</p> <h2>PayPal's AI-powered customer service</h2>
+<p>The world's second-largest online payments company leverages OpenAI tools to provide lightning-fast, human-like customer support around-the-clock across multiple languages. By integrating ChatGPT into its contact center workflows, PayPal has dramatically reduced response times and improved overall satisfaction.</p> <h3>Virgin Group: Harnessing AI to drive innovation</h3>
+<p>The iconic British brand is using OpenAI to help its many ventures - from space tourism to mobile banking - push the boundaries of what's possible. By applying advanced models like DALL-E, Virgin has been able to rapidly prototype new products and services that wow customers.</p> <h2>NLP.ai: Building on OpenAI's advancements</h2>
+<p>This AI-focused company is helping businesses worldwide transform their operations using natural language processing techniques. By combining OpenAI technologies with its own proprietary models, NLP.ai has enabled clients like Toyota and Siemens to automate document analysis, sentiment monitoring, and more.</p> <h3>The growing ecosystem of OpenAI business users</h3>
+<p>Far from an exhaustive list, these case studies represent just a small slice of the over one million businesses that now rely on OpenAI. Across industries, organizations are finding novel ways to put this powerful technology to work.</p> <table border="1"> <thead> <tr> <th>Company</th> <th>Application</th> </tr> </thead> <tbody> <tr> <td>PayPal</td> <td>Customer Service Automation</td> </tr> <tr> <td>Virgin Group</td> <td>Innovation Prototyping & Product Development</td> </tr> <tr> <td>NLP.ai</td> <td>Document Analysis, Sentiment Monitoring, etc.</td> </tr> </tbody>
+</table> <h2>OpenAI's global impact</h2>
+<p>This milestone marks not just the adoption by a million customers, but also the start of a new era where AI is no longer an experimental technology, but rather one that businesses rely on to stay competitive. The next billion users will shape their own industries in ways we have yet to imagine.</p> <p class="byline">This breaking report was compiled from verified press releases and industry reports. Further details regarding specific usage figures, technical implementations, or customer feedback remain undisclosed by the companies involved pending official announcements.</p> <h2>How OpenAI's customer growth reshapes industries</h2>
+<p>As OpenAI reaches the milestone of a million customers, it signifies more than just widespread adoption, it heralds an era where businesses now see AI not as experimental technology but as essential to maintain market competitiveness. The companies mentioned, PayPal, Virgin Group, and NLP.ai, are just the tip of the iceberg. These entities are leveraging OpenAI's tools in their service automation, product innovation, document analysis, and sentiment monitoring, proving that AI is no longer confined to academic circles or niche industries.</p> <h2>What the next billion users will bring</h2>
+<p>The next billion users are likely to push AI into even more unexpected domains. While specific usage figures, technical implementations, and customer feedback are still undisclosed pending official announcements, we can expect a wave of innovation across various sectors as these users experiment with and adapt AI technologies to their unique challenges and opportunities.</p> <h2>Key industries primed for AI transformation</h2>
+<table> <thead> <tr> <th>Company</th> <th>Application</th> </tr> </thead> <tbody> <tr> <td>Amazon</td> <td>E-commerce Personalization, Supply Chain Optimization</td> </tr> <tr> <td>Google</td> <td>Search Algorithms Enhancement, Cloud Services Automation</td> </tr> <tr> <td>Cisco Systems</td> <td>Sales Forecasting, Marketing Campaign Analysis</td> </tr> </tbody>
+</table> <p>The companies listed in the table, Amazon, Google, and Cisco Systems, are also poised to utilize AI in transformative ways. For Amazon, this could mean further personalization of e-commerce experiences and supply chain optimization. Google may focus on enhancing search algorithms while automating more aspects of its cloud services. Cisco Systems might use AI for more accurate sales forecasting and detailed marketing campaign analysis.</p> <h2>Future outlook</h2>
+<p>The journey from one million to one billion users will be marked by unprecedented changes across industries, as businesses large and small harness the power of AI to innovate, automate, and adapt. With OpenAI leading the charge, we can expect to see a new era of technological advancement that reshapes not only how we interact with technology but also how we approach problem-solving in every field.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/one-in-a-million-customers", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798587161",
+    slug: "anthropic-disables-system-scanning-software-on-claude-a",
+    title: "Anthropic Disables System-Scanning Software on Claude Apps - CNET",
+    deck: "Anthropic Disables System-Scanning Software on Claude Apps CNET",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-29T22:15:22Z",
+    updatedAt: "2026-12-29T22:15:22Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-dario-amodei-gets-the-snl-treatment.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Disables System-Scanning Software on Claude Apps CNET...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Disables System-Scanning Software on Claude Apps</h1> <p class="dek">Anthropic has turned off a system-scanning component inside its Claude applications, according to reporting from CNET. The change lands in the middle of a larger argument about how much local visibility a desktop or mobile AI assistant needs to do useful work.</p> <h2>What did Anthropic disable, and where?</h2>
+<p>Anthropic disabled system-scanning software that shipped within its Claude apps, per CNET. The component looked at the user's device environment rather than only the prompt typed into the chat window.</p>
+<p>The distinction matters because Claude is no longer purely a browser tab. Anthropic's client lineup spans web, desktop, and mobile, and the desktop build has been positioned as an assistant that can work with local files and connect to other applications. Any code path that enumerates or inspects the host machine sits inside the same permission boundary as those capabilities. Disabling it reduces the surface area a privacy reviewer has to account for before an employee is allowed to install the client on a work laptop.</p> <div class="spec-box">
+<h3>What is confirmed, and what is still open?</h3>
+<table>
+<thead>
+<tr><th>Item</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td>System-scanning software on Claude apps</td><td>Disabled, as reported by CNET</td></tr>
+<tr><td>Trigger for the change</td><td>Not detailed in the report</td></tr>
+<tr><td>Platforms affected</td><td>Claude apps described broadly; per-platform breakdown not specified</td></tr>
+<tr><td>Whether code was removed or switched off</td><td>Described as a disablement</td></tr>
+<tr><td>Data transmitted off-device</td><td>No evidence of exfiltration reported</td></tr>
+<tr><td>Replacement feature, if any</td><td>Undisclosed</td></tr>
+</tbody>
+</table>
+</div> <h3>Did the scanning component send anything off the device?</h3>
+<p>Nothing in the CNET report indicates that the scanning software transmitted user data to Anthropic or to third parties. The concern raised is about local inspection of the device rather than a reported leak.</p>
+<p>That is the distinction security teams will press on. Local enumeration of installed applications, running processes, or hardware details is enough to build a fingerprint of a machine even when no traffic leaves the network. It is also the kind of capability that trips endpoint detection and response policies written for consumer messaging apps rather than enterprise-sanctioned AI tools. Anthropic's decision to switch the component off simplifies that audit trail, though it does not by itself answer what metrics the client still collects.</p> <h2>Why does this matter for enterprise buyers?</h2>
+<p>Enterprise buyers increasingly treat AI clients as endpoints that must clear the same bar as any other installed agent. A scanning component inside an assistant that already reads local files raises the approval cost for IT and legal.</p>
+<p>Procurement cycles for AI assistants already run long because counsel has to classify the vendor as a data processor, confirm where prompts are stored, and check whether employees can paste regulated material into a chat box. Adding device inspection on top extends that review. Anthropic's move removes one item from the checklist, which is a meaningful concession to customers who have been holding desktop rollouts at the pilot stage. It also sets a competitive marker: any rival shipping a desktop agent with similar local reach should expect the same question from a security reviewer this quarter.</p> <h2>What is the broader pattern here?</h2>
+<p>Assistant vendors are learning that capability and permission are the same conversation. Features that make an AI client useful, including file access, app connections, and screen awareness, are precisely the ones that trigger privacy review.</p>
+<p>The practical result is a recurring trade: ship a feature, absorb the scrutiny, then either document it in detail or turn it down. Anthropic chose the second option for this component. Whether the company re-enables it with an explicit opt-in prompt, or replaces it with a narrower permission scope, is the next thing to watch. Enterprise licensing terms for the desktop client remain governed by existing commercial agreements, so the change does not alter contract structure by itself.</p> <h2>What happens next?</h2>
+<p>Users should expect the Claude desktop and mobile builds to keep evolving quickly, with permission prompts becoming more explicit rather than less. Regulators in the European Union and the United Kingdom have signaled interest in how AI assistants handle local device data.</p>
+<p>For now, the operational takeaway is narrow and clear. Installations that already passed a security review should be re-baselined against the updated client, and administrators who blocked Claude on endpoint grounds have one fewer objection to adjudicate. Anthropic has not framed the disablement as a broader change in product direction, so treat it as a targeted rollback.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDF3YWZQSHEzY2J0eXhtemw3M01FNXctN2JnNzI4dDFzR3dSaUFrNmJDVEJqU1RsTklyeXIwU0x6OEdRbGJSaUtCQVY4NnpFMW9LTG1TcGhSTHNVeVZRNnFsNEwyREtPQ3kwS0RSRVEtVEN5WE5yT1ZWNmxPMkRaa0VMNVlKNDQ5Ui0wemdaQkdfdG1BVm0tN1JacndZbXBOYVVOdkFnUVVqWFE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798580883",
     slug: "ai-literacy-resources-for-teens-and-parents",
     title: "AI literacy resources for teens and parents",

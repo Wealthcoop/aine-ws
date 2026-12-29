@@ -1,10 +1,12 @@
 {
-  "last_run_utc": "2026-12-29T21:54:32.402957+00:00",
+  "last_run_utc": "2026-12-29T23:32:41.264379+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "OpenAI Official News: Failed to generate story content for 'One in a million: celebrating the customers shaping AI's future' after multiple attempts."
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic's New Data Policy for Opus Model Sparks Backlash - The Information' after multiple attempts."
   ],
-  "guardrail_failures": [],
+  "guardrail_failures": [
+    "Word count guardrail failed (449 < 550) on 'Anthropic collected Claude user data. Should you worry? - USA Today'"
+  ],
   "note": "Published 2 article(s) cleanly."
 }
