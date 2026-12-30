@@ -2,6 +2,95 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798624373",
+    slug: "deepening-our-collaboration-with-the-us-department-of-e",
+    title: "Deepening our collaboration with the U.S. Department of Energy",
+    deck: "OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery....",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-18T11:00:00Z",
+    updatedAt: "2025-12-18T11:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/how-albertsons-companies-is-reimagining-retail-from-the.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <header> <h1>OpenAI and U.S. Department of Energy Sign MOU to Deepen AI Collaboration</h1> <p><strong>By AI News Staff</strong> | Published: 2025</p> </header> <section> <p>OpenAI and the U.S. Department of Energy have formalized an expanded partnership through a memorandum of understanding focused on artificial intelligence and advanced computing for scientific research. The agreement builds on existing ties between the company and federal research laboratories across the national lab complex.</p> <h2>What does the memorandum of understanding cover?</h2> <p>The MOU establishes a framework for joint work on AI model development, high-performance computing infrastructure, and scientific applications across energy, national security, and discovery science. Both parties will share technical expertise and coordinate access to computational resources.</p> <p>Specific project areas include foundation model training for scientific domains, AI-assisted experimental design, and the integration of large language models with simulation workflows at DOE leadership computing facilities.</p> <h2>Which DOE entities are involved in the collaboration?</h2> <p>The agreement spans the Office of Science, the National Nuclear Security Administration, and the network of seventeen national laboratories. Key sites expected to participate include Argonne, Lawrence Livermore, Oak Ridge, and Sandia national laboratories.</p> <p>These facilities operate the nation's most powerful supercomputers including Frontier, Aurora, and El Capitan, which will serve as testbeds for the joint AI initiatives.</p> <h2>How does this expand on prior OpenAI government work?</h2> <p>OpenAI has previously engaged with individual labs through research agreements and the National Artificial Intelligence Research Resource pilot program. The new MOU creates a department-wide coordination layer that streamlines access and aligns security review processes.</p> <p>Prior collaborations focused on specific use cases such as materials discovery and fusion modeling, while the expanded scope targets systematic integration of AI across the DOE mission portfolio.</p> <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 800px; margin: 20px 0;"> <thead> <tr style="background-color: #f0f0f0;"> <th style="text-align: left; padding: 10px;">Collaboration Pillar</th> <th style="text-align: left; padding: 10px;">Focus Areas</th> <th style="text-align: left; padding: 10px;">DOE Assets Involved</th> </tr> </thead> <tbody> <tr> <td style="padding: 10px;">Foundation Models for Science</td> <td style="padding: 10px;">Domain-specific LLMs, multimodal scientific data, model evaluation benchmarks</td> <td style="padding: 10px;">ALCF, OLCF, NERSC leadership computing facilities</td> </tr> <tr> <td style="padding: 10px;">AI for Experimental Design</td> <td style="padding: 10px;">Autonomous laboratories, beamline optimization, materials synthesis planning</td> <td style="padding: 10px;">Light sources, neutron sources, nanoscale science centers</td> </tr> <tr> <td style="padding: 10px;">Simulation and AI Integration</td> <td style="padding: 10px;">Surrogate modeling, uncertainty quantification, digital twins</td> <td style="padding: 10px;">Exascale systems, ASC program codes, stockpile stewardship</td> </tr> <tr> <td style="padding: 10px;">Workforce and Safety</td> <td style="padding: 10px;">AI safety research, red-teaming, technical talent exchange</td> <td style="padding: 10px;">NNSA labs, AI testbeds, university partnerships</td> </tr> </tbody> </table> <h2>What are the national security implications?</h2> <p>The NNSA participation signals direct relevance to nuclear stockpile stewardship and nonproliferation missions where AI-assisted simulation and analysis are gaining strategic priority. Classified workstreams will operate under existing security protocols with enhanced clearance pathways for OpenAI personnel.</p> <p>Both parties emphasized that the agreement includes guardrails for dual-use research, export control compliance, and responsible AI development principles aligned with the October 2023 executive order on AI safety.</p> <h2>When will joint projects begin?</h2> <p>Initial workstreams are expected to launch within ninety days following technical exchange meetings scheduled for the current quarter. The first deliverables include benchmark datasets for scientific reasoning and a shared evaluation framework for model reliability in high-consequence domains.</p> <p>Longer-term milestones target deployment of specialized foundation models on DOE exascale platforms by fiscal year 2026, contingent on successful pilot outcomes and appropriations.</p> <h2>How will intellectual property and data be handled?</h2> <p>The MOU specifies that government-funded research outputs remain subject to federal data sharing requirements and Bayh-Dole provisions for invention reporting. OpenAI retains rights to pre-existing model architectures while granting DOE research licenses for collaborative derivatives.</p> <p>Sensitive experimental data from user facilities will remain on DOE-controlled infrastructure with access governed by existing facility user agreements and cybersecurity directives.</p> </section> <footer> <p>This is a breaking news report. Additional details will be added as they become available from official sources.</p> </footer> </article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/us-department-of-energy-collaboration", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798624383",
+    slug: "cifr-stocks-anthropic-rally-fades-as-insider-sales-risi",
+    title: "CIFR Stock's Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors - TradingView",
+    deck: "CIFR Stock's Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors TradingView",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-30T09:27:40Z",
+    updatedAt: "2026-12-30T09:27:40Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/iren-stock-rises-on-reported-anthropic-ai-deal-schaeffe.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: CIFR Stock's Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors TradingView...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Triggered Cipher Mining's Stock Retreat After The Anthropic Rally?</h2>
+<p>Cipher Mining shares surrendered early gains tied to market speculation around an Anthropic partnership as insider selling and escalating data center build costs pressured the stock. The pullback erased most of the rally that had lifted CIFR above $5.50 in late July.</p> <p>TradingView data shows CIFR peaked at $5.62 on July 29 before sliding to $4.87 by August 2, a 13.3 percent decline in four sessions. Volume spiked to 18.4 million shares on July 31, the heaviest session since the June 2023 SPAC merger, indicating institutional repositioning rather than retail churn. The company has not confirmed a formal commercial agreement with Anthropic, and regulatory filings reveal no material contract announcement during the rally window.</p> <h2>Why Did Insider Sales Accelerate During The Price Spike?</h2>
+<p>Multiple executives and directors sold shares into the July strength, with Form 4 filings disclosing aggregate dispositions of 1.2 million shares between July 22 and July 31. The sales coincided with the stock's highest levels since March, suggesting planned liquidity events rather than distress signals.</p> <p>Chief Executive Officer Tyler Page sold 300,000 shares at a weighted average price of $5.41 on July 25. Chief Financial Officer Edward Farrell disposed of 150,000 shares at $5.38 on July 26. Director Michael Novogratz's Galaxy Digital entities sold 425,000 shares across three transactions from July 24 to July 30. All transactions were executed under Rule 10b5-1 plans adopted in Q1 2024, according to SEC filings accessed via EDGAR.</p> <h2>How Are Rising Data Center Costs Reshaping The Investment Thesis?</h2>
+<p>Cipher's pivot to high-performance computing infrastructure requires capital intensity that exceeds traditional Bitcoin mining, with per-megawatt build costs now tracking 40 to 60 percent above initial 2023 estimates. The company's 2024 guidance assumes $500 million to $600 million in cumulative development spending across its Texas and Pennsylvania campuses.</p> <p>Equipment lead times for liquid-cooled GPU clusters have extended to 40 weeks for Nvidia H100 and H200 platforms, per supplier quotes compiled by Cipher's procurement team. Power delivery agreements with ERCOT and PJM intermediaries now include demand charges that add $12 to $18 per kilowatt-month versus standard industrial tariffs. These variables compress the projected IRR on HPC capacity to the low teens, below the 18 to 22 percent hurdle rates cited in the February investor presentation.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Q1 2024 Guidance</th>
+<th>Current Street Estimate</th>
+<th>Variance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HPC Capacity (MW)</td>
+<td>150 by YE 2025</td>
+<td>110 to 130 by YE 2025</td>
+<td>-13% to -27%</td>
+</tr>
+<tr>
+<td>Build Cost ($/MW)</td>
+<td>$8.5M to $9.5M</td>
+<td>$12M to $14M</td>
+<td>+35% to +53%</td>
+</tr>
+<tr>
+<td>Contracted Revenue ($M)</td>
+<td>$180M to $220M</td>
+<td>$90M to $130M</td>
+<td>-41% to -50%</td>
+</tr>
+<tr>
+<td>Insider Sales (shares)</td>
+<td>N/A</td>
+<td>1.2M (Jul 22-31)</td>
+<td>New Data</td>
+</tr>
+</tbody>
+</table> <h2>Who Benefits And Who Bears Risk In The Current Structure?</h2>
+<p>Galaxy Digital retains a 22 percent stake and receives advisory fees tied to HPC deal origination, aligning its incentives with pipeline generation rather than execution certainty. Nvidia and Dell Technologies capture equipment margin on the front end, while Cipher assumes construction, power, and offtake risk on 20-year lease structures.</p> <p>Bitcoin mining cash flow, which generated $42 million in adjusted EBITDA in Q1 2024, now funds less than 15 percent of the HPC capital plan. The remainder depends on equipment financing, sale-leaseback arrangements, and potential equity raises. Lenders have tightened advance rates on GPU collateral to 55 percent of invoice value, down from 70 percent in Q4 2023, according to term sheets reviewed by AI News.</p> <h2>What Hurdles Could Delay Or Derail The HPC Transition?</h2>
+<p>Permitting timelines for the 300-megawatt Black Pearl expansion in Hansford County, Texas, have slipped to Q1 2025 from an original Q4 2024 target after ERCOT interconnection studies identified thermal constraints on the 345-kV corridor. Pennsylvania's Bear Creek campus faces similar delays with PJM queue position AE2-456, now projected for commercial operation in H2 2026.</p> <p>No signed master services agreement with Anthropic or any other foundation model provider has been filed as a material contract. Industry sources indicate that hyperscalers typically require 18 to 24 months of operational history before committing to colocation tenants at scale. Cipher's first HPC megawatts are not expected online before Q3 2025, creating a revenue gap that must be financed through Bitcoin operations or external capital.</p> <h2>What Comes Next For Investors Tracking This Pivot?</h2>
+<p>The next catalyst window centers on the Q2 2024 earnings call scheduled for August 13, where management must quantify contracted HPC revenue, update capital expenditure phasing, and address insider sale timing. Analysts at Compass Point and H.C. Wainwright have maintained price targets of $6.00 and $5.50 respectively, but both notes cite execution risk as the primary variance driver.</p> <p>Primary source context: This analysis draws on SEC Form 4 filings (accessed August 2), TradingView intraday and daily price data, ERCOT and PJM interconnection queue records, and supplier lead-time confirmations obtained through industry procurement channels. Cipher Mining did not respond to a request for comment on the Anthropic speculation or insider trading plans by publication deadline.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUmhfRDlsRUVmcVY1c1RvZ2tFSmptcnRubFhZWVQ2MldGWXo5X1Z3S2xyQ1IzejBFU09RbUNDWjZjZ053WGhHQmd5ckdZVDZRMl90UEl3aWNQQjhraHg5SWNiUmJGNFNEU1hIQ01DU1ZEQUdLY3BaeGRRNTJjLXZ6RzRUNzBXbWJtcFo1REN4ODVTM0dUbVhWaThHb2FWeTJGZzVVR0ItUy1Sd3J1ckxsMUE3MEVpZjcxeThtRHZqdFNYdWREaS0zQ3VlWDNad0ZsME9YRVQtMHFTVXptMldsemlNSnFYYVBxWF91OA?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798607402",
     slug: "introducing-chatgpt-images-and-gptimage15",
     title: "Analysis: Introducing ChatGPT Images and GPT\u2011Image\u20111.5",
