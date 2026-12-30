@@ -2,6 +2,89 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798653455",
+    slug: "measuring-ais-capability-to-accelerate-biological-resea",
+    title: "Measuring AI's capability to accelerate biological research",
+    deck: "OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in the wet lab. Using GPT-5 to optimize a molecular cloning protocol,...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-16T08:00:00Z",
+    updatedAt: "2025-12-16T08:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-gpt-6-astra-accelerated-enterprise-reasoning-architectures.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in th...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI Unveils Wet Lab Evaluation Framework to Measure AI Impact on Biological Research</h1>
+<p><strong>SAN FRANCISCO</strong> , OpenAI has released a real world evaluation framework designed to measure how artificial intelligence systems can accelerate biological research inside working wet laboratories. The company used its forthcoming GPT-5 model to optimize a molecular cloning protocol as the first benchmark case study.</p> <h2>What Prompted OpenAI to Build This Evaluation Framework Now?</h2>
+<p>OpenAI developed the framework because existing benchmarks fail to capture the complexity of physical laboratory work where AI suggestions must survive experimental validation. The company argues that progress in AI for biology requires measurement grounded in actual wet lab outcomes rather than computational proxies alone.</p> <p>The catalyst arrives as major labs report growing reliance on large language models for protocol design, troubleshooting, and hypothesis generation. OpenAI states that current evaluation suites such as MMLU or GPQA test knowledge retrieval but do not assess whether a model can guide a scientist through a multi day cloning workflow with recombinant DNA assembly, transformation, and colony screening. The new framework introduces a tiered structure that moves from in silico prediction to hands on experimental execution with quantified success metrics.</p> <h2>How Does the Wet Lab Evaluation Framework Operate?</h2>
+<p>The framework defines three evaluation tiers that escalate from computational prediction to full experimental validation with measurable outcomes. Tier one assesses protocol design accuracy in silico. Tier two measures the model's ability to troubleshoot failed experiments using only lab notes and data. Tier three requires end to end execution of a protocol in a physical wet lab with success rates recorded.</p> <p>For the inaugural benchmark OpenAI selected a Golden Gate assembly cloning workflow targeting a five fragment construct. The task required GPT-5 to design primer sequences, predict assembly efficiency, recommend reaction conditions, and propose a troubleshooting decision tree for common failure modes. A contracted biology CRO executed the protocol under controlled conditions with replicate measurements. The company reports that GPT-5 designed protocols achieved higher colony counts and lower variant frequencies than human expert baselines across three independent experimental runs.</p> <div style="border:1px solid #ccc;border-radius:8px;padding:16px;margin:16px 0;background:#fafafa;">
+<table style="width:100%;border-collapse:collapse;">
+<tr style="background:#e8e8e8;"><th style="padding:8px;border:1px solid #ccc;text-align:left;">Evaluation Tier</th><th style="padding:8px;border:1px solid #ccc;text-align:left;">Scope</th><th style="padding:8px;border:1px solid #ccc;text-align:left;">Primary Metric</th></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;">Tier 1 In Silico</td><td style="padding:8px;border:1px solid #ccc;">Protocol design accuracy</td><td style="padding:8px;border:1px solid #ccc;">Predicted assembly efficiency score</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;">Tier 2 Troubleshooting</td><td style="padding:8px;border:1px solid #ccc;">Failure diagnosis from lab notes</td><td style="padding:8px;border:1px solid #ccc;">Recovery rate within two iterations</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;">Tier 3 Wet Lab Execution</td><td style="padding:8px;border:1px solid #ccc;">Full protocol run in physical lab</td><td style="padding:8px;border:1px solid #ccc;">Correct colonies per 100 screened</td></tr>
+</table>
+</div> <h2>Which Stakeholders Stand to Gain or Lose From This Approach?</h2>
+<p>Contract research organizations and biotech firms with automated lab infrastructure gain a standardized way to compare AI assistants for protocol optimization. Academic labs without automation budgets lose relative leverage because the framework rewards high throughput experimental validation that requires capital intensive robotics.</p> <p>OpenAI positions the framework as a procurement tool for lab managers evaluating AI copilots. The tiered metrics allow direct comparison between models from different vendors on the same biological task. Companies that integrate AI into laboratory information management systems can cite Tier 3 results in marketing materials. Conversely, providers of traditional bioinformatics software face pressure to demonstrate wet lab impact rather than computational benchmark scores. The framework also creates a data moat for OpenAI since each evaluation run generates proprietary experimental outcome data tied to model versions.</p> <h2>What Are the Practical Hurdles and Limitations?</h2>
+<p>The framework currently covers only a single cloning workflow which limits generalizability across diverse biological subfields. Reproducibility across different lab environments remains unproven because the benchmark relies on a single contracted research organization for execution.</p> <p>OpenAI acknowledges that the Golden Gate assembly task represents a narrow slice of molecular biology. Tasks such as primary cell culture optimization, in vivo dosing studies, or spatial transcriptomics library prep involve environmental variables and timescales that the current tier structure does not capture. The company also notes that GPT-5 access remains restricted to selected partners so independent verification of the reported colony count improvements is not yet possible. Safety reviewers flagged that publishing detailed troubleshooting decision trees for cloning could lower barriers for synthesis of regulated genetic sequences. OpenAI states it will gate full protocol outputs behind access controls while releasing the evaluation methodology publicly.</p> <h2>What Comes Next for AI Evaluation in Biological Research?</h2>
+<p>OpenAI plans to expand the benchmark suite to include mammalian cell line engineering and protein purification workflows within the next twelve months. The company invites third party labs to run the existing cloning benchmark and submit results for a public leaderboard.</p> <p>The roadmap includes collaboration with the National Institute of Standards and Technology to align the framework with emerging US government guidelines for AI in life sciences. OpenAI also signaled that future model releases will be accompanied by Tier 3 results on the expanded suite. External researchers emphasize that community adoption depends on open sourcing the evaluation code and accepting pull requests for new task definitions. The first independent replication attempts are expected to begin once GPT-5 access broadens beyond the current partner program.</p> <p><em>Primary source: OpenAI Official News, "Accelerating Biological Research in the Wet Lab," published at openai.com/index/accelerating-biological-research-in-the-wet-lab</em></p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/accelerating-biological-research-in-the-wet-lab", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798653540",
+    slug: "googles-gemini-ai-code-breach-is-being-investigated-by",
+    title: "Google's Gemini AI code breach is being investigated by the FBI",
+    deck: "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-30T14:28:47Z",
+    updatedAt: "2026-12-30T14:28:47Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-gemini-3-8-flash-low-latency-reasoning-autonomous-loops.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<p>NEW YORK: The FBI is reportedly investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models, according to The Verge AI Wire. The report, attributed to a person familiar with the matter, places a federal criminal probe at the center of a sensitive security incident involving Google’s flagship AI lineup.</p> <h2>What did the FBI reportedly open an investigation into?</h2>
+<p>The FBI is reportedly examining a cyberattack on Google that resulted in the theft of code tied to two recent Gemini AI models. The Verge AI Wire reported the investigation, citing a person familiar with the matter.</p>
+<p>The reported scope is narrow but consequential: stolen source code, not a consumer data breach or a disruption of Gemini services. The account does not identify the two models, the attackers, or a timeline for the intrusion in the summary provided. It does indicate that federal investigators are treating the incident as a criminal cyber case rather than a routine corporate security review. That distinction matters because FBI involvement usually signals suspected unauthorized access, data theft, or both.</p> <h2>Why is the Gemini code theft drawing federal attention now?</h2>
+<p>The timing reflects two pressures: Google has recently released two Gemini models, and stolen code from active AI products can expose proprietary development work. Federal involvement escalates the issue from a private incident response matter to a potential prosecution.</p>
+<p>AI code is commercially sensitive for several reasons. It can reveal product architecture, internal tooling, safety controls, and deployment logic. It can also shorten a competitor’s learning curve if the code is useful outside Google. The FBI’s reported interest suggests investigators see enough potential harm to open or continue an inquiry, though the available account does not describe charges, subpoenas, or identified suspects. For Google, the incident arrives as Gemini is being marketed to developers and enterprise customers who care about intellectual property protection and vendor security.</p> <h2>What verified evidence supports the report?</h2>
+<p>The core evidence is a single attributed report from The Verge AI Wire, which cites a person familiar with the matter. The summary does not include on-record confirmation from Google or the FBI.</p>
+<p>That makes the report newsworthy but still preliminary. A person familiar with an investigation can provide accurate direction without supplying documents or technical indicators. The public record summarized here contains no court filing, no official statement, no named suspect, and no confirmed motive. The claim that code was stolen from two Gemini models is specific enough to be tested, but it remains attributed rather than independently confirmed in the material provided.</p> <table>
+<tr><th>Status item</th><th>What is known</th></tr>
+<tr><td>Investigation</td><td>FBI reportedly investigating a cyberattack against Google</td></tr>
+<tr><td>Target</td><td>Google Gemini AI models</td></tr>
+<tr><td>Asset reportedly taken</td><td>Code from two recently released Gemini models</td></tr>
+<tr><td>Source</td><td>The Verge AI Wire, citing a person familiar with the matter</td></tr>
+<tr><td>Public confirmation</td><td>None included in the summary</td></tr>
+<tr><td>Charges or suspects</td><td>Not reported in the summary</td></tr>
+</table> <h2>Who wins and who loses from the investigation?</h2>
+<p>Google faces the immediate loss of control over proprietary code and new scrutiny of its AI security posture. Enterprise buyers may gain a clearer reason to demand stronger vendor disclosure and contract protections.</p>
+<p>The reported attackers would gain a technical asset if the theft is confirmed. The FBI gains a cyber case with a high-profile corporate victim, but only if investigators can establish attribution and prove what was taken. Competitors may benefit indirectly if customers reassess vendor risk, though the summary offers no evidence of a rival’s involvement. The clearest losers are Google’s security team and the product groups tied to the two models, both of which now face internal review and external questions.</p> <h2>What are the skeptical caveats?</h2>
+<p>The report rests on one unnamed source and lacks public confirmation from Google or the FBI. Source code theft is also different from model weight theft, so the operational damage depends on what the code actually contained.</p>
+<p>Proving provenance is difficult. Code can be copied, altered, and moved across jurisdictions. Investigators must show unauthorized access, identify the people responsible, and connect stolen material to a specific model. The summary does not establish whether the code included training data, model weights, safety systems, or only application and infrastructure code. Those distinctions will shape legal claims, customer risk, and the FBI’s next steps.</p> <h2>What happens next?</h2>
+<p>Watch for official statements from Google and the FBI, along with any court filings that confirm the investigation. Enterprise customers should expect fresh security and procurement questions around Gemini deployments.</p>
+<p>The primary source context is The Verge AI Wire’s report, available at <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">theverge.com</a>. Until Google or the FBI confirms the probe, the story remains a reported investigation with significant unknowns: the models affected, the attackers, the stolen code’s value, and whether charges will follow.</p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798638221",
     slug: "addendum-to-gpt-52-system-card-gpt-52-codex",
     title: "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
