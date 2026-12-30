@@ -1,10 +1,8 @@
 {
-  "last_run_utc": "2026-12-30T20:05:54.430294+00:00",
+  "last_run_utc": "2026-12-30T21:01:28.919456+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Evaluating AI's ability to perform scientific research tasks' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
