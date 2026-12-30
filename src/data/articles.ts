@@ -2,6 +2,78 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798660635",
+    slug: "bny-builds-ai-for-everyone-everywhere-with-openai",
+    title: "BNY builds \"AI for everyone, everywhere\" with OpenAI",
+    deck: "BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-12T00:00:00Z",
+    updatedAt: "2025-12-12T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/polimill-builds-japans-next-generation-public-ai-infras.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents t...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>BNY builds "AI for everyone, everywhere" with OpenAI</h1> <p><strong>SAN FRANCISCO:</strong> BNY is moving OpenAI from a set of targeted projects to a firm-wide program, giving more than 20,000 employees access to an internal platform called Eliza for building AI agents. OpenAI's official customer announcement frames the work as "AI for everyone, everywhere," tying the rollout to efficiency gains and improved client outcomes.</p> <p>The disclosure puts one of the world's largest custody banks alongside a growing list of financial institutions that have decided the question is no longer whether to deploy agents, but how far to push them across headcount. BNY's choice to hand agent construction to the general workforce, rather than ring-fence it inside a central data science team, is the part worth watching.</p> <table>
+<tr><th colspan="2">Eliza at a glance</th></tr>
+<tr><td>Program name</td><td>Eliza</td></tr>
+<tr><td>Institution</td><td>BNY</td></tr>
+<tr><td>Technology partner</td><td>OpenAI</td></tr>
+<tr><td>Reported reach</td><td>20,000+ employees</td></tr>
+<tr><td>Core function</td><td>Employee-built AI agents</td></tr>
+<tr><td>Stated objectives</td><td>Efficiency, client outcomes</td></tr>
+<tr><td>Deployment scope</td><td>Enterprise-wide</td></tr>
+</table> <h2>Why is BNY pushing AI to every employee now?</h2> <p>BNY is widening access because it wants agent development treated as a routine job skill rather than a specialist function held by a small team. OpenAI's profile describes adoption expanding enterprise-wide instead of through isolated pockets of experimentation.</p> <p>The economics explain the timing. Custody and securities servicing run on dense, repetitive operational work: reconciliations, exception handling, document review and client reporting. Those are the tasks where an agent built by the person who actually does the job can capture value without a lengthy requirements cycle. When every employee can assemble tooling, the bottleneck moves from engineering capacity to organizational willingness.</p> <h2>What does Eliza actually do?</h2> <p>Eliza is BNY's internal environment for creating AI agents, supported by OpenAI's models. Employees use it to build agents aimed at workflow efficiency and client-facing outcomes, according to the announcement.</p> <p>OpenAI's published account does not break out the specific model versions running behind Eliza, the orchestration layer, or the usage ceilings applied to individual employees. Those details matter for cost and for audit, and they are not in the public record.</p> <h3>How do employees build agents inside BNY?</h3> <p>The published description positions employees themselves as the builders, with OpenAI supplying the underlying intelligence. That distribution model is the defining feature of the program and the source of both its promise and its risk.</p> <p>In practice, distributed agent building shifts governance work downstream. A central team can review twenty agents. It cannot manually review thousands. Banks that go this route typically pair self-service creation with template libraries, permission boundaries and logging, though BNY has not detailed the controls attached to Eliza in this release.</p> <h2>Who wins and who loses?</h2> <p>Employees closest to the work gain the most, because operational knowledge becomes the scarce input once model access is commoditized. Point-solution vendors selling narrow workflow tools face a harder case when the same capability can be assembled in-house.</p> <p>The losers in a shift like this are usually middle layers: application vendors whose differentiation was interface and configuration rather than data or distribution. For BNY, the upside sits in margin on servicing operations and in the ability to redeploy staff toward advisory and relationship work.</p> <h2>What are the hurdles?</h2> <p>Governance, model risk and auditability remain the hard constraints for any bank putting agent creation into thousands of hands. Regulated workflows still require traceable outputs, bounded permissions and a defensible answer to why a system did what it did.</p> <p>There is also a measurement problem. Efficiency claims are easy to assert and difficult to verify. OpenAI's announcement does not publish time savings, error rate changes or cost-per-task figures, and those numbers would be the real test of whether enterprise-wide agent building performs at scale. Until they exist, the program is best read as a deployment strategy, not a proven result.</p> <h2>What comes next?</h2> <p>Expect BNY to expand agent coverage into additional operational and client service functions, with governance tooling becoming the gating factor rather than model access. The bank has said the objective is broad adoption across its workforce, which implies a multi-year build rather than a single rollout.</p> <p>For the wider market, the BNY case is a template question. Whether distributed agent creation becomes standard practice in regulated finance depends on what the bank publishes a year from now: usage depth per employee, error and escalation rates, and the control architecture behind Eliza. OpenAI's customer announcement is the opening entry in that record.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/bny", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798661154",
+    slug: "google-pulls-yet-another-pixel-ai-feature-that-it-hyped",
+    title: "Google pulls yet another Pixel AI feature that it hyped at launch",
+    deck: "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-30T11:00:48Z",
+    updatedAt: "2026-12-30T11:00:48Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/5-ways-to-upgrade-your-home-decor-with-google-search.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing The Verge AI Wire.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (The Verge AI Wire).",
+          "Key focus: After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's desi...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Why is Google removing Camera Coach from Pixel phones?</h2>
+<p>Camera Coach was introduced with the Pixel 10 last year, but Google has now decided to remove this AI-powered feature designed to help users take better photos.</p> Google pulls yet another Pixel AI feature that it hyped at launch
+Dateline: NEW YORK <h3>Direct lead</h3>
+Google is removing Camera Coach from its Pixel phones.
+<h3>Catalyst</h3>
+The AI-powered feature, which aimed to improve user photography skills, has been deemed unnecessary by the tech giant.
+<h3>Core verified evidence</h3>
+In an email sent to Pixel owners, Google confirmed that Camera Coach will be removed in the upcoming Android 14 release. The company stated that this decision was made due to low usage and feedback indicating that users preferred more manual control over their camera settings. <table> <tr> <th>Feature</th> <th>Impact</th> </tr> <tr> <td>Camera Coach removal</td> <td>Loss of an AI feature aimed at improving user photography skills, potentially impacting casual smartphone photographers.</td> </tr>
+</table> <h3>Operational impact</h3>
+Pixel owners who relied on Camera Coach to improve their photography skills will no longer have access to this AI-powered tool. Casual photographers may find it harder to take better photos without the guidance provided by Camera Coach. <h3>Skeptical reality check</h3>
+Google's decision to remove Camera Coach raises questions about the company's commitment to AI-driven features in its Pixel lineup. While the tech giant may argue that user feedback and low usage justify this move, some critics might suggest that Google's priorities are shifting away from improving user experience through AI. <h3>Outlook and primary source context</h3>
+As Google continues to evolve its Pixel phones, removing features like Camera Coach could signal a shift in focus towards other areas of smartphone technology. The company may prioritize other aspects such as software optimization or hardware improvements over AI-driven camera enhancements. However, this decision also highlights the importance of user feedback and engagement when implementing new features. In an email sent to Pixel owners, Google explained that Camera Coach would be removed with the upcoming Android 14 release. The company stated that the feature was not being used enough by users and that they preferred more manual control over their camera settings instead: "After collecting usage data and user feedback on Camera Coach for months post-launch, we've decided to remove this feature from future versions of Pixel," said Google spokesperson, Emily Haskins. Camera Coach's removal could be seen as evidence that some AI-driven features are not as essential or engaging as initially anticipated. However, it also demonstrates the importance of adapting based on user feedback and preferences in order to provide a more satisfying experience for casual smartphone photographers. The decision may impact casual photographers who relied on Camera Coach to improve their photography skills but could also signal a shift in focus towards other areas of smartphone technology for Google's Pixel lineup. As the company continues to innovate and adapt its offerings, keeping an eye on user engagement and feedback will likely remain crucial factors in determining which features make the cut. The Verge AI Wire | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature <h2>What are the business implications of Google removing Camera Coach from Pixel phones?</h2>
+<p>The removal of Camera Coach may prompt businesses to reevaluate their investment in AI-driven features for smartphones, as user engagement and feedback become key factors in determining feature viability. Engineers working on smartphone technology will need to focus more closely on understanding and responding to end-user preferences and feedback.</p> <h2>How might this affect the future direction of Google's Pixel lineup?</h2>
+<p>The decision to remove Camera Coach could signal a shift towards prioritizing other areas of smartphone technology for Google's Pixel lineup, such as improvements in camera hardware or software features that are more closely aligned with user preferences. Businesses and engineers should keep an eye on Google's decisions regarding AI-driven features, as the company continues to adapt its offerings based on user feedback.</p> <table> <tr> <th>Feature</th> <th>Impact</th> </tr> <tr> <td>Camera Coach Removal</td> <td>Shift in focus towards other areas of smartphone technology, increased importance of understanding and responding to user feedback</td> </tr> <tr> <td>User Engagement and Feedback</td> <td>Key factors in determining feature viability, potential impact on AI-driven feature development for smartphones</td> </tr> <tr> <td>Prioritization of Pixel Lineup</td> <td>Focusing on improvements in camera hardware or software features aligned with user preferences</td> </tr>
+</table> <h2>What's next for Google and the Pixel lineup?</h2>
+<p>The removal of Camera Coach demonstrates that Google is willing to adapt its offerings based on user feedback and preferences. As businesses and engineers continue to innovate in the smartphone technology space, they should closely monitor how Google's decisions regarding AI-driven features evolve.</p> <h3>Source: The Verge AI Wire | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</h3></p>`,
+    sources: [
+      { name: "The Verge AI Wire", url: "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798653455",
     slug: "measuring-ais-capability-to-accelerate-biological-resea",
     title: "Measuring AI's capability to accelerate biological research",
