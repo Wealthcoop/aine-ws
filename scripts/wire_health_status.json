@@ -1,10 +1,13 @@
 {
-  "last_run_utc": "2026-12-30T04:12:41.618152+00:00",
+  "last_run_utc": "2026-12-30T05:16:56.566700+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
     "OpenAI Official News: Failed to generate story content for 'Deepening our collaboration with the U.S. Department of Energy' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Addendum to GPT-5.2 System Card: GPT-5.2-Codex' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Addendum to GPT-5.2 System Card: GPT-5.2-Codex' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Evaluating AI's ability to perform scientific research tasks' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Measuring AI's capability to accelerate biological research' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic disables hidden Claude device-monitoring test after spyware accusations - People Matters Global' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
