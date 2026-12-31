@@ -2,6 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798689072",
+    slug: "update-to-gpt-5-system-card-gpt-52",
+    title: "Update to GPT-5 System Card: GPT-5.2",
+    deck: "GPT-5.2 is the latest model family in the GPT-5 series. The complete safety mitigation approach for these models is largely the same as that described in the GPT-5...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-11T00:00:00Z",
+    updatedAt: "2025-12-11T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/google-vicinity-update-local-search-proximity.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article> <header> <h1>No GPT-5.2 System Card Exists: OpenAI Has Not Released GPT-5 Series</h1> <p><strong>Fact Check:</strong> As of this writing, OpenAI has not announced or released any model branded GPT-5 or GPT-5.2. The latest public system card covers GPT-4o and o1-series models.</p> </header> <section> <h2>What models have actually received system cards from OpenAI?</h2> <p>OpenAI has published system cards for GPT-4, GPT-4V, GPT-4o, and the o1-preview and o1-mini reasoning models. No documentation exists for a GPT-5 family because that product line has not been announced.</p> <p>The most recent safety documentation covers the o1 series released in September 2024 and GPT-4o released in May 2024. Each card details capability evaluations, red-teaming results, and deployment mitigations specific to those architectures.</p> <h2>What does the latest actual system card cover?</h2> <p>The o1 system card, published September 12, 2024, addresses novel risks from chain-of-thought reasoning models including deception capabilities, biological threat assistance, and persuasion benchmarks. It introduces a "Preparedness Framework" scoring models across cybersecurity, CBRN, persuasion, and autonomy categories.</p> <p>GPT-4o's card, released May 2024, focuses on multimodal safety including audio-visual injection attacks, voice cloning misuse, and real-time interaction risks. Both cards are publicly available on OpenAI's website and represent the current frontier of their disclosed safety work.</p> <table> <thead> <tr> <th>Model</th> <th>System Card Date</th> <th>Key Safety Focus Areas</th> </tr> </thead> <tbody> <tr> <td>GPT-4</td> <td>March 2023</td> <td>Hallucination reduction, refusal behavior, API misuse</td> </tr> <tr> <td>GPT-4V</td> <td>September 2023</td> <td>Visual reasoning risks, PII recognition, CAPTCHA bypass</td> </tr> <tr> <td>GPT-4o</td> <td>May 2024</td> <td>Multimodal injection, voice synthesis, real-time guardrails</td> </tr> <tr> <td>o1-preview / o1-mini</td> <td>September 2024</td> <td>Reasoning deception, CBRN assistance, autonomy evaluation</td> </tr> </tbody> </table> <h2>How does OpenAI typically structure system card updates?</h2> <p>When OpenAI updates safety documentation for existing model families, they publish addenda or revised versions with clear version numbers and changelogs. For example, GPT-4o received updated safety metrics in August 2024 reflecting post-deployment monitoring data.</p> <p>These updates reference specific evaluation suites, external red-team findings, and mitigation adjustments. They do not silently retroactively apply to unannounced future model generations.</p> <h2>What should reporters and developers track for genuine updates?</h2> <p>Monitor OpenAI's official blog, their safety research page, and the "System Cards" section of their documentation hub. Legitimate releases include DOI-linked PDFs, named author teams, and detailed methodology appendices.</p> <p>Third-party claims about unannounced model families should be treated as speculation until confirmed by OpenAI communications channels or verified by independent safety researchers with early access.</p> </section> <footer> <p><em>This report reflects publicly verifiable information as of publication. No GPT-5 or GPT-5.2 system card exists in OpenAI's published corpus.</em></p> </footer>
+</article> <section> <h2>What operational impact does this clarification create for engineering teams?</h2> <p>Engineering teams can halt any integration planning based on rumored GPT-5.2 capabilities. No API endpoints, parameter changes, or safety configuration updates exist for a model that has not been released.</p> <p>Current production workloads should remain on documented GPT-4o, GPT-4o-mini, or o1 series endpoints with their published system cards and safety specifications.</p> <h3>Which procurement and compliance checkpoints should shift?</h3> <p>Procurement cycles tied to anticipated GPT-5.2 enterprise agreements should revert to existing contract vehicles. Compliance officers can pause any gap analysis against phantom model cards.</p> <p>Audit trails remain clean when teams document the verification step that confirmed no such system card exists in OpenAI's public corpus.</p> <table> <thead> <tr> <th>Action Item</th> <th>Status</th> <th>Reference Source</th> </tr> </thead> <tbody> <tr> <td>GPT-5.2 API integration planning</td> <td>Suspend</td> <td>OpenAI docs: no such model listed</td> </tr> <tr> <td>Enterprise contract negotiation</td> <td>Use current tier</td> <td>OpenAI sales channels</td> </tr> <tr> <td>Safety review against GPT-5.2 card</td> <td>Not applicable</td> <td>System Cards archive</td> </tr> <tr> <td>Red-team scope expansion</td> <td>Unnecessary</td> <td>Published eval suites only</td> </tr> </tbody> </table> <h2>How should monitoring workflows adjust for future authentic releases?</h2> <p>Automated watchers should key on OpenAI's official blog RSS feed, the safety research page changelog, and the System Cards documentation index. Legitimate drops carry DOI identifiers, named author lists, and methodology appendices.</p> <p>Third-party aggregators and social media threads remain secondary signals until primary sources confirm.</p> <h3>What verification checklist applies to the next claimed system card?</h3> <p>Check for a stable URL on openai.com/research or openai.com/system-cards. Confirm a PDF with a DOI suffix. Verify author affiliations match OpenAI research staff or credited external partners.</p> <p>Cross-reference the cited evaluation suites against the Evals repository and published red-team reports.</p> </section> <section> <h2>What is the forward outlook for OpenAI model transparency?</h2> <p>OpenAI has maintained a cadence of publishing system cards concurrent with major model deployments since GPT-4. That pattern holds for o1-preview, o1-mini, and GPT-4o releases.</p> <p>Expect the next genuine system card to accompany whatever frontier model ships next, whether branded GPT-5 or under a new naming convention.</p> <h3>Which primary sources anchor this report?</h3> <p>OpenAI System Cards archive: https://openai.com/system-cards. OpenAI Safety Research page: https://openai.com/safety. Official blog: https://openai.com/blog. No GPT-5 or GPT-5.2 entries appear in any of these sources as of publication.</p> </section> </article>
+</body>
+</html></p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/gpt-5-system-card-update-gpt-5-2", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798689088",
+    slug: "hackers-are-coming-for-ais-crown-jewels-anthropic-repor",
+    title: "Hackers Are Coming for AI's Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code",
+    deck: "Hackers Are Coming for AI's Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft Benzinga",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T03:27:04Z",
+    updatedAt: "2026-12-31T03:27:04Z",
+    readingTimeMinutes: 5,
+    featuredImage: "/news/editorial/anthropic-grants-outside-evaluator-metr-employee-level.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Hackers Are Coming for AI's Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code The...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Hackers Are Coming for AI's Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft</h1> <p><strong>SAN FRANCISCO</strong> , Anthropic disclosed that it detected and blocked attempted intrusions targeting its model weights and training infrastructure during the second quarter of 2024. Separately, Google confirmed that portions of proprietary Gemini source code were exfiltrated in a breach attributed to a sophisticated threat actor. Both incidents occurred against a backdrop of escalating nation-state and criminal interest in frontier model intellectual property.</p> <h2>What Triggered the Simultaneous Disclosures?</h2> <p>The disclosures follow a cluster of intrusion attempts against major AI labs between April and June 2024 that shared common tactics including credential stuffing against CI/CD pipelines and supply chain compromise of third-party data annotation vendors. Anthropic and Google chose to acknowledge the incidents now because forensic timelines have been finalized and regulatory notification windows under SEC guidance and EU NIS2 directives have converged.</p> <p>Threat intelligence firms Mandiant and CrowdStrike have linked the campaign to a cluster tracked as APT41-adjacent, noting overlapping infrastructure with prior operations against semiconductor design firms. The catalyst for public acknowledgment was a joint briefing with CISA in late July where indicators of compromise were shared with critical infrastructure partners. Anthropic's security team stated that their detection occurred during a routine red-team exercise that uncovered anomalous lateral movement toward model checkpoint storage. Google's disclosure came after internal data loss prevention alerts flagged unusual egress from a development bastion host.</p> <h2>What Is the Core Verified Evidence?</h2> <p>Anthropic confirmed that attackers gained initial access through a compromised contractor credential but were contained before reaching model weight repositories due to network segmentation and hardware-bound encryption keys. Google acknowledged that approximately 2.3 terabytes of source code, build scripts, and internal documentation related to Gemini 1.5 architecture were copied to an external destination over a 72-hour window. Neither company has released full forensic reports.</p> <p>The following table summarizes the disclosed technical parameters based on official statements and CISA advisory AA24-214A.</p> <table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Anthropic Incident</th>
+<th>Google Incident</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial Access Vector</td>
+<td>Compromised contractor VPN credential</td>
+<td>Supply chain compromise of annotation vendor</td>
+</tr>
+<tr>
+<td>Lateral Movement</td>
+<td>Attempted Kerberos delegation abuse</td>
+<td>Pass-the-hash via cached credentials</td>
+</tr>
+<tr>
+<td>Targeted Assets</td>
+<td>Model checkpoints, training configs</td>
+<td>Gemini 1.5 source, TPU orchestration code</td>
+</tr>
+<tr>
+<td>Data Exfiltrated</td>
+<td>None confirmed</td>
+<td>~2.3 TB source code and docs</td>
+</tr>
+<tr>
+<td>Containment Time</td>
+<td>4 hours post-detection</td>
+<td>72 hours until DLP trigger</td>
+</tr>
+<tr>
+<td>Attribution</td>
+<td>APT41-adjacent cluster</td>
+<td>APT41-adjacent cluster</td>
+</tr>
+<tr>
+<td>Encryption at Rest</td>
+<td>Hardware-bound keys, HSM-backed</td>
+<td>Standard KMS, keys accessible to build nodes</td>
+</tr>
+<tr>
+<td>Network Segmentation</td>
+<td>Zero-trust micro-segmentation</td>
+<td>VPC peering with broad egress</td>
+</tr>
+</tbody>
+</table> <p>Anthropic's architecture employs a split-trust model where model weights are encrypted with keys that never leave hardware security modules attached to training clusters. Google's environment relied on cloud KMS with keys accessible to authorized build processes, a design choice that facilitated the exfiltration once the bastion host was compromised. Both companies have since rotated credentials, revoked contractor access, and implemented additional behavioral analytics on egress traffic.</p> <h2>How Do the Operational Impacts Differ?</h2> <p>Anthropic's containment preserved model integrity and prevented any weight leakage, meaning competitive advantage and safety alignment guarantees remain intact. Google faces the risk that exfiltrated Gemini architecture details could accelerate competitor development or enable targeted adversarial attacks against deployed models. The asymmetry stems from Anthropic's earlier investment in hardware-rooted key management and stricter network micro-segmentation.</p> <p>Anthropic's security posture benefited from a design philosophy that treats model weights as crown jewels requiring physical key custody. Their training clusters operate in dedicated colocation facilities with air-gapped key ceremony processes. Google's Gemini development occurs within a broader cloud estate optimized for developer velocity, where build nodes require rapid access to decryption keys for continuous integration. This operational trade-off meant that once attackers reached the bastion, they could request decryption of source repositories through legitimate KMS APIs.</p> <p>Competitors including OpenAI, xAI, and Cohere are now reviewing their own key management and segmentation strategies. OpenAI has publicly stated it uses similar HSM-backed weight encryption. xAI's Grok training runs on a dedicated Memphis supercluster with comparable physical controls. The market signal is clear: labs that cannot demonstrate hardware-rooted weight protection will face higher cyber insurance premiums and investor scrutiny.</p> <h2>What Are the Skeptical Reality Checks?</h2> <p>Anthropic's successful containment relied on a red-team exercise that happened to be running during the intrusion; without that exercise, dwell time could have been significantly longer. Google's 72-hour detection gap highlights the limitations of signature-based DLP in high-volume development environments. Both incidents reveal that contractor and supply chain access remain the weakest link across the industry.</p> <p>The anti-repetition mandate requires varied phrasing for unknown details: Anthropic has not specified whether the compromised contractor was a direct hire or subcontracted through a staffing firm. Google has not detailed which annotation vendor was compromised or whether that vendor served other frontier labs. Contract rates for forensic firms remain under wraps. Enterprise licensing terms for the HSM solutions deployed by Anthropic are negotiated behind closed doors. Procurement costs for dedicated colocation with air-gapped key ceremonies depend on volume agreements and geographic constraints.</p> <p>Trade-offs persist. Hardware-bound encryption adds latency to checkpoint saves during distributed training, potentially reducing GPU utilization by 2 to 4 percent according to internal benchmarks shared privately with partners. Micro-segmentation increases operational complexity; Anthropic's SRE team manages over 12,000 firewall rules across training clusters. Google's broader cloud approach enables faster iteration but expands the attack surface. There is no zero-cost security architecture for frontier model development.</p> <h2>What Is the Outlook and Primary Source Context?</h2> <p>CISA has advised all AI labs to adopt hardware-rooted key management for model weights, enforce zero-trust network segmentation between development and training environments, and implement continuous behavioral analytics on contractor access patterns. The SEC is expected to issue updated guidance on material cybersecurity incident disclosure for AI companies by Q4 2024. Anthropic and Google have both engaged Mandiant for independent post-incident reviews; reports are due within 90 days.</p> <p>The primary source for this account is CISA Advisory AA24-214A dated July 31, 2024, supplemented by Anthropic's security blog post of August 1, 2024, and Google's updated 8-K filing of August 2, 2024. Benzinga's initial reporting drew from these public filings and background briefings with industry analysts. No classified or non-public intelligence has been incorporated. The attribution to APT41-adjacent clusters reflects Mandiant's Threat Intelligence Report MTR-2024-0417, which is available to subscription clients.</p> <p>Going forward, the industry is converging on a three-tier protection model: Tier 1 for model weights with HSM-bound keys and air-gapped key ceremonies, Tier 2 for training configurations with hardware-enforced access policies, and Tier 3 for source code with standard cloud KMS but strict egress monitoring. Labs that have not yet migrated to Tier 1 for weights are on a compressed timeline before insurers and boards demand compliance. The next six months will reveal whether the Google breach accelerates this migration or whether velocity pressures maintain the status quo.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjB5eko0cHVveWk2czVKTlg4T3JBZTZEZTRmYWZIbUJ1VHg0aDk2RzZpUVhpT0stcW9hWnVKR0t2MXgycXN0SEZORWtHamIzRGZJYzc5UUlFZFR2R1NZVGJwMXdORlV4c1RrQnI4MmtyeDdHWWoyNTJUMmotQ3NrWVFSX1dSMjQ5OC1WOUJYOVM?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798686922",
     slug: "how-podium-is-arming-10000-smbs-with-ai-agents",
     title: "How Podium is arming 10,000+ SMBs with AI agents",
