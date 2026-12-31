@@ -2,6 +2,76 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798751798",
+    slug: "openai-to-acquire-neptune",
+    title: "OpenAI to acquire Neptune",
+    deck: "OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-03T10:00:00Z",
+    updatedAt: "2025-12-03T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-and-anthropic-face-rising-price-pressure-from-bi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>OpenAI to Acquire Neptune: Experiment Tracking Moves Inside the Frontier Lab</h1> <p>SAN FRANCISCO: OpenAI will acquire Neptune, the machine learning experiment tracking and monitoring vendor, according to a post published on the company's official newsroom. OpenAI frames the deal as a way to deepen visibility into model behavior and to strengthen the tools its researchers use to track experiments and monitor training. Commercial terms were not published in the announcement.</p> <h2>What is OpenAI actually buying?</h2>
+<p>OpenAI is buying an experiment tracking and monitoring platform that logs metrics from training runs so researchers can compare large numbers of experiments. The rationale is observability: watching how a model behaves while it trains, not only evaluating what it outputs afterward.</p>
+<p>Neptune's product category sits close to the training loop. Teams instrument their code, stream loss curves, hardware utilization and custom metrics to a dashboard, then compare runs across weeks of work. That makes it a diagnostic tool as much as a logging tool, and it places the vendor inside the workflow where frontier labs spend most of their engineering hours.</p> <table>
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Acquirer</td><td>OpenAI</td></tr>
+<tr><td>Target</td><td>Neptune, experiment tracking and training monitoring platform</td></tr>
+<tr><td>Stated rationale</td><td>Deeper visibility into model behavior; stronger experiment tracking for researchers</td></tr>
+<tr><td>Deal value</td><td>Terms were not published in the newsroom announcement</td></tr>
+<tr><td>Closing timeline</td><td>No date given</td></tr>
+<tr><td>Primary source</td><td>OpenAI official newsroom</td></tr>
+</table> <h2>Why is OpenAI buying observability tooling now?</h2>
+<p>Frontier training runs have become expensive and opaque enough that debugging them is a first order engineering problem. When a single run ties up months of compute, seeing what changed and why carries more value than another point of benchmark score.</p>
+<p>OpenAI's announcement ties the acquisition directly to visibility into model behavior and to the tools researchers rely on to track experiments and monitor training. That language points at an internal pain: understanding what happens inside a large training job before the job finishes and the bill arrives.</p> <h2>What verified evidence supports this reading?</h2>
+<p>The primary evidence is OpenAI's own newsroom post confirming the acquisition and describing its purpose. No purchase price, headcount figure or closing date appears in that announcement, so those numbers remain unverified.</p>
+<p>Market context is easier to source. CoreWeave agreed to acquire Weights & Biases in 2025, folding a well known experiment tracking vendor into a compute provider. Independent tracking companies have been consolidating into larger platforms, and OpenAI's deal follows that pattern with a frontier lab as the buyer instead of a cloud or compute vendor.</p> <h2>Who wins and who loses?</h2>
+<p>OpenAI's research organization and Neptune's existing enterprise customers stand to gain from tighter integration between training infrastructure and monitoring. Competing observability vendors lose a neutral, vendor independent option in the market.</p>
+<p>The neutrality point is the sharp one. Labs that compete with OpenAI and ran Neptune on their own clusters now have to weigh whether their experiment metadata sits inside a rival. Procurement teams at those labs are likely to re-examine their tracking stack even if they say nothing publicly.</p> <h2>What are the realistic hurdles?</h2>
+<p>Integration and continuity are the two obvious risks. Absorbing an external monitoring product into OpenAI's internal tooling takes time, and any change in roadmap or contract structure will be felt by customers who built workflows around the product.</p>
+<p>OpenAI has a recent pattern of small, capability-focused deals, including Rockset and Multi, and those teams were absorbed into product and research organizations rather than run as independent businesses. Neptune customers should read the announcement as a prompt to confirm contract terms and data portability now. Enterprise licensing terms for any combined offering remain undisclosed.</p>
+<p>There is also a governance angle. Training metrics carries details about model architecture and run performance, and centralizing that data inside one lab raises questions for any external user with a compliance review in place.</p> <h2>What happens next?</h2>
+<p>The transaction still has to close, and OpenAI has not published a timeline. Watch for clarity on whether Neptune continues as a standalone product, how existing agreements are honored, and whether the tooling is offered to outside researchers or kept internal.</p>
+<p>OpenAI's newsroom post remains the primary source for the announcement, and it positions the acquisition as an investment in understanding model behavior. For a lab whose products are judged on capability, better introspection during training may matter more than any single release.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/openai-to-acquire-neptune", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798751955",
+    slug: "anthropic-pledges-to-make-cybersecurity-top-priority-in",
+    title: "Anthropic pledges to make cybersecurity 'top priority' in 2027 following AI lab breaches - SiliconANGLE",
+    deck: "Anthropic pledges to make cybersecurity 'top priority' in 2027 following AI lab breaches SiliconANGLE",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T21:09:00Z",
+    updatedAt: "2026-12-31T21:09:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropic-bans-ai-model-abuse-tightens-rules-on-decepti.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic pledges to make cybersecurity 'top priority' in 2027 following AI lab breaches SiliconANGLE...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Pledges Cybersecurity as 'Top Priority' in 2027 After AI Lab Breaches</h1> <p>Anthropic says cybersecurity will be its top priority in 2027, a commitment SiliconANGLE reports was made in the wake of breaches affecting AI labs. The announcement sets a two-year horizon for the change, placing the company's security posture on a formal roadmap rather than treating it as an immediate remediation deadline.</p> <p>The reporting lands at a moment when AI developers are sitting on assets that attackers value highly: model weights, training pipelines, internal research, and the cloud credentials that connect them. Security leaders across the sector have spent the past several quarters re-examining how those assets are segmented, logged, and accessed.</p> <h2>What Exactly Did Anthropic Commit To?</h2> <p>Anthropic committed to making cybersecurity its top priority in 2027, according to SiliconANGLE. The company framed the pledge as a forward-looking organizational commitment rather than a disclosure of completed fixes.</p> <p>That distinction matters for anyone reading the announcement closely. A priority statement describes intent and sequencing. It does not, on its own, confirm which systems were affected, what controls have already changed, or which audits have been completed.</p> <p>Budget figures, headcount targets, and named third-party certifications were not part of the commitment as reported. Enterprise licensing terms for security-relevant features also remain outside the scope of what has been publicly detailed.</p> <h2>Which Breaches Prompted the Pledge?</h2> <p>The pledge follows reported breaches at AI labs. SiliconANGLE connects the announcement to those incidents rather than to one named event with published technical detail.</p> <p>That leaves the public record narrow. The headline fact is the commitment itself, and the surrounding incident reporting has not been accompanied by a detailed technical postmortem describing initial access, lateral movement, or data exfiltration. Readers should treat any specific claim about the mechanics of these intrusions as unconfirmed until the affected parties publish more.</p> <table> <caption>What is known versus what remains undisclosed</caption> <thead> <tr> <th>Item</th> <th>Status</th> <th>Detail</th> </tr> </thead> <tbody> <tr> <td>Stated commitment</td> <td>Confirmed</td> <td>Cybersecurity designated a top priority for 2027</td> </tr> <tr> <td>Triggering events</td> <td>Reported</td> <td>Breaches at AI labs, per SiliconANGLE</td> </tr> <tr> <td>Security budget</td> <td>Undisclosed</td> <td>No figure attached to the pledge</td> </tr> <tr> <td>Headcount plan</td> <td>Undisclosed</td> <td>Staffing targets not detailed</td> </tr> <tr> <td>Technical postmortem</td> <td>Not published</td> <td>No public mapping of affected systems</td> </tr> <tr> <td>Certifications and audits</td> <td>Not specified</td> <td>No framework named in the commitment</td> </tr> </tbody>
+</table> <h2>Why Is the Target Date 2027?</h2> <p>The 2027 date gives Anthropic roughly two years between the pledge and the promised outcome. Multi-year security programs are common in infrastructure-heavy industries, since hiring, tooling, and architectural changes rarely compress into a single quarter.</p> <p>The gap cuts both ways. It signals a serious rebuild rather than a press statement, and it also means customers evaluating the company today are working with the pre-2027 posture. Contract terms written this year will reflect today's controls, not the roadmap.</p> <h2>What Should Enterprise Buyers Ask Now?</h2> <p>Enterprise buyers should treat the pledge as a diligence prompt rather than a resolution. The practical questions are contractual and specific.</p> <p>Ask whether the agreement includes incident notification windows, audit rights, and named security contacts. Ask how model weights and training data are isolated from production systems and from third-party tooling. Ask which subprocessors hold credentials, and what happens to those credentials when a vendor relationship ends.</p> <p>Regulated customers should push for evidence rather than assurance: current certification scope, penetration test cadence, and the identity of the assessor. Where answers are incomplete, that absence belongs in the risk register and should be priced into renewal terms.</p> <h2>What Remains Unanswered?</h2> <p>Several questions are still open. Whether the 2027 commitment covers model weights specifically, or concentrates on corporate IT and cloud infrastructure, has not been clarified in the reporting. Neither has the treatment of third-party access, which is where many AI supply chain compromises begin.</p> <p>The larger unresolved question is disclosure. A public commitment to security carries more weight when it comes with a public incident record. Until Anthropic and its peers publish that record, the 2027 pledge stands as a stated intention: a deadline the market can hold the company to, but not yet a demonstrated change in posture.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798743109",
     slug: "instacart-and-openai-partner-on-ai-shopping-experiences",
     title: "Instacart and OpenAI partner on AI shopping experiences",

@@ -1,8 +1,10 @@
 {
-  "last_run_utc": "2026-12-31T19:03:48.454373+00:00",
+  "last_run_utc": "2026-12-31T21:19:15.446867+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'The state of enterprise AI' after multiple attempts."
+  ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
