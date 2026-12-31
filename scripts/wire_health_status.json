@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-31T02:08:50.871305+00:00",
+  "last_run_utc": "2026-12-31T03:24:25.623365+00:00",
   "status": "OK",
   "published_count": 2,
   "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Avoided Attacks This Week, Makes Security Its Top Priority in 2027 - Anthropic (NASDAQ:ANT) - Benzinga' after multiple attempts."
+    "OpenAI Official News: Failed to generate story content for 'Update to GPT-5 System Card: GPT-5.2' after multiple attempts."
   ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."

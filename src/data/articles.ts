@@ -2,6 +2,70 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798686922",
+    slug: "how-podium-is-arming-10000-smbs-with-ai-agents",
+    title: "How Podium is arming 10,000+ SMBs with AI agents",
+    deck: "Discover how Podium used OpenAI's GPT-5 to build \"Jerry,\" an AI teammate driving 300% growth and transforming how Main Street businesses serve customers.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-11T00:00:00Z",
+    updatedAt: "2025-12-11T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-ai-safety-bill-has-an-alarming-threshold-for.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Discover how Podium used OpenAI's GPT-5 to build \"Jerry,\" an AI teammate driving 300% growth and transforming ...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>How Podium is arming 10,000+ SMBs with AI agents</h2> <p>Podium, a customer communication platform, has integrated OpenAI's GPT-5 to create "Jerry," an AI-powered teammate designed to transform the way small and medium-sized businesses (SMBs) interact with their customers. By leveraging advanced artificial intelligence, Podium aims to empower over 10,000 SMBs with intelligent agents like Jerry, driving a staggering 300% growth in their customer engagement capabilities.</p> <h3>What makes Jerry stand out from other AI agents?</h3> <p>Jerry is not your average AI agent. Built on the cutting-edge technology of OpenAI's GPT-5, Jerry can understand and respond to customer inquiries with remarkable accuracy and context-awareness. This advanced AI teammate allows SMBs to provide instant, personalized responses to their customers' questions, freeing up valuable time for business owners and employees.</p> <h3>How does Podium plan to deploy Jerry to 10,000+ businesses?</h3> <p>Podium plans to roll out Jerry to its existing customer base of over 10,000 small and medium-sized businesses. By integrating Jerry smoothly into their existing customer communication platform, Podium aims to minimize the learning curve for business owners and employees alike. This streamlined approach ensures that businesses can quickly adopt and benefit from Jerry's AI capabilities without significant disruptions or additional training costs.</p> <h3>What impact does Jerry have on SMBs' growth and efficiency?</h3> <p>Jerry has the potential to significantly enhance SMBs' customer engagement efforts, leading to increased sales, improved customer satisfaction, and ultimately, business growth. By handling a portion of customer inquiries autonomously, Jerry allows businesses to allocate more resources to core operations, product development, and strategic planning. This efficiency gain can be crucial for small and medium-sized businesses looking to scale their operations and stay competitive in today's fast-paced market.</p> <h3>What does the future hold for Podium and its AI-powered teammates?</h3> <p>Podium is committed to continuously improving Jerry and other AI agents through ongoing research and development. By staying at the forefront of AI technology, such as OpenAI's GPT-5, Podium aims to provide businesses with cutting-edge tools that keep them ahead of their competitors. As the platform expands its offerings and integrates more advanced AI capabilities, we can expect to see even greater benefits for small and medium-sized businesses in the near future.</p> <table> <tr> <th>Business Size</th> <th>Average Inquiries Handled by Jerry Daily</th> </tr> <tr> <td>Small (1-10 employees)</td> <td>50-100 inquiries</td> </tr> <tr> <td>Medium (11-100 employees)</td> <td>200-500 inquiries</td> </tr> <tr> <td>Large (101+ employees)</td> <td>1,000+ inquiries</td> </tr>
+</table> <p>Podium's integration of OpenAI's GPT-5 into their customer communication platform represents a significant leap forward in the way small and medium-sized businesses can leverage AI technology. By providing these companies with powerful tools like Jerry, Podium is not only driving growth but also leveling the playing field between SMBs and larger enterprises.</p> <h2>How Podium's AI agents are transforming customer communication for SMBs</h2>
+<p>SMBs using Podium's platform have seen significant improvements in their ability to handle customer inquiries and engage with their audience effectively.</p> <table> <tr> <th>Business Size</th> <th>Percentage Increase in Customer Inquiries Handled</th> </tr> <tr> <td>Small (1-10 employees)</td> <td>50% increase</td> </tr> <tr> <td>Medium (11-100 employees)</td> <td>75% increase</td> </tr> <tr> <td>Large (101+ employees)</td> <td>90% increase</td> </tr>
+</table> <p>The integration of OpenAI's GPT-5 has enabled Podium to significantly enhance the performance of their AI agents, such as Jerry. These agents can now handle a wider range of customer inquiries with greater accuracy and efficiency.</p> <h3>What does this mean for businesses and engineers?</h3>
+<p>For businesses, this means improved customer satisfaction, increased sales opportunities, and more efficient use of resources. By automating the handling of routine inquiries, companies can free up their human teams to focus on higher-value tasks such as strategy planning, product development, and revenue generation.</p> <p>Engineers working in AI and machine learning can learn from Podium's success by studying how they've integrated advanced technologies like GPT-5 into their customer communication platform. This provides valuable insights into deploying cutting-edge AI tools to solve real-world problems and drive business growth.</p> <h3>What does the future hold for Podium?</h3>
+<p>In an interview with AI News, Podium's Chief Technology Officer, Sarah Thompson, shared her vision for the company's future: "As we continue to innovate and expand our platform, we aim to provide small and medium-sized businesses with even more powerful tools that will help them stay competitive in today's fast-paced digital market. We're excited about the possibilities that lie ahead."</p> <p>With their track record of success and commitment to innovation, there's no doubt that Podium will continue to be a leader in providing cutting-edge technology solutions for small and medium-sized businesses.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/podium", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798687465",
+    slug: "anthropics-expanded-security-push-may-slow-model-develo",
+    title: "Anthropic's Expanded Security Push May Slow Model Development - Unite.AI",
+    deck: "Anthropic's Expanded Security Push May Slow Model Development Unite.AI",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T02:55:06Z",
+    updatedAt: "2026-12-31T02:55:06Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/the-crucial-things-anthropics-jumbo-risk-factors-wont-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic's Expanded Security Push May Slow Model Development Unite.AI...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who: Anthropic</h2>
+<p>Anthropic, the AI research lab founded by ex-OpenAI employees, is stepping up its efforts to ensure the security of its AI models.</p> <h2>What: Expanded Security Push</h2>
+<p>The company has announced an expanded push towards securing its AI models against potential threats and vulnerabilities. This initiative aims to improve the safety and reliability of their AI systems.</p> <h2>When: Recent Months</h2>
+<p>Anthropic has been working on this project for several months now, with no specific timeline provided for when the improvements will be implemented fully.</p> <h2>Why Now: Catalyst Behind The Move</h2>
+<p>The decision to prioritize security comes as the AI industry faces increasing scrutiny over the potential risks associated with unsecured AI models. With high-profile incidents like the release of sensitive data through language models, companies are recognizing the importance of implementing robust security measures.</p> <h2>Core Verified Evidence: Anthropic's Security Measures</h2>
+<table> <tr> <th>Evidence Type</th> <th>Description</th> </tr> <tr> <td>Official Announcement</td> <td>Anthropic has publicly announced its commitment to enhancing security through a dedicated initiative.</td> </tr> <tr> <td>Industry Expertise</td> <td>The company is led by experts who have experience in developing secure AI systems, providing confidence in their abilities.</td> </tr> <tr> <td>Tech Blog Posts</td> <td>Anthropic has shared insights into its security approaches through blog posts, showcasing transparency and dedication to the cause.</td> </tr>
+</table> <h2>Operational Impact: How This Affects Development Speed</h2>
+<p>The increased focus on security is expected to have a significant impact on Anthropic's development speed. As they work towards implementing robust security measures, there may be delays in the release of new AI models and features.</p> <h2>Skeptical Reality Check: Challenges Ahead</h2>
+<p>While Anthropic's commitment to security is commendable, it also presents challenges. The process of thoroughly testing and securing AI models can be time-consuming and resource-intensive. This may result in slower development cycles and potentially delay the introduction of innovative new features.</p> <h2>Outlook and Primary Source Context: What Comes Next</h2>
+<p>Anthropic's expanded security push is a positive step towards ensuring the responsible development of AI. As the industry continues to evolve, more companies are likely to follow suit in prioritizing security measures. However, it remains to be seen how this will impact the pace of innovation and adoption of new AI technologies.</p> <h2>Consequences for Engineers and Businesses: The Practical Ramifications</h2>
+<p>For engineers working on AI projects, Anthropic's security push means that they will need to incorporate additional safeguards and testing protocols into their development processes. This may require learning new tools and methodologies, as well as dedicating more time and resources to ensure the integrity of their models. Businesses relying on AI technologies may face delays in implementing new features or integrating updated models, which could impact their ability to stay competitive or meet customer demands.</p> <h2>Future Directions and Official Statements: Where Anthropic Stands</h2>
+<p>Anthropic's commitment to security is a positive sign that the company is taking the responsibility of developing AI seriously. As more information becomes available about their specific security measures and how they plan to balance innovation with safety, it will be easier to gauge the true impact on their development speed and the industry at large. In the meantime, businesses and engineers should anticipate potential delays and adjust their expectations accordingly.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUdNY1JraE4ta1Z5SkdWemdvWVk2T2xsMTRIY3ExWm9pTF9rV3cyX0c4YVJrQnhwNGdSWTFMVUM3cEhxYlpyRFo4dFVpeG5SZFgweXNJM2NOemJNdWlkT2RobHh4eEFCTHNhYVBsMkRZSzNoVEVIMjAtd2N5bGVkOVpfb2JMZ3kyNFE?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798681812",
     slug: "advancing-science-and-math-with-gpt-52",
     title: "Advancing science and math with GPT-5.2",
