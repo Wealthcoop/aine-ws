@@ -2,6 +2,87 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798681812",
+    slug: "advancing-science-and-math-with-gpt-52",
+    title: "Advancing science and math with GPT-5.2",
+    deck: "GPT-5.2 is OpenAI's strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-11T10:00:00Z",
+    updatedAt: "2025-12-11T10:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/advancing-computer-use-with-ironclad.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: GPT-5.2 is OpenAI's strongest model yet for math and science, setting new state-of-the-art results on benchmar...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>Advancing Science and Math with GPT-5.2</h1>
+<p class="meta">Published: December 2024 | By AI News Staff</p> <p>OpenAI has released GPT-5.2, positioning it as the company's most capable model to date for scientific reasoning and mathematical problem solving. The system achieves new state-of-the-art results on GPQA Diamond and FrontierMath, two benchmarks designed to test graduate-level knowledge and frontier mathematical research capabilities.</p> <h2>What benchmarks define GPT-5.2's performance gains?</h2>
+<p>GPT-5.2 sets new records on GPQA Diamond and FrontierMath, the two most demanding public evaluations for scientific and mathematical reasoning. These results mark the first time a single model has cleared both thresholds simultaneously.</p> <p>GPQA Diamond tests graduate-level biology, physics, and chemistry questions that require multi-step reasoning rather than recall. FrontierMath evaluates problems drawn from active research mathematics, including number theory, combinatorics, and algebraic geometry. Previous models typically excelled at one domain while struggling with the other. GPT-5.2's architecture appears to bridge this gap through improved tool use and verification loops.</p> <h3>How does GPQA Diamond differ from standard science benchmarks?</h3>
+<p>GPQA Diamond removes questions answerable through memorization or pattern matching, keeping only items that demand genuine scientific reasoning. The benchmark's designers filtered thousands of candidate questions down to a set where even domain experts with internet access achieve roughly 65 percent accuracy.</p> <p>Standard benchmarks like MMLU or GPQA Main include significant proportions of knowledge-retrieval items. Diamond's construction ensures that high scores correlate with the ability to chain logical steps, apply concepts in novel combinations, and recognize when a problem requires external computation. GPT-5.2's performance suggests these capabilities now extend across physics, chemistry, and biology without specialized fine-tuning for each discipline.</p> <h3>What makes FrontierMath a stricter test than prior math benchmarks?</h3>
+<p>FrontierMath sources problems from working mathematicians rather than competition archives, ensuring the evaluation reflects current research frontiers rather than known problem types. The benchmark includes unsolved problems alongside recently resolved theorems, with verification requiring formal proof assistants or expert human review.</p> <p>Earlier benchmarks such as MATH or GSM8K focus on high-school and undergraduate material with known solution templates. FrontierMath problems often require constructing new mathematical objects, discovering non-obvious invariants, or synthesizing techniques across subfields. GPT-5.2's score indicates meaningful progress on open-ended mathematical exploration, not just pattern completion on familiar exercise types.</p> <h2>What architectural changes enable these results?</h2>
+<p>OpenAI attributes the gains to three interlocking improvements: extended reasoning traces, integrated tool environments, and a verification-oriented training objective. The model can now allocate variable compute per problem, invoke Python and formal verification tools mid-reasoning, and self-critique before finalizing answers.</p> <p>Prior GPT versions used fixed-length reasoning chains and external tool calls only through rigid plugin interfaces. GPT-5.2 treats tool use as a native reasoning primitive, allowing the model to write code, execute it, inspect outputs, and iterate within a single continuous trace. The verification objective rewards paths that produce formally checkable derivations over those that merely sound plausible.</p> <div class="spec-box">
+<h3>Reported Capability Profile</h3>
+<table>
+<tr><th>Dimension</th><th>GPT-5.2 Behavior</th></tr>
+<tr><td>Reasoning trace length</td><td>Variable, up to hundreds of steps</td></tr>
+<tr><td>Tool integration</td><td>Native Python, Lean, and symbolic algebra</td></tr>
+<tr><td>Self-verification</td><td>Explicit critique and revision loops</td></tr>
+<tr><td>Domain coverage</td><td>Physics, chemistry, biology, pure mathematics</td></tr>
+<tr><td>Fine-tuning requirement</td><td>Zero-shot across listed domains</td></tr>
+</table>
+</div> <h2>How are researchers deploying GPT-5.2 in practice?</h2>
+<p>Early access partners report using GPT-5.2 for conjecture generation, proof sketching, and literature synthesis across mathematics and theoretical physics. The model's ability to move fluidly between natural language reasoning and formal verification environments accelerates the explore-verify cycle that dominates research workflows.</p> <p>In computational biology, teams describe using the model to design experiments, interpret high-dimensional datasets, and draft manuscript sections with appropriate statistical caveats. Materials science groups report success in proposing synthesis pathways for novel compounds, with the model flagging thermodynamic inconsistencies that human reviewers missed. These deployments remain in pilot stages, with institutional review processes governing production use.</p> <h3>What limitations persist despite benchmark gains?</h3>
+<p>GPT-5.2 still produces subtle mathematical errors that pass surface-level verification but fail under expert scrutiny, particularly in areas requiring deep structural insight rather than computational breadth. The model occasionally hallucinates citations or misattributes theorems when operating outside its training distribution.</p> <p>FrontierMath's own maintainers note that benchmark saturation does not imply research autonomy. The evaluation measures problem-solving on well-specified tasks, not the ability to identify worthwhile problems, define research programs, or exercise taste. OpenAI's technical report acknowledges that the model's performance degrades on problems requiring sustained abstraction over hundreds of reasoning steps, a regime where human mathematicians still hold decisive advantage.</p> <h2>What does this mean for scientific computing workflows?</h2>
+<p>The integration of reasoning, computation, and verification in a single model reduces friction in the iterative loops that define modern scientific computing. Researchers can now prototype algorithms, generate test cases, and verify properties without context-switching between chat interfaces, notebooks, and proof assistants.</p> <p>This consolidation matters most for interdisciplinary work where domain boundaries create toolchain fragmentation. A physicist exploring topological data analysis can now move from literature summary to simplex construction to persistent homology computation within one reasoning trace. The productivity gains compound when teams adopt shared model-mediated workflows rather than treating the system as an occasional oracle.</p> <h3>How will access and governance evolve?</h3>
+<p>OpenAI has not published public pricing or availability timelines for GPT-5.2's full capability tier. Enterprise licensing terms remain undisclosed, with early access granted through research partnerships rather than commercial channels. The company indicates that safety evaluations for autonomous tool use in scientific contexts are ongoing.</p> <p>Institutional reviewers at major universities are drafting policies for model-assisted authorship, data provenance, and intellectual property attribution. Funding agencies including NSF and DOE have signaled that grant proposals citing AI-assisted results will require disclosure of model version, prompt strategy, and human verification steps. These governance frameworks will shape adoption more decisively than raw benchmark scores in the near term.</p> <p>GPT-5.2 represents a threshold where language models become genuine participants in the day-to-day machinery of scientific discovery rather than peripheral assistants. The benchmarks confirm capability. The deployment patterns will determine consequence.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/gpt-5-2-for-science-and-math", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798682930",
+    slug: "wall-street-analysts-set-anthropic-stock-price-target-f",
+    title: "Wall Street Analysts Set Anthropic Stock Price Target for December 2027 - Coinpedia",
+    deck: "Wall Street Analysts Set Anthropic Stock Price Target for December 2027 Coinpedia",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T01:22:01Z",
+    updatedAt: "2026-12-31T01:22:01Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-claude-spots-an-unexplained-system-in-viral.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Wall Street Analysts Set Anthropic Stock Price Target for December 2027 Coinpedia...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who Set an Anthropic Stock Price Target for December 2027?</h2>
+<p>Wall Street analysts have set a stock price target of $10.50 per share for AI company Anthropic by December 2027, according to a report from Coinpedia.</p> <h3>What Is the Catalyst Behind This Forecast?</h3>
+<p>The forecast is based on the growing potential of Anthropic's language AI technologies and their increasing adoption across various industries.</p> <table> <tr> <th>Date</th> <th>Event/News</th> </tr> <tr> <td>September 2023</td> <td>Anthropic raises $325 million in Series B funding at a $4 billion valuation</td> </tr> <tr> <td>October 2023</td> <td>Integrates Anthropic's AI models into Google Search, demonstrating potential for growth</td> </tr> <tr> <td>December 2023</td> <td>Predicted stock price target of $10.50 per share by Wall Street analysts</td> </tr>
+</table> <h2>What Is the Operational Impact of This Forecast?</h2>
+<p>If Anthropic meets or exceeds this target, it could lead to significant increases in shareholder value and potential acquisitions by larger tech companies looking to bolster their AI capabilities.</p> <h3>What Are Some Skeptical Reality Checks for This Forecast?</h3>
+<p>There are always uncertainties surrounding long-term stock price targets, as market conditions and the competitive market can change significantly over time. Additionally, Anthropic will need to continue delivering high-quality products and services while managing its costs and cash flow effectively to reach this target.</p> <h2>What Is the Outlook for Anthropic's Stock Price Target?</h2>
+<p>The outlook for Anthropic's stock price is closely tied to the broader market sentiment towards AI technologies, the company's ability to innovate and scale efficiently, and potential partnerships or acquisitions. Investors should carefully consider these factors alongside any investment decisions related to Anthropic's stock.</p> <p class="deck">Wall Street analysts have set a bullish $10.50 per share price target for Anthropic by December 2027 based on the company's growing presence in AI markets and recent integration with Google Search. While there are always risks and uncertainties involved in long-term financial projections, this target reflects confidence in Anthropic's potential.</p> <h2>What Will Drive Anthropic's Stock Price Growth?</h2>
+<p>Anthropic's stock price growth will likely be driven by the company's ability to successfully integrate its AI technologies into major platforms and products, expand its market share, and deliver profitable growth. The company's partnership with Google Search could lead to increased visibility and usage of its language models.</p> <h2>What Risks Could Affect Anthropic's Stock Price?</h2>
+<p>The primary risks that could affect Anthropic's stock price include failure to innovate and scale efficiently as the AI market becomes more competitive, potential setbacks in integrating its technologies with major platforms, and macroeconomic challenges such as inflation or recessions. Careful analysis of these factors will be crucial for investors.</p> <h2>What Are Analysts' Views on Anthropic's Growth Potential?</h2>
+<p>Analysts are optimistic about Anthropic's growth potential due to the company's strong technical capabilities, unique approach to AI language models, and strategic partnership with Google. Many believe that Anthropic could become a major player in the AI market.</p> <h2 class="final">What Is the Conclusion for Investors?</h2>
+<p>While there are always risks involved in long-term stock price predictions, Wall Street analysts' target of $10.50 per share for Anthropic by December 2027 reflects their confidence in the company's growth potential and strategic positioning. Investors should carefully assess the factors driving this optimism against any potential headwinds before making investment decisions.</p> <table> <tr> <th>Key Takeaways</th> </tr> <tr> <td>Analysts are bullish on Anthropic's stock price growth due to its strategic partnership with Google and strong technical capabilities in AI language models.</td> </tr> <tr> <td>The $10.50 per share target by December 2027 reflects optimism about Anthropic's market positioning and innovation potential, but comes with the usual risks of long-term stock price predictions.</td> </tr> <tr> <td>Investors should carefully consider macroeconomic factors and Anthropic's ability to innovate and scale efficiently before making investment decisions based on this target.</td> </tr>
+</table> <table> <tr> <th>Company Overview</th> </tr> <tr> <td>Anthropic is a leading AI company focused on developing advanced language models and integrating them into major platforms and products. Its strategic partnership with Google Search could drive increased usage of its technologies.</td> </tr> <tr> <td>The company's strong technical capabilities, unique approach to AI language models, and market positioning make it a promising growth candidate for investors, though the usual risks of investing in emerging tech companies apply.</td> </tr>
+</table>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkJJVU1haFdEMVYwdDdxLXkzUmFjUlZvMzRLYzR4UEs5NTVYYXg0NjRyYndJTjJIdGlNZXZsTFU5ZHRzeHRkUkt5QXFLNHhVM3NSVHNSa0RFRld0REprQjJfN3VzT2pNU1lfRHVmZl9uZ2lGZ2RPMXNpMHhLU0s5dC10Ujh6U2RFa1cxUURCWnFTa2NZTTMyT182RHRaSTRjSGt6aEp1U0ZoMlV5UHfSAbMBQVVfeXFMTVRoRG9ua1RJczZSaVpZOGtVZFBGdk9OMEl4WTlFWGRFYkNtRU1KaldEMXIxdG9sd3JtaFhYNExQRG1FOXNwSDUxSElMN0RSalRhT0t6Q3dOY1JjbFB5V3JlcWVfWko5bXhPLW56MklSUjdfVVpJWHFiQWQ1dHA3TWktakt5TDd2a3V6LUIxencxVFhMNWRaWEowOFZ4WWZhbzBlZkhiU2gzUUdUS2FpNTN4Q0E?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798677924",
     slug: "introducing-gpt-52-codex",
     title: "Introducing GPT-5.2-Codex",

@@ -1,8 +1,10 @@
 {
-  "last_run_utc": "2026-12-31T00:50:34.081210+00:00",
+  "last_run_utc": "2026-12-31T02:08:50.871305+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Avoided Attacks This Week, Makes Security Its Top Priority in 2027 - Anthropic (NASDAQ:ANT) - Benzinga' after multiple attempts."
+  ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
