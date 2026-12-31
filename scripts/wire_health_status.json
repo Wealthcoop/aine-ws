@@ -1,11 +1,8 @@
 {
-  "last_run_utc": "2026-12-31T14:09:43.979881+00:00",
+  "last_run_utc": "2026-12-31T19:03:48.454373+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "OpenAI Official News: Failed to generate story content for 'Instacart and OpenAI partner on AI shopping experiences' after multiple attempts.",
-    "OpenAI Official News: Failed to generate story content for 'Analysis: The state of enterprise AI' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }

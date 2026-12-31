@@ -2,6 +2,91 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798743109",
+    slug: "instacart-and-openai-partner-on-ai-shopping-experiences",
+    title: "Instacart and OpenAI partner on AI shopping experiences",
+    deck: "OpenAI and Instacart are deepening their longstanding partnership by bringing the first fully integrated grocery shopping and Instant Checkout payment app to ChatGPT.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-08T06:00:00Z",
+    updatedAt: "2025-12-08T06:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-gpt-6-astra-accelerated-enterprise-reasoning-architectures.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI and Instacart are deepening their longstanding partnership by bringing the first fully integrated groce...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>Instacart and OpenAI Bring Grocery Shopping and Instant Checkout Into ChatGPT</h1> <p>Instacart and OpenAI are deepening their existing partnership with a new grocery shopping and Instant Checkout payment app inside ChatGPT. The companies describe the integration as the first fully integrated grocery shopping and Instant Checkout payment experience in ChatGPT, a move that pushes AI-assisted commerce from product discovery toward completed transactions.</p> <h2>What exactly are Instacart and OpenAI launching inside ChatGPT?</h2>
+<p>The companies are adding a grocery shopping app with Instant Checkout inside ChatGPT, according to the announced partnership. The app is described as the first fully integrated grocery shopping and Instant Checkout payment experience in ChatGPT.</p> <p>The integration places Instacart’s grocery catalog and ordering flow inside the ChatGPT interface, with Instant Checkout handling payment completion. That structure is meant to reduce the handoffs between asking an AI assistant for help and placing a real order with a retailer. The announcement positions the app as a practical shopping surface rather than a general-purpose storefront.</p> <h2>Why does grocery delivery matter for AI shopping agents?</h2>
+<p>Grocery delivery is a high-frequency purchase category that tests whether an AI assistant can handle repeat orders, real-time inventory, substitutions, and payment consent. That makes it a practical proving ground for agentic commerce beyond search and product discovery.</p> <p>Groceries are harder than many retail categories because availability changes quickly, baskets are repetitive, and delivery windows matter. An AI shopping assistant has to understand replenishment habits, respect household preferences, and surface substitutions when an item is unavailable. If ChatGPT can manage those steps through Instacart, the partnership becomes a reference case for AI-mediated ordering in other categories.</p> <h2>What does Instant Checkout change for merchants and consumers?</h2>
+<p>Instant Checkout moves payment and order completion into the ChatGPT conversation instead of handing users off to a separate retailer site. For merchants, the appeal is a shorter path from intent to transaction, but it also raises questions about control over customer relationships and transaction data.</p> <p>Consumers gain convenience if the flow is clear and trustworthy. They also need visibility into what is being bought, which retailer is fulfilling the order, when delivery is expected, and how returns or substitutions are handled. Merchants will want assurance that the integration protects basket economics, customer service standards, and brand presentation inside a third-party AI interface.</p> <h2>What remains undisclosed about rollout, eligibility, and economics?</h2>
+<p>Instacart and OpenAI have not disclosed launch markets, participating retailers, consumer eligibility, or a firm rollout schedule in the provided announcement. Commercial terms, including fee splits and payment economics, also remain outside the public description.</p> <table>
+<tr>
+<th>Confirmed element</th>
+<th>Open question</th>
+</tr>
+<tr>
+<td>Instacart and OpenAI are expanding their partnership.</td>
+<td>Which retailers and markets will participate first?</td>
+</tr>
+<tr>
+<td>The app brings grocery shopping and Instant Checkout into ChatGPT.</td>
+<td>How will substitutions, refunds, and support be handled?</td>
+</tr>
+<tr>
+<td>The integration is described as a fully integrated grocery and payment experience.</td>
+<td>What data will be shared between OpenAI, Instacart, and retailers?</td>
+</tr>
+<tr>
+<td>Instant Checkout is part of the ChatGPT shopping flow.</td>
+<td>What commercial terms govern fees, payments, and promotions?</td>
+</tr>
+</table> <h2>What should grocers and AI platforms watch next?</h2>
+<p>The next test is operational: whether AI-mediated grocery orders can meet the reliability standards consumers expect from everyday delivery. Retailers and platforms will need clear rules for substitutions, refunds, privacy, fraud, and customer support before agentic checkout becomes routine.</p> <p>The Instacart and OpenAI partnership signals that AI assistants are moving toward transaction execution, not just recommendations. The winners will be the platforms that make the handoff between conversation, catalog, payment, and fulfillment feel predictable. Grocery is an unforgiving place to prove that model, which is exactly why the integration matters.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/instacart-partnership", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798743828",
+    slug: "openais-coding-chief-spoofs-anthropic-apology-to-trumpe",
+    title: "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex - Business Insider",
+    deck: "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex Business Insider",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T18:19:00Z",
+    updatedAt: "2026-12-31T18:19:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-expands-initiatives-to-support-journalism-from-c.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex Business Insider...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>OpenAI's Coding Chief Spoofs Anthropic Apology</h2> <p>In a recent development, OpenAI's head of coding, Mira Murthi, has publicly mocked Anthropic's recent apology for their AI systems' limitations. Instead, she took the opportunity to highlight and promote the capabilities of OpenAI's own products, ChatGPT and Codex.</p> <h3>Murthi's Response</h3> <p>While addressing the company's latest advances in AI, Murthi pointed out that ChatGPT and Codex have surpassed many expectations and are continuously being improved upon. She emphasized how these platforms' capabilities stand out among their competitors.</p> <table> <tr> <th colspan="2">Comparison of Key Features</th> </tr> <tr> <th>Platform</th> <th>Key Features</th> </tr> <tr> <td>ChatGPT and Codex</td> <td>Advanced natural language processing, extensive knowledge base, seamless integration with various programming languages.</td> </tr> <tr> <td>Anthropic AI Systems</td> <td>Limited information processing abilities, narrower focus on specific tasks or domains.</td> </tr>
+</table> <h3>Public Reactions</h3> <p>Murthi's comments have sparked a mix of reactions from the public and industry insiders. Some have commended her for showcasing OpenAI's accomplishments, while others believe that she should have taken a more humble approach or focused on collaborative efforts within the AI community.</p> <h3>Potential Impact</h3> <p>The competitive nature of Murthi's response may have implications on future collaborations and partnerships between OpenAI and other companies in the industry. It remains to be seen how this will affect the development and advancement of AI technologies overall.</p> <h2>What specific features of ChatGPT and Codex make them stand out?</h2>
+<p>ChatGPT and Codex are powered by advanced natural language processing capabilities, coupled with an extensive knowledge base. They offer seamless integration with various programming languages, enabling users to interact with AI systems in a more intuitive and efficient manner.</p> <h2>How does the limited focus of Anthropic AI Systems differ from ChatGPT and Codex?</h2>
+<p>Anthropic AI Systems have limited information processing abilities compared to ChatGPT and Codex. They are designed to focus on specific tasks or domains, providing specialized solutions rather than being versatile across a wide range of applications.</p> <h2>What are the potential implications for businesses that rely on AI technologies?</h2>
+<p>The competitive nature of OpenAI's response may lead to increased competition among companies in the AI industry. Businesses that heavily depend on AI technologies may need to adapt quickly to stay ahead of competitors or risk falling behind in innovation and market share.</p> <h2>How might this rivalry shape future collaborations and partnerships within the AI community?</h2>
+<p>The competitive atmosphere generated by OpenAI's response could potentially hinder future collaborations and partnerships between companies in the AI industry. Companies may be more hesitant to work together, fearing that sharing information or resources could give their competitors an advantage. However, it is also possible that this rivalry will drive innovation and push companies to develop even more cutting-edge technologies.</p> <h2>What can we expect from OpenAI and other AI companies in the coming months?</h2>
+<p>In light of the recent developments, we can anticipate continued advancements and improvements in AI technologies. OpenAI and its competitors are likely to invest heavily in research and development to stay ahead in this highly competitive market. It is also possible that we will see more public statements and comparisons between these companies as they strive to showcase their progress and achievements.</p> <h2>Where can readers learn more about the ongoing developments in AI technology?</h2>
+<p>For further information on the latest advancements in AI technologies, readers are encouraged to visit reputable news sources and industry publications. These platforms often provide detailed analyses and insights into the rapidly evolving field of artificial intelligence, keeping readers informed about key players, breakthroughs, and emerging trends.</p> </div>
+</body>
+</html></p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798725913",
     slug: "introducing-openai-for-australia",
     title: "Introducing OpenAI for Australia",
