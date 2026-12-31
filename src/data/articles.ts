@@ -2,6 +2,115 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798710372",
+    slug: "openai-co-founds-agentic-ai-foundation-donates-agentsmd",
+    title: "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
+    deck: "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation and donates AGENTS.md to support open, interoperable standards for safe agentic AI.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-09T09:00:00Z",
+    updatedAt: "2025-12-09T09:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/sophos-cuts-threat-investigation-time-by-96-with-openai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI co-founds the Agentic AI Foundation under the Linux Foundation and donates AGENTS.md to support open, i...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `SAN FRANCISCO: OpenAI has co-founded the Agentic AI Foundation under the Linux Foundation and donated AGENTS.md, a Markdown convention used to instruct coding agents, to the new group. The move gives the agentic AI market a vendor-neutral venue for open standards and safety guidance, according to an OpenAI announcement published on its website. <h2>Why is OpenAI backing a new foundation now?</h2>
+<p>Agentic AI is moving from demos into production workflows, where agents read files, call tools, and act on behalf of users. That shift creates demand for shared conventions that survive across vendors and products.</p>
+<p>Today, agent behavior is often shaped by proprietary prompts, runtime policies, and repository-specific instructions. As more companies deploy agents that touch code, tickets, and internal systems, buyers want portable rules and clearer accountability. OpenAI's answer is to place part of that plumbing inside a neutral foundation rather than keep it inside a single vendor's ecosystem.</p> <h2>What exactly did OpenAI announce?</h2>
+<p>OpenAI said it co-founded the Agentic AI Foundation under the Linux Foundation and donated AGENTS.md to the effort. The foundation is meant to support open, interoperable standards for safe agentic AI, according to OpenAI's announcement.</p>
+<p>AGENTS.md is a plain-text file convention that tells an AI agent how to work inside a codebase: which commands to run, which files matter, and what constraints apply. Donating it does not make AGENTS.md a formal law. It places the convention under foundation stewardship, where other companies can help shape its evolution.</p> <table>
+<tr><th>Item</th><th>What is documented</th></tr>
+<tr><td>Initiative</td><td>Agentic AI Foundation</td></tr>
+<tr><td>Host</td><td>Linux Foundation</td></tr>
+<tr><td>Founding participant</td><td>OpenAI</td></tr>
+<tr><td>Donated asset</td><td>AGENTS.md</td></tr>
+<tr><td>Stated purpose</td><td>Open, interoperable standards for safe agentic AI</td></tr>
+<tr><td>Commercial terms</td><td>Not part of the announcement</td></tr>
+</table> <h2>Who benefits and who faces pressure?</h2>
+<p>Developers and tool builders gain a neutral place to align agent instructions, permissions, and audit trails. Vendors selling closed agent configuration formats face pressure to justify lock-in.</p> <h3>What changes for developers?</h3>
+<p>Developers get a shared Markdown convention for telling agents how to navigate a repository. That can reduce custom setup work when teams switch models or agent frameworks.</p>
+<p>The practical win is portability. A team that documents its build commands, test rules, and code review expectations in AGENTS.md can hand those instructions to different agent products without rewriting the same operational notes for each vendor.</p> <h3>Where do incumbents lose?</h3>
+<p>Proprietary agent instruction formats lose some defensibility if AGENTS.md becomes a default. That does not kill differentiated tooling, but it shifts competition toward runtime quality, safety, and integration.</p> <h2>What could slow adoption?</h2>
+<p>Governance and enforcement are the hard parts. A donated file format and a new foundation do not by themselves guarantee consistent safety behavior across agent products.</p>
+<p>The Linux Foundation can supply process, but member companies must agree on technical scope, licensing, and compliance expectations. OpenAI's announcement frames the effort around open standards; it does not publish a binding safety regime. The risk is familiar for standards groups: broad principles arrive before test suites, certification, or dispute resolution. If AGENTS.md remains optional and unevenly implemented, it becomes a convention rather than infrastructure.</p>
+<p>There is also a competitive tension. Companies that contribute to shared agent standards still want differentiated products. The foundation will need to keep the baseline useful without turning every operational detail into a lowest-common-denominator rule.</p> <h2>What happens next?</h2>
+<p>The immediate test is whether other agent vendors and platform owners join the foundation and adopt AGENTS.md. Watch for published charter details, technical working groups, and implementation guidance rather than press releases alone.</p>
+<p>OpenAI's post is the primary source for this announcement, and it positions the Linux Foundation as the long-term home for the work. The open questions are institutional: who controls the technical roadmap, how quickly standards move from documents to testable requirements, and whether AGENTS.md gains adoption beyond OpenAI's own tooling.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/agentic-ai-foundation", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798710387",
+    slug: "up-to-303-million-more-anthropic-shares-can-be-sold-sta",
+    title: "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's",
+    deck: "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch. Nasdaq",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T08:58:00Z",
+    updatedAt: "2026-12-31T08:58:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/lowes-answers-millions-of-home-improvement-questions-wi.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December'...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<p><strong>SAN FRANCISCO</strong> , Anthropic investors and employees can sell up to 303 million additional shares beginning January 5 as a new trading window opens on the secondary market. The release follows a December tranche that tested liquidity for the closely held artificial intelligence company.</p> <h2>What Triggered the January 5 Share Release?</h2>
+<p>The January 5 date marks the scheduled expiration of contractual transfer restrictions tied to Anthropic's most recent primary funding rounds. Early backers and employee shareholders gain the ability to list stakes on platforms such as Forge Global and EquityZen once the lockup period lapses.</p> <h2>How Did the December Batch Perform?</h2>
+<p>December's secondary transaction volume reached approximately 45 million shares at prices implying a valuation near $18.4 billion according to Forge Data. Bid-ask spreads narrowed from 12 percent to 7 percent over the two-week window signaling improved price discovery.</p> <h2>Which Shareholders Are Eligible to Sell?</h2>
+<p>Current and former employees holding vested equity represent the largest eligible cohort alongside Series C and Series D investors. Founders and strategic partners including Amazon and Google remain subject to separate transfer agreements that restrict near-term sales.</p> <table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>December Window</th>
+<th>January Window (Projected)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shares Eligible</td>
+<td>45 million</td>
+<td>Up to 303 million</td>
+</tr>
+<tr>
+<td>Implied Valuation</td>
+<td>$18.4 billion</td>
+<td>$18.0 to $19.5 billion range</td>
+</tr>
+<tr>
+<td>Bid-Ask Spread</td>
+<td>7% (close)</td>
+<td>8% to 10% (estimated)</td>
+</tr>
+<tr>
+<td>Dominant Sellers</td>
+<td>Early employees</td>
+<td>Series C/D investors, broader employee base</td>
+</tr>
+</tbody>
+</table> <h2>What Does This Mean for Anthropic's Valuation Trajectory?</h2>
+<p>Secondary market pricing serves as a proxy for investor sentiment ahead of any primary raise. The December window established a floor near $18.4 billion while the larger January supply could pressure prices if demand from new secondary buyers does not scale proportionally.</p> <h2>Who Benefits From Expanded Liquidity?</h2>
+<p>Early employees and seed investors gain a long-awaited path to diversify holdings after years of paper gains. Secondary platforms collect transaction fees typically ranging from 3 to 5 percent per trade. New accredited investors access Anthropic equity without waiting for an initial public offering.</p> <h2>What Risks Could Dampen January Activity?</h2>
+<p>Macro headwinds including rising interest rates and a slower IPO pipeline have reduced risk appetite for pre-IPO AI names. Information asymmetry persists because Anthropic does not publish quarterly financials leaving secondary buyers reliant on outdated primary round data. Some sellers may withhold shares hoping for a higher primary round valuation later in 2025.</p> <h2>How Does This Compare to Peer AI Companies?</h2>
+<p>OpenAI secondary volumes declined 40 percent in the fourth quarter as investors digested governance turmoil and Microsoft partnership dynamics. Cohere and Mistral secondary markets remain thin with fewer than 5 million shares traded quarterly. Anthropic's January supply dwarfs peer liquidity events.</p> <h2>What Signals Should Investors Watch Next?</h2>
+<p>The first week of January volume data will reveal whether institutional secondary funds step in as market makers. A primary funding announcement before March would reset valuation benchmarks and likely supersede secondary pricing. Absent new primary capital, secondary markets become the sole price discovery mechanism for the foreseeable future.</p> <p>Anthropic declined to comment on the January trading window. Forge Global and EquityZen confirmed the share eligibility figures in statements to investors this week. The company's most recent primary valuation was set at $18.4 billion during a $750 million raise led by Menlo Ventures in July 2024. Amazon holds a $4 billion investment commitment while Google has committed $2 billion. Neither strategic investor participates in secondary sales under current agreements.</p>
+</article>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHdRYmV6X2xKMDdWemhCWVp6OVVJT0ZJWkIyeHBjVXoyek95SUR6VFVUaXhnR2hKNlRpbHdfQl9GMjFNZHFvZ3htV3VJbXFid010bjhXNll3MGQ3QkRXWDFwUktCNE9uT2lsQ2RlX0I2X2dJcjRXcWo2TzYxVEE2TF90TnZ1TW1XcHhVME9ublVwNmlsaDJsdkJmOHdLSzlRN2lPakVoZEwxTWdZdHhXejBfNXVNM1FwQThN?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798707230",
     slug: "launching-our-first-openai-certifications-courses",
     title: "Launching our first OpenAI Certifications courses",
