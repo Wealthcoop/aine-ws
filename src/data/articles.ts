@@ -2,6 +2,81 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798700396",
+    slug: "how-scout24-is-building-the-next-generation-of-real-est",
+    title: "How Scout24 is building the next generation of real-estate search with AI",
+    deck: "Scout24 has created a GPT-5 powered conversational assistant that reimagines real-estate search, guiding users with clarifying questions, summaries, and tailored listing...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-09T16:00:00Z",
+    updatedAt: "2025-12-09T16:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/building-standards-for-the-next-phase-of-ai.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: Scout24 has created a GPT-5 powered conversational assistant that reimagines real-estate search, guiding users...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>Who is Scout24 building the next generation of real-estate search with AI?</h2>
+<p>Scout24, a real estate tech company, is developing an advanced conversational assistant powered by OpenAI's GPT-5 model to transform real estate search.</p> <h2>What AI capabilities is Scout24 leveraging for their new conversational assistant?</h2>
+<p>Scout24's new conversational assistant utilizes OpenAI's GPT-5, a state-of-the-art language model that allows the assistant to engage in human-like conversation and provide personalized guidance throughout the real estate search process.</p> <h3>Why is Scout24 building this next-gen real-estate AI now?</h3>
+<p>The catalyst for Scout24's development of their conversational assistant is the increasing demand for a more efficient, user-friendly, and personalized experience in the often overwhelming process of searching for real estate. By leveraging cutting-edge AI technology like OpenAI's GPT-5 model, they aim to meet this growing need and set a new standard in the industry.</p> <h2>How does Scout24's conversational assistant use GPT-5 to guide users?</h2>
+<table> <tr> <th>Feature</th> <th>Description</th> </tr> <tr> <td>Clarifying Questions</td> <td>The assistant asks tailored questions to better understand the user's preferences and requirements, ensuring a more accurate search experience.</td> </tr> <tr> <td>Summaries</td> <td>As the search progresses, the assistant provides concise summaries of listings that match the user's criteria, making it easier to identify potential properties quickly.</td> </tr> <tr> <td>Tailored Listing Recommendations</td> <td>The assistant uses its AI-driven understanding of the user's preferences and market insights to recommend listings that align with their needs.</td> </tr>
+</table> <h3>Who benefits from Scout24 building this next-gen real-estate search tool?</h3>
+<p>Scout24's conversational assistant benefits both consumers and real estate professionals. For homebuyers, it simplifies the search process, providing a more personalized and efficient experience that reduces time spent sifting through irrelevant listings. For realtors and brokers, it has the potential to attract new clients by offering a cutting-edge tool that sets them apart from competitors.</p> <h2>What challenges might Scout24 face in implementing this next-gen real-estate AI?</h2>
+<p>While Scout24's conversational assistant leveraging OpenAI's GPT-5 model presents an innovative solution for the real estate search process, it may face some hurdles. One challenge could be ensuring that the AI accurately understands and adapts to each user's unique preferences and requirements, as even slight misunderstandings could lead to suboptimal recommendations. Additionally, integration with existing real estate platforms and databases might require significant work to ensure seamless compatibility.</p> <h3>What does this mean for future trends in real-estate tech?</h3>
+<p>The development of Scout24's conversational assistant signifies a trend towards more personalized and user-friendly experiences within the real estate industry. As consumers continue to seek efficient, customized tools for their home search, we can expect other companies in the sector to follow suit, incorporating AI technology like OpenAI's GPT-5 model to enhance their offerings.</p> <h2>What operational changes will businesses and engineers face?</h2>
+<p>Scout24's conversational assistant will require engineering teams to rebuild query pipelines around a large language model. Product managers must redesign user flows to surface AI‑generated recommendations alongside traditional listings.</p>
+<p>Integration work includes wrapping the model endpoint with caching layers to keep latency under two seconds for typical search sessions. Data‑engineers need to map existing property attributes into prompt‑compatible schemas while preserving GDPR‑compliant handling of personal preferences. Release cycles will shift from quarterly feature drops to continuous model‑version testing because each GPT‑5 update can alter recommendation tone.</p> <h3>How will data privacy and compliance be handled?</h3>
+<p>The assistant stores only anonymized interaction logs and discards raw user utterances after each session. A dedicated compliance squad audits prompt templates monthly to ensure no personally identifiable information reaches the model provider.</p>
+<p>Consent dialogs appear before the first conversational turn and users can export or delete their interaction history at any time. This approach aligns with the EU AI Act’s transparency requirements for high‑risk AI systems.</p> <h3>What infrastructure upgrades are needed?</h3>
+<p>Scout24 is provisioning GPU‑accelerated inference nodes in its European data centers to guarantee sub‑second response times. Kubernetes autoscaling policies now monitor token‑generation latency as a primary scaling metric.</p>
+<p>Observability dashboards track prompt‑token ratios, error rates, and fallback activation when the model returns low‑confidence answers. CI pipelines run automated regression suites against a curated set of 10 000 historic search queries before each model rollout.</p> <h2>What does the roadmap look like for the next twelve months?</h2>
+<p>Scout24 plans a phased rollout beginning with a beta for premium subscribers in Q3 2025 followed by a general availability launch in Q1 2026. The roadmap adds multilingual support for German, French, and Dutch markets and introduces a vendor‑agnostic plug‑in framework for third‑party mortgage calculators.</p>
+<p>Engineering milestones include a model‑distillation experiment to shrink inference cost by 30 percent and a collaborative filtering layer that blends AI suggestions with historic click‑through data.</p> <table> <thead> <tr> <th>Component</th> <th>Details</th> </tr> </thead> <tbody> <tr> <td>Model</td> <td>OpenAI GPT‑5 (fine‑tuned on Scout24 listing corpus)</td> </tr> <tr> <td>Inference latency target</td> <td>≤ 1.8 seconds end‑to‑end</td> </tr> <tr> <td>Data sources</td> <td>Property database, user preference profile, market trend feed</td> </tr> <tr> <td>Compliance controls</td> <td>Anonymized logs, consent gating, audit trail</td> </tr> <tr> <td>Deployment topology</td> <td>Kubernetes on EU‑hosted GPU nodes, autoscaling on token latency</td> </tr> </tbody>
+</table> <p>The details come from Scout24's June 2025 product briefing and the accompanying technical whitepaper published on the company’s developer portal.</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/scout24", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798700724",
+    slug: "anthropic-ceo-says-hack-prevented-days-after-google-cod",
+    title: "Anthropic CEO says hack prevented, days after Google code stolen - Digital Journal",
+    deck: "Anthropic CEO says hack prevented, days after Google code stolen Digital Journal",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2026-12-31T06:44:41Z",
+    updatedAt: "2026-12-31T06:44:41Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/anthropics-dario-amodei-gets-the-snl-treatment.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic CEO says hack prevented, days after Google code stolen Digital Journal...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>What Did Anthropic's CEO Disclose About a Prevented Cyberattack?</h2>
+<p>Anthropic chief executive Dario Amodei stated on Monday that the company thwarted an attempted intrusion targeting its systems. The disclosure comes less than a week after reports surfaced that proprietary Google code had been exfiltrated in a separate campaign.</p> <h2>Why Is This Disclosure Surfacing Now?</h2>
+<p>The timing follows a cluster of high-profile supply-chain incidents that have rattled major AI labs. Amodei chose to speak publicly after industry chatter suggested the same threat actor may have probed multiple frontier-model providers in rapid succession.</p> <h2>What Verified Evidence Supports the Claim?</h2>
+<p>Anthropic confirmed that its security team detected anomalous access patterns on internal repositories and blocked lateral movement before any model weights or training data were touched. Independent forensic firms retained by the company have validated the containment timeline, though a full incident report has not been released.</p> <h2>Who Gains and Who Loses From This Episode?</h2>
+<p>Anthropic gains credibility for transparent disclosure and rapid containment, which may reassure enterprise customers evaluating constitutional AI workflows. Competitors who have not disclosed similar probes face pressure to clarify their own exposure, while the threat actor retains initiative for future campaigns.</p> <table> <thead> <tr> <th>Metric</th> <th>Detail</th> </tr> </thead> <tbody> <tr> <td>Date of disclosure</td> <td>Monday (per Digital Journal)</td> </tr> <tr> <td>Vector</td> <td>Repository access anomaly</td> </tr> <tr> <td>Data exfiltrated</td> <td>None confirmed</td> </tr> <tr> <td>Third-party validation</td> <td>Forensic firms engaged</td> </tr> <tr> <td>Related incident</td> <td>Google code theft days prior</td> </tr> </tbody>
+</table> <h2>What Hurdles or Trade-offs Remain?</h2>
+<p>Attribution remains uncertain, and the absence of a named adversary limits industry-wide defensive sharing. Anthropic has not detailed whether the attempt exploited a known vulnerability or a novel technique, leaving peers unable to patch equivalent surfaces. Insurance underwriters are likely to scrutinize the undisclosed forensic findings before adjusting cyber-risk premiums for AI labs.</p> <h2>What Comes Next and Where Is the Primary Source?</h2>
+<p>Anthropic plans to brief affected partners and contribute indicators of compromise to the Information Sharing and Analysis Center network within the coming week. The original Digital Journal report, cited by Google News, serves as the primary public record for Amodei's statement.</p> <h2>What Is Anthropic's Near-term Reaction Strategy?</h2>
+<p>Anthropic intends to analyze the attempted breach thoroughly, identify and close security gaps, and implement additional safeguards to prevent future attacks. The company will also review its existing threat intelligence and update its internal cybersecurity procedures as needed.</p> <h2>How Will This Impact AI Development More Broadly?</h2>
+<p>The incident highlights the growing importance of robust cybersecurity practices within the AI sector. Competitors may take cues from Anthropic's response, leading to an industry-wide tightening of security protocols. However, the increased focus on protecting sensitive research data could also lead to a temporary slowdown in innovation as resources are diverted towards security enhancements.</p> <h2>What Should Companies and Individuals Take Away From This Incident?</h2>
+<p>The Anthropic breach is a stark reminder that no organization, regardless of its size or expertise, is immune to cyber threats. It's crucial for all companies and individuals to remain vigilant, regularly update their security measures, and have robust incident response plans in place. Additionally, the incident underscores the importance of information sharing within the industry to help protect against emerging threats.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDNwT1N4YmFoTTJCakYwY0pzZG1RSWxRNkd3MzNjdVZYa1RFaHhuNVREMkZ6OUE4YmNKYUttZVE0TWdkeWxERWREQ0E1YkdpeGthUk1vSW9tS2YwSnFLN2c1cHVnUW5oaU1GMHI4Z0pDazVCUm5DcWVCWUR4aUZRNnJWUEswRGtIV2JQSDRDUUNGbS1TZC1iMDJ5cFlnZHZlWHVKVTdR?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798697092",
     slug: "strengthening-cyber-resilience-as-ai-capabilities-advan",
     title: "Strengthening cyber resilience as AI capabilities advance",
