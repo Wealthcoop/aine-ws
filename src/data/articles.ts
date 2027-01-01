@@ -2,6 +2,107 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798833610",
+    slug: "funding-grants-for-new-research-into-ai-and-mental-heal",
+    title: "Funding grants for new research into AI and mental health",
+    deck: "OpenAI is awarding up to $2 million in grants for research at the intersection of AI and mental health. The program supports projects that study real-world risks, benefits,...",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-12-01T12:00:00Z",
+    updatedAt: "2025-12-01T12:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/funding-grants-for-new-research-into-ai-and-teen-develo.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: OpenAI is awarding up to $2 million in grants for research at the intersection of AI and mental health. The pr...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<article>
+<h1>OpenAI Offers Up to $2 Million for AI and Mental Health Research</h1>
+<p><strong>AI News (aine.ws)</strong></p> <p>OpenAI is funding external research at the intersection of artificial intelligence and mental health, with up to $2 million available through a grant program. The effort is aimed at projects that examine real-world risks and benefits, a scope that puts clinical evidence and safety evaluation at the center of the award.</p> <h2>What is OpenAI funding?</h2>
+<p>OpenAI is committing up to $2 million in grants for research on AI and mental health. The program supports projects that study real-world risks and benefits rather than purely theoretical use cases.</p> <p>The announcement places two priorities side by side: identifying where AI systems may cause harm in mental health contexts and documenting where they can provide measurable help. That pairing matters because mental health is a high-stakes area for AI. Systems can be used for screening, crisis support, therapy-adjacent tools, and administrative workflows, and each use raises different questions about escalation, privacy, clinical oversight, and user safety.</p> <p>The grant pool is relatively small compared with the cost of large clinical trials, but it can still shape early research agendas. External grants often fund measurement work, field studies, and independent evaluations that developers do not run themselves. For OpenAI, the program also creates a channel for outside researchers to test claims about benefits and surface failure modes before products reach broader deployment.</p> <h2>Why is the program focused on real-world risks and benefits?</h2>
+<p>The focus on real-world risks and benefits reflects the gap between lab performance and clinical reality. Mental health settings involve vulnerable users, uneven access to care, and high consequences when a system misreads risk or gives poor guidance.</p> <p>Real-world research is harder than benchmark testing. A model can score well on a static evaluation and still fail when a user is in crisis, when a clinician needs a clear escalation path, or when a support tool must recognize the limits of its own advice. Studies that track those failures are more useful to product teams, regulators, and clinicians than another leaderboard result.</p> <p>The benefits side is equally important. AI tools may help with triage, documentation, access to evidence-based resources, and support between appointments, but those claims need field evidence. Grants that study benefits and harms together can reduce the risk of one-sided marketing claims and help distinguish useful assistance from unsafe overreach.</p> <h2>What does the grant program not disclose?</h2>
+<p>Public materials do not detail the application timeline, eligibility rules, or selection criteria. OpenAI has also not named awardees or published a breakdown of how the $2 million will be distributed.</p> <p>Those omissions leave practical questions open for researchers. It is unclear whether the program will favor single large awards or several smaller projects, whether funding will cover clinical partnerships, and what publication or data-sharing terms will apply. Applicants will need to watch for eligibility language, institutional requirements, and safety-review conditions before committing resources to a proposal.</p> <table>
+<caption><strong>Program snapshot</strong></caption>
+<tbody>
+<tr>
+<th>Funder</th>
+<td>OpenAI</td>
+</tr>
+<tr>
+<th>Funding pool</th>
+<td>Up to $2 million in grants</td>
+</tr>
+<tr>
+<th>Research focus</th>
+<td>AI and mental health</td>
+</tr>
+<tr>
+<th>Stated scope</th>
+<td>Real-world risks and benefits</td>
+</tr>
+<tr>
+<th>Award details</th>
+<td>Timeline, eligibility, and selection terms not detailed in public announcement materials</td>
+</tr>
+<tr>
+<th>Named awardees</th>
+<td>None disclosed</td>
+</tr>
+</tbody>
+</table> <h2>What should researchers and clinicians watch?</h2>
+<p>Researchers should watch for clear definitions of risk, benefit, and clinical scope. Clinicians should watch for evidence that a funded tool has escalation paths, privacy safeguards, and boundaries around diagnosis and treatment.</p> <p>The key test will be whether the program produces studies that can survive scrutiny outside the grant announcement. That means pre-specified outcomes, transparent methods, and findings that are useful even when they are inconvenient. For a field prone to hype, independent evidence is the product that matters.</p> <p>The grant program is a signal that AI developers are trying to fund safety work in mental health before regulation and public pressure force the issue. Whether up to $2 million can move the evidence base will depend on what gets funded, how quickly results are published, and whether the findings reach the clinicians and product teams making deployment decisions.</p>
+</article>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/ai-mental-health-research-grants", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798834335",
+    slug: "anthropic-apologizes-after-sending-25-years-of-claude-d",
+    title: "Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift - The Mac Observer",
+    deck: "Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift The Mac Observer",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2027-01-01T19:52:59Z",
+    updatedAt: "2027-01-01T19:52:59Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/breakingviews-commentary-anthropics-2-trln-goal-is-ais.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift The Mac Observer...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift</h1>
+<p><strong>SAN FRANCISCO:</strong> Anthropic has apologized after The Mac Observer reported that the company sent 2.5 years of Claude data to third-party vendor Sift. The disclosure surfaced through Anthropic Wire on Google News, putting the transfer into public view. The report and the apology headline are the primary public record so far, and the available source material does not include a detailed Anthropic incident report.</p> <h2>What exactly happened?</h2>
+<p>Anthropic sent 2.5 years of Claude data to Sift, according to The Mac Observer report, and later apologized. The available summary does not itemize the data categories, transfer dates, retention terms, or the number of affected users. That gap matters because “Claude data” can mean prompts and outputs, account metadata, support records, or some combination of those categories.</p>
+<p>The report’s language is broad, and the public response so far is an apology rather than a technical postmortem. Enterprise customers will want to know whether the transfer included customer content, whether the data was de-identified, and whether Sift used it for model training, fraud review, or another purpose. Those questions are not answered in the source material available for this report.</p> <h2>Why is this surfacing now?</h2>
+<p>The story is surfacing now because The Mac Observer published it and Anthropic Wire pushed it into Google News feeds within the last hour. The timing turns a vendor data transfer into a public trust and safety issue for Anthropic, which sells Claude into enterprise environments where data handling is a procurement gate.</p>
+<p>The catalyst is not a new model launch or a pricing change. It is a disclosure about data governance: who received Claude data, for how long, and under what controls. For buyers in finance, health care, legal, and government, that question can matter more than benchmark scores.</p> <h2>What does the evidence actually show?</h2>
+<p>The core evidence is the Mac Observer report: 2.5 years of Claude data went to Sift, and Anthropic apologized. The source summary does not include the apology text, the transfer volume, or a list of affected customers. The verified public record is therefore narrow: a named vendor, a reported time span, and a company response.</p> <table>
+<tr><th>Item</th><th>What is reported</th><th>What remains undisclosed</th></tr>
+<tr><td>Data scope</td><td>2.5 years of Claude data sent to Sift</td><td>Record types, user identifiers, retention terms</td></tr>
+<tr><td>Recipient</td><td>Sift named as third-party vendor</td><td>Exact services, access controls, deletion process</td></tr>
+<tr><td>Response</td><td>Anthropic apologized, per report and headline</td><td>Formal statement, customer notices, remediation steps</td></tr>
+<tr><td>Timing</td><td>Story surfaced via Anthropic Wire on Google News</td><td>Transfer dates and discovery date</td></tr>
+</table> <h2>Who wins and who loses operationally?</h2>
+<p>Anthropic loses leverage with enterprise buyers until it can explain the transfer, while Sift faces scrutiny over how it handled third-party data. The clearer beneficiaries are data governance, audit, and privacy vendors, which gain a stronger sales argument because every AI vendor’s third-party access is now a procurement question.</p>
+<p>For Anthropic, the practical damage is friction in security reviews. Questions that once focused on model accuracy will now include vendor access, retention, and deletion. For Sift, the exposure is reputational: a routine trust and safety relationship can become a case study in third-party risk if controls are not documented. Competitors will not need to prove wrongdoing to win deals; they only need to show a cleaner paper trail.</p> <h2>What is the skeptical reality check?</h2>
+<p>An apology is not a root cause analysis. The public record does not show whether the data was sensitive, whether customers were notified, or whether Sift’s access was limited by contract.</p>
+<p>It is possible the transfer was standard vendor processing, de-identified, and governed by existing terms. It is also possible the scope was broader than customers expected. Until Anthropic publishes a data map, retention window, and deletion confirmation, both readings remain open. The burden is on Anthropic to narrow the gap, not on customers to assume the best.</p> <h2>What happens next?</h2>
+<p>Anthropic will face pressure to publish a fuller account of the transfer and contact affected customers. The Mac Observer report, surfaced through Anthropic Wire, is the primary source context for now, and the original link is included below for readers tracking updates.</p>
+<p>Watch for three signals: a formal Anthropic statement, customer notifications, and any change to Sift’s contract or access. If those arrive quickly, the incident may stay a governance scare. If they do not, it becomes a procurement problem that follows Claude into renewal talks. The broader lesson is simple: AI vendors are only as trusted as their least documented vendor relationship.</p> <p><strong>Primary source:</strong> <a href</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlNoTDd1dXBtam92UEFjOE5pZnplSDRHaGdGaUV6Rmc4TFA4Qi1DOEdneDFoRDhHdTB3Z0ZFMHotZjRaaDh6UHhsUC1uLU80eFJ1UXpybFN1cHFPcUdRcFdxN01FTG0ydmR3ekJ4YUtHcDNLTHJFbVNKeGl2MDdndnN0bnRYWjA1MFplejA4WHZNb3I5dXB6LV9vMGowV2R5VFdr?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798814725",
     slug: "accenture-and-openai-accelerate-enterprise-ai-success",
     title: "Accenture and OpenAI accelerate enterprise AI success",
