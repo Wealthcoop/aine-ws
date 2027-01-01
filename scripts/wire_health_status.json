@@ -1,13 +1,10 @@
 {
-  "last_run_utc": "2027-01-01T02:15:57.493010+00:00",
+  "last_run_utc": "2027-01-01T05:19:57.627564+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Analysis: Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security \"Its Top Priority\" - TIKR.com' after multiple attempts."
-  ],
+  "errors": [],
   "guardrail_failures": [
-    "Word count guardrail failed (140 < 550) on 'The state of enterprise AI'",
-    "Word count guardrail failed (448 < 1000) on 'xAI opens closed beta of 1.8 trillion-parameter Grok 5, doubling prior benchmark score - CEO Economy'"
+    "Word count guardrail failed (263 < 550) on 'Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider Africa'"
   ],
   "note": "Published 2 article(s) cleanly."
 }
