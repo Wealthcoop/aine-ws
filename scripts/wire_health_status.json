@@ -1,10 +1,13 @@
 {
-  "last_run_utc": "2027-01-01T09:51:16.634023+00:00",
+  "last_run_utc": "2027-01-01T14:52:19.989364+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
-  "guardrail_failures": [
-    "Word count guardrail failed (763 < 1000) on 'Analysis: Announcing the initial People-First AI Fund grantees'"
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'Announcing the initial People-First AI Fund grantees' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'Funding grants for new research into AI and mental health' after multiple attempts.",
+    "OpenAI Official News: Failed to generate story content for 'OpenAI and NORAD team up to bring new magic to \"NORAD Tracks Santa' after multiple attempts.",
+    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic to audit data practices, vendor ties after privacy incidents' after multiple attempts."
   ],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
