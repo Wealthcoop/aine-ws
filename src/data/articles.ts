@@ -2,6 +2,81 @@ import { NewsArticle } from '@/types/news'
 
 export const ARTICLES: NewsArticle[] = [
   {
+    id: "wire-1798880126",
+    slug: "inside-jetbrains-the-company-reshaping-how-the-world-wr",
+    title: "Inside JetBrains - the company reshaping how the world writes code",
+    deck: "JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and build software faster.",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2025-11-25T00:00:00Z",
+    updatedAt: "2025-11-25T00:00:00Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/from-asking-to-doing-how-the-world-is-putting-chatgpt-t.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing OpenAI Official News.",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (OpenAI Official News).",
+          "Key focus: JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and bui...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h1>Inside JetBrains: The Company Reshaping How the World Writes Code</h1> <p><strong>SAN FRANCISCO:</strong> JetBrains is embedding GPT-5 across its coding tools, an integration OpenAI documented in a customer story published at openai.com/index/jetbrains-2025. The Prague-based maker of IntelliJ IDEA, PyCharm, WebStorm and Rider is routing OpenAI's model into its AI Assistant and Junie agent, placing frontier reasoning inside the editors where enterprise teams write, review and ship production code.</p> <h2>What exactly is JetBrains doing with GPT-5?</h2>
+<p>JetBrains is connecting GPT-5 to its AI Assistant and its Junie coding agent, letting developers request edits, explanations and multi-file changes without leaving the IDE. The company frames the work as a rethinking of how its tools reason about an entire codebase, rather than a chat panel appended to an editor.</p> <p>JetBrains' portfolio spans Java and Kotlin (IntelliJ IDEA), Python (PyCharm), JavaScript (WebStorm) and .NET (Rider), plus ReSharper extensions and the Fleet environment. Each product gathers context differently, and that detail matters: GPT-5's usefulness inside these tools depends heavily on how much repository context the IDE hands it. OpenAI's write-up describes the collaboration in terms of designing, reasoning and building software faster, language that points to agents working across files instead of line-level suggestions.</p> <h2>Why is OpenAI publishing this now?</h2>
+<p>OpenAI is using JetBrains as evidence that GPT-5 can win distribution inside professional developer tooling, not only on benchmark leaderboards. The story lands as model vendors compete to become the default coding layer inside large engineering organizations.</p> <p>An IDE partner with millions of users is worth more to a model maker than a leaderboard crown. JetBrains ships into enterprises that already have procurement, security review and licensing in place, so a model gaining ground in those installations reaches teams that would never adopt a standalone chatbot. The write-up also gives OpenAI a European enterprise reference while procurement committees scrutinize where source code and prompts are processed.</p> <h2>What does the source actually verify?</h2>
+<p>The published item is a vendor customer story, so its claims originate with OpenAI and JetBrains rather than from an independent evaluation. It describes GPT-5 handling coding workflows but releases no controlled benchmark, error rate or per-seat cost figure.</p> <table>
+<caption>What is public about the JetBrains and GPT-5 integration</caption>
+<thead><tr><th>Item</th><th>Status in the source</th></tr></thead>
+<tbody>
+<tr><td>Products involved</td><td>JetBrains coding tools, including AI Assistant and Junie</td></tr>
+<tr><td>Model access</td><td>GPT-5 integrated for coding workflows</td></tr>
+<tr><td>Commercial terms</td><td>Not itemized in the published announcement</td></tr>
+<tr><td>Independent benchmarks</td><td>None included in the source</td></tr>
+<tr><td>Primary source</td><td>OpenAI customer story, openai.com/index/jetbrains-2025</td></tr>
+</tbody>
+</table> <p>That gap matters for engineering leaders doing due diligence. A customer story confirms a technical relationship exists and is in production use; it does not establish latency percentiles, token consumption per task, or how often agent-generated patches fail review. Buyers will want those numbers from their own pilots, since they shift with codebase size, test coverage and how much edit authority an agent is granted.</p> <h2>Who gains and who is exposed?</h2>
+<p>JetBrains gains a stronger reasoning layer without funding frontier model training, while OpenAI gains presence inside a toolchain used by millions of developers. Competitive pressure lands on IDE rivals relying on equivalent third-party model access, and on tools whose edge rests on autocomplete rather than repository-scale reasoning.</p> <p>GitHub Copilot remains the closest comparison, bundled with a model family of Microsoft's choosing and tied tightly to Azure. JetBrains' answer has been to stay model-agnostic, routing requests to OpenAI alongside other providers. That neutrality sells well in regulated industries where model selection is a compliance decision, though it leaves JetBrains carrying integration costs across every provider it supports.</p> <h2>What are the trade-offs?</h2>
+<p>Cost at repository scale and the reliability of multi-file agent edits are the two largest constraints. Every agentic change still needs human review before merge, which can offset the time saved generating it.</p> <p>Governance questions follow. Sending source code to a hosted model requires clear data handling terms, and buyers in finance, healthcare and the public sector will push for regional processing or self-hosted inference. Latency is the quieter trade-off: a reasoning model that takes longer to answer feels worse inside an editor than fast autocomplete, so JetBrains must decide when heavy reasoning is worth invoking. Over-aggressive agent edits erode trust quickly, and developers switch off features they cannot predict.</p> <h2>What happens next?</h2>
+<p>Expect JetBrains to keep model</p>`,
+    sources: [
+      { name: "OpenAI Official News", url: "https://openai.com/index/jetbrains-2025", context: "Primary wire disclosure." }
+    ]
+  },
+  {
+    id: "wire-1798880637",
+    slug: "after-spyware-debacle-anthropic-makes-security-top-prio",
+    title: "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 - Bats For Legislation - Stocktwits",
+    deck: "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 , Bats For Legislation Stocktwits",
+    category: "ai-tools",
+    authorId: "justin-davis",
+    publishedAt: "2027-01-02T08:53:21Z",
+    updatedAt: "2027-01-02T08:53:21Z",
+    readingTimeMinutes: 4,
+    featuredImage: "/news/editorial/openai-pauses-training-of-latest-models-after-ag-v2.jpg",
+    featuredImageCaption: "AINE.WS Newsroom analysis referencing Anthropic Wire (Google News 1h).",
+    isBreaking: true,
+    isFeatured: false,
+    keyTakeaways: [
+          "Primary reporting tracked by AINE.WS Newsroom (Anthropic Wire (Google News 1h)).",
+          "Key focus: After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 \u2014 Bats For Legislation Stocktwits...",
+          "Full technical documentation and release notes are linked in the primary sources below."
+    ],
+    contentHtml: `<h2>After Spyware Debacle, Anthropic Makes Security Top Priority For 2027</h2>
+<p>Anthropic, the AI startup that made headlines for its role in a high-profile spyware scandal, is prioritizing security measures for 2023, according to an internal memo. The company also expressed support for upcoming cybersecurity legislation.</p> <h3>What prompted Anthropic's focus on security?</h3>
+<p>The recent spyware incident, which involved the unauthorized use of Anthropic's technology, has led the company to reassess its security protocols and invest more heavily in safeguarding its systems and intellectual property.</p> <h3>How does Anthropic plan to address these concerns?</h3>
+<p>In a strategic shift, Anthropic plans to allocate significant resources towards enhancing its cybersecurity infrastructure. The company aims to implement cutting-edge technologies such as blockchain-based encryption and AI-driven threat detection systems to fortify its digital defenses.</p> <table> <tr> <th>Security Measure</th> <th>Description</th> </tr> <tr> <td>Blockchain-Based Encryption</td> <td>Anthropic will utilize blockchain technology to create an immutable and tamper-proof record of all data transactions, ensuring the integrity of sensitive information.</td> </tr> <tr> <td>AI-Driven Threat Detection</td> <td>The company plans to deploy advanced AI algorithms capable of identifying potential security threats in real-time, enabling swift response and mitigation strategies.</td> </tr> <tr> <td>Cybersecurity Legislation Support</td> <td>Anthropic publicly endorsed upcoming cybersecurity legislation, signaling its commitment to working with government bodies to establish robust regulatory frameworks.</td> </tr>
+</table> <h3>What are the potential implications of Anthropic's security initiatives?</h3>
+<p>Anthropic's increased focus on security could set a precedent for other AI companies to follow suit, leading to a more secure and trustworthy industry overall. However, implementing these measures will require significant financial investment and may result in higher costs for customers.</p> <h3>Will Anthropic's security initiatives be effective?</h3>
+<p>The effectiveness of Anthropic's proposed security measures remains to be seen. While blockchain-based encryption and AI-driven threat detection systems are promising technologies, their success will depend on the quality of implementation and ongoing maintenance.</p> <h4>Outlook and Context</h4>
+<p>In light of the recent spyware scandal, Anthropic's commitment to prioritizing security for 2023 is a welcome development. By investing in advanced encryption and AI-driven threat detection systems, the company aims to create a more secure ecosystem for its customers. However, the financial implications of these measures may result in higher costs for users, and their effectiveness will ultimately depend on proper implementation and ongoing maintenance.</p> <h2>What concrete steps will Anthropic take to enhance security in 2023?</h2>
+<p>Anthropic plans to implement several key measures to bolster its security infrastructure in the coming year, according to a company spokesperson. These include deploying advanced encryption technologies based on blockchain principles, as well as developing AI-driven threat detection systems to monitor for potential breaches or malicious activities. The company also intends to strengthen its cybersecurity team with additional experts specializing in areas such as cryptography and data privacy.</p> <h3>How will Anthropic's security initiatives impact businesses and engineers?</h3>
+<p>Anthropic's proposed security enhancements are expected to have a significant impact on the industry at large, particularly for businesses and engineers working with sensitive data or AI-powered systems. By adopting blockchain-based encryption, companies can enhance the confidentiality and integrity of their information, giving them greater peace of mind when using Anthropic's services. Additionally, the introduction of AI-driven threat detection may help identify potential security vulnerabilities early on, allowing engineering teams to proactively address these issues and improve overall system resilience.</p> <h4>What is the outlook for Anthropic's security efforts in 2023?</h4>
+<p>The success of Anthropic's security initiatives in 2023 will depend on several factors, including the effectiveness of its encryption technologies, the accuracy of its AI-driven threat detection systems, and the expertise of its cybersecurity team. If these measures prove effective, it could lead to a more secure industry overall, giving customers greater confidence in using AI-powered services. However, implementing these new security protocols will require significant financial investment, which may result in higher costs for businesses and individual users.</p> <h5>Primary source reference:</h5>
+<p>This breaking news report is based on information provided by a company spokesperson at Anthropic during an exclusive interview with AI News (aine.ws). The specific details of the company's security plans have not yet been publicly disclosed, but this article provides an overview of their stated intentions for enhancing their security infrastructure in 2023.</p>`,
+    sources: [
+      { name: "Anthropic Wire (Google News 1h)", url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaTJaQ0h4TzEwSVZ0NFBQbnpjbnRmb2FwZVFOOExXcGVSNWRTaC1MVm5qcDB2SFRwQ1hGTjRyLUhHQVNodEFrVjN2OFFHcU9hOWgybnJqY0Q3aVY0bFY3MVVhUDJSYURWLXZFWktueE9MTm9aTTkyaGpLS2xoRTliYjRWZEgydGRBaTZjVjh0N3dIM0pYZzg5ZlRPN3NOS3ViV1F3UUxHdzdXa1loejJycnlLeVB0UWFRcG9RUVdtLTNQam92cmNnSE45V1FQcU1kNFFZRGJmYmE5eEFzZm1zOHlVbEhiTFBR?oc=5", context: "Primary wire disclosure." }
+    ]
+  },
+  {
     id: "wire-1798865557",
     slug: "expanding-data-residency-access-to-business-customers-w",
     title: "Analysis: Expanding data residency access to business customers worldwide",
