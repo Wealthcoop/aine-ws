@@ -1,8 +1,10 @@
 {
-  "last_run_utc": "2027-01-02T02:52:38.293341+00:00",
+  "last_run_utc": "2027-01-02T04:54:57.975519+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [],
+  "errors": [
+    "OpenAI Official News: Failed to generate story content for 'Mixpanel security incident: what OpenAI users need to know' after multiple attempts."
+  ],
   "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
