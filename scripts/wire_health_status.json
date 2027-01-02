@@ -1,14 +1,8 @@
 {
-  "last_run_utc": "2027-01-01T21:51:35.040044+00:00",
+  "last_run_utc": "2027-01-02T02:03:10.744118+00:00",
   "status": "OK",
   "published_count": 2,
-  "errors": [
-    "The Verge AI Wire: Failed to generate story content for 'Anthropic says it 'unintentionally' sent chat and location data to a third party' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO - FXEmpire' after multiple attempts.",
-    "Anthropic Wire (Google News 1h): Failed to generate story content for 'Anthropic admits sharing Claude chat titles with Sift for over two years - Cryptopolitan' after multiple attempts."
-  ],
-  "guardrail_failures": [
-    "Word count guardrail failed (628 < 1000) on 'Analysis: Announcing the initial People-First AI Fund grantees'"
-  ],
+  "errors": [],
+  "guardrail_failures": [],
   "note": "Published 2 article(s) cleanly."
 }
